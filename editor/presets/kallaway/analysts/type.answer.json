@@ -1,0 +1,35 @@
+{
+  "findings": [
+    "Method: full-res frames (ffmpeg -ss, 1080x1920) from ref-1 at 1.0 s and 18.0 s plus 5 frames per reference; candidate fonts rendered with PIL at the measured cap height and fitted by IoU over the title line (scratch: kal/analyst/fit.py).",
+    "Sans (titles + captions): neo-grotesk bold, Title Case, tight. R has a STRAIGHT diagonal leg, 'a' has no tail, 't' has a slanted top cut, 'g' single-storey. That rules out Helvetica Neue / Helvetica LT (curved R leg, tailed a, flat t) even though Helvetica Neue Bold at -0.045 em scored the best raw IoU on 'The Easiest Technique' (0.78, no R in that line). Satoshi fits worst (IoU 0.56-0.58).",
+    "Between SF Pro Display Bold and Inter: on 'Relate The New Concept' Inter ExtraBold at -0.04 em scored 0.80, SF Pro Display Bold at -0.01 em 0.75; on 'The Easiest Technique' SF Pro Bold fits the measured width at natural tracking (+0.007 em) and Inter Bold/ExtraBold needs -0.03 em. Glyph shapes match both. Verdict: SF Pro Display Bold (installed in %LOCALAPPDATA% fonts; Apple licence) or Inter ExtraBold at -0.035 em (in assets/fonts, OFL) as a visually equivalent, licence-clean stand-in. Confidence medium.",
+    "Serif italic: Instrument Serif Italic. Condensed, high-contrast, joined 'tt' crossbar and the straight-tailed 'y' in 'Better Storyteller' match it closely; Playfair Italic is far too wide; Times and Georgia italic are too wide and heavy. Already in assets/fonts/InstrumentSerif-Italic.ttf. Confidence high.",
+    "Title block, ref-1 at 1.0 s (measured): line 1 cap top y=135 and baseline y=176, so cap height is 42 px (about 58 px font-size in Inter, 59 in SF Pro). Line 2 cap top 195, baseline 236. Baseline-to-baseline 60 px, so line-height is about 1.03-1.05. Line 1 spans x 227-840, centred (centre x 533). On 'Relate The New Concept' (18 s) the cap height is 38 px (about 52-54 px font), cap top at y=130. Titles change size per line length (about 52-58 px), with the top cap line at y about 130-135 (7% of the height).",
+    "Red highlight bar (measured): ref-1 #BA0001-#BB0001, ref-2 #BC0000, refs 6/9/12 #B60104-#BD0F11, ref-10 #BB0000. Use #BC0000 (the anti-aliased median over the whole bar is #B40104). The bar is a flat fill with square corners: the corner pixel is already 117,0,6 and full red 2 px in, so the radius is 0. It sits under line 2 only: bar y 182-249 (68 px, about 1.17 em), x 122-956. Its top is 6 px below line 1's baseline, so line 1's descenders (the 'q') overlap the bar. Padding: 13 px above the cap top and 13 px below the baseline; left 23 px, right about 18 px after the italic overhang. Bar heights in other refs are 56-95 px and scale with the font size.",
+    "Emphasis inside titles: 1-2 words, usually the last ones, are set in Instrument Serif Italic at the same cap height as the sans (font-size about 1.05x), with normal or slightly loose tracking. In ref-12 at 0.5 s the light-ground variant has black sans text and the second line in red TEXT with no bar ('Every Single Video'). Other title forms: a two-line black-ground title with no bar where the italic word sits inline ('The Borrowed Authority Trap', ref-7); section headers as a dark grey rounded bar with a red left edge and a number ('02 Series Familiarity', refs 4, 6, 11); small boxed labels ('Relating To', 'Casino') in white sans on black with a thin white border, and in red pills ('Frame', 'Cheat Code').",
+    "Titles build in word by word: at 0.0-0.4 s in ref-1 the words type on and the red bar wipes in from the left (hook sheet). They stay on through each section, and the title changes when the topic changes."
+  ],
+  "set": {
+    "design.json": {
+      "colors": { "accent": "#BC0000", "paper": "#000000", "ink": "#FFFFFF", "paper2": "#E1E1DE" },
+      "fonts": {
+        "display": { "family": "Inter", "fallback": "SF Pro Display, Arial, sans-serif", "weight": 800, "tracking": -0.035 },
+        "caption": { "family": "Inter", "fallback": "SF Pro Display, Arial, sans-serif", "weight": 800 },
+        "serif": { "family": "Instrument Serif", "fallback": "Georgia, serif", "style": "italic" }
+      },
+      "title": {
+        "_measured": "ref-1 @1.0s / 18.0s, 1080x1920",
+        "size": 56, "lineHeight": 1.04, "case": "title", "align": "center", "top": 132,
+        "bar": { "line": 2, "color": "accent", "radius": 0, "padX": 22, "padTop": 13, "padBottom": 13 },
+        "emphasis": { "font": "serif", "style": "italic", "scale": 1.05 }
+      }
+    }
+  },
+  "cannot": [
+    "Two-line title with only line 2 on a square red bar, overlapping line 1's descenders, and a serif-italic word inside the bar: needs a custom title template (presets/kallaway/templates/), not a caption knob.",
+    "Title type-on build with the bar wiping in from the left.",
+    "Light-ground variant (#E1E1DE ground, black title, red second-line text) and the numbered dark section-header bars with a red edge.",
+    "The exact SF Pro Display is Apple-licensed; Inter ExtraBold at -0.035 em is the stand-in."
+  ],
+  "confidence": "medium"
+}

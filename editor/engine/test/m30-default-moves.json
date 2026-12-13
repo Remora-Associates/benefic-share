@@ -1,0 +1,90 @@
+{
+ "_about": "M30: the default style's suggested moves on _m15-gfx before the camera rules (taken 2026-11-30 before the change); m30-camera-test checks they never change",
+ "normal": {
+  "moves": [
+   {
+    "kind": "punch",
+    "from": 4.52,
+    "to": 9.02,
+    "scale": 1.12,
+    "cx": 0.468,
+    "cy": 0.502,
+    "why": "hides the big jump cut at 4.52 s"
+   },
+   {
+    "kind": "punch",
+    "from": 12.6,
+    "to": 17.1,
+    "scale": 1.12,
+    "cx": 0.502,
+    "cy": 0.503,
+    "why": "hides the big jump cut at 12.60 s"
+   }
+  ]
+ },
+ "gentle": {
+  "moves": [
+   {
+    "kind": "punch",
+    "from": 4.52,
+    "to": 9.02,
+    "scale": 1.12,
+    "cx": 0.468,
+    "cy": 0.502,
+    "why": "hides the big jump cut at 4.52 s"
+   }
+  ]
+ },
+ "lots": {
+  "moves": [
+   {
+    "kind": "punch",
+    "from": 4.52,
+    "to": 9.02,
+    "scale": 1.12,
+    "cx": 0.468,
+    "cy": 0.502,
+    "why": "hides the big jump cut at 4.52 s"
+   },
+   {
+    "kind": "punch",
+    "from": 12.6,
+    "to": 17.1,
+    "scale": 1.12,
+    "cx": 0.502,
+    "cy": 0.503,
+    "why": "hides the big jump cut at 12.60 s"
+   },
+   {
+    "kind": "punch",
+    "from": 20.4,
+    "to": 24.9,
+    "scale": 1.12,
+    "cx": 0.418,
+    "cy": 0.503,
+    "why": "hides the big jump cut at 20.40 s"
+   },
+   {
+    "kind": "punch",
+    "from": 36.96,
+    "to": 40.56,
+    "scale": 1.12,
+    "cx": 0.464,
+    "cy": 0.498,
+    "why": "hides the big jump cut at 36.96 s"
+   },
+   {
+    "kind": "punch",
+    "from": 46.4,
+    "to": 49.28,
+    "scale": 1.12,
+    "cx": 0.481,
+    "cy": 0.513,
+    "why": "hides the big jump cut at 46.40 s"
+   }
+  ]
+ },
+ "off": {
+  "moves": []
+ }
+}

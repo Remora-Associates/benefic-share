@@ -1,0 +1,46 @@
+# Analyst: colour (style "tristanjones")
+
+Colour and finish: grade feel, warmth, saturation, contrast, grain, vignette, glow. Check the measured numbers against the frames. Map to grade.json (look, intensity, contrast, vignette, match target).
+
+Look at (Read each image):
+- presets/tristanjones/reference/ref-1-sheet.jpg (1 frame every 2 s, timestamps)
+- presets/tristanjones/reference/ref-1-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-2-sheet.jpg (1 frame every 2 s, timestamps)
+- presets/tristanjones/reference/ref-2-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-3-sheet.jpg (1 frame every 2 s, timestamps)
+- presets/tristanjones/reference/ref-3-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-4-sheet.jpg (1 frame every 2 s, timestamps)
+- presets/tristanjones/reference/ref-4-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-5-sheet.jpg (1 frame every 2 s, timestamps)
+- presets/tristanjones/reference/ref-5-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-6-sheet.jpg (1 frame every 3 s, timestamps)
+- presets/tristanjones/reference/ref-6-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-7-sheet.jpg (1 frame every 2 s, timestamps)
+- presets/tristanjones/reference/ref-7-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-8-sheet.jpg (1 frame every 1 s, timestamps)
+- presets/tristanjones/reference/ref-8-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-9-sheet.jpg (1 frame every 2 s, timestamps)
+- presets/tristanjones/reference/ref-9-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-10-sheet.jpg (1 frame every 3 s, timestamps)
+- presets/tristanjones/reference/ref-10-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-11-sheet.jpg (1 frame every 3 s, timestamps)
+- presets/tristanjones/reference/ref-11-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-12-sheet.jpg (1 frame every 3 s, timestamps)
+- presets/tristanjones/reference/ref-12-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-13-sheet.jpg (1 frame every 2 s, timestamps)
+- presets/tristanjones/reference/ref-13-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-14-sheet.jpg (1 frame every 3 s, timestamps)
+- presets/tristanjones/reference/ref-14-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-15-sheet.jpg (1 frame every 2 s, timestamps)
+- presets/tristanjones/reference/ref-15-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-16-sheet.jpg (1 frame every 4 s, timestamps)
+- presets/tristanjones/reference/ref-16-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-17-sheet.jpg (1 frame every 3 s, timestamps)
+- presets/tristanjones/reference/ref-17-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/ref-18-sheet.jpg (1 frame every 2 s, timestamps)
+- presets/tristanjones/reference/ref-18-hook.jpg (first 6 s at 5 fps)
+- presets/tristanjones/reference/measure.json (the measured numbers; trust them over impressions, but say when the frames disagree)
+- the current draft: presets/tristanjones/*.json
+
+Answer as JSON: {"findings": ["…what you see, with timestamps…"], "set": {"<file>.json": {<keys to set>}}, "cannot": ["effects the engine cannot do yet"], "confidence": "high|medium|low"}.
+Never invent a number you cannot see or measure; say "unsure".

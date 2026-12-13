@@ -1,0 +1,97 @@
+{
+  "ref": "ref-12",
+  "source": "kallaway-base.mp4",
+  "duration": 62.55,
+  "fps": 24,
+  "topic": "Turn Claude into a social media machine with /analyze (sandcastles.ai plugin)",
+  "method": "4 fps contact sheets (scratchpad kal/ref-12/sheet-01..05), full-res comparison frames (cmp.png: ref-12 fullface vs ref-10 fullface vs ref-12 panel), measure.json numbers; cut times from scene detect",
+  "theme": "LIGHT throughout: every panel/graphics section sits on a light grey canvas (~#E6E6E6) with a faint square grid (not the dark dot grid). Fullface shots are the usual dark room.",
+  "outlierExplanation": {
+    "finding": "ref-12 is the LIGHT-THEME variant and most likely an OLDER video, not a different caption system.",
+    "evidence": [
+      "Every graphics section uses the light grey grid canvas; captions there are BLACK bold on light grey (white only in fullface). measure.json ref-12: luma 134 vs 35-48 for ref-10/11, crushed 0.55% vs ~28%, satRatio 0.10 - the grey canvas explains the 'lower saturation'.",
+      "The caption detector reported sizePx 80, width 0.41, outline 0.48 and y 0.417 (yLow 0.16): on a light canvas it picked up the BLACK title lines (y ~0.05-0.08) and black captions together, so size and centre are artefacts. Measured by eye: fullface captions are the same ~44 px grotesk at y ~0.65 (cmp.png: 'people' in ref-12 vs 'I was' in ref-10 are the same size); panel captions sit just above the panel at y ~0.645.",
+      "The profile card shown at 51.5 s reads '@kallawaymarketing 20.1k followers' and the hook card counts 2K -> 19K, whereas ref-10 (newer) shows 94K followers - ref-12 was made when the account had ~20k followers, i.e. earlier.",
+      "Title emphasis uses red TEXT (no red bar) - the dark-theme reels use the red bar/underline instead; the light canvas would make a red bar heavy.",
+      "Speaker wears a different shirt (Kith logo) - a different shoot day. Panel geometry (x 0.065-0.935, top ~0.73, rounded, breakout) is identical to ref-10/11."
+    ]
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 2.96, "layout": "panel", "notes": "HOOK on light canvas. Panel x 0.065-0.935, top ~0.73, off the bottom; cap breaks out above the panel edge; raised hand breaks out 0.25-1.0 s."},
+    {"t0": 2.96, "t1": 3.79, "layout": "fullface", "notes": "0.8 s face beat 'Most people don't know this,'"},
+    {"t0": 3.79, "t1": 8.29, "layout": "panel", "notes": "No title - screen recreation of Claude UI fills the field."},
+    {"t0": 8.29, "t1": 9.92, "layout": "fullface", "notes": "'and get a full analysis.'"},
+    {"t0": 9.92, "t1": 15.08, "layout": "panel", "notes": "No title. Rapid list of output cards, one per spoken noun."},
+    {"t0": 15.08, "t1": 18.75, "layout": "fullface", "notes": "Push-in."},
+    {"t0": 18.75, "t1": 25.54, "layout": "panel", "notes": "Graphic push transition at 22.75 inside the shot."},
+    {"t0": 25.54, "t1": 28.96, "layout": "fullface", "notes": "'But here's the... Not only do I get the individual video breakdowns,'"},
+    {"t0": 28.96, "t1": 33.42, "layout": "panel", "notes": ""},
+    {"t0": 33.42, "t1": 38.0, "layout": "panel", "notes": "Title dropped; graphic fills field."},
+    {"t0": 38.0, "t1": 39.25, "layout": "fullface", "notes": "'Now to enable this, all you have to do'"},
+    {"t0": 39.25, "t1": 42.54, "layout": "panel", "notes": ""},
+    {"t0": 42.54, "t1": 44.08, "layout": "fullface", "notes": ""},
+    {"t0": 44.08, "t1": 48.29, "layout": "panel", "notes": "No title; Claude settings screen."},
+    {"t0": 48.29, "t1": 51.46, "layout": "fullface", "notes": "Push-in."},
+    {"t0": 51.46, "t1": 56.67, "layout": "panel", "notes": "No title; icons + profile card."},
+    {"t0": 56.67, "t1": 60.67, "layout": "fullface", "notes": "CTA sentence spoken on face."},
+    {"t0": 60.67, "t1": 62.55, "layout": "panel", "notes": "CTA card (light)."}
+  ],
+  "titles": [
+    {"t0": 0.0, "t1": 2.96, "lines": ["Claude Just Changed", "Social Media Forever"], "styling": "Light theme: black bold grotesk; 'Changed' serif italic in grey; thin red underline under line 2.", "entrance": "Frame 0 shows only the red underline; text wipes in L->R from grey/blurred to black by 0.5 s.", "exit": "cut to face", "relation": "Bigger-claim paraphrase of 'This is how you turn Claude into a social media machine'."},
+    {"t0": 18.75, "t1": 25.54, "lines": ["Paste URL And Get", "Every Secret In That Video"], "styling": "Black bold; 'Every Secret' in RED bold text (no bar).", "entrance": "fades in grey -> black L->R (18.75-19.0).", "exit": "cut", "relation": "Benefit summary of the workflow being described."},
+    {"t0": 28.96, "t1": 33.42, "lines": ["This Changed How I Research", "Every Single Video"], "styling": "Line 2 entirely red bold text.", "entrance": "grey->black wipe 29.0-29.25", "exit": "cut/graphic change", "relation": "Personal-testimony header for 'batch analyze'."},
+    {"t0": 39.25, "t1": 42.54, "lines": ["All You Need Is This", "One MCP"], "styling": "'MCP' red bold text.", "entrance": "wipe 39.25-39.75 (starts after the logo).", "exit": "cut", "relation": "Header for the setup step (calls the plugin an 'MCP' though he says 'plugin')."},
+    {"t0": 60.67, "t1": 62.55, "lines": ["Comment \"Claude\"", "To Get The Video"], "styling": "Black bold 'Comment' + RED serif italic quoted keyword; line 2 black bold (no bar).", "entrance": "hard in", "exit": "end of video", "relation": "CTA."}
+  ],
+  "graphics": [
+    {"t0": 0.0, "t1": 1.6, "kind": "icon", "what": "Claude logo (orange rounded square with white starburst) inside a soft pink spiky halo, centred.", "triggers": [{"word": "This", "t": 0.05, "el": "icon present frame 0, gentle pulse/rotate of halo"}], "motion": "halo breathing scale", "colours": "orange #D9573B, pale pink halo"},
+    {"t0": 1.6, "t1": 2.96, "kind": "profile card + counter", "what": "Instagram-style profile card '@Kallawaymarketing' with red followers pill rolling 2K -> 6K -> 11K -> 16K -> 19K, grid of reel covers; card grows out of the icon position.", "triggers": [{"word": "a social media machine", "t": 1.63, "el": "card scale-pops up"}], "motion": "scale-pop + counter", "colours": "white card, red pill"},
+    {"t0": 3.79, "t1": 8.29, "kind": "screen recreation (UI)", "what": "Clean recreation of Claude's chat input ('*Claude' wordmark + input box + chips). '/analyze' types into the box, then an Instagram reel URL types after it.", "triggers": [{"word": "you just", "t": 3.89, "el": "UI slides in from the right with motion blur (3.75-4.0)"}, {"word": "backslash analyze", "t": 4.73, "el": "'/analyze' typed 4.5-5.0"}, {"word": "paste any video link", "t": 6.87, "el": "URL types 6.5-7.75"}], "motion": "slide-in, typewriter, slight push-in", "colours": "white UI, orange Claude mark, blue link text"},
+    {"t0": 9.92, "t1": 15.08, "kind": "screenshot cards (one per word)", "what": "Under the Claude wordmark, white output cards swap on each spoken section: 'Full Transcript', 'Format', 'Topic & Angle', 'Storytelling Structure' (table), 'Hook analysis', 'Visual Layout' (stacked under hook card).", "triggers": [{"word": "transcript", "t": 10.13, "el": "transcript card"}, {"word": "format", "t": 10.91, "el": "format card"}, {"word": "topic", "t": 11.57, "el": "topic card"}, {"word": "storytelling structure", "t": 12.23, "el": "table card"}, {"word": "hook analysis", "t": 13.44, "el": "hook card"}, {"word": "visual layout", "t": 14.36, "el": "second card stacks below"}], "motion": "hard swap / quick fade per card, ~0.7 s each", "colours": "white cards with soft shadow"},
+    {"t0": 18.75, "t1": 22.75, "kind": "phone-mockup (video clip)", "what": "Black iPhone with real reels from other creators scrolling (swipe-up transitions) then the share sheet dims the screen for 'copy the video URLs'.", "triggers": [{"word": "scroll social media", "t": 19.2, "el": "reels swipe 19.0-20.25"}, {"word": "copy", "t": 20.3, "el": "share sheet / dim"}], "motion": "in-phone vertical swipes", "colours": "phone black"},
+    {"t0": 22.75, "t1": 25.54, "kind": "screen recreation (UI)", "what": "Phone pushes out left while the Claude input slides in from the right; several URLs type into the box line by line.", "triggers": [{"word": "and then paste them all", "t": 23.16, "el": "push transition"}, {"word": "into Claude", "t": 24.24, "el": "URL lines accumulate"}], "motion": "horizontal push (both move together), typewriter", "colours": "white"},
+    {"t0": 28.96, "t1": 33.42, "kind": "thumbnail grid + cursor", "what": "3x2 grid of other creators' reel covers flies in and stacks; a white cursor arrow selects; on 'at once' the grid is sucked into the Claude logo (thumbnails shrink into the icon).", "triggers": [{"word": "batch", "t": 29.8, "el": "grid lands 29.0-29.5"}, {"word": "entire set", "t": 31.1, "el": "cursor selection"}, {"word": "at once", "t": 32.82, "el": "grid collapses into Claude icon"}], "motion": "fly-in stack, cursor move, implode into icon", "colours": "covers, orange icon"},
+    {"t0": 33.42, "t1": 38.0, "kind": "image + annotated screenshots", "what": "A reel still (bearded host, green tint) at top; three white report cards stack with big bold black hand-placed labels 'Trends', 'Insights', 'Patterns', each with a curly hand-drawn arrow.", "triggers": [{"word": "hidden trends", "t": 34.2, "el": "image shrinks up, 'Trends' card+label 34.5"}, {"word": "insights", "t": 35.16, "el": "'Insights' card"}, {"word": "patterns", "t": 35.7, "el": "'Patterns' card"}], "motion": "cards slide in from right with blur; labels pop; arrows draw on", "colours": "white cards, black labels"},
+    {"t0": 39.25, "t1": 42.54, "kind": "icons + link", "what": "Blue Sandcastles logo tile rises; then a chain-link icon and the Claude icon slide in from the right beside it.", "triggers": [{"word": "set up", "t": 39.38, "el": "logo rises"}, {"word": "sandcastles.ai", "t": 39.9, "el": "logo settles"}, {"word": "inside of Claude", "t": 41.68, "el": "link + Claude icon slide in"}], "motion": "rise, slide-in", "colours": "blue #1747E0 tile, orange Claude"},
+    {"t0": 44.08, "t1": 48.29, "kind": "screen recreation (settings)", "what": "Claude 'Customize > Skills' panel; list of 14 skills fills in; camera zooms into the list and the 'analyze' row highlights.", "triggers": [{"word": "14 different", "t": 44.09, "el": "panel scales up"}, {"word": "skills", "t": 46.16, "el": "list complete"}, {"word": "backslash analyze", "t": 47.25, "el": "zoom-in + highlight on 'analyze'"}], "motion": "scale-up, list build, camera zoom-in", "colours": "white UI"},
+    {"t0": 51.46, "t1": 54.0, "kind": "profile card + icons", "what": "Claude icon top-left, Sandcastles tile top-right, profile card '20.1k followers' pops up between them.", "triggers": [{"word": "it's how I've been able to grow", "t": 51.81, "el": "card pops"}], "motion": "scale-pop with blur", "colours": "white/orange/blue"},
+    {"t0": 54.0, "t1": 56.67, "kind": "icons (orbit) + power-up", "what": "Card slides out right with blur; YouTube, TikTok, Instagram icons orbit around the Claude icon; on 'power up' the Claude icon scales up with a pink pulse ring.", "triggers": [{"word": "giving a social media", "t": 54.09, "el": "platform icons in"}, {"word": "power up", "t": 55.13, "el": "pulse ring + scale-up 55.25-56.0"}], "motion": "orbit, pulse ring, scale", "colours": "platform brand colours, pink pulse"},
+    {"t0": 60.67, "t1": 62.55, "kind": "video thumbnail (CTA)", "what": "Landscape video card with orange-red gradient frame (screen recording of Claude) + channel row 'Kallaway' and round avatar.", "triggers": [{"word": "comment Claude", "t": 60.97, "el": "card"}], "motion": "hard in", "colours": "red/orange gradient border"}
+  ],
+  "captions": {
+    "panel": {"position": "centred just above panel top edge (y ~0.645)", "wordsPerCaption": "1-2", "case": "as spoken ('/analyze' rendered as the command, '\"Claude\"' with quotes)", "weight": "bold", "font": "grotesk bold ~44 px", "colour": "BLACK on the light canvas", "emphasis": "none", "animation": "hard swap"},
+    "fullface": {"position": "mid-chest y ~0.65", "wordsPerCaption": "1-2", "case": "as spoken", "weight": "bold", "font": "same", "colour": "white", "emphasis": "none", "animation": "hard swap"},
+    "hidden": "never"
+  },
+  "transitions": [
+    {"t": "layout changes", "type": "hard cuts on clause boundaries"},
+    {"t": 3.79, "type": "UI slides in from the right with motion blur (after a hard cut)"},
+    {"t": 22.75, "type": "horizontal push: phone exits left as Claude UI enters right"},
+    {"t": 32.82, "type": "implode: thumbnail grid shrinks into the Claude icon"},
+    {"t": 33.42, "type": "image shrinks upward, cards slide in"},
+    {"t": 47.25, "type": "camera zoom-in on a UI row"},
+    {"t": 53.75, "type": "card slides out right with motion blur"}
+  ],
+  "hook": {"visual": "Frame 0: light grid canvas, Claude logo with pink halo, red underline already drawn; title 'Claude Just Changed / Social Media Forever' wipes in by 0.5 s; speaker panel with hand up breaking out. At 1.6 s a follower-count profile card pops up from the logo and counts 2K -> 19K. Cut to face at 2.96.", "words": "This is how you turn Claude into a social media machine. (0.05-2.59)", "notes": "Brand logo (Claude) as the first visual - name-recognition hook; title escalates the claim."},
+  "sfxCues": [
+    {"t": 0.0, "what": "whoosh on title wipe (visual guess)"},
+    {"t": 1.6, "what": "pop + counter ticks on profile card (visual guess)"},
+    {"t": 3.79, "what": "whoosh on UI slide-in (visual guess)"},
+    {"t": 4.5, "what": "keyboard typing for '/analyze' and URL 4.5-7.75 (visual guess)"},
+    {"t": 10.0, "what": "soft click per output card 10.0/10.75/11.5/12.25/13.25/14.25 (visual guess)"},
+    {"t": 22.75, "what": "swipe whoosh on push (visual guess)"},
+    {"t": 32.82, "what": "suck/implode whoosh into icon (visual guess)"},
+    {"t": 34.5, "what": "pops per label Trends/Insights/Patterns (visual guess)"},
+    {"t": 41.4, "what": "click on link icon (visual guess)"},
+    {"t": 55.25, "what": "power-up riser/pulse (visual guess)"}
+  ],
+  "rules": [
+    {"rule": "Product/tool reels recreate the tool's UI cleanly (not raw screen recordings) and type the exact command or URL in sync with the words.", "evidence": [4.73, 6.87, 23.48]},
+    {"rule": "An enumerated sentence ('transcript, format, topic, storytelling structure, hook analysis, visual layout') gets one card per noun, swapped on each word (~0.7 s per card).", "evidence": [10.13, 10.91, 11.57, 12.23, 13.44, 14.36]},
+    {"rule": "Titles appear only on about half the panel sections; UI demonstrations run untitled so the UI can use the full field.", "evidence": [3.79, 9.92, 44.08, 51.46]},
+    {"rule": "Light theme swaps: canvas light grey grid, captions black, title emphasis = red text instead of a red bar.", "evidence": [0.0, 18.75, 39.25]},
+    {"rule": "Brand logos stand in for the subject (Claude, Sandcastles, YouTube/TikTok/Instagram icons) and get connected with link icons / orbits.", "evidence": [0.0, 41.68, 54.09]},
+    {"rule": "Fullface beats are short (0.8-4 s) and carry the pivot lines ('Most people don't know this', 'Now to enable this').", "evidence": [2.96, 38.0]},
+    {"rule": "The CTA sentence is spoken on the face, then the last 2 s show the CTA card (order differs from ref-10/11 where the card is on the CTA sentence and the face closes).", "evidence": [56.67, 60.67]}
+  ]
+}

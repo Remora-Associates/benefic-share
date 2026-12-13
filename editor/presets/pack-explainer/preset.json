@@ -1,0 +1,48 @@
+{
+  "name": "pack-explainer",
+  "label": "Explainer panel (pack)",
+  "extends": "default",
+  "format": "9:16",
+  "status": "imported",
+  "about": "From the Creator Skill Pack skill \"explainer-panel-reel\" (its engine numbers, read from 5 files).",
+  "source": {
+    "kind": "pack",
+    "skill": "explainer-panel-reel",
+    "sources": [
+      "C:/Users/User/.claude/skills/explainer-panel-reel/SKILL.md",
+      "C:/Users/User/.claude/skills/explainer-panel-reel/references/reference-study.md",
+      "C:/Users/User/.claude/skills/explainer-panel-reel/engine/panel_engine.py",
+      "C:/Users/User/.claude/skills/explainer-panel-reel/scripts/06_crops.py",
+      "C:/Users/User/.claude/skills/explainer-panel-reel/setup/questions.json"
+    ]
+  },
+  "notReproduced": [
+    "speaker in a rounded panel at the bottom (x 70-1010, top y 1407, radius 36) with graphics above: Benefic's split puts the speaker in the bottom half instead",
+    "dot-grid frame background",
+    "heading text at the top (54 px, line 2 on an accent block)"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "Short captions on the chest with italic accents; you switch between a close-up and a rounded panel at the bottom with explainers above.",
+    "say": "edit this in the explainer panel style",
+    "tags": [
+      "teaching",
+      "tool",
+      "list",
+      "short",
+      "premium"
+    ],
+    "cues": [
+      "explaining an idea or tool",
+      "frameworks"
+    ],
+    "lends": [
+      "captions",
+      "tokens"
+    ],
+    "pace": "normal",
+    "paceNote": "3-6 accent words a minute.",
+    "settings": []
+  }
+}

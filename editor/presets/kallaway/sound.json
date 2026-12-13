@@ -1,0 +1,26 @@
+{
+  "_about": "kallaway (K1, 2026-12-03): audio analyst (side-channel method on all 12 reels). No music bed (11/12). SFX = deep stereo whooshes / swells of 1-2.5 s whose peak lands ON the cut or the section change (the file's hit = the cut), risers into a full-face cut or the CTA, ~8-12 a minute; no pops or clicks on captions. Voice heavily compressed (LRA ~1.7 LU), -14 LUFS, true peak ~-0.5.",
+  "_locked": true,
+  "sfx": {
+    "enabled": true,
+    "pack": "kallaway",
+    "maxPerMin": 11,
+    "levelDb": -6,
+    "minGap": 1.2,
+    "landOffset": 0,
+    "landing": {
+      "default": "whoosh", "diagram": "whoosh", "stat": "whoosh", "hero_word": "whoosh", "screenshot": "whoosh", "tag": "whoosh",
+      "list": "whoosh", "logos": "whoosh", "quote": "whoosh", "count": "whoosh", "shot": "whoosh", "cta": "riser"
+    },
+    "fullscreen": { "in": "whoosh", "out": "riser" },
+    "steps": {},
+    "riser": true,
+    "_roles": "kallaway pack: Simple Whoosh A-D and '78 Whoosh 8' for graphic/section changes and into cuts; 'Lower Pitched Whoosh' for small builds; 'ES_Riser Reverse' into a cut to full face or the CTA; Cash Register / Lighter / finger snap only on the literal word."
+  },
+  "music": {
+    "enabled": false,
+    "_note": "Only ref-9 has a bed (low, mellow, ~24 LU under the voice). The course music in assets/music/kallaway is NOT cleared for posting."
+  },
+  "master": { "lufs": -14, "truePeak": -1 },
+  "_measured": { "lufs": -14.2, "truePeak": -0.5, "lra": 1.7, "music": "no (11/12; ref-9 yes)", "sfxPerMin": "8-12 audible whooshes" }
+}

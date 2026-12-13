@@ -1,0 +1,6 @@
+{
+  "_about": "rapid-list: a tick per item, never a whoosh per item; no music unless asked.",
+  "music": {
+    "enabled": false
+  }
+}

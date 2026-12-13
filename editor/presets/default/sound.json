@@ -1,0 +1,242 @@
+{
+ "_about": "Benefic sound defaults (M9). Roles: see assets/sfx/index.json (benefic sound --roles). profile.json \"sound\" overrides; a job's sound/sound.json wins.",
+ "sfx": {
+  "enabled": true,
+  "levelDb": 0,
+  "shiftDb": -8,
+  "minGap": 0.15,
+  "cutGuard": 0.06,
+  "maxPerMin": 22,
+  "landOffset": 0.04,
+  "landing": {
+   "hero_word": "impact",
+   "tag": "pop",
+   "count": "swish",
+   "list": "pop",
+   "logos": "pop",
+   "stat": "whoosh",
+   "diagram": "swish",
+   "cta": "ding",
+   "quote": "pop",
+   "shot": "shutter",
+   "screenshot": "shutter",
+   "default": "pop"
+  },
+  "fullscreen": {
+   "in": "swipe-in",
+   "out": "swipe-out"
+  },
+  "steps": {
+   "list": "click",
+   "count": "pop",
+   "diagram": "click",
+   "logos": "click",
+   "stat": "tick",
+   "cta": "pluck"
+  },
+  "keywords": [
+   {
+    "match": "\\$|£|€|money|revenue|cash|profit|sales|paid|price|income|dollars?|pounds?|cost",
+    "role": "money",
+    "kinds": [
+     "stat",
+     "hero_word",
+     "count"
+    ]
+   },
+   {
+    "match": "mistake|wrong|fail|myth|error|broken|never do",
+    "role": "error",
+    "kinds": [
+     "hero_word",
+     "tag"
+    ]
+   },
+   {
+    "match": "\\bAI\\b|software|code|tech|automat|algorithm|robot",
+    "role": "glitch",
+    "kinds": [
+     "hero_word",
+     "tag"
+    ]
+   },
+   {
+    "match": "notification|message|\\bDMs?\\b|inbox|email|text(ed)? me|ping|alert",
+    "role": "notify",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "\\?|\\bwhy\\b|\\bhow come\\b|question|wonder|what if",
+    "role": "question",
+    "kinds": [
+     "hero_word",
+     "tag",
+     "quote"
+    ]
+   },
+   {
+    "match": "\\bclock|tick|minutes?\\b|seconds?\\b|hours?\\b|deadline|time(r)?\\b|countdown|every day|daily",
+    "role": "tick",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "glass|crystal|\\bclear\\b|transparent|shatter",
+    "role": "glass",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "heart|nervous|scared|fear|anxious|pressure|tense",
+    "role": "heartbeat",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "\\bpage|book|read(ing)?\\b|document|chapter|notes?\\b",
+    "role": "page",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "paper|contract|letter|receipt|invoice|\\bform\\b|sign(ed)?\\b",
+    "role": "paper",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "zap|electric|energy|power|instant(ly)?|lightning|boost|\\bfast\\b",
+    "role": "zap",
+    "kinds": [
+     "hero_word",
+     "tag",
+     "stat"
+    ]
+   },
+   {
+    "match": "funny|joke|laugh|lol|ridiculous|crazy|weird|silly",
+    "role": "funny",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "\\bbell|\\bring\\b|alarm|wake up|announce",
+    "role": "bell",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "computer|laptop|screen|website|app\\b|dashboard|click",
+    "role": "computer",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "scroll|feed|swipe|timeline|reels?\\b|tiktok|instagram",
+    "role": "scroll",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "photo|picture|camera|snap|shot\\b|screenshot",
+    "role": "shutter",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "switch|toggle|turn (it )?(on|off)|flip",
+    "role": "switch",
+    "kinds": [
+     "*"
+    ]
+   },
+   {
+    "match": "huge|massive|biggest|insane|million|explode|game.?changer",
+    "role": "boom",
+    "kinds": [
+     "hero_word",
+     "stat",
+     "count"
+    ]
+   },
+   {
+    "match": "correct|right answer|yes\\b|done|success|win(ner)?|approved",
+    "role": "ding",
+    "kinds": [
+     "*"
+    ]
+   }
+  ],
+  "riser": true,
+  "reveal": "auto",
+  "maxDur": 3,
+  "levels": {
+   "whoosh": -2.8,
+   "swish": -4,
+   "swipe-in": -5,
+   "swipe-out": -8,
+   "impact": -6,
+   "slam": -7,
+   "boom": -6,
+   "sub-drop": -6,
+   "bell-hit": -8,
+   "glass": -8,
+   "riser": -7,
+   "tension": -14,
+   "heartbeat": -10,
+   "click": -14,
+   "switch": -14,
+   "pluck": -12,
+   "pop": -9,
+   "ding": -10,
+   "notify": -10,
+   "question": -10,
+   "error": -10,
+   "money": -9,
+   "glitch": -10,
+   "zap": -10,
+   "computer": -14,
+   "scroll": -14,
+   "shutter": -12,
+   "page": -12,
+   "paper": -14,
+   "funny": -9,
+   "tick": -14,
+   "bell": -10,
+   "other": -10
+  }
+ },
+ "music": {
+  "enabled": true,
+  "source": "auto",
+  "underLu": 19.5,
+  "duck": 2.5,
+  "start": 0,
+  "fadeIn": 0.3,
+  "fadeOut": 2.5,
+  "alignDrop": true,
+  "minDropDb": 1,
+  "levelDb": 0
+ },
+ "mix": {
+  "voice": 0,
+  "sfx": 0,
+  "music": 0
+ },
+ "master": {
+  "lufs": -14,
+  "truePeak": -1.5
+ }
+}

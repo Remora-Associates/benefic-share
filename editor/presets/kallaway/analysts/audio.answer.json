@@ -1,0 +1,43 @@
+{
+  "findings": [
+    "Method: extracted the full-rate audio from every ref mp4 (AAC 44.1 kHz stereo, 64 kbps) and looked at the mid (L+R) and side (L-R) spectrograms (showspectrumpic, 10-25 s and 0-10 s), the band energies, ebur128 and astats. The voice is mono and centred, so the side channel strips it out and leaves only stereo music and SFX. That works around the 0.4 s-of-gaps problem.",
+    "Music bed: NONE in 11 of 12. Between events the side channel sits at about -70 to -90 dBFS (ref-1 13.5-17 s, 21-22 s), with no sustained tonal lines and no beat in the mid channel. Exception: ref-9 has a continuous stereo bed throughout (side median -38 dB against about -53 elsewhere, side only -13 dB under mid, with held tonal lines at about 900 Hz and 1.4 kHz lasting 1-3 s and low pulses), i.e. a low, mellow music bed. The study's music=true on ref-2 is not confirmed: its side channel is the quietest of all (p90 -46 dB).",
+    "SFX character: stereo WHOOSH/SWELL sounds, not clicks. Each is about 1-2.5 s with sub-heavy energy (20-150 Hz) that swells to a peak and stops, often with faint high shimmer or tonal glints at 2.5-8 kHz (ref-1 at 1.5-2.6 s, 3.5-3.9 s, 18.3-18.6 s). Examples in ref-1: 0.4-2.6 s (peaking under the hook's circle reveal), 3.0-3.9 s, 7.0-8.7 s, 17.9-19.7 s (ending into the 19.16 s cut to full face), 31.2-33.8 s (into the 33.52 s cut), 40.5-42.1 s (into the 41.92 s cut). They sit around -28 dB below the voice peak in the side channel.",
+    "SFX rate: about 9-19 low swells/min depending on the threshold (sub-band side events of 0.5 s or longer: refs 1-12 give 9.4-19.2/min; the hooks are dense, with overlapping whooshes in the first 5-14 s). Counting only distinct, clearly audible whooshes gives about 8-12/min. That is higher than the study's 6.1/min, which came from a single measurable ref (ref-2). No short broadband pops or clicks on caption changes were found.",
+    "Voice: heavily compressed and limited. Integrated loudness -14.1 to -14.3 LUFS on all 12 (study), short-term LRA 1.7 LU over ref-1 20-35 s, true peak about -0.5 dB, and the noise floor never drops below about -25 dB (tight cuts, no silence). Tilt against 300-1000 Hz: 150-300 Hz +5.7 dB (full, chesty), 2-4 kHz -16, 4-6 kHz -20.5, 6-10 kHz -20, 10-16 kHz -26. A natural or slightly warm voice with no obvious presence boost; the low end is boosted further by the whooshes' sub."
+  ],
+  "set": {
+    "sound.json": {
+      "music": { "enabled": false, "_note": "ref-9 only has a low mellow bed; if wanted, low-pass under voice at about -24 LU below speech" },
+      "sfx": {
+        "enabled": true,
+        "maxPerMin": 10,
+        "levelDb": -6,
+        "landing": {
+          "default": "whoosh",
+          "diagram": "whoosh",
+          "stat": "whoosh",
+          "hero_word": "whoosh",
+          "screenshot": "whoosh",
+          "tag": "whoosh",
+          "cta": "riser",
+          "list": "whoosh",
+          "logos": "whoosh",
+          "quote": "whoosh",
+          "count": "whoosh",
+          "shot": "whoosh"
+        },
+        "fullscreen": { "in": "whoosh", "out": "whoosh" },
+        "steps": {},
+        "pack": "kallaway",
+        "_roles": "kallaway pack: Simple Whoosh A-D (2.2-3 s) and '78 Whoosh 8' for graphic/section changes and into cuts; 'Lower Pitched Whoosh' (0.5 s) for small builds; 'ES_Riser Reverse' (1 s) into a cut to full face or a CTA; avoid 'Cash Register', 'Lighter' and the finger snap except on the literal word (money / literal action)"
+      },
+      "_measured": { "lufs": -14.2, "truePeak": -0.5, "music": "no (11/12; ref-9 yes)", "sfxPerMin": "~8-12 audible stereo whooshes/min (side-channel method)" }
+    }
+  },
+  "cannot": [
+    "Whooshes that swell into a cut (ending on the cut instead of landing on it) need an 'into-cut' anchoring (land offset of about -1 s) rather than a hit at the graphic's start.",
+    "Clean whoosh counting under continuous speech: the count depends on the threshold. The side-channel method is the best available because the voice is mono."
+  ],
+  "confidence": "medium"
+}

@@ -1,0 +1,1033 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 38.474,
+  "seconds": 107.2,
+  "words": [
+    {
+      "text": "It's",
+      "start": 0.111,
+      "end": 0.191,
+      "p": 0.386,
+      "i": 0
+    },
+    {
+      "text": "something",
+      "start": 0.231,
+      "end": 0.551,
+      "p": 0.859,
+      "i": 1
+    },
+    {
+      "text": "called",
+      "start": 0.591,
+      "end": 0.851,
+      "p": 0.764,
+      "i": 2
+    },
+    {
+      "text": "the",
+      "start": 0.891,
+      "end": 0.951,
+      "p": 0.91,
+      "i": 3
+    },
+    {
+      "text": "postman",
+      "start": 1.051,
+      "end": 1.552,
+      "p": 0.911,
+      "i": 4
+    },
+    {
+      "text": "email.",
+      "start": 1.632,
+      "end": 1.972,
+      "p": 0.659,
+      "i": 5
+    },
+    {
+      "text": "This",
+      "start": 2.492,
+      "end": 2.632,
+      "p": 0.988,
+      "i": 6
+    },
+    {
+      "text": "is",
+      "start": 2.692,
+      "end": 2.772,
+      "p": 0.749,
+      "i": 7
+    },
+    {
+      "text": "pretty",
+      "start": 2.812,
+      "end": 3.052,
+      "p": 0.898,
+      "i": 8
+    },
+    {
+      "text": "much",
+      "start": 3.112,
+      "end": 3.372,
+      "p": 0.891,
+      "i": 9
+    },
+    {
+      "text": "just",
+      "start": 3.452,
+      "end": 3.633,
+      "p": 0.315,
+      "i": 10
+    },
+    {
+      "text": "something",
+      "start": 3.653,
+      "end": 3.893,
+      "p": 0.968,
+      "i": 11
+    },
+    {
+      "text": "you",
+      "start": 3.933,
+      "end": 3.993,
+      "p": 0.819,
+      "i": 12
+    },
+    {
+      "text": "want",
+      "start": 4.013,
+      "end": 4.113,
+      "p": 0.355,
+      "i": 13
+    },
+    {
+      "text": "to",
+      "start": 4.133,
+      "end": 4.193,
+      "p": 0.23,
+      "i": 14
+    },
+    {
+      "text": "send",
+      "start": 4.233,
+      "end": 4.393,
+      "p": 0.576,
+      "i": 15
+    },
+    {
+      "text": "to",
+      "start": 4.413,
+      "end": 4.493,
+      "p": 0.443,
+      "i": 16
+    },
+    {
+      "text": "your",
+      "start": 4.513,
+      "end": 4.653,
+      "p": 0.575,
+      "i": 17
+    },
+    {
+      "text": "list,",
+      "start": 4.693,
+      "end": 4.933,
+      "p": 0.739,
+      "i": 18
+    },
+    {
+      "text": "another",
+      "start": 5.073,
+      "end": 5.433,
+      "p": 0.879,
+      "i": 19
+    },
+    {
+      "text": "plain",
+      "start": 5.533,
+      "end": 5.813,
+      "p": 0.785,
+      "i": 20
+    },
+    {
+      "text": "text",
+      "start": 5.853,
+      "end": 6.134,
+      "p": 0.824,
+      "i": 21
+    },
+    {
+      "text": "email.",
+      "start": 6.254,
+      "end": 6.634,
+      "p": 0.739,
+      "i": 22
+    },
+    {
+      "text": "You're",
+      "start": 6.934,
+      "end": 7.094,
+      "p": 0.708,
+      "i": 23
+    },
+    {
+      "text": "just",
+      "start": 7.114,
+      "end": 7.254,
+      "p": 0.834,
+      "i": 24
+    },
+    {
+      "text": "saying",
+      "start": 7.314,
+      "end": 7.514,
+      "p": 0.572,
+      "i": 25
+    },
+    {
+      "text": "to",
+      "start": 7.534,
+      "end": 7.614,
+      "p": 0.316,
+      "i": 26
+    },
+    {
+      "text": "your",
+      "start": 7.634,
+      "end": 7.774,
+      "p": 0.943,
+      "i": 27
+    },
+    {
+      "text": "list",
+      "start": 7.814,
+      "end": 8.014,
+      "p": 0.872,
+      "i": 28
+    },
+    {
+      "text": "the",
+      "start": 8.054,
+      "end": 8.154,
+      "p": 0.861,
+      "i": 29
+    },
+    {
+      "text": "day",
+      "start": 8.194,
+      "end": 8.355,
+      "p": 0.882,
+      "i": 30
+    },
+    {
+      "text": "before",
+      "start": 8.395,
+      "end": 8.635,
+      "p": 0.846,
+      "i": 31
+    },
+    {
+      "text": "your",
+      "start": 8.655,
+      "end": 8.775,
+      "p": 0.898,
+      "i": 32
+    },
+    {
+      "text": "offer's",
+      "start": 8.815,
+      "end": 9.115,
+      "p": 0.606,
+      "i": 33
+    },
+    {
+      "text": "live,",
+      "start": 9.215,
+      "end": 9.615,
+      "p": 0.862,
+      "i": 34
+    },
+    {
+      "text": "hey,",
+      "start": 10.115,
+      "end": 10.415,
+      "p": 0.649,
+      "i": 35
+    },
+    {
+      "text": "by",
+      "start": 10.796,
+      "end": 10.916,
+      "p": 0.944,
+      "i": 36
+    },
+    {
+      "text": "the",
+      "start": 10.956,
+      "end": 11.016,
+      "p": 0.999,
+      "i": 37
+    },
+    {
+      "text": "way,",
+      "start": 11.076,
+      "end": 11.316,
+      "p": 0.749,
+      "i": 38
+    },
+    {
+      "text": "don't",
+      "start": 11.676,
+      "end": 11.976,
+      "p": 0.715,
+      "i": 39
+    },
+    {
+      "text": "buy",
+      "start": 12.196,
+      "end": 12.416,
+      "p": 0.509,
+      "i": 40
+    },
+    {
+      "text": "from",
+      "start": 12.436,
+      "end": 12.576,
+      "p": 0.814,
+      "i": 41
+    },
+    {
+      "text": "us",
+      "start": 12.636,
+      "end": 12.776,
+      "p": 0.638,
+      "i": 42
+    },
+    {
+      "text": "today.",
+      "start": 12.816,
+      "end": 13.197,
+      "p": 0.795,
+      "i": 43
+    },
+    {
+      "text": "Leave",
+      "start": 13.437,
+      "end": 13.637,
+      "p": 0.802,
+      "i": 44
+    },
+    {
+      "text": "your",
+      "start": 13.657,
+      "end": 13.797,
+      "p": 0.773,
+      "i": 45
+    },
+    {
+      "text": "card",
+      "start": 13.817,
+      "end": 14.017,
+      "p": 0.609,
+      "i": 46
+    },
+    {
+      "text": "at",
+      "start": 14.057,
+      "end": 14.117,
+      "p": 0.423,
+      "i": 47
+    },
+    {
+      "text": "home",
+      "start": 14.157,
+      "end": 14.417,
+      "p": 0.881,
+      "i": 48
+    },
+    {
+      "text": "because",
+      "start": 14.457,
+      "end": 14.697,
+      "p": 0.914,
+      "i": 49
+    },
+    {
+      "text": "tomorrow",
+      "start": 14.737,
+      "end": 15.177,
+      "p": 0.815,
+      "i": 50
+    },
+    {
+      "text": "we're",
+      "start": 15.197,
+      "end": 15.298,
+      "p": 0,
+      "i": 51
+    },
+    {
+      "text": "going",
+      "start": 15.418,
+      "end": 15.598,
+      "p": 0.465,
+      "i": 52
+    },
+    {
+      "text": "to",
+      "start": 15.638,
+      "end": 15.718,
+      "p": 0.221,
+      "i": 53
+    },
+    {
+      "text": "be",
+      "start": 15.738,
+      "end": 15.818,
+      "p": 0.906,
+      "i": 54
+    },
+    {
+      "text": "launching",
+      "start": 15.838,
+      "end": 16.338,
+      "p": 0.867,
+      "i": 55
+    },
+    {
+      "text": "the",
+      "start": 16.358,
+      "end": 16.418,
+      "p": 0,
+      "i": 56
+    },
+    {
+      "text": "biggest",
+      "start": 16.818,
+      "end": 17.278,
+      "p": 0.89,
+      "i": 57
+    },
+    {
+      "text": "sale",
+      "start": 17.378,
+      "end": 17.739,
+      "p": 0.881,
+      "i": 58
+    },
+    {
+      "text": "of",
+      "start": 17.799,
+      "end": 17.919,
+      "p": 0.885,
+      "i": 59
+    },
+    {
+      "text": "the",
+      "start": 17.959,
+      "end": 18.039,
+      "p": 0.831,
+      "i": 60
+    },
+    {
+      "text": "year.",
+      "start": 18.079,
+      "end": 18.339,
+      "p": 0.949,
+      "i": 61
+    },
+    {
+      "text": "Definitely",
+      "start": 18.819,
+      "end": 19.199,
+      "p": 0.408,
+      "i": 62
+    },
+    {
+      "text": "want",
+      "start": 19.219,
+      "end": 19.359,
+      "p": 0.734,
+      "i": 63
+    },
+    {
+      "text": "to",
+      "start": 19.379,
+      "end": 19.479,
+      "p": 0.565,
+      "i": 64
+    },
+    {
+      "text": "exclude",
+      "start": 19.58,
+      "end": 20.16,
+      "p": 0.76,
+      "i": 65
+    },
+    {
+      "text": "any",
+      "start": 20.24,
+      "end": 20.4,
+      "p": 0.857,
+      "i": 66
+    },
+    {
+      "text": "immediate",
+      "start": 20.46,
+      "end": 21.121,
+      "p": 0.875,
+      "i": 67
+    },
+    {
+      "text": "past",
+      "start": 21.501,
+      "end": 21.921,
+      "p": 0.919,
+      "i": 68
+    },
+    {
+      "text": "purchases",
+      "start": 22.081,
+      "end": 22.782,
+      "p": 0.795,
+      "i": 69
+    },
+    {
+      "text": "from",
+      "start": 23.042,
+      "end": 23.262,
+      "p": 0.855,
+      "i": 70
+    },
+    {
+      "text": "this",
+      "start": 23.322,
+      "end": 23.542,
+      "p": 0.803,
+      "i": 71
+    },
+    {
+      "text": "email",
+      "start": 23.762,
+      "end": 24.123,
+      "p": 0.786,
+      "i": 72
+    },
+    {
+      "text": "because",
+      "start": 24.243,
+      "end": 24.623,
+      "p": 0.906,
+      "i": 73
+    },
+    {
+      "text": "you're",
+      "start": 24.643,
+      "end": 25.063,
+      "p": 0.139,
+      "i": 74
+    },
+    {
+      "text": "going",
+      "start": 25.083,
+      "end": 25.183,
+      "p": 0.192,
+      "i": 75
+    },
+    {
+      "text": "to",
+      "start": 25.203,
+      "end": 25.243,
+      "p": 0.002,
+      "i": 76
+    },
+    {
+      "text": "get",
+      "start": 25.263,
+      "end": 25.363,
+      "p": 0.592,
+      "i": 77
+    },
+    {
+      "text": "loads",
+      "start": 25.383,
+      "end": 25.503,
+      "p": 0.226,
+      "i": 78
+    },
+    {
+      "text": "of",
+      "start": 25.543,
+      "end": 25.604,
+      "p": 0.529,
+      "i": 79
+    },
+    {
+      "text": "refunds",
+      "start": 25.644,
+      "end": 26.024,
+      "p": 0.873,
+      "i": 80
+    },
+    {
+      "text": "and",
+      "start": 26.084,
+      "end": 26.164,
+      "p": 0.915,
+      "i": 81
+    },
+    {
+      "text": "stuff",
+      "start": 26.184,
+      "end": 26.444,
+      "p": 0.852,
+      "i": 82
+    },
+    {
+      "text": "if",
+      "start": 26.484,
+      "end": 26.564,
+      "p": 0.966,
+      "i": 83
+    },
+    {
+      "text": "you",
+      "start": 26.604,
+      "end": 26.724,
+      "p": 0.93,
+      "i": 84
+    },
+    {
+      "text": "don't.",
+      "start": 26.764,
+      "end": 27.004,
+      "p": 0.901,
+      "i": 85
+    },
+    {
+      "text": "But",
+      "start": 27.205,
+      "end": 27.345,
+      "p": 0.77,
+      "i": 86
+    },
+    {
+      "text": "people",
+      "start": 27.385,
+      "end": 27.585,
+      "p": 0.823,
+      "i": 87
+    },
+    {
+      "text": "are",
+      "start": 27.605,
+      "end": 27.665,
+      "p": 0.012,
+      "i": 88
+    },
+    {
+      "text": "going",
+      "start": 27.685,
+      "end": 27.785,
+      "p": 0.369,
+      "i": 89
+    },
+    {
+      "text": "to",
+      "start": 27.825,
+      "end": 27.885,
+      "p": 0.685,
+      "i": 90
+    },
+    {
+      "text": "see",
+      "start": 27.925,
+      "end": 28.085,
+      "p": 0.914,
+      "i": 91
+    },
+    {
+      "text": "this",
+      "start": 28.105,
+      "end": 28.245,
+      "p": 0.97,
+      "i": 92
+    },
+    {
+      "text": "as",
+      "start": 28.325,
+      "end": 28.425,
+      "p": 0.264,
+      "i": 93
+    },
+    {
+      "text": "a",
+      "start": 28.545,
+      "end": 28.646,
+      "p": 0.894,
+      "i": 94
+    },
+    {
+      "text": "nice",
+      "start": 28.726,
+      "end": 28.946,
+      "p": 0.898,
+      "i": 95
+    },
+    {
+      "text": "little",
+      "start": 28.986,
+      "end": 29.206,
+      "p": 0.796,
+      "i": 96
+    },
+    {
+      "text": "favor.",
+      "start": 29.246,
+      "end": 29.526,
+      "p": 0.8,
+      "i": 97
+    },
+    {
+      "text": "Like,",
+      "start": 29.546,
+      "end": 29.666,
+      "p": 0.366,
+      "i": 98
+    },
+    {
+      "text": "all",
+      "start": 29.766,
+      "end": 29.886,
+      "p": 0.51,
+      "i": 99
+    },
+    {
+      "text": "right,",
+      "start": 29.926,
+      "end": 30.066,
+      "p": 0.556,
+      "i": 100
+    },
+    {
+      "text": "this",
+      "start": 30.106,
+      "end": 30.227,
+      "p": 0.487,
+      "i": 101
+    },
+    {
+      "text": "brand",
+      "start": 30.247,
+      "end": 30.547,
+      "p": 0.819,
+      "i": 102
+    },
+    {
+      "text": "isn't",
+      "start": 30.907,
+      "end": 31.167,
+      "p": 0.456,
+      "i": 103
+    },
+    {
+      "text": "just",
+      "start": 31.187,
+      "end": 31.307,
+      "p": 0.616,
+      "i": 104
+    },
+    {
+      "text": "trying",
+      "start": 31.327,
+      "end": 31.467,
+      "p": 0.438,
+      "i": 105
+    },
+    {
+      "text": "to",
+      "start": 31.487,
+      "end": 31.567,
+      "p": 0.484,
+      "i": 106
+    },
+    {
+      "text": "squeeze",
+      "start": 31.587,
+      "end": 31.848,
+      "p": 0.898,
+      "i": 107
+    },
+    {
+      "text": "as",
+      "start": 31.888,
+      "end": 31.948,
+      "p": 0.766,
+      "i": 108
+    },
+    {
+      "text": "much",
+      "start": 31.988,
+      "end": 32.148,
+      "p": 0.714,
+      "i": 109
+    },
+    {
+      "text": "money",
+      "start": 32.188,
+      "end": 32.348,
+      "p": 0.724,
+      "i": 110
+    },
+    {
+      "text": "out",
+      "start": 32.368,
+      "end": 32.428,
+      "p": 0,
+      "i": 111
+    },
+    {
+      "text": "of",
+      "start": 32.648,
+      "end": 32.788,
+      "p": 0.566,
+      "i": 112
+    },
+    {
+      "text": "me",
+      "start": 32.828,
+      "end": 32.928,
+      "p": 0.617,
+      "i": 113
+    },
+    {
+      "text": "as",
+      "start": 32.948,
+      "end": 33.008,
+      "p": 0.768,
+      "i": 114
+    },
+    {
+      "text": "possible.",
+      "start": 33.048,
+      "end": 33.469,
+      "p": 0.817,
+      "i": 115
+    },
+    {
+      "text": "But",
+      "start": 33.889,
+      "end": 34.089,
+      "p": 0.539,
+      "i": 116
+    },
+    {
+      "text": "in",
+      "start": 34.469,
+      "end": 34.609,
+      "p": 0.814,
+      "i": 117
+    },
+    {
+      "text": "doing",
+      "start": 34.649,
+      "end": 34.89,
+      "p": 0.855,
+      "i": 118
+    },
+    {
+      "text": "so,",
+      "start": 34.93,
+      "end": 35.07,
+      "p": 0.855,
+      "i": 119
+    },
+    {
+      "text": "it's",
+      "start": 35.11,
+      "end": 35.21,
+      "p": 0.78,
+      "i": 120
+    },
+    {
+      "text": "also",
+      "start": 35.27,
+      "end": 35.39,
+      "p": 0.502,
+      "i": 121
+    },
+    {
+      "text": "going",
+      "start": 35.41,
+      "end": 35.53,
+      "p": 0.252,
+      "i": 122
+    },
+    {
+      "text": "to",
+      "start": 35.55,
+      "end": 35.59,
+      "p": 0.144,
+      "i": 123
+    },
+    {
+      "text": "prep",
+      "start": 35.67,
+      "end": 35.91,
+      "p": 0.774,
+      "i": 124
+    },
+    {
+      "text": "them",
+      "start": 35.95,
+      "end": 36.07,
+      "p": 0.898,
+      "i": 125
+    },
+    {
+      "text": "really",
+      "start": 36.11,
+      "end": 36.331,
+      "p": 0.815,
+      "i": 126
+    },
+    {
+      "text": "nicely",
+      "start": 36.371,
+      "end": 36.671,
+      "p": 0.781,
+      "i": 127
+    },
+    {
+      "text": "for",
+      "start": 36.731,
+      "end": 36.791,
+      "p": 0.271,
+      "i": 128
+    },
+    {
+      "text": "when",
+      "start": 36.811,
+      "end": 36.951,
+      "p": 0.766,
+      "i": 129
+    },
+    {
+      "text": "you",
+      "start": 36.971,
+      "end": 37.091,
+      "p": 0.844,
+      "i": 130
+    },
+    {
+      "text": "do",
+      "start": 37.131,
+      "end": 37.371,
+      "p": 0.814,
+      "i": 131
+    },
+    {
+      "text": "launch",
+      "start": 37.571,
+      "end": 37.852,
+      "p": 0.872,
+      "i": 132
+    },
+    {
+      "text": "your",
+      "start": 37.892,
+      "end": 38.032,
+      "p": 0.787,
+      "i": 133
+    },
+    {
+      "text": "offer.",
+      "start": 38.092,
+      "end": 38.372,
+      "p": 0.984,
+      "i": 134
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.111,
+      "end": 1.972,
+      "text": "It's something called the postman email.",
+      "words": [
+        0,
+        5
+      ]
+    },
+    {
+      "start": 2.492,
+      "end": 6.634,
+      "text": "This is pretty much just something you want to send to your list, another plain text email.",
+      "words": [
+        6,
+        22
+      ]
+    },
+    {
+      "start": 6.934,
+      "end": 13.197,
+      "text": "You're just saying to your list the day before your offer's live, hey, by the way, don't buy from us today.",
+      "words": [
+        23,
+        43
+      ]
+    },
+    {
+      "start": 13.437,
+      "end": 18.339,
+      "text": "Leave your card at home because tomorrow we're going to be launching the biggest sale of the year.",
+      "words": [
+        44,
+        61
+      ]
+    },
+    {
+      "start": 18.819,
+      "end": 27.004,
+      "text": "Definitely want to exclude any immediate past purchases from this email because you're going to get loads of refunds and stuff if you don't.",
+      "words": [
+        62,
+        85
+      ]
+    },
+    {
+      "start": 27.205,
+      "end": 29.526,
+      "text": "But people are going to see this as a nice little favor.",
+      "words": [
+        86,
+        97
+      ]
+    },
+    {
+      "start": 29.546,
+      "end": 33.469,
+      "text": "Like, all right, this brand isn't just trying to squeeze as much money out of me as possible.",
+      "words": [
+        98,
+        115
+      ]
+    },
+    {
+      "start": 33.889,
+      "end": 38.372,
+      "text": "But in doing so, it's also going to prep them really nicely for when you do launch your offer.",
+      "words": [
+        116,
+        134
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-1.mp4",
+  "size": 3503052
+}

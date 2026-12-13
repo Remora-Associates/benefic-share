@@ -1,0 +1,109 @@
+{
+  "ref": "ref-8",
+  "file": ".cache/kallaway-reels/study/kallaway-Ddq61jfO8O9.mp4",
+  "duration": 89.13,
+  "fps": 23.976,
+  "topic": "The 4 best lead magnets on short form right now (Claude skill/workflow, AI context upgrade, real software, dataset for AI). CTA: comment 'magnet'.",
+  "method": "4 fps contact sheets (216x384, 10x6, timestamped) for the whole reel; 20 fps bursts at 0-0.8 s (title entrance) and 3.4-4.2 s (cards fly-out); pixel sampling of title red; colour per segment.",
+  "geometry": {
+    "panel": "same as the series: x ~0.066-0.934, top ~0.735, bleeds off the bottom, rounded top corners; landscape footage at panel width",
+    "breakout": "cap/head always above the panel top; hands break out on big gestures (0.25-0.5, 2.0-2.5, 34.0 n/a fullface, 45.0, 67.25-68.0)",
+    "graphicsField": "y 0-0.70, near-black (#020202) with very faint grid; no light canvas in this reel",
+    "titleBlock": "main title top-centred y~0.09-0.12; per-item 'Lead Magnet 0N' headers are a SMALL 2-line label at y~0.02-0.03 of the field",
+    "caption": "panel y~0.665; fullface y~0.64",
+    "red": "#99122B crimson/raspberry (darker and bluer than the #BB0001 of ref-7/9)"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 17.89, "layout": "panel", "notes": "opens on the panel; graphic swaps at 3.43 (Number one), 5.96 (Now,), 9.55 (This needs), 14.93 (Lead magnet number two) are within the field, the panel never changes"},
+    {"t0": 17.89, "t1": 20.85, "layout": "fullface", "notes": "'PDFs as PDFs aren't really working like they used to' (counter-point line)"},
+    {"t0": 20.85, "t1": 30.61, "layout": "panel", "notes": "graphic swap at 24.9 ('In your CTA')"},
+    {"t0": 30.61, "t1": 39.21, "layout": "fullface", "notes": "8.6 s; punch-in (tighter by ~8%) at 32.16 'And this goes without saying' (jump cut used as a zoom)"},
+    {"t0": 39.21, "t1": 47.71, "layout": "panel", "notes": "#3 title recall then software collage"},
+    {"t0": 47.71, "t1": 51.64, "layout": "fullface", "notes": "'If you vibe code or fully develop even a little piece of software that actually works'"},
+    {"t0": 51.64, "t1": 58.18, "layout": "panel", "notes": "'Free + Useful = Demand', then #4 title recall at 53.75"},
+    {"t0": 58.18, "t1": 61.10, "layout": "fullface", "notes": "'Instead of a PDF for a text-based context upgrade'"},
+    {"t0": 61.10, "t1": 65.57, "layout": "panel", "notes": "Database / Examples cards"},
+    {"t0": 65.57, "t1": 67.11, "layout": "fullface", "notes": "1.5 s 'And you can probably sense a theme here.' (wider framing)"},
+    {"t0": 67.11, "t1": 74.99, "layout": "panel", "notes": "recap: 4 cards -> Value"},
+    {"t0": 74.99, "t1": 82.33, "layout": "fullface", "notes": "7.3 s pre-CTA tease 'there are also a bunch of tactics...' (slight framing change ~77.5)"},
+    {"t0": 82.33, "t1": 89.13, "layout": "panel", "notes": "CTA"}
+  ],
+  "fullfaceShare": 0.31,
+  "titles": [
+    {"t0": 0.0, "t1": 5.96, "lines": ["4 Lead Magnets", "For Short-Form Videos"], "styling": "line 1 white bold on crimson bar (#99122B), bigger; line 2 white bold smaller, no bar; no serif word", "entrance": "red bar starts as a thin sliver at 0.05 and wipes L->R to full width by ~0.35; inside it the words fade up one by one ('4' 0.1, 'Lead' 0.25, 'Magnets' 0.4, each from ~40% opacity to 100% in ~80 ms); line 2 types 0.55-0.8 the same way. Whole title done by 0.8 s, before 'four best' finishes.", "exit": "stays through the item-1 intro; at 5.96 replaced by the small 'Lead Magnet 01' header", "relation": "paraphrase of the hook sentence"},
+    {"t0": 5.96, "t1": 9.55, "lines": ["Lead Magnet 01", "Claude Skill Or Workflow"], "styling": "small: line 1 tiny regular, line 2 small bold; thin red underline/accent under the block", "entrance": "on the cut of the field ('Now,')", "exit": "fade at 9.5", "relation": "running header naming the current list item"},
+    {"t0": 7.75, "t1": 9.55, "lines": ["Not Simple To Create"], "styling": "small white bold label beside a red hand-drawn arrow, centre of field", "entrance": "word by word 7.75-8.25", "exit": "fade 9.5", "relation": "rewording of 'can't be a super simple skill that feels like it took five minutes to create'"},
+    {"t0": 9.55, "t1": 14.93, "lines": ["A Workflow That Saves Time"], "styling": "single line white bold, top of field, no bar", "entrance": "word by word 9.75-10.5 ('A Workflow' on 'This needs', 'That' 10.0, 'Saves' 10.25, 'Time' 10.5)", "exit": "hard swap at 14.93", "relation": "paraphrase of the requirement sentence"},
+    {"t0": 14.93, "t1": 17.89, "lines": ["4 Lead Magnets", "For Short-Form Videos"], "styling": "identical to the hook title", "entrance": "fully RE-TYPED from an empty red sliver (15.0-15.75) on 'Lead magnet number two'", "exit": "hard cut to fullface", "relation": "recurring chapter marker for list item 2"},
+    {"t0": 20.85, "t1": 24.9, "lines": ["Lead Magnet 02", "AI Context Upgrade"], "styling": "small header as for 01", "entrance": "on the cut", "exit": "swap at 24.9", "relation": "running header"},
+    {"t0": 24.9, "t1": 30.61, "lines": ["Upskill Your AI Workflow"], "styling": "single line white bold", "entrance": "type-on on 'In your CTA'", "exit": "hard cut", "relation": "quote of a phrase spoken 4 s LATER ('upskill their AI workflow' 28.92)"},
+    {"t0": 39.21, "t1": 42.5, "lines": ["4 Lead Magnets", "For Short-Form Videos"], "styling": "hook title again", "entrance": "re-typed 39.25-40.25 on 'Lead magnet number three'", "exit": "replaced at 42.5", "relation": "chapter marker item 3"},
+    {"t0": 42.5, "t1": 47.71, "lines": ["Lead Magnet 03", "A Piece Of Software"], "styling": "small header", "entrance": "on 'That's right'", "exit": "cut", "relation": "running header"},
+    {"t0": 51.64, "t1": 53.75, "lines": ["Free + Useful = Demand"], "styling": "single line white bold, the operators lighter", "entrance": "word by word: 'Free' 51.75, '+ Useful' 52.0, '=' 52.25, 'Demand' 52.5", "exit": "replaced by title recall 53.75", "relation": "equation summarising 'people will take it for free in huge numbers' (not spoken)"},
+    {"t0": 53.75, "t1": 58.18, "lines": ["4 Lead Magnets", "For Short-Form Videos"], "styling": "hook title", "entrance": "re-typed 53.75-54.75 on 'Number four'", "exit": "cut", "relation": "chapter marker item 4"},
+    {"t0": 61.1, "t1": 65.57, "lines": ["Lead Magnet 04", "Database Or Data Set"], "styling": "small header", "entrance": "on the cut", "exit": "cut", "relation": "running header"},
+    {"t0": 67.11, "t1": 74.99, "lines": ["What People Actually Wants", "From Lead Magnets"], "styling": "white bold; 'Lead Magnets' serif italic (typo 'Wants' kept)", "entrance": "word by word 67.25-68.0 on 'People want their lead magnets'", "exit": "cut", "relation": "section header for the recap/insight"},
+    {"t0": 82.33, "t1": 89.13, "lines": ["Comment “magnet”", "To Get The Doc"], "styling": "line 1 on crimson bar, 'magnet' serif italic in curly quotes; line 2 white bold", "entrance": "a small red square appears first (82.25), grows into the bar, words fade in 82.5-83.25", "exit": "end", "relation": "CTA"}
+  ],
+  "graphics": [
+    {"t0": 0.0, "t1": 3.43, "kind": "icon cluster", "what": "5 frosted dark-glass rounded squares (file/app icons, tiny 01-04 labels) floating around the centre with a soft white glow; a crimson circle badge 'Lead Magnets' (serif italic) in the middle", "triggers": [{"word": "These", "t": 0.03, "el": "cards already drifting"}, {"word": "lead magnets", "t": 0.97, "el": "red badge pops in (1.0)"}, {"word": "working", "t": 1.67, "el": "red pulse ring expands from the badge (1.75)"}], "motion": "constant slow orbit/drift of the cards; badge scale-pop; pulse ring = translucent red disc expanding ~2x and fading in ~0.3 s", "colours": "black, white glow, crimson"},
+    {"t0": 3.43, "t1": 5.96, "kind": "card focus", "what": "cards and badge fly off, card 01 remains, moves to centre and scales up ~1.6x; label '01 / Claude Skill Or Workflow' types in under the icon", "triggers": [{"word": "Number one", "t": 3.43, "el": "others fly out (3.5-3.75)"}, {"word": "a Claude skill", "t": 4.31, "el": "card grows; text types 4.25-5.0"}, {"word": "workflow", "t": 5.49, "el": "label complete"}], "motion": "fly-out with blur, scale-up ease-out, typewriter", "colours": "glass card, white text"},
+    {"t0": 5.96, "t1": 9.55, "kind": "icon", "what": "orange Claude-logo 'skill' file icon, filename 'audience-bullseye-builder.skill'", "triggers": [{"word": "Now", "t": 5.97, "el": "icon pops"}, {"word": "simple", "t": 7.07, "el": "crimson pulse ring (7.0-7.25)"}, {"word": "feels like", "t": 7.77, "el": "red curved arrow draws on + 'Not Simple To Create' types (7.75-8.25)"}], "motion": "scale-pop, pulse, draw-on arrow", "colours": "orange icon, crimson"},
+    {"t0": 9.55, "t1": 14.93, "kind": "screenshot (app window) + icons", "what": "skill icon moves up; Claude desktop app window ('How can I help you today?') slides up beneath, joined by curved lines; stopwatch '60:00' bottom-left; red/orange/blue bullseye target rising bottom-right", "triggers": [{"word": "on-target", "t": 10.71, "el": "app window slides up from below (10.75-11.0)"}, {"word": "60 minutes", "t": 13.4, "el": "stopwatch pops (13.25)"}, {"word": "for the viewer", "t": 14.24, "el": "bullseye rises 13.5-14.75"}], "motion": "slide-up, pop, rise; window slowly drifts", "colours": "dark UI, orange/red/blue target"},
+    {"t0": 14.93, "t1": 17.89, "kind": "card focus", "what": "single glass card with doc icon, '02 / AI Context Upgrade' typing in", "triggers": [{"word": "AI context upgrade", "t": 16.4, "el": "label types 16.25-17.25"}], "motion": "typewriter", "colours": "glass"},
+    {"t0": 20.85, "t1": 24.9, "kind": "icon diagram (loop)", "what": "red PDF icon rises; then Claude app icon above an AI-doc icon joined by two red circular arrows (a cycle); '[PDF + AI Context]' label", "triggers": [{"word": "But a PDF", "t": 21.12, "el": "PDF icon rises from the bottom (20.75-21.0)"}, {"word": "AI context upgrade", "t": 22.48, "el": "Claude icon + doc + red loop arrows (22.5); label types 22.75-23.0"}, {"word": "upgrade", "t": 23.3, "el": "crimson pulse ring 23.0"}, {"word": "extremely", "t": 24.0, "el": "doc icon glows"}], "motion": "rise, arrows draw around, pulse", "colours": "white icons, crimson arrows, purple/blue doc gradient"},
+    {"t0": 24.9, "t1": 30.61, "kind": "video clip in frame + node-graph", "what": "one of his own reels playing inside a tall rounded frame with a Hook/Body/CTA progress bar under it; then the frame slides left and a dotted tree links an AI doc to ChatGPT/Claude/Gemini icons", "triggers": [{"word": "your CTA", "t": 25.1, "el": "reel frame (showing the CTA doc moment) present at the swap"}, {"word": "information", "t": 27.36, "el": "frame slides left, AI-doc icon enters right with red line (27.25)"}, {"word": "immediately upskill", "t": 28.92, "el": "dotted tree to 3 AI icons draws (28.75-29.0)"}], "motion": "slide, draw-on dotted connectors, embedded clip keeps playing", "colours": "yellow progress bar, red line, white dotted lines"},
+    {"t0": 39.21, "t1": 42.5, "kind": "card focus", "what": "glass card '03 / A Piece Of Software' (play-window icon)", "triggers": [{"word": "piece of software", "t": 41.58, "el": "label types 41.25-42.0"}], "motion": "typewriter", "colours": "glass"},
+    {"t0": 42.5, "t1": 47.71, "kind": "screenshot collage", "what": "~10 SaaS/AI-tool landing-page screenshots (Claude, Notion-like, code editors) scattered at slight overlaps; crimson 'Lead Magnet' serif-italic badge drops into the middle", "triggers": [{"word": "That's right", "t": 42.52, "el": "first screenshot"}, {"word": "entered the era", "t": 43.24, "el": "collage fills, each pop ~80 ms (42.75-44.0)"}, {"word": "software", "t": 44.62, "el": "red badge drops in (44.5)"}, {"word": "given away", "t": 45.77, "el": "screenshots shrink outward, badge centred (45.5)"}, {"word": "lead magnet", "t": 47.17, "el": "crimson pulse ring (47.25)"}], "motion": "staggered pop, scale-down push-out, pulse", "colours": "mixed light/dark UI, crimson"},
+    {"t0": 51.64, "t1": 53.75, "kind": "icon + crowd ring", "what": "blue sandcastles.ai app icon; blue glow disc; ring outline fills with ~60 red person icons", "triggers": [{"word": "people", "t": 51.65, "el": "app icon pops"}, {"word": "for free in", "t": 52.31, "el": "blue glow disc (52.5)"}, {"word": "huge numbers", "t": 53.03, "el": "people icons fly in and fill the ring (52.75-53.25)"}], "motion": "pop, swarm-in", "colours": "blue, red icons"},
+    {"t0": 53.75, "t1": 58.18, "kind": "card focus", "what": "glass card '04 / Database Or Data Set' (database icon)", "triggers": [{"word": "database", "t": 54.71, "el": "types 55.0-56.25"}], "motion": "typewriter", "colours": "glass"},
+    {"t0": 61.1, "t1": 65.57, "kind": "cards + node-graph", "what": "glass card 'Database' (crimson pill label) / 'Guidelines For Writing Scripts With AI' with doc pages; second card 'Examples' / 'Best Listicle Videos Examples' with reel thumbnails; bracket arcs + yellow node + dotted tree to ChatGPT/Claude/Gemini", "triggers": [{"word": "give them", "t": 61.13, "el": "empty card + pill"}, {"word": "set of data", "t": 61.85, "el": "doc pages slide in (61.75-62.25)"}, {"word": "examples", "t": 62.69, "el": "Examples card + thumbnails (62.75-63.0)"}, {"word": "train", "t": 64.19, "el": "group shrinks up, dotted tree to AI icons (64.0-64.5)"}, {"word": "AI workflow", "t": 64.81, "el": "red dashed arcs + yellow node"}], "motion": "slide-in, shrink-up, draw-on dotted connectors", "colours": "crimson pills, white docs, yellow node, red dashes"},
+    {"t0": 67.11, "t1": 74.99, "kind": "node-graph (recap)", "what": "the 4 lead-magnet glass cards from earlier regather, line up in a row; crimson curved lines converge to a 'Value' pill; branches to grey pills 'AI Upgrades' and 'AI Helpers'", "triggers": [{"word": "People", "t": 67.09, "el": "cards fly in as 2x2"}, {"word": "magnets to be", "t": 67.97, "el": "rearrange into a row (68.25-68.5)"}, {"word": "instant", "t": 68.81, "el": "'Value' pill + converging red lines (68.75-69.0)"}, {"word": "value", "t": 70.15, "el": "crimson pulse ring on Value (70.0-70.25)"}, {"word": "AI upgrades", "t": 71.41, "el": "left branch pill (71.0-71.25)"}, {"word": "helpers", "t": 72.69, "el": "right branch pill (72.75-73.0)"}], "motion": "regroup, draw-on curves, pulse, branch", "colours": "glass, crimson curves, grey pills"},
+    {"t0": 82.33, "t1": 89.13, "kind": "CTA document stack", "what": "wide glass card into which 3 doc pages slide side by side", "triggers": [{"word": "Comment magnet", "t": 82.35, "el": "empty card (82.5)"}, {"word": "my full", "t": 83.64, "el": "page 1 (83.5)"}, {"word": "doc", "t": 84.04, "el": "pages 2-3 (83.75-84.25) with a light shine"}], "motion": "slide-in from right, shine", "colours": "white pages"}
+  ],
+  "captions": {
+    "panel": {"position": "centred y~0.665 above the panel", "wordsPerCaption": "1-2 (3 for 'a Claude skill', 'piece of software.')", "case": "as spoken incl. punctuation", "weight": "bold", "font": "tight grotesk", "colour": "white", "emphasis": "serif italic lowercase for the coined term 'AI context upgrade' (22.5-23.5); quoted keyword 'Comment “magnet”' in straight bold with quotes", "animation": "hard swap per chunk", "hidden": "never"},
+    "fullface": {"position": "y~0.64 mid-chest", "wordsPerCaption": "1-2", "case": "as spoken", "weight": "bold", "font": "same", "colour": "white", "emphasis": "none seen in fullface here", "animation": "hard swap", "hidden": "never"}
+  },
+  "transitions": [
+    {"t": 3.43, "kind": "fly-out + focus", "notes": "cluster disperses, chosen card scales to centre (no cut)"},
+    {"t": 5.96, "kind": "hard swap of the field", "notes": "big title replaced by small header; new icon pops"},
+    {"t": "14.93/39.21/53.75", "kind": "title recall", "notes": "the hook title is wiped and re-typed from scratch at each new list item, with a numbered card below = chapter card"},
+    {"t": "17.89/30.61/47.71/58.18/65.57/74.99", "kind": "hard cut to fullface", "notes": "on the commentary/argument sentence after each item is named"},
+    {"t": 32.16, "kind": "punch-in jump cut", "notes": "inside the long fullface"},
+    {"t": 67.11, "kind": "regroup", "notes": "elements from earlier sections return and rearrange for the recap"},
+    {"t": 82.33, "kind": "hard cut to panel CTA", "notes": "title bar grows from a red square"}
+  ],
+  "hook": {
+    "visual": "Panel layout from frame 0 on a black field; crimson bar wipes in and '4 Lead Magnets / For Short-Form Videos' types by 0.8 s; 5 glowing glass file-cards drift around a 'Lead Magnets' serif-italic badge that pops at 1.0 with a red pulse at 1.75; at 3.43 ('Number one') cards fly away and card 01 zooms to centre.",
+    "words": "These are the four best lead magnets working on short form right now. Number one is a Claude skill or workflow. (0.03-5.49)",
+    "firstCut": 5.96
+  },
+  "sfxCues": [
+    {"t": 0.05, "what": "whoosh on red bar wipe", "confidence": "visual guess"},
+    {"t": 1.0, "what": "pop on badge", "confidence": "visual guess"},
+    {"t": 1.75, "what": "low thump/boom on red pulse ring", "confidence": "visual guess"},
+    {"t": 3.5, "what": "swoosh as cards fly out", "confidence": "visual guess"},
+    {"t": 7.0, "what": "pulse thump", "confidence": "visual guess"},
+    {"t": 10.75, "what": "slide whoosh (app window)", "confidence": "visual guess"},
+    {"t": 13.25, "what": "stopwatch tick/ding", "confidence": "visual guess"},
+    {"t": 15.0, "what": "whoosh on title recall (also 39.25, 53.75)", "confidence": "visual guess"},
+    {"t": 23.0, "what": "pulse thump", "confidence": "visual guess"},
+    {"t": 43.0, "what": "rapid pops as screenshots land", "confidence": "visual guess"},
+    {"t": 47.25, "what": "pulse thump", "confidence": "visual guess"},
+    {"t": 52.9, "what": "swarm/whoosh of people icons", "confidence": "visual guess"},
+    {"t": 70.0, "what": "pulse thump on 'Value'", "confidence": "visual guess"},
+    {"t": 82.3, "what": "whoosh into CTA", "confidence": "visual guess"}
+  ],
+  "rules": [
+    {"rule": "Listicle structure: the hook title is a chapter card that is re-typed from scratch at every 'Number N' with the item's numbered glass card under it.", "evidence": [0.0, 14.93, 39.21, 53.75]},
+    {"rule": "Once an item is named, the big title shrinks to a tiny two-line running header 'Lead Magnet 0N / name' so the field is free for the diagram.", "evidence": [5.96, 20.85, 42.5, 61.1]},
+    {"rule": "Fullface is used for the argument/caveat sentence of each item (why, warning, nuance), panel for the naming and the mechanism.", "evidence": [17.89, 30.61, 47.71, 58.18, 74.99]},
+    {"rule": "A red pulse ring marks the moment the key noun of the section is spoken ('working', 'simple', 'upgrade', 'lead magnet', 'value').", "evidence": [1.75, 7.0, 23.0, 47.25, 70.0]},
+    {"rule": "Elements appear on the noun they depict, usually 0-0.25 s before it (app window on 'on-target workflow', stopwatch on '60 minutes', Examples card on 'examples').", "evidence": [10.75, 13.25, 62.75]},
+    {"rule": "The recap reuses the exact cards from earlier sections and connects them to one abstract node ('Value').", "evidence": [67.11, 68.75]},
+    {"rule": "Section titles can quote a phrase that is only spoken several seconds later.", "evidence": [24.9, 28.92]},
+    {"rule": "AI tools appear as a fixed trio of icons (ChatGPT, Claude, Gemini) hanging off a dotted tree.", "evidence": [28.75, 64.0]}
+  ],
+  "colourNote": "satRatio 0.348: footage fullface 0.46, panel band 0.40; graphics field 0.18-0.20 (crimson accents, coloured app icons, glows). Black field, no light canvas."
+}

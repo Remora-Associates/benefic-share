@@ -1,0 +1,12 @@
+{
+  "_about": "overhead-explainer: one picture at a time above the head, a new one on the first word of every phrase (holds 1.2-1.4 s, 0.8-2.1, never over 3), each in a box of its own shape; each beat ≤ 12 s with a short clean gap; most sentences carry a picture.",
+  "maxGraphicsPerMin": 10,
+  "maxGraphicShare": 0.95,
+  "maxSentenceShare": 1,
+  "minCleanGap": 0.4,
+  "tail": 0.15,
+  "maxBareStretch": 12,
+  "minGraphicDur": 1.2,
+  "minPictureHold": 0.8,
+  "maxPictureDur": 12
+}

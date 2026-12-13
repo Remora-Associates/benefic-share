@@ -1,0 +1,10 @@
+{
+  "_about": "minimal-youtube ceilings: few graphics (text screens 2-5 s, pictures 3-8 s), long plain stretches are the style (a face stretch over 75 s needs left_alone).",
+  "maxGraphicsPerMin": 4,
+  "maxGraphicShare": 0.3,
+  "maxBareStretch": 75,
+  "minGraphicDur": 1.4,
+  "maxGraphicDur": 8,
+  "minPictureHold": 3,
+  "maxPictureDur": 8
+}

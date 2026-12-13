@@ -1,0 +1,10 @@
+{
+  "_about": "top-five: the reel is the board. One board beat holds the whole ranking (5 items max, up to 40 s); outside it a hook and a supporting graphic now and then.",
+  "maxGraphicsPerMin": 8,
+  "maxGraphicShare": 0.85,
+  "maxSentenceShare": 1,
+  "minCleanGap": 0.5,
+  "maxBareStretch": 30,
+  "maxBoardDur": 40,
+  "maxBoardItems": 5
+}

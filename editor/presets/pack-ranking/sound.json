@@ -1,0 +1,6 @@
+{
+  "_about": "Pack: voice at -16 LUFS; music only when asked.",
+  "music": {
+    "enabled": false
+  }
+}

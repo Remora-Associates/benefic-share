@@ -1,0 +1,72 @@
+{
+  "name": "flip-cards",
+  "label": "Flip cards",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "M31 (card family): face blocks broken by runs of full-screen flat cards, one word at a time; a colour holds 2-3 s then flips to its inverse, the colour carrying the meaning (white/black = the struggle, accent = the win). One-word captions on the face. Written from the study notes on the seven-phase kit (docs/planning/edit-studio-study/C-reel-styles.md §2 D).",
+  "notReproduced": [
+    "the accent gradient card (the kit's win card is a flat accent fill)",
+    "chunking 2-3 words per card for fast talkers (give a multi-word item instead)"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "Talking head cut with runs of full-screen flat cards: one word at a time in a thin sans, the card flips to its inverse every 2-3 s, black-and-white for the problem, accent for the win. One word of caption at a time under the chin.",
+    "say": "edit this as flip-cards",
+    "tags": [
+      "premium",
+      "captions",
+      "energetic",
+      "short",
+      "teaching"
+    ],
+    "cues": [
+      "a problem then a payoff",
+      "short punchy lines",
+      "you contrast a struggle with a win"
+    ],
+    "lends": [
+      "captions"
+    ],
+    "mixConflicts": [
+      "the card runs are full screen: they do not mix with another style's full-screen graphics"
+    ],
+    "pace": "fast",
+    "paceNote": "a card run of up to 6 s every 10-30 s, a new word on every word said.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "flip",
+          "panel": true,
+          "layout": "full",
+          "items": [
+            [
+              "functional",
+              1.1
+            ],
+            [
+              "product",
+              1.8
+            ],
+            [
+              "defined",
+              3.7
+            ],
+            [
+              "does",
+              5.3
+            ]
+          ],
+          "params": {
+            "tone": "win"
+          },
+          "on": 0.9,
+          "off": 5.9
+        }
+      ],
+      "stillT": 4.3
+    }
+  }
+}

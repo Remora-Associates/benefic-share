@@ -1,0 +1,16 @@
+{
+  "_about": "The user's own settings over presets/default (stage name → settings). Written from the user's notes.",
+  "audio": {
+    "targetLufs": -13
+  },
+  "sound": {
+    "master": {
+      "lufs": -13
+    }
+  },
+  "brand": {
+    "brollDirs": [
+      "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\assets\\archive"
+    ]
+  }
+}

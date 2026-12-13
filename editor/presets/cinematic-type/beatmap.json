@@ -1,0 +1,11 @@
+{
+  "_about": "cinematic-type ceilings: a window (B-roll insert or card) every few seconds: up to 14 a minute, each 1-4.5 s, a face window between them (>= 0.8 s), never more than 15 s on the face; full-frame windows <= 35 % of the runtime (the speaker stays >= 65 %). A window ends 0.3 s after its last word so it snaps onto the next cut.",
+  "maxGraphicsPerMin": 14,
+  "maxGraphicShare": 0.36,
+  "maxSentenceShare": 0.8,
+  "minCleanGap": 0.8,
+  "maxBareStretch": 15,
+  "minGraphicDur": 1,
+  "maxGraphicDur": 4.5,
+  "tail": 0.3
+}

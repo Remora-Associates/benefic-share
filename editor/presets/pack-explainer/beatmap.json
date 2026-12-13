@@ -1,0 +1,8 @@
+{
+  "_about": "Pack: graphics most of the time (panel layout), close-ups 20-30% of runtime.",
+  "maxGraphicShare": 0.75,
+  "maxGraphicsPerMin": 14,
+  "minCleanGap": 1,
+  "maxBareStretch": 20,
+  "maxGraphicDur": 20
+}

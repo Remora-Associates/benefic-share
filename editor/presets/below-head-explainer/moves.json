@@ -1,0 +1,16 @@
+{
+  "_about": "below-head-explainer camera: no headroom frame, no opener, no drift/push; 1-2 punch-ins of 15 % (the most visible joins), 2-3 word steps of +5 % on stressed words, anchored on the chin line; the picture box hides during every zoom (slots hide_media_on_zoom). The camera never adds forced punches (jumps.must 9): pictures landing on joins hide them.",
+  "rules": true,
+  "punchPerMin": 1.5,
+  "punchMax": 2,
+  "punchLen": 0.9,
+  "shortClip": 2,
+  "longClip": 99,
+  "cycle": [0.15],
+  "alternate": true,
+  "anchor": "chin",
+  "wordSteps": { "on": true, "add": 0.05, "hold": 0.6, "perClip": 1, "perMin": 1.5, "gap": 6 },
+  "opener": { "on": false },
+  "headroom": { "on": false },
+  "jumps": { "must": 9, "small": 9 }
+}

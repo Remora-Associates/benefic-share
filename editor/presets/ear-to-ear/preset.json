@@ -1,0 +1,37 @@
+{
+  "name": "ear-to-ear",
+  "label": "Ear-to-ear captions",
+  "extends": "default",
+  "format": "16:9",
+  "status": "built",
+  "about": "M31 (long-form family): a calm 16:9 YouTube edit built round the M30 ear-to-ear caption look: 2-4 words build at eye level on one side of the head, then 2-4 on the other while the first stay, then both clear; plain bold white with a soft shadow, no box, no accent, full stops and commas dropped; each pair placed for the widest the head gets while it is up, then held still. Around it: gentle A/B framing on the joins, a few quiet graphics, no SFX. Written from the study notes (docs/planning/edit-studio-study/D-longform-clips-carousels.md §1.9).",
+  "notReproduced": [
+    "the transparent ProRes 4444 caption overlay at source size for laying on the original clip (Benefic burns the captions into its own render; the SRT still comes out)",
+    "per-pair size / y overrides and display words different from the spoken ones in the plan (gfx.json captions.edits covers display words)"
+  ],
+  "card": {
+    "kind": "long",
+    "aspect": "16:9",
+    "blurb": "Captions either side of your head at eye level: a few words build on one side, then the other, then clear. Plain bold white, no box. A calm YouTube edit round them.",
+    "say": "edit this as ear-to-ear",
+    "tags": [
+      "captions",
+      "long",
+      "calm",
+      "minimal"
+    ],
+    "cues": [
+      "a 16:9 talking head framed with room either side",
+      "you want captions without covering the face or the bottom of the frame"
+    ],
+    "lends": [
+      "captions"
+    ],
+    "mixConflicts": [
+      "16:9 only: in a 9:16 video the captions fall back to plain 3-5 words"
+    ],
+    "pace": "calm",
+    "paceNote": "captions all the way through; a quiet graphic now and then; gentle framing changes on the cuts.",
+    "settings": []
+  }
+}

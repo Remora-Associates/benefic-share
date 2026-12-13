@@ -1,0 +1,83 @@
+{
+  "ref": "ref-12",
+  "igId": "DbTm68hiYZG",
+  "file": "reference/ref-12.mp4",
+  "duration": 60.8,
+  "fps": 30,
+  "resolution": "720x1280 (px given @720 and scaled x1.5 to 1080x1920)",
+  "layout": "C selfie + title box (INDOOR, seated, cap) + one stats banner",
+  "topic": "Quick and easy way to unlock profitable revenue: resend winning campaigns to non-openers",
+  "method": "4 fps contact sheets (8 sheets, all read) + 30 fps strips at 11.8-12.2, 33.7-34.1, 45.1-45.5, 56.87-57.27; full-res frames at 2.0 and 50.0 s measured with numpy (box edges, banner bounds, colour samples).",
+  "geometry": {
+    "face": "close seated selfie, phone slightly below eye line, small room with angled ceiling/wall. Cap top y~0.30-0.34, eyes ~0.55-0.58, mouth ~0.70-0.73, chin ~0.78-0.80; head ~0.55-0.63 of frame width, centred x~0.45-0.55. The image is MIRRORED (the Von Dutch cap logo reads backwards) - raw front-camera recording.",
+    "headroom": "0.25-0.30 of frame of plain grey-blue wall/ceiling above the cap; title and banner sit in it.",
+    "titleBox": {
+      "y": "0.153-0.240 (196-307 px @720; 294-461 @1080)",
+      "shape": "per-line rounded rects merged with a concave fillet: line 1 narrower, line 2 wider (same anatomy as ref-10)",
+      "width": "line 1 x 0.193-0.817 (449 px @720 = 673 @1080, 0.62 W); line 2 x 0.144-0.856 (512 px @720 = 768 @1080, 0.71 W); centred",
+      "padding": "top ~19 px @720 (29 @1080); bottom ~11 px @720; sides ~15-25 px @720",
+      "cornerRadius": "~10 px @720 (~15 @1080)",
+      "fill": "#000000-#010101, opaque",
+      "text": "'Quick and easy way to / unlock profitable revenue' - white, semibold, sentence case, 2 lines",
+      "textSize": "ascender-to-descender 37 px @720 => em ~39 px @720 (~58 @1080), slightly SMALLER than ref-10/11; line pitch 45 px @720 (68 @1080)",
+      "emoji": "none",
+      "stays": "0.00 -> 11.97 s, removed by the first jump cut. No animation."
+    },
+    "subtitle": "none in this reel (title only)",
+    "captions": "none"
+  },
+  "palette": {
+    "titleFill": "#000000",
+    "titleText": "#FFFFFF",
+    "banner": "#FDFDFD white Klaviyo table, blue links ~#3D5FC4 (approx), green 'Sent' pill, black redaction bars #000000",
+    "scene": "grey-blue wall #757E83 (sampled 117,126,131), warm skin, off-white T-shirt #DCBAA0 under warm light, navy/cream cap"
+  },
+  "type": {
+    "title": "native app text-with-background look (TikTok/IG Classic), semibold rounded grotesk",
+    "banner": "Klaviyo UI font (screenshot, not typeset)"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 11.97, "notes": "hook shot with title; cut after 'non-openers.' (10.89) before 'The money' (12.13)"},
+    {"t0": 11.97, "t1": 33.87, "notes": "same setup, jump cut; title gone"},
+    {"t0": 33.87, "t1": 57.03, "notes": "classic same-framing jump cut after 'agency retainer.' (33.30) before 'So we do this' (33.95); banner pops in at 45.37 within this shot"},
+    {"t0": 57.03, "t1": 60.8, "notes": "jump cut between 'free' (56.60) and 'classic case of working a little bit smarter' (57.06); banner removed on the same frame"}
+  ],
+  "graphics": [
+    {"t_in": 45.37, "t_out": 57.03, "landingWord": "'these' (45.39) of 'these are some of the numbers' (45.39-45.99) -> 0.0 s; he points up-left at the empty spot from ~44.9 s, BEFORE it appears", "exitWord": "on the jump cut before 'classic' (57.06)", "what": "wide crop of the Klaviyo Campaigns list: two '(Resend)' campaign rows (Jul 24 / Jul 19, open 26.20% / 47.14%, click 1.12% / 2.14%, revenue GBP 1,006.95 / 1,249.60) with campaign names covered by hand-drawn black redaction bars", "position": "x 0.058-0.942, y 0.166-0.252 (42-678 / 213-323 px @720; 63-1017 / 320-485 @1080), full-width strip right above the cap", "size": "0.88 W x 0.086 H (954x165 @1080) - long thin banner; text is tiny (~6-7 px cap @720), meant as proof-flash not to be read", "cornerRadius": "~12 px @720 (~18 @1080)", "shadow": "none", "entrance": "hard cut-in, 1 frame (no camera cut)", "exit": "hard cut-out with the jump cut", "motionWhileOn": "none for 11.7 s while he explains 'original campaigns make 3x-4x... this is just extra money'"}
+  ],
+  "transitions": [
+    {"t": 11.97, "kind": "hard jump cut, sentence boundary; title off"},
+    {"t": 33.87, "kind": "hard jump cut, same framing (visible jump)"},
+    {"t": 45.37, "kind": "overlay pop-in, no cut"},
+    {"t": 57.03, "kind": "hard jump cut + overlay off"},
+    {"general": "only hard cuts; pauses up to 1.34 s left in (48.7 s)"}
+  ],
+  "camera": {
+    "handheld": "seated, phone in hand; much steadier than the walking reels: median 0.8% of width per 0.1 s (~9 px @1080), p90 2.3%; slow sway + head/hand motion",
+    "punchIns": "none - framing identical across the 33.87 jump cut",
+    "mirror": "front-camera mirrored image (text on cap reversed) - not flipped in edit"
+  },
+  "sound": {
+    "music": "none detected",
+    "sfx": "none",
+    "voice": "wired EarPods mic, indoor; 200 wpm; room floor slightly higher than outdoors (pauses ~-27 to -35 dBFS RMS)"
+  },
+  "hook": {
+    "0.0-3.0": "title 'Quick and easy way to unlock profitable revenue' on from frame 0; seated talking head with a hand gesture",
+    "words": "An old school email marketing tactic, which I barely ever see spoken about anymore, although it's one of the highest leverage things you can do in your campaign strategy, is resending your emails to your non-openers.",
+    "device": "'forgotten tactic' curiosity; the tactic is named at 8.5-10.9 s and the title leaves right after it is named"
+  },
+  "cta": {
+    "last5s": "56.6-60.8: 'free. Classic case of working a little bit smarter, not necessarily any harder.' Talking head only, ends 0.5 s after the last word. No text, no ask.",
+    "cta": "none"
+  },
+  "blender_notes": [
+    "Title rig as ref-10 (two-line, concave join), em ~58 px @1080, box y 294-461; visible frames 0-358, off at frame 359 (11.97 s).",
+    "Banner: wide image plane 954x165 px at x 63-1017 / y 320-485 @1080, rounded alpha mask r=18 px, emission, no shadow. Black redaction bars are part of the screenshot (draw them as black rects with slightly rounded ends if rebuilding). Visible frames 1361-1710 (45.37-57.0 s), CONSTANT keys, no scale/opacity animation.",
+    "Plan the performer's point-up gesture ~0.3-0.5 s before the pop: in our footage, time the overlay to the first word of 'these are the numbers' and keep it until the next jump cut."
+  ],
+  "open_questions": [
+    "Mirrored image: deliberate or simply the phone's default front-camera mirroring? (Other reels need checking.)",
+    "Banner is unreadable at phone size - is this intentional 'proof flash' or would a larger crop be better for our version?"
+  ]
+}

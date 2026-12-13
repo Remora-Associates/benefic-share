@@ -1,0 +1,28 @@
+{
+  "_about": "Benefic voice polish defaults (M5). profile.json \"audio\" overrides these; the command line overrides both.",
+  "targetLufs": -16,
+  "truePeak": -1.5,
+  "highpass": 80,
+  "hum": "auto",
+  "denoise": "auto",
+  "denoiseDb": 12,
+  "breaths": {
+    "reduceDb": 10,
+    "minSec": 0.12
+  },
+  "deess": 0.3,
+  "compressor": {
+    "belowSpeechDb": 6,
+    "ratio": 3,
+    "attack": 8,
+    "release": 120
+  },
+  "expander": {
+    "belowSpeechDb": 32,
+    "rangeDb": 10
+  },
+  "presence": {
+    "freq": 3500,
+    "gain": 2
+  }
+}

@@ -1,0 +1,124 @@
+{
+ "id": "guess-less-opener",
+ "title": "Guess Less opener (Blender preview stills)",
+ "aspect": "9:16",
+ "captionLines": 3,
+ "request": "A rotary card file holds every campaign type. Cards marked '?' flip past (guessing), the wheel stops, and one card is pulled out to camera with that reel's campaign on it (guess less). Same motion every reel; only the card changes. Sample card: Refer a Friend, Other evergreen, No. 01. Stills are key poses, not the final motion.\nNotes: Swappable per export: title, category, number, tab colour, all read from campaign-master.csv (157 campaigns, 7 colours). Titles up to 32 characters wrap to 2 lines.Still rough: the fonts are placeholders (Georgia Bold, Arial Bold, Consolas), the '?' wipe and glint aren't in the stills yet, and the hero card sits slightly above centre.",
+ "briefBullets": [],
+ "shots": [
+  {
+   "id": "arrive",
+   "title": "Arrive",
+   "image": "frames/01.jpg",
+   "caption": "The card file swings in from below-left, already spinning, coloured tabs for all 7 categories.",
+   "animate": "The card file swings in from below-left, already spinning, coloured tabs for all 7 categories.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "The card file swings in from below-left, already spinning, coloured tabs for all 7 categories."
+    },
+    {
+     "label": "Timing",
+     "text": "0.0-0.5 s / f1-15"
+    }
+   ],
+   "length": 0.5,
+   "t": 0.25
+  },
+  {
+   "id": "flip-past",
+   "title": "Flip past",
+   "image": "frames/02.jpg",
+   "caption": "Cards flip with motion blur, each face a big '?'. The spin slows on one long curve; the camera pushes in.",
+   "animate": "Cards flip with motion blur, each face a big '?'. The spin slows on one long curve; the camera pushes in.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "Cards flip with motion blur, each face a big '?'. The spin slows on one long curve; the camera pushes in."
+    },
+    {
+     "label": "Timing",
+     "text": "0.5-1.5 s / f15-45"
+    }
+   ],
+   "length": 0.94,
+   "t": 0.97
+  },
+  {
+   "id": "stop",
+   "title": "Stop",
+   "image": "frames/03.jpg",
+   "caption": "The wheel stops on one card: its tab is the category colour (green = Other evergreen).",
+   "animate": "The wheel stops on one card: its tab is the category colour (green = Other evergreen).",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "The wheel stops on one card: its tab is the category colour (green = Other evergreen)."
+    },
+    {
+     "label": "Timing",
+     "text": "1.5-1.8 s / f45-55"
+    }
+   ],
+   "length": 0.5,
+   "t": 1.69
+  },
+  {
+   "id": "pull-out",
+   "title": "Pull out",
+   "image": "frames/04.jpg",
+   "caption": "That card lifts out and turns to face camera; the '?' wipes to the campaign title. Glint on arrival.",
+   "animate": "That card lifts out and turns to face camera; the '?' wipes to the campaign title. Glint on arrival.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "That card lifts out and turns to face camera; the '?' wipes to the campaign title. Glint on arrival."
+    },
+    {
+     "label": "Timing",
+     "text": "1.8-2.3 s / f55-70"
+    }
+   ],
+   "length": 0.5,
+   "t": 2.19
+  },
+  {
+   "id": "hero",
+   "title": "Hero",
+   "image": "frames/05.jpg",
+   "caption": "Card front-on and readable: category, No., title, GUESS LESS. The file blurs and sinks behind.",
+   "animate": "Card front-on and readable: category, No., title, GUESS LESS. The file blurs and sinks behind.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "Card front-on and readable: category, No., title, GUESS LESS. The file blurs and sinks behind."
+    },
+    {
+     "label": "Timing",
+     "text": "2.3-3.3 s / f70-100"
+    }
+   ],
+   "length": 0.94,
+   "t": 2.91
+  },
+  {
+   "id": "exit",
+   "title": "Exit",
+   "image": "frames/06.jpg",
+   "caption": "The card tilts back and slides down out of frame. Last frame empty.",
+   "animate": "The card tilts back and slides down out of frame. Last frame empty.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "The card tilts back and slides down out of frame. Last frame empty."
+    },
+    {
+     "label": "Timing",
+     "text": "3.3-4.0 s / f100-120"
+    }
+   ],
+   "length": 0.61,
+   "t": 3.69
+  }
+ ]
+}

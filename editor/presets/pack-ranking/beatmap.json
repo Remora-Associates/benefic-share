@@ -1,0 +1,10 @@
+{
+  "_about": "ranking (pack, M31): the reel is the tier table. One tier board holds the whole ranking (up to 40 s, 12 items); outside it a hook and a supporting graphic now and then.",
+  "maxGraphicsPerMin": 8,
+  "maxGraphicShare": 0.85,
+  "maxSentenceShare": 1,
+  "minCleanGap": 0.5,
+  "maxBareStretch": 30,
+  "maxBoardDur": 40,
+  "maxBoardItems": 12
+}

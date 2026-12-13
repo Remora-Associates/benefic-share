@@ -1,0 +1,12 @@
+{
+  "_about": "Old Books, New Inbox: every full-screen card gets the night-class version and uses it (the user's notes n12, n14). Captions, colours and fonts come from pack-personal.",
+  "graphics": {
+    "fullscreen": {
+      "label": "Card",
+      "alts": {
+        "night-class": { "label": "Night class", "template": "nightclass", "presenter": true }
+      },
+      "use": "night-class"
+    }
+  }
+}

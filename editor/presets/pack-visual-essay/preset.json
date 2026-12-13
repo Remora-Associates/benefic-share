@@ -1,0 +1,44 @@
+{
+  "name": "pack-visual-essay",
+  "label": "Visual essay (pack)",
+  "extends": "default",
+  "format": "9:16",
+  "status": "imported",
+  "about": "From the Creator Skill Pack skill \"visual-essay-reel\" (its engine numbers, read from 1 files).",
+  "source": {
+    "kind": "pack",
+    "skill": "visual-essay-reel",
+    "sources": [
+      "C:/Users/User/.claude/skills/visual-essay-reel/SKILL.md"
+    ]
+  },
+  "notReproduced": [
+    "the presenter cut out in the lower half with an evidence wall above (needs a matte)",
+    "accent-derived background bloom"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "One line of 1-3 words above your head, a near-black frame with an accent bloom, film grain and a soft vignette.",
+    "say": "edit this as a visual essay",
+    "tags": [
+      "story",
+      "calm",
+      "premium",
+      "minimal",
+      "short"
+    ],
+    "cues": [
+      "a reflective idea",
+      "cinematic and moody"
+    ],
+    "lends": [
+      "captions",
+      "tokens",
+      "colour"
+    ],
+    "pace": "calm",
+    "paceNote": "few graphics; the look carries it.",
+    "settings": []
+  }
+}

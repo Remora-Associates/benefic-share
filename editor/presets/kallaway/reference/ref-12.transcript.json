@@ -1,0 +1,1801 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 62.553,
+  "seconds": 21.3,
+  "words": [
+    {
+      "text": "This",
+      "start": 0.051,
+      "end": 0.251,
+      "p": 0.91,
+      "i": 0
+    },
+    {
+      "text": "is",
+      "start": 0.291,
+      "end": 0.351,
+      "p": 0.774,
+      "i": 1
+    },
+    {
+      "text": "how",
+      "start": 0.371,
+      "end": 0.451,
+      "p": 0.716,
+      "i": 2
+    },
+    {
+      "text": "you",
+      "start": 0.491,
+      "end": 0.591,
+      "p": 0.981,
+      "i": 3
+    },
+    {
+      "text": "turn",
+      "start": 0.631,
+      "end": 0.831,
+      "p": 0.855,
+      "i": 4
+    },
+    {
+      "text": "Claude",
+      "start": 0.911,
+      "end": 1.271,
+      "p": 0.782,
+      "i": 5
+    },
+    {
+      "text": "into",
+      "start": 1.391,
+      "end": 1.592,
+      "p": 0.789,
+      "i": 6
+    },
+    {
+      "text": "a",
+      "start": 1.632,
+      "end": 1.672,
+      "p": 0.501,
+      "i": 7
+    },
+    {
+      "text": "social",
+      "start": 1.812,
+      "end": 2.112,
+      "p": 0.972,
+      "i": 8
+    },
+    {
+      "text": "media",
+      "start": 2.152,
+      "end": 2.452,
+      "p": 0.956,
+      "i": 9
+    },
+    {
+      "text": "machine.",
+      "start": 2.592,
+      "end": 2.932,
+      "p": 0.946,
+      "i": 10
+    },
+    {
+      "text": "Most",
+      "start": 3.012,
+      "end": 3.152,
+      "p": 0.795,
+      "i": 11
+    },
+    {
+      "text": "people",
+      "start": 3.172,
+      "end": 3.352,
+      "p": 0.91,
+      "i": 12
+    },
+    {
+      "text": "don't",
+      "start": 3.392,
+      "end": 3.492,
+      "p": 0.972,
+      "i": 13
+    },
+    {
+      "text": "know",
+      "start": 3.512,
+      "end": 3.632,
+      "p": 0.727,
+      "i": 14
+    },
+    {
+      "text": "this,",
+      "start": 3.652,
+      "end": 3.772,
+      "p": 0.901,
+      "i": 15
+    },
+    {
+      "text": "but",
+      "start": 3.812,
+      "end": 3.872,
+      "p": 0.307,
+      "i": 16
+    },
+    {
+      "text": "you",
+      "start": 3.892,
+      "end": 3.952,
+      "p": 0.614,
+      "i": 17
+    },
+    {
+      "text": "can",
+      "start": 3.992,
+      "end": 4.072,
+      "p": 0.613,
+      "i": 18
+    },
+    {
+      "text": "just",
+      "start": 4.092,
+      "end": 4.252,
+      "p": 0.659,
+      "i": 19
+    },
+    {
+      "text": "type",
+      "start": 4.292,
+      "end": 4.533,
+      "p": 0.88,
+      "i": 20
+    },
+    {
+      "text": "backslash",
+      "start": 4.733,
+      "end": 5.333,
+      "p": 0.882,
+      "i": 21
+    },
+    {
+      "text": "analyze",
+      "start": 5.453,
+      "end": 5.893,
+      "p": 0.871,
+      "i": 22
+    },
+    {
+      "text": "into",
+      "start": 5.993,
+      "end": 6.193,
+      "p": 0.825,
+      "i": 23
+    },
+    {
+      "text": "Claude,",
+      "start": 6.253,
+      "end": 6.573,
+      "p": 0.641,
+      "i": 24
+    },
+    {
+      "text": "paste",
+      "start": 6.873,
+      "end": 7.153,
+      "p": 0.775,
+      "i": 25
+    },
+    {
+      "text": "any",
+      "start": 7.374,
+      "end": 7.534,
+      "p": 0.841,
+      "i": 26
+    },
+    {
+      "text": "video",
+      "start": 7.614,
+      "end": 7.954,
+      "p": 0.918,
+      "i": 27
+    },
+    {
+      "text": "link,",
+      "start": 7.994,
+      "end": 8.214,
+      "p": 0.889,
+      "i": 28
+    },
+    {
+      "text": "and",
+      "start": 8.374,
+      "end": 8.474,
+      "p": 0.749,
+      "i": 29
+    },
+    {
+      "text": "get",
+      "start": 8.514,
+      "end": 8.654,
+      "p": 0.812,
+      "i": 30
+    },
+    {
+      "text": "a",
+      "start": 8.794,
+      "end": 8.834,
+      "p": 0.98,
+      "i": 31
+    },
+    {
+      "text": "full",
+      "start": 8.974,
+      "end": 9.214,
+      "p": 0.807,
+      "i": 32
+    },
+    {
+      "text": "analysis.",
+      "start": 9.294,
+      "end": 9.814,
+      "p": 0.789,
+      "i": 33
+    },
+    {
+      "text": "The",
+      "start": 9.974,
+      "end": 10.074,
+      "p": 0.986,
+      "i": 34
+    },
+    {
+      "text": "transcript,",
+      "start": 10.135,
+      "end": 10.695,
+      "p": 0.871,
+      "i": 35
+    },
+    {
+      "text": "format,",
+      "start": 10.915,
+      "end": 11.435,
+      "p": 0.84,
+      "i": 36
+    },
+    {
+      "text": "topic,",
+      "start": 11.575,
+      "end": 12.035,
+      "p": 0.831,
+      "i": 37
+    },
+    {
+      "text": "storytelling",
+      "start": 12.235,
+      "end": 12.775,
+      "p": 0.83,
+      "i": 38
+    },
+    {
+      "text": "structure,",
+      "start": 12.855,
+      "end": 13.336,
+      "p": 0.825,
+      "i": 39
+    },
+    {
+      "text": "hook",
+      "start": 13.436,
+      "end": 13.636,
+      "p": 0.889,
+      "i": 40
+    },
+    {
+      "text": "analysis,",
+      "start": 13.676,
+      "end": 14.256,
+      "p": 0.838,
+      "i": 41
+    },
+    {
+      "text": "visual",
+      "start": 14.356,
+      "end": 14.716,
+      "p": 0.881,
+      "i": 42
+    },
+    {
+      "text": "layout,",
+      "start": 14.756,
+      "end": 15.056,
+      "p": 0.908,
+      "i": 43
+    },
+    {
+      "text": "all",
+      "start": 15.176,
+      "end": 15.316,
+      "p": 0.653,
+      "i": 44
+    },
+    {
+      "text": "the",
+      "start": 15.356,
+      "end": 15.416,
+      "p": 0.996,
+      "i": 45
+    },
+    {
+      "text": "information",
+      "start": 15.456,
+      "end": 15.857,
+      "p": 0.895,
+      "i": 46
+    },
+    {
+      "text": "you'd",
+      "start": 15.897,
+      "end": 16.037,
+      "p": 0.941,
+      "i": 47
+    },
+    {
+      "text": "want.",
+      "start": 16.077,
+      "end": 16.277,
+      "p": 0.906,
+      "i": 48
+    },
+    {
+      "text": "And",
+      "start": 16.357,
+      "end": 16.417,
+      "p": 0.989,
+      "i": 49
+    },
+    {
+      "text": "you",
+      "start": 16.457,
+      "end": 16.517,
+      "p": 0.999,
+      "i": 50
+    },
+    {
+      "text": "can",
+      "start": 16.557,
+      "end": 16.637,
+      "p": 0.994,
+      "i": 51
+    },
+    {
+      "text": "do",
+      "start": 16.677,
+      "end": 16.757,
+      "p": 0.83,
+      "i": 52
+    },
+    {
+      "text": "this",
+      "start": 16.797,
+      "end": 16.957,
+      "p": 0.872,
+      "i": 53
+    },
+    {
+      "text": "for",
+      "start": 17.037,
+      "end": 17.217,
+      "p": 0.677,
+      "i": 54
+    },
+    {
+      "text": "dozens",
+      "start": 17.297,
+      "end": 17.637,
+      "p": 0.867,
+      "i": 55
+    },
+    {
+      "text": "of",
+      "start": 17.677,
+      "end": 17.717,
+      "p": 0.972,
+      "i": 56
+    },
+    {
+      "text": "videos",
+      "start": 17.757,
+      "end": 18.157,
+      "p": 0.747,
+      "i": 57
+    },
+    {
+      "text": "at",
+      "start": 18.337,
+      "end": 18.417,
+      "p": 0.847,
+      "i": 58
+    },
+    {
+      "text": "a",
+      "start": 18.457,
+      "end": 18.477,
+      "p": 0.993,
+      "i": 59
+    },
+    {
+      "text": "time.",
+      "start": 18.537,
+      "end": 18.758,
+      "p": 0.905,
+      "i": 60
+    },
+    {
+      "text": "So",
+      "start": 18.818,
+      "end": 18.918,
+      "p": 0.832,
+      "i": 61
+    },
+    {
+      "text": "as",
+      "start": 18.978,
+      "end": 19.058,
+      "p": 0.606,
+      "i": 62
+    },
+    {
+      "text": "I",
+      "start": 19.098,
+      "end": 19.178,
+      "p": 0.737,
+      "i": 63
+    },
+    {
+      "text": "scroll",
+      "start": 19.198,
+      "end": 19.438,
+      "p": 0.48,
+      "i": 64
+    },
+    {
+      "text": "social",
+      "start": 19.478,
+      "end": 19.718,
+      "p": 0.985,
+      "i": 65
+    },
+    {
+      "text": "media,",
+      "start": 19.738,
+      "end": 20.018,
+      "p": 0.954,
+      "i": 66
+    },
+    {
+      "text": "I",
+      "start": 20.158,
+      "end": 20.238,
+      "p": 0.941,
+      "i": 67
+    },
+    {
+      "text": "copy",
+      "start": 20.298,
+      "end": 20.638,
+      "p": 0.9,
+      "i": 68
+    },
+    {
+      "text": "the",
+      "start": 20.658,
+      "end": 20.718,
+      "p": 0.984,
+      "i": 69
+    },
+    {
+      "text": "video",
+      "start": 20.798,
+      "end": 21.118,
+      "p": 0.856,
+      "i": 70
+    },
+    {
+      "text": "URLs",
+      "start": 21.238,
+      "end": 21.699,
+      "p": 0.74,
+      "i": 71
+    },
+    {
+      "text": "for",
+      "start": 21.739,
+      "end": 21.839,
+      "p": 0.924,
+      "i": 72
+    },
+    {
+      "text": "anything",
+      "start": 21.899,
+      "end": 22.179,
+      "p": 0.89,
+      "i": 73
+    },
+    {
+      "text": "interesting",
+      "start": 22.259,
+      "end": 22.639,
+      "p": 0.823,
+      "i": 74
+    },
+    {
+      "text": "I",
+      "start": 22.699,
+      "end": 22.759,
+      "p": 0.931,
+      "i": 75
+    },
+    {
+      "text": "see,",
+      "start": 22.839,
+      "end": 23.039,
+      "p": 0.938,
+      "i": 76
+    },
+    {
+      "text": "and",
+      "start": 23.159,
+      "end": 23.239,
+      "p": 0.902,
+      "i": 77
+    },
+    {
+      "text": "then",
+      "start": 23.259,
+      "end": 23.399,
+      "p": 0.874,
+      "i": 78
+    },
+    {
+      "text": "paste",
+      "start": 23.479,
+      "end": 23.759,
+      "p": 0.842,
+      "i": 79
+    },
+    {
+      "text": "them",
+      "start": 23.799,
+      "end": 23.939,
+      "p": 0.913,
+      "i": 80
+    },
+    {
+      "text": "all",
+      "start": 24.079,
+      "end": 24.199,
+      "p": 0.951,
+      "i": 81
+    },
+    {
+      "text": "into",
+      "start": 24.239,
+      "end": 24.419,
+      "p": 0.83,
+      "i": 82
+    },
+    {
+      "text": "Claude",
+      "start": 24.48,
+      "end": 24.78,
+      "p": 0.695,
+      "i": 83
+    },
+    {
+      "text": "in",
+      "start": 24.9,
+      "end": 24.98,
+      "p": 0.987,
+      "i": 84
+    },
+    {
+      "text": "one",
+      "start": 25.12,
+      "end": 25.26,
+      "p": 0.769,
+      "i": 85
+    },
+    {
+      "text": "shot.",
+      "start": 25.32,
+      "end": 25.56,
+      "p": 0.854,
+      "i": 86
+    },
+    {
+      "text": "But",
+      "start": 25.6,
+      "end": 25.66,
+      "p": 0.16,
+      "i": 87
+    },
+    {
+      "text": "here's",
+      "start": 25.68,
+      "end": 25.82,
+      "p": 0.875,
+      "i": 88
+    },
+    {
+      "text": "the",
+      "start": 25.84,
+      "end": 25.9,
+      "p": 0.359,
+      "i": 89
+    },
+    {
+      "text": "Not",
+      "start": 26.32,
+      "end": 26.46,
+      "p": 0.878,
+      "i": 90
+    },
+    {
+      "text": "only",
+      "start": 26.52,
+      "end": 26.7,
+      "p": 0.816,
+      "i": 91
+    },
+    {
+      "text": "do",
+      "start": 26.76,
+      "end": 26.84,
+      "p": 0.988,
+      "i": 92
+    },
+    {
+      "text": "I",
+      "start": 26.9,
+      "end": 26.94,
+      "p": 0.958,
+      "i": 93
+    },
+    {
+      "text": "get",
+      "start": 27,
+      "end": 27.16,
+      "p": 0.44,
+      "i": 94
+    },
+    {
+      "text": "the",
+      "start": 27.24,
+      "end": 27.36,
+      "p": 0.966,
+      "i": 95
+    },
+    {
+      "text": "individual",
+      "start": 27.5,
+      "end": 28.041,
+      "p": 0.834,
+      "i": 96
+    },
+    {
+      "text": "video",
+      "start": 28.081,
+      "end": 28.381,
+      "p": 0.924,
+      "i": 97
+    },
+    {
+      "text": "breakdowns,",
+      "start": 28.421,
+      "end": 28.921,
+      "p": 0.888,
+      "i": 98
+    },
+    {
+      "text": "but",
+      "start": 29.041,
+      "end": 29.141,
+      "p": 0.901,
+      "i": 99
+    },
+    {
+      "text": "I",
+      "start": 29.181,
+      "end": 29.201,
+      "p": 0.998,
+      "i": 100
+    },
+    {
+      "text": "can",
+      "start": 29.241,
+      "end": 29.361,
+      "p": 0.905,
+      "i": 101
+    },
+    {
+      "text": "also",
+      "start": 29.381,
+      "end": 29.641,
+      "p": 0.733,
+      "i": 102
+    },
+    {
+      "text": "batch",
+      "start": 29.801,
+      "end": 30.121,
+      "p": 0.946,
+      "i": 103
+    },
+    {
+      "text": "analyze",
+      "start": 30.261,
+      "end": 30.741,
+      "p": 0.874,
+      "i": 104
+    },
+    {
+      "text": "that",
+      "start": 30.801,
+      "end": 30.961,
+      "p": 0.937,
+      "i": 105
+    },
+    {
+      "text": "entire",
+      "start": 31.101,
+      "end": 31.662,
+      "p": 0.879,
+      "i": 106
+    },
+    {
+      "text": "set",
+      "start": 31.742,
+      "end": 31.902,
+      "p": 0.976,
+      "i": 107
+    },
+    {
+      "text": "of",
+      "start": 31.942,
+      "end": 32.002,
+      "p": 0.816,
+      "i": 108
+    },
+    {
+      "text": "videos",
+      "start": 32.022,
+      "end": 32.462,
+      "p": 0.835,
+      "i": 109
+    },
+    {
+      "text": "at",
+      "start": 32.822,
+      "end": 32.902,
+      "p": 0.818,
+      "i": 110
+    },
+    {
+      "text": "once.",
+      "start": 33.062,
+      "end": 33.242,
+      "p": 0.868,
+      "i": 111
+    },
+    {
+      "text": "And",
+      "start": 33.442,
+      "end": 33.522,
+      "p": 0.863,
+      "i": 112
+    },
+    {
+      "text": "this",
+      "start": 33.542,
+      "end": 33.662,
+      "p": 0.858,
+      "i": 113
+    },
+    {
+      "text": "gives",
+      "start": 33.722,
+      "end": 33.882,
+      "p": 0.825,
+      "i": 114
+    },
+    {
+      "text": "me",
+      "start": 33.922,
+      "end": 34.022,
+      "p": 0.823,
+      "i": 115
+    },
+    {
+      "text": "the",
+      "start": 34.062,
+      "end": 34.142,
+      "p": 0.776,
+      "i": 116
+    },
+    {
+      "text": "hidden",
+      "start": 34.202,
+      "end": 34.462,
+      "p": 0.885,
+      "i": 117
+    },
+    {
+      "text": "trends,",
+      "start": 34.562,
+      "end": 35.002,
+      "p": 0.805,
+      "i": 118
+    },
+    {
+      "text": "insights,",
+      "start": 35.162,
+      "end": 35.543,
+      "p": 0.909,
+      "i": 119
+    },
+    {
+      "text": "and",
+      "start": 35.583,
+      "end": 35.663,
+      "p": 0.842,
+      "i": 120
+    },
+    {
+      "text": "patterns",
+      "start": 35.703,
+      "end": 36.103,
+      "p": 0.864,
+      "i": 121
+    },
+    {
+      "text": "that",
+      "start": 36.183,
+      "end": 36.303,
+      "p": 0.872,
+      "i": 122
+    },
+    {
+      "text": "I",
+      "start": 36.323,
+      "end": 36.363,
+      "p": 0.909,
+      "i": 123
+    },
+    {
+      "text": "just",
+      "start": 36.403,
+      "end": 36.563,
+      "p": 0.865,
+      "i": 124
+    },
+    {
+      "text": "would",
+      "start": 36.683,
+      "end": 36.863,
+      "p": 0.809,
+      "i": 125
+    },
+    {
+      "text": "not",
+      "start": 36.903,
+      "end": 37.043,
+      "p": 0.815,
+      "i": 126
+    },
+    {
+      "text": "have",
+      "start": 37.083,
+      "end": 37.183,
+      "p": 0.898,
+      "i": 127
+    },
+    {
+      "text": "seen",
+      "start": 37.223,
+      "end": 37.423,
+      "p": 0.85,
+      "i": 128
+    },
+    {
+      "text": "otherwise.",
+      "start": 37.523,
+      "end": 37.903,
+      "p": 0.989,
+      "i": 129
+    },
+    {
+      "text": "Now",
+      "start": 38.043,
+      "end": 38.123,
+      "p": 0.057,
+      "i": 130
+    },
+    {
+      "text": "to",
+      "start": 38.143,
+      "end": 38.203,
+      "p": 0.773,
+      "i": 131
+    },
+    {
+      "text": "enable",
+      "start": 38.243,
+      "end": 38.483,
+      "p": 0.755,
+      "i": 132
+    },
+    {
+      "text": "this,",
+      "start": 38.503,
+      "end": 38.643,
+      "p": 0.699,
+      "i": 133
+    },
+    {
+      "text": "all",
+      "start": 38.783,
+      "end": 38.883,
+      "p": 0.844,
+      "i": 134
+    },
+    {
+      "text": "you",
+      "start": 38.903,
+      "end": 39.004,
+      "p": 0.812,
+      "i": 135
+    },
+    {
+      "text": "have",
+      "start": 39.024,
+      "end": 39.104,
+      "p": 0.001,
+      "i": 136
+    },
+    {
+      "text": "to",
+      "start": 39.124,
+      "end": 39.184,
+      "p": 0.678,
+      "i": 137
+    },
+    {
+      "text": "do",
+      "start": 39.204,
+      "end": 39.264,
+      "p": 0.192,
+      "i": 138
+    },
+    {
+      "text": "is",
+      "start": 39.284,
+      "end": 39.344,
+      "p": 0.167,
+      "i": 139
+    },
+    {
+      "text": "set",
+      "start": 39.384,
+      "end": 39.544,
+      "p": 0.995,
+      "i": 140
+    },
+    {
+      "text": "up",
+      "start": 39.604,
+      "end": 39.684,
+      "p": 0.822,
+      "i": 141
+    },
+    {
+      "text": "the",
+      "start": 39.724,
+      "end": 39.824,
+      "p": 0.951,
+      "i": 142
+    },
+    {
+      "text": "sandcastles.ai",
+      "start": 39.904,
+      "end": 40.944,
+      "p": 0.844,
+      "i": 143
+    },
+    {
+      "text": "plugin",
+      "start": 41.044,
+      "end": 41.464,
+      "p": 0.825,
+      "i": 144
+    },
+    {
+      "text": "inside",
+      "start": 41.684,
+      "end": 42.064,
+      "p": 0.836,
+      "i": 145
+    },
+    {
+      "text": "of",
+      "start": 42.084,
+      "end": 42.144,
+      "p": 0.743,
+      "i": 146
+    },
+    {
+      "text": "Claude.",
+      "start": 42.204,
+      "end": 42.524,
+      "p": 0.666,
+      "i": 147
+    },
+    {
+      "text": "Once",
+      "start": 42.665,
+      "end": 42.745,
+      "p": 0.716,
+      "i": 148
+    },
+    {
+      "text": "you",
+      "start": 42.765,
+      "end": 42.885,
+      "p": 0.731,
+      "i": 149
+    },
+    {
+      "text": "have",
+      "start": 42.905,
+      "end": 43.065,
+      "p": 0.748,
+      "i": 150
+    },
+    {
+      "text": "it,",
+      "start": 43.105,
+      "end": 43.165,
+      "p": 0.896,
+      "i": 151
+    },
+    {
+      "text": "it'll",
+      "start": 43.225,
+      "end": 43.365,
+      "p": 0.893,
+      "i": 152
+    },
+    {
+      "text": "give",
+      "start": 43.385,
+      "end": 43.465,
+      "p": 0.903,
+      "i": 153
+    },
+    {
+      "text": "you",
+      "start": 43.485,
+      "end": 43.585,
+      "p": 0.665,
+      "i": 154
+    },
+    {
+      "text": "access",
+      "start": 43.645,
+      "end": 43.905,
+      "p": 0.943,
+      "i": 155
+    },
+    {
+      "text": "to",
+      "start": 43.945,
+      "end": 44.065,
+      "p": 0.896,
+      "i": 156
+    },
+    {
+      "text": "14",
+      "start": 44.085,
+      "end": 44.725,
+      "p": 0.75,
+      "i": 157
+    },
+    {
+      "text": "different",
+      "start": 44.745,
+      "end": 45.065,
+      "p": 0.907,
+      "i": 158
+    },
+    {
+      "text": "social",
+      "start": 45.205,
+      "end": 45.525,
+      "p": 0.914,
+      "i": 159
+    },
+    {
+      "text": "media",
+      "start": 45.565,
+      "end": 45.825,
+      "p": 0.884,
+      "i": 160
+    },
+    {
+      "text": "Claude",
+      "start": 45.845,
+      "end": 46.145,
+      "p": 0.663,
+      "i": 161
+    },
+    {
+      "text": "skills,",
+      "start": 46.165,
+      "end": 46.426,
+      "p": 0.844,
+      "i": 162
+    },
+    {
+      "text": "including",
+      "start": 46.646,
+      "end": 47.066,
+      "p": 0.931,
+      "i": 163
+    },
+    {
+      "text": "backslash",
+      "start": 47.246,
+      "end": 47.706,
+      "p": 0.902,
+      "i": 164
+    },
+    {
+      "text": "analyze.",
+      "start": 47.806,
+      "end": 48.166,
+      "p": 0.872,
+      "i": 165
+    },
+    {
+      "text": "This",
+      "start": 48.366,
+      "end": 48.506,
+      "p": 0.728,
+      "i": 166
+    },
+    {
+      "text": "plugin",
+      "start": 48.526,
+      "end": 48.746,
+      "p": 0.67,
+      "i": 167
+    },
+    {
+      "text": "is",
+      "start": 48.786,
+      "end": 48.846,
+      "p": 0.748,
+      "i": 168
+    },
+    {
+      "text": "what",
+      "start": 48.886,
+      "end": 49.026,
+      "p": 0.79,
+      "i": 169
+    },
+    {
+      "text": "I",
+      "start": 49.146,
+      "end": 49.246,
+      "p": 0.8,
+      "i": 170
+    },
+    {
+      "text": "personally",
+      "start": 49.326,
+      "end": 49.726,
+      "p": 0.825,
+      "i": 171
+    },
+    {
+      "text": "use",
+      "start": 49.806,
+      "end": 49.946,
+      "p": 0.789,
+      "i": 172
+    },
+    {
+      "text": "to",
+      "start": 49.986,
+      "end": 50.046,
+      "p": 0.76,
+      "i": 173
+    },
+    {
+      "text": "run",
+      "start": 50.087,
+      "end": 50.227,
+      "p": 0.796,
+      "i": 174
+    },
+    {
+      "text": "all",
+      "start": 50.447,
+      "end": 50.587,
+      "p": 0.833,
+      "i": 175
+    },
+    {
+      "text": "of",
+      "start": 50.607,
+      "end": 50.667,
+      "p": 0.204,
+      "i": 176
+    },
+    {
+      "text": "my",
+      "start": 50.727,
+      "end": 50.847,
+      "p": 0.834,
+      "i": 177
+    },
+    {
+      "text": "content",
+      "start": 50.907,
+      "end": 51.247,
+      "p": 0.7,
+      "i": 178
+    },
+    {
+      "text": "research,",
+      "start": 51.267,
+      "end": 51.627,
+      "p": 0.844,
+      "i": 179
+    },
+    {
+      "text": "and",
+      "start": 51.687,
+      "end": 51.767,
+      "p": 0.83,
+      "i": 180
+    },
+    {
+      "text": "it's",
+      "start": 51.807,
+      "end": 51.907,
+      "p": 0.878,
+      "i": 181
+    },
+    {
+      "text": "how",
+      "start": 51.947,
+      "end": 52.067,
+      "p": 0.827,
+      "i": 182
+    },
+    {
+      "text": "I've",
+      "start": 52.107,
+      "end": 52.207,
+      "p": 0.798,
+      "i": 183
+    },
+    {
+      "text": "been",
+      "start": 52.227,
+      "end": 52.327,
+      "p": 0.666,
+      "i": 184
+    },
+    {
+      "text": "able",
+      "start": 52.347,
+      "end": 52.467,
+      "p": 0.812,
+      "i": 185
+    },
+    {
+      "text": "to",
+      "start": 52.507,
+      "end": 52.567,
+      "p": 0.75,
+      "i": 186
+    },
+    {
+      "text": "grow",
+      "start": 52.607,
+      "end": 52.847,
+      "p": 0.954,
+      "i": 187
+    },
+    {
+      "text": "so",
+      "start": 52.927,
+      "end": 53.047,
+      "p": 0.999,
+      "i": 188
+    },
+    {
+      "text": "much",
+      "start": 53.087,
+      "end": 53.227,
+      "p": 0.79,
+      "i": 189
+    },
+    {
+      "text": "faster.",
+      "start": 53.267,
+      "end": 53.607,
+      "p": 0.909,
+      "i": 190
+    },
+    {
+      "text": "It's",
+      "start": 53.687,
+      "end": 53.787,
+      "p": 0.845,
+      "i": 191
+    },
+    {
+      "text": "kind",
+      "start": 53.807,
+      "end": 53.908,
+      "p": 0.321,
+      "i": 192
+    },
+    {
+      "text": "of",
+      "start": 53.928,
+      "end": 53.968,
+      "p": 0.004,
+      "i": 193
+    },
+    {
+      "text": "like",
+      "start": 53.988,
+      "end": 54.068,
+      "p": 0.571,
+      "i": 194
+    },
+    {
+      "text": "giving",
+      "start": 54.088,
+      "end": 54.288,
+      "p": 0.813,
+      "i": 195
+    },
+    {
+      "text": "a",
+      "start": 54.308,
+      "end": 54.368,
+      "p": 0.319,
+      "i": 196
+    },
+    {
+      "text": "social",
+      "start": 54.488,
+      "end": 54.788,
+      "p": 0.818,
+      "i": 197
+    },
+    {
+      "text": "media",
+      "start": 54.808,
+      "end": 55.068,
+      "p": 0.768,
+      "i": 198
+    },
+    {
+      "text": "power",
+      "start": 55.128,
+      "end": 55.508,
+      "p": 0.861,
+      "i": 199
+    },
+    {
+      "text": "up",
+      "start": 55.568,
+      "end": 55.608,
+      "p": 0.762,
+      "i": 200
+    },
+    {
+      "text": "to",
+      "start": 55.708,
+      "end": 55.788,
+      "p": 0.676,
+      "i": 201
+    },
+    {
+      "text": "your",
+      "start": 55.829,
+      "end": 55.969,
+      "p": 0.88,
+      "i": 202
+    },
+    {
+      "text": "version",
+      "start": 56.029,
+      "end": 56.29,
+      "p": 0.948,
+      "i": 203
+    },
+    {
+      "text": "of",
+      "start": 56.31,
+      "end": 56.37,
+      "p": 0.75,
+      "i": 204
+    },
+    {
+      "text": "Claude.",
+      "start": 56.43,
+      "end": 56.691,
+      "p": 0.506,
+      "i": 205
+    },
+    {
+      "text": "If",
+      "start": 56.711,
+      "end": 56.751,
+      "p": 0,
+      "i": 206
+    },
+    {
+      "text": "you",
+      "start": 56.772,
+      "end": 56.832,
+      "p": 0,
+      "i": 207
+    },
+    {
+      "text": "want",
+      "start": 56.852,
+      "end": 56.932,
+      "p": 0.02,
+      "i": 208
+    },
+    {
+      "text": "me",
+      "start": 56.952,
+      "end": 56.992,
+      "p": 0.102,
+      "i": 209
+    },
+    {
+      "text": "to",
+      "start": 57.012,
+      "end": 57.052,
+      "p": 0.03,
+      "i": 210
+    },
+    {
+      "text": "send",
+      "start": 57.072,
+      "end": 57.153,
+      "p": 0.746,
+      "i": 211
+    },
+    {
+      "text": "through",
+      "start": 57.173,
+      "end": 57.313,
+      "p": 0.278,
+      "i": 212
+    },
+    {
+      "text": "a",
+      "start": 57.333,
+      "end": 57.353,
+      "p": 0.527,
+      "i": 213
+    },
+    {
+      "text": "video",
+      "start": 57.394,
+      "end": 57.694,
+      "p": 0.901,
+      "i": 214
+    },
+    {
+      "text": "on",
+      "start": 57.715,
+      "end": 57.795,
+      "p": 0.17,
+      "i": 215
+    },
+    {
+      "text": "how",
+      "start": 57.835,
+      "end": 57.915,
+      "p": 0.655,
+      "i": 216
+    },
+    {
+      "text": "to",
+      "start": 57.935,
+      "end": 57.995,
+      "p": 0.734,
+      "i": 217
+    },
+    {
+      "text": "set",
+      "start": 58.056,
+      "end": 58.236,
+      "p": 0.871,
+      "i": 218
+    },
+    {
+      "text": "all",
+      "start": 58.276,
+      "end": 58.397,
+      "p": 0.733,
+      "i": 219
+    },
+    {
+      "text": "this",
+      "start": 58.437,
+      "end": 58.557,
+      "p": 0.853,
+      "i": 220
+    },
+    {
+      "text": "up",
+      "start": 58.698,
+      "end": 58.778,
+      "p": 0.524,
+      "i": 221
+    },
+    {
+      "text": "so",
+      "start": 58.858,
+      "end": 58.979,
+      "p": 0.851,
+      "i": 222
+    },
+    {
+      "text": "you",
+      "start": 58.999,
+      "end": 59.079,
+      "p": 0.909,
+      "i": 223
+    },
+    {
+      "text": "can",
+      "start": 59.119,
+      "end": 59.219,
+      "p": 0.896,
+      "i": 224
+    },
+    {
+      "text": "access",
+      "start": 59.32,
+      "end": 59.621,
+      "p": 0.889,
+      "i": 225
+    },
+    {
+      "text": "those",
+      "start": 59.641,
+      "end": 59.801,
+      "p": 0.824,
+      "i": 226
+    },
+    {
+      "text": "social",
+      "start": 59.841,
+      "end": 60.102,
+      "p": 0.713,
+      "i": 227
+    },
+    {
+      "text": "media",
+      "start": 60.122,
+      "end": 60.323,
+      "p": 0.673,
+      "i": 228
+    },
+    {
+      "text": "skills,",
+      "start": 60.343,
+      "end": 60.664,
+      "p": 0.856,
+      "i": 229
+    },
+    {
+      "text": "comment",
+      "start": 60.965,
+      "end": 61.326,
+      "p": 0.812,
+      "i": 230
+    },
+    {
+      "text": "Claude",
+      "start": 61.386,
+      "end": 61.747,
+      "p": 0.765,
+      "i": 231
+    },
+    {
+      "text": "and",
+      "start": 61.888,
+      "end": 61.948,
+      "p": 0.991,
+      "i": 232
+    },
+    {
+      "text": "I'll",
+      "start": 61.968,
+      "end": 62.088,
+      "p": 0.871,
+      "i": 233
+    },
+    {
+      "text": "send",
+      "start": 62.109,
+      "end": 62.249,
+      "p": 0.818,
+      "i": 234
+    },
+    {
+      "text": "it",
+      "start": 62.269,
+      "end": 62.309,
+      "p": 0.991,
+      "i": 235
+    },
+    {
+      "text": "through.",
+      "start": 62.329,
+      "end": 62.53,
+      "p": 0.858,
+      "i": 236
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.051,
+      "end": 2.932,
+      "text": "This is how you turn Claude into a social media machine.",
+      "words": [
+        0,
+        10
+      ]
+    },
+    {
+      "start": 3.012,
+      "end": 9.814,
+      "text": "Most people don't know this, but you can just type backslash analyze into Claude, paste any video link, and get a full analysis.",
+      "words": [
+        11,
+        33
+      ]
+    },
+    {
+      "start": 9.974,
+      "end": 16.277,
+      "text": "The transcript, format, topic, storytelling structure, hook analysis, visual layout, all the information you'd want.",
+      "words": [
+        34,
+        48
+      ]
+    },
+    {
+      "start": 16.357,
+      "end": 18.758,
+      "text": "And you can do this for dozens of videos at a time.",
+      "words": [
+        49,
+        60
+      ]
+    },
+    {
+      "start": 18.818,
+      "end": 25.56,
+      "text": "So as I scroll social media, I copy the video URLs for anything interesting I see, and then paste them all into Claude in one shot.",
+      "words": [
+        61,
+        86
+      ]
+    },
+    {
+      "start": 25.6,
+      "end": 25.9,
+      "text": "But here's the",
+      "words": [
+        87,
+        89
+      ]
+    },
+    {
+      "start": 26.32,
+      "end": 33.242,
+      "text": "Not only do I get the individual video breakdowns, but I can also batch analyze that entire set of videos at once.",
+      "words": [
+        90,
+        111
+      ]
+    },
+    {
+      "start": 33.442,
+      "end": 37.903,
+      "text": "And this gives me the hidden trends, insights, and patterns that I just would not have seen otherwise.",
+      "words": [
+        112,
+        129
+      ]
+    },
+    {
+      "start": 38.043,
+      "end": 42.524,
+      "text": "Now to enable this, all you have to do is set up the sandcastles.ai plugin inside of Claude.",
+      "words": [
+        130,
+        147
+      ]
+    },
+    {
+      "start": 42.665,
+      "end": 48.166,
+      "text": "Once you have it, it'll give you access to 14 different social media Claude skills, including backslash analyze.",
+      "words": [
+        148,
+        165
+      ]
+    },
+    {
+      "start": 48.366,
+      "end": 53.607,
+      "text": "This plugin is what I personally use to run all of my content research, and it's how I've been able to grow so much faster.",
+      "words": [
+        166,
+        190
+      ]
+    },
+    {
+      "start": 53.687,
+      "end": 55.608,
+      "text": "It's kind of like giving a social media power up",
+      "words": [
+        191,
+        200
+      ]
+    },
+    {
+      "start": 55.708,
+      "end": 56.691,
+      "text": "to your version of Claude.",
+      "words": [
+        201,
+        205
+      ]
+    },
+    {
+      "start": 56.711,
+      "end": 62.53,
+      "text": "If you want me to send through a video on how to set all this up so you can access those social media skills, comment Claude and I'll send it through.",
+      "words": [
+        206,
+        236
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\kallaway\\reference\\ref-12.mp4",
+  "size": 9093206
+}

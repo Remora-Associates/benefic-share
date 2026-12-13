@@ -1,0 +1,84 @@
+{
+  "name": "top-five",
+  "label": "Top five",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "M31 (board family): a numbered 1-5 ranking board on screen for the whole list, items popping on their names and shrinking into their rank. Rebuilt from the study notes on the pack's top-five-ranking (no pack code).",
+  "notReproduced": [
+    "the board on screen from the very first second of the reel: one beat holds one list stretch (the fixture take talks for 59 s before its list)",
+    "the layout options sheet that stops the edit when the tester does not pick A (Benefic prints the tester's reasons and a NEEDS A LOOK instead)"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "A numbered top-five board: gold, silver and bronze ranks on screen from the start, each item card popping on its name and dropping into its rank, out of order.",
+    "say": "edit this as top-five",
+    "tags": [
+      "ranking",
+      "list",
+      "energetic",
+      "short"
+    ],
+    "cues": [
+      "you rank five things",
+      "\"number one is...\"",
+      "countdowns"
+    ],
+    "lends": [
+      "captions",
+      "tokens",
+      "pacing"
+    ],
+    "mixConflicts": [
+      "its captions sit just above the board: borrowed captions may land on the board"
+    ],
+    "pace": "fast",
+    "paceNote": "one board for the whole list; a card per ranked item.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "board",
+          "variant": "top5",
+          "layout": "top",
+          "title": "the pattern",
+          "items": [
+            [
+              "Snow",
+              0.4
+            ],
+            [
+              "Alta",
+              1.6
+            ],
+            [
+              "Moku",
+              2.8
+            ],
+            [
+              "One feature",
+              4
+            ],
+            [
+              "Proof",
+              5.2
+            ]
+          ],
+          "params": {
+            "slots": [
+              4,
+              2,
+              5,
+              1,
+              3
+            ]
+          },
+          "on": 0.2,
+          "off": 7.8
+        }
+      ],
+      "stillT": 6.6
+    }
+  }
+}

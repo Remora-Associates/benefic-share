@@ -1,0 +1,21 @@
+{
+  "_about": "tristanjones: \"match\" = the reference's measured picture numbers; benefic grade solves exposure/saturation/temperature per job to hit them.",
+  "look": "clean",
+  "intensity": 0.5,
+  "match": {
+    "satRatio": 0.3,
+    "neutralWarmth": 3.5,
+    "luma": 96.8
+  },
+  "vignette": 0,
+  "_measured": {
+    "luma": 96.8,
+    "saturation": 28.9,
+    "warmth": 11.1,
+    "satRatio": 0.3,
+    "neutralWarmth": 3.5,
+    "clipped": 2.1,
+    "crushed": 0.8,
+    "contrast": 192.4
+  }
+}

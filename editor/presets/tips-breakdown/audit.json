@@ -1,0 +1,10 @@
+{
+  "_about": "tips-breakdown gates: every MUST join hidden (the A/B punch, a graphic on it); holds 0.5 s; the first change by 3 s; a chapter marker per point means the same kind up to three in a row (one per point, the points come close together in a short list).",
+  "gates": true,
+  "firstSwitch": 3,
+  "minHold": 0.5,
+  "sameKindMax": 3,
+  "joins": "must",
+  "textOffFace": true,
+  "coverage": true
+}

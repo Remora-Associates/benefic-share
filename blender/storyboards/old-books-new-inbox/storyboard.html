@@ -1,0 +1,69 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Old books, new inbox - storyboard</title>
+<style>
+  * { box-sizing: border-box; } html, body { margin: 0; background: #0B0B10; color: #f2f2f4; font-family: "Segoe UI", system-ui, sans-serif; }
+  .board { width: 1920px; padding: 36px 40px; }
+  h1 { margin: 0 0 6px; font-size: 40px; font-weight: 600; letter-spacing: -1.2px; } h1 span { color: #8a8a94; font-weight: 400; }
+  .sub { font-size: 17px; color: #b9b9c1; margin-bottom: 26px; max-width: 1800px; line-height: 1.45; }
+  .grid { display: grid; grid-template-columns: repeat(8, 216px); gap: 26px 14px; }
+  .frame { position: relative; width: 216px; height: 384px; border-radius: 10px; overflow: hidden;
+           background: radial-gradient(120% 80% at 50% 45%, #2b2f3a 0%, #15161c 70%); }
+  .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; z-index: 1; }
+  .frame svg { position: absolute; inset: 0; z-index: 0; }
+  .num { position: absolute; left: 8px; bottom: 8px; width: 30px; height: 30px; border-radius: 50%; background: #fff; color: #000;
+         font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; z-index: 3; }
+  .title { position: absolute; left: 0; right: 0; top: 15%; text-align: center; z-index: 2; font-family: Georgia, serif; font-weight: 700;
+           font-size: 21px; letter-spacing: -0.4px; color: #f3ead5; }
+  .title.half span:nth-child(n+3) { opacity: .25; filter: blur(2px); } .title.out { opacity: .35; filter: blur(1.5px); transform: translateY(-4px); }
+  .t { font-size: 12.5px; color: #7d7d87; margin-top: 9px; } .b { font-size: 16px; font-weight: 600; margin: 2px 0 4px; }
+  .d { font-size: 13px; color: #b9b9c1; line-height: 1.42; }
+  .mv { margin-top: 6px; font-size: 12.5px; color: #F5D04E; line-height: 1.38; } .tr { margin-top: 6px; font-size: 12.5px; color: #1FE39A; line-height: 1.38; }
+  .legend { margin-top: 26px; font-size: 15px; color: #b9b9c1; line-height: 1.6; max-width: 1800px; }
+  .legend b { color: #f2f2f4; }
+</style></head><body>
+<div class="board"><h1>Old books, new inbox <span>· series opener · 9:16 · 7.0 s @ 30 fps · storyboard v1</span></h1>
+  <div class="sub">One continuous throw: the book arcs in from bottom-left, hangs at dead centre while it turns one full time, then falls away out of bottom-right.
+  The title stays fixed for the whole series. First and last frames are identical (title only, then empty), so it loops seamlessly.
+  Dotted line = the arc. Yellow = what moves, green = how it flows into the next beat. Stills use a placeholder cover.</div>
+  <div class="grid" id="g"></div>
+  <div class="legend">
+    <b>Feel.</b> Like a real throw: fast off the hand, slowing as it rises, a weightless hang at the top, then gravity pulls it away faster and faster.
+    The turn never stops or reverses: slow on the way up, quickest at the top, easing into the front-cover hero, then a lazy drift on the way out.
+    The book also tilts with the arc like a wheel (leans left on the way up, upright at the top, leans right on the way down), comes about 25% closer at the
+    top so the cover is biggest there, and gets motion blur on the fast parts.<br>
+    <b>Title.</b> "Old books, new inbox." Each word fades up from blurred to sharp with a small rise, 0.08 s apart, and leaves the same way. It sits
+    in the top third, clear of the arc and of the app UI. The font is a placeholder (Georgia Bold) until you pick one.
+  </div></div>
+<script>
+// arc: quadratic from bottom-left (off frame) through centre to bottom-right (off frame), screen metres (w 0.506, h 0.9)
+const W = 216, H = 384, FW = 0.506, FH = 0.9;
+const px = (sx, sz) => [(sx / FW + 0.5) * W, (0.5 - sz / FH) * H];
+const arcPath = (() => { const a = px(-0.34, -0.80), c = px(0, 0.80), b = px(0.34, -0.80); return `M${a} Q${c} ${b}`; })();
+// [time, img, title state, beat title, description, motion, transition, marker sx, sz]
+const S = [
+  ['0.0–0.8 s · f1–24', 'frames/01_enter.png', 'half', 'Title + launch', 'Starts on an empty frame (the loop point). The title fades in word by word as the book is thrown in from the bottom-left corner.',
+   'Book enters fast, already turning, leaning left with the arc, front cover at three-quarter view.', 'Keeps its speed into the climb, no pause.', -0.22, -0.335],
+  ['0.8–1.8 s · f24–54', 'frames/02_rise.png', 'on', 'Rise', 'Climbs the left side of the arc, slowing like a thrown object, and comes toward camera.',
+   'Ease-out climb, turn keeps going the same way, tilt straightens.', 'Slows into the top, where the turn speeds up.', -0.12, -0.10],
+  ['1.8–2.6 s · f54–78', 'frames/03_apex_spine.png', 'on', 'Apex: hang time', 'Reaches dead centre, almost weightless. The spine swings past the camera.',
+   'Travel almost stops while the turn is at its fastest.', 'The same turn carries on to the back cover.', -0.01, 0.0],
+  ['2.6–3.2 s · f78–96', 'frames/04_apex_back.png', 'on', 'Back cover', 'Still hanging at centre, at its closest and biggest. The back cover and page edges pass by.',
+   'Turn starts to ease off.', 'Eases off into the front cover.', 0.0, 0.01],
+  ['3.2–4.2 s · f96–126', 'frames/05_hero_front.png', 'on', 'Hero', 'The front cover arrives flat to camera, dead centre, largest in frame. This is the moment to read the cover.',
+   'Very slow drift (no hard stop), a tiny float.', 'Gravity takes over and it tips into the fall.', 0.01, 0.0],
+  ['4.2–5.0 s · f126–150', 'frames/06_fall.png', 'on', 'Fall', 'Drops down the right side of the arc, speeding up.',
+   'Ease-in fall, leans right with the arc, slow turn in the same direction, motion blur builds.', 'Keeps speeding up off frame.', 0.12, -0.10],
+  ['5.0–5.6 s · f150–168', 'frames/07_exit.png', 'on', 'Exit', 'Rushes out of the bottom-right corner, swinging slightly past the camera.',
+   'Fastest moment, full motion blur, gone by 5.6 s.', 'The frame is left with only the title.', 0.22, -0.335],
+  ['5.6–7.0 s · f168–210', '', 'out', 'Title out, loop', 'The title holds alone, then each word blurs up and away (6.3–6.9 s). The last frame is empty, like frame 1.',
+   'Text only.', 'Loops back to beat 1 seamlessly.', null, null],
+];
+document.getElementById('g').innerHTML = S.map(([t, img, ts, b, d, mv, tr, sx, sz], i) => {
+  const m = sx === null ? '' : (([x, y]) => `<circle cx="${x}" cy="${y}" r="5" fill="#F5D04E"/>`)(px(sx, sz));
+  const words = 'Old books, new inbox.'.split(' ').map(w => `<span>${w} </span>`).join('');
+  return `<div><div class="frame"><svg width="${W}" height="${H}"><path d="${arcPath}" fill="none" stroke="#F5D04E" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="4 5"/>${m}</svg>
+  ${img ? `<img src="${img}">` : ''}<div class="title ${ts}">${words}</div><div class="num">${i + 1}</div></div>
+  <div class="t">${t}</div><div class="b">${b}</div><div class="d">${d}</div><div class="mv">${mv}</div><div class="tr">→ ${tr}</div></div>`;
+}).join('');
+</script></body></html>
+

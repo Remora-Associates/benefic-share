@@ -1,0 +1,110 @@
+{
+  "name": "kallaway",
+  "label": "Kallaway Marketing",
+  "extends": "default",
+  "format": "9:16",
+  "status": "building",
+  "about": "Kallaway Marketing reels: panel (speaker cut out in a rounded wide panel at the bottom, a word-timed diagram canvas above) + full face. Studied frame by frame from 12 reels on 2026-12-03; build plan BUILD-PLAN.md (K1-K6).",
+  "source": {
+    "kind": "reference",
+    "refs": [
+      {
+        "title": "kallaway-Dd1k8esReOo.mp4",
+        "section": null,
+        "local": "ref-1.mp4"
+      },
+      {
+        "title": "kallaway-Dd33dEXugXQ.mp4",
+        "section": null,
+        "local": "ref-2.mp4"
+      },
+      {
+        "title": "kallaway-Dd6KLqMRXjQ.mp4",
+        "section": null,
+        "local": "ref-3.mp4"
+      },
+      {
+        "title": "kallaway-Dd8vo8IxamX.mp4",
+        "section": null,
+        "local": "ref-4.mp4"
+      },
+      {
+        "title": "kallaway-DdjPoBjuPBD.mp4",
+        "section": null,
+        "local": "ref-5.mp4"
+      },
+      {
+        "title": "kallaway-Ddl0CE0uflm.mp4",
+        "section": null,
+        "local": "ref-6.mp4"
+      },
+      {
+        "title": "kallaway-DdoQB6gujLO.mp4",
+        "section": null,
+        "local": "ref-7.mp4"
+      },
+      {
+        "title": "kallaway-Ddq61jfO8O9.mp4",
+        "section": null,
+        "local": "ref-8.mp4"
+      },
+      {
+        "title": "kallaway-DeFA_f1uwLt.mp4",
+        "section": null,
+        "local": "ref-9.mp4"
+      },
+      {
+        "title": "kallaway-DeJtbeIxxDV.mp4",
+        "section": null,
+        "local": "ref-10.mp4"
+      },
+      {
+        "title": "kallaway-DePIvvKub8b.mp4",
+        "section": null,
+        "local": "ref-11.mp4"
+      },
+      {
+        "title": "kallaway-base.mp4",
+        "section": null,
+        "local": "ref-12.mp4"
+      }
+    ]
+  },
+  "notReproduced": [
+    "K2 wide panel + head/hand breakout (building)",
+    "K3 graphics canvas, element kit and camera moves (building)",
+    "K5 whooshes from the kallaway pack only (pack preference not in the engine yet)",
+    "Real screenshots of your own profiles/apps: placeholders until you provide them"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "Kallaway Marketing look: a black whiteboard where a diagram of what you say builds above you word by word (titles on a red bar, dotted connectors, counters, phone mockups), you cut out in a rounded wide panel at the bottom with your head and hands breaking over its edge; hard cuts to your face to argue and land the point; deep whooshes, no music.",
+    "say": "use the kallaway style",
+    "tags": [
+      "teaching",
+      "business",
+      "explainer",
+      "fast"
+    ],
+    "cues": [
+      "you teach a concept, framework or list",
+      "you name tools, numbers or examples",
+      "you recorded landscape (4K) so the panel can show the wide shot"
+    ],
+    "needs": {},
+    "lends": [
+      "captions",
+      "tokens",
+      "sound"
+    ],
+    "pace": "fast",
+    "paceNote": "~217 words a minute, a layout cut every 4-5 s, something new in the graphics every 1-2.5 s.",
+    "settings": [],
+    "preview": {
+      "still": "still.jpg",
+      "loop": "loop.mp4",
+      "from": "Kallaway reference reel (ref-1) 0:00-0:08, the target look; replaced by an edit of your own footage once K6 is done"
+    }
+  }
+}

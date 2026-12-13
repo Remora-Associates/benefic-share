@@ -1,0 +1,10 @@
+{
+  "_about": "flip-cards ceilings: a card run is at most 6 s (planned up to 5.8 s: the graphics stage snaps it onto its cuts), up to 4 runs a minute, a face block between runs, a face block runs up to ~35 s. A run ends 0.3 s after its last word so it snaps onto the next cut.",
+  "maxGraphicsPerMin": 4,
+  "maxGraphicShare": 0.35,
+  "minCleanGap": 3,
+  "maxBareStretch": 35,
+  "minGraphicDur": 2,
+  "maxGraphicDur": 5.8,
+  "tail": 0.3
+}

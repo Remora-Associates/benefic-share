@@ -1,0 +1,52 @@
+{
+  "name": "pack-business",
+  "label": "Business reel (pack)",
+  "extends": "default",
+  "format": "9:16",
+  "status": "imported",
+  "about": "From the Creator Skill Pack skill \"business-short-form-reels\" (its engine numbers, read from 5 files).",
+  "source": {
+    "kind": "pack",
+    "skill": "business-short-form-reels",
+    "sources": [
+      "C:/Users/User/.claude/skills/business-short-form-reels/SKILL.md",
+      "C:/Users/User/.claude/skills/business-short-form-reels/references/style-spec.md",
+      "C:/Users/User/.claude/skills/business-short-form-reels/assets/brand.css",
+      "C:/Users/User/.claude/skills/business-short-form-reels/engine/reel_engine.py",
+      "C:/Users/User/.claude/skills/business-short-form-reels/engine/mix.py"
+    ]
+  },
+  "notReproduced": [
+    "text hook block (black on a white squared block) for the first 2.9 s",
+    "slow zoom 105%→100% on the creator",
+    "real Instagram/Docs/Notion interface mock-ups, reel carousel ring",
+    "phrase captions (56 px on the seam) during split screens: one caption setting per video"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "One word at a time under the chin with italic accent key words, dark grainy graphics, a premium business feel.",
+    "say": "edit this in the business reel style",
+    "tags": [
+      "business",
+      "proof",
+      "list",
+      "premium",
+      "short",
+      "energetic"
+    ],
+    "cues": [
+      "business advice",
+      "offers and clients",
+      "results and proof"
+    ],
+    "lends": [
+      "captions",
+      "tokens",
+      "sound"
+    ],
+    "pace": "fast",
+    "paceNote": "a word at a time; graphics on most key points.",
+    "settings": []
+  }
+}

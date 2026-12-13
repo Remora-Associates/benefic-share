@@ -1,0 +1,31 @@
+{
+  "findings": [
+    "Ground (measured): pure black #000000 (median 0,0,0 in empty areas on refs 1, 2, 4, 5, 6, 9; refs 3, 7, 8 read 1,1,1 and ref 10 3,3,3, which is encoding noise). Some refs switch to an off-white ground #E1E1DE (refs 12, 10 at 90%, 7 at 70%; measured 225,225,222) with black type.",
+    "Dot grid (measured on ref-1): a square grid of small dots about 2-3 px across, pitch about 17 px (FFT period 17.3 px vertically). Dot peak luma is about 22-35 on 255 (about 10-13% white), so the grid is barely visible. Other refs read differently (ref-2 about 30 px, ref-6 peak luma up to 64), probably because the grid scales or zooms with the graphics. Treat the pitch as 17-30 px (unsure which is canonical).",
+    "Lower video panel (measured or eyeballed as marked): x 70-1010, so about 70 px side margins and 940 px wide (measured). Top edge at y about 1408 (eyeballed from a zoom). Top corners rounded with a radius of about 38-40 px (eyeballed from a 4x zoom). It runs off the bottom of the frame, so no bottom corners show. No border and no visible shadow or glow, which would not show on black anyway.",
+    "Footage grade (measured on 7 full-face frames from refs 1, 3, 4, 6, 10, 11): low-key and moody. Mean luma 37-51, median 17-28, p5 about 9 (blacks lifted slightly, not crushed), p95 132-142 (no clipping). Skin is warm (face mean about R128 G90 B72). The background practicals are cool teal and blue (the frame edge reads about 125,122,126 with blue/teal LED highlights). Contrast is moderate and saturation natural to slightly low. No grain and no added vignette visible; the falloff comes from the room lighting.",
+    "measure.json colour numbers (luma 34, crushed 34.9%, contrast 138) are dominated by the black graphic ground, not by the footage. A footage-only luma target is about 45, from the full-face frames."
+  ],
+  "set": {
+    "design.json": {
+      "colors": { "paper": "#000000", "paper2": "#E1E1DE", "accent": "#BC0000" },
+      "css": {
+        "field": "radial-gradient(circle, rgba(255,255,255,0.12) 1.2px, transparent 1.6px) 0 0/17px 17px, #000000",
+        "panelRadius": "40px",
+        "panelInset": "70px"
+      }
+    },
+    "grade.json": {
+      "look": "moody",
+      "intensity": 0.4,
+      "contrast": 1.05,
+      "vignette": 0,
+      "_note": "match.luma 34 includes the black ground; for footage-only matching use ~45 (full-face frames, measured)"
+    }
+  },
+  "cannot": [
+    "The black dot-grid ground with a rounded lower video panel (split layout) is a layout, not a grade: it needs a layout or template.",
+    "Per-section light (#E1E1DE) ground variant."
+  ],
+  "confidence": "medium"
+}

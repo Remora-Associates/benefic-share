@@ -1,0 +1,10 @@
+{
+  "_about": "this-versus-that: one T-chart beat holds the whole comparison (up to 40 s, 12 items).",
+  "maxGraphicsPerMin": 8,
+  "maxGraphicShare": 0.85,
+  "maxSentenceShare": 1,
+  "minCleanGap": 0.5,
+  "maxBareStretch": 30,
+  "maxBoardDur": 40,
+  "maxBoardItems": 12
+}

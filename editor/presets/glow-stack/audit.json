@@ -1,0 +1,10 @@
+{
+  "_about": "glow-stack gates: every visible join hidden by the framing flip; holds 0.5 s; the first framing switch on the first edit cut (by 5 s); captions cover every word; never on the face.",
+  "gates": true,
+  "firstSwitch": 5,
+  "minHold": 0.5,
+  "sameKindMax": 1,
+  "joins": "must",
+  "textOffFace": true,
+  "coverage": true
+}

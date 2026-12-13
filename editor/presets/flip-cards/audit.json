@@ -1,0 +1,10 @@
+{
+  "_about": "flip-cards gates: every visible join hidden; every state holds 0.5 s; the first run opens the reel (by 1.5 s); runs are all flip cards by design (face blocks between them), so up to 4 in a row.",
+  "gates": true,
+  "firstSwitch": 1.5,
+  "minHold": 0.5,
+  "sameKindMax": 4,
+  "joins": "must",
+  "textOffFace": true,
+  "coverage": true
+}

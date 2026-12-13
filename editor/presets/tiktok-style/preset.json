@@ -1,0 +1,74 @@
+{
+  "name": "tiktok-style",
+  "label": "TikTok style",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "M31 (phrase-picture family): the minimal baseline. A tight cut, TikTok outline captions (2 lines x 2-5 words) at one fixed spot, an optional boxed hook (1-2 lines of 75 px in rounded boxes hugging the text + an optional bracket line 40 % smaller in inverted colours, top y 150, held to the end of the first sentence), and a plain picture every 4-6 s above the head (or below the captions), held 1.2-3 s, none in the first 0.8 s. Rebuilt from the study notes on the pack's tiktok-style-edit (no pack code).",
+  "notReproduced": [
+    "TikTok Sans: Inter Bold stands in (no font downloads)",
+    "hand-fixed phrases with aliases (shown=heard): use the M29 caption edits (captions.edits) instead",
+    "the hook block top at y 150 sits inside the apps' top band; check-page decides (hook.top in gfx.json)"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "The minimal TikTok edit: a tight cut, outlined two-line captions, a boxed hook up top, and a plain picture now and then.",
+    "say": "edit this as tiktok-style",
+    "tags": [
+      "captions",
+      "minimal",
+      "short",
+      "broll"
+    ],
+    "cues": [
+      "a quick talking-head tip",
+      "you want it clean and native-looking"
+    ],
+    "lends": [
+      "captions"
+    ],
+    "mixConflicts": [],
+    "pace": "normal",
+    "paceNote": "a picture every 4-6 s, held 1.2-3 s; no zooms.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "hook",
+          "layout": "top",
+          "items": [
+            [
+              "Compared on price?",
+              0
+            ],
+            [
+              "Explain your product",
+              0
+            ]
+          ],
+          "params": {
+            "size": 75,
+            "bracket": "(the 30-second fix)"
+          },
+          "on": 0,
+          "off": 3.4
+        }
+      ],
+      "slot": {
+        "anchor": "overhead",
+        "aspect": "580:340",
+        "w": 580,
+        "h": 340
+      },
+      "pictures": [
+        {
+          "file": "assets/samples/bunny.png",
+          "on": 4.6,
+          "off": 6.8
+        }
+      ],
+      "stillT": 1.5
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "Z:\\BLENDER\\mcp-venv\\Scripts\\blender-mcp.exe",
+      "args": [],
+      "env": {
+        "BLENDER_PATH": "Z:\\BLENDER\\blender.exe",
+        "BLENDER_MCP_HOST": "localhost",
+        "BLENDER_MCP_PORT": "9876"
+      }
+    }
+  }
+}

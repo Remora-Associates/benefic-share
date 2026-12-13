@@ -1,0 +1,16 @@
+{
+  "_about": "Benefic beat-map ceilings (M6). Change on purpose; Claude never edits these to make a plan pass. profile.json \"beatmap\" overrides.",
+  "maxGraphicsPerMin": 6,
+  "maxGraphicShare": 0.35,
+  "maxSentenceShare": 0.5,
+  "minCleanGap": 3,
+  "maxBareStretch": 15,
+  "minGraphicDur": 1.4,
+  "maxGraphicDur": 8,
+  "minItemGap": 0.34,
+  "maxItems": 6,
+  "lead": 0.12,
+  "tail": 0.6,
+  "minWhyChars": 12,
+  "snapToBeat": 0.15
+}

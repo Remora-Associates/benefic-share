@@ -1,0 +1,281 @@
+{
+  "at": "2026-12-03T21:34:31.296Z",
+  "names": [
+    "ref-1 kallaway-Dd1k8esReOo.mp4",
+    "ref-2 kallaway-Dd33dEXugXQ.mp4",
+    "ref-3 kallaway-Dd6KLqMRXjQ.mp4",
+    "ref-4 kallaway-Dd8vo8IxamX.mp4",
+    "ref-5 kallaway-DdjPoBjuPBD.mp4",
+    "ref-6 kallaway-Ddl0CE0uflm.mp4",
+    "ref-7 kallaway-DdoQB6gujLO.mp4",
+    "ref-8 kallaway-Ddq61jfO8O9.mp4",
+    "ref-9 kallaway-DeFA_f1uwLt.mp4",
+    "ref-10 kallaway-DeJtbeIxxDV.mp4",
+    "ref-11 kallaway-DePIvvKub8b.mp4",
+    "ref-12 kallaway-base.mp4"
+  ],
+  "opens": [
+    {
+      "cuts": 0,
+      "firstWord": 0.05,
+      "words": 12,
+      "captionShare": 0.83,
+      "captionsAtOnce": true,
+      "luma": 22.1
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.03,
+      "words": 12,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 22
+    },
+    {
+      "cuts": 1,
+      "firstWord": 0.03,
+      "words": 11,
+      "captionShare": 0.83,
+      "captionsAtOnce": true,
+      "luma": 28.6
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.03,
+      "words": 8,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 29.3
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.11,
+      "words": 13,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 27.3
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.03,
+      "words": 11,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 19.7
+    },
+    {
+      "cuts": 1,
+      "firstWord": 0.03,
+      "words": 13,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 98.7
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.03,
+      "words": 12,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 28
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.11,
+      "words": 11,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 19.4
+    },
+    {
+      "cuts": 1,
+      "firstWord": 0.17,
+      "words": 13,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 31
+    },
+    {
+      "cuts": 1,
+      "firstWord": 0.07,
+      "words": 11,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 42.3
+    },
+    {
+      "cuts": 1,
+      "firstWord": 0.05,
+      "words": 11,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 167.8
+    }
+  ],
+  "reels": 12,
+  "majority": {
+    "duration": {
+      "what": "length (s)",
+      "value": 91.21,
+      "of": 12
+    },
+    "cutsPerMin": {
+      "what": "cuts per minute",
+      "value": 12.1,
+      "of": 12
+    },
+    "medianShot": {
+      "what": "median shot (s)",
+      "value": 3.96,
+      "of": 12
+    },
+    "wpm": {
+      "what": "words per minute",
+      "value": 217,
+      "of": 12
+    },
+    "captionY": {
+      "what": "caption centre (share of height)",
+      "value": 0.637,
+      "of": 12
+    },
+    "captionSize": {
+      "what": "caption size (px at 1080)",
+      "value": 44,
+      "of": 12
+    },
+    "wordsPerCaption": {
+      "what": "words per caption",
+      "value": 4.6,
+      "of": 12
+    },
+    "satRatio": {
+      "what": "colourfulness (satRatio)",
+      "value": 0.369,
+      "of": 12
+    },
+    "warmth": {
+      "what": "white balance (% warm)",
+      "value": 4.41,
+      "of": 12
+    },
+    "sfxPerMin": {
+      "what": "SFX per minute",
+      "value": 6.1,
+      "of": 1
+    },
+    "captions": {
+      "what": "burnt-in captions",
+      "value": true,
+      "of": 12,
+      "yes": 12
+    },
+    "builds": {
+      "what": "caption words appear as spoken",
+      "value": true,
+      "of": 12,
+      "yes": 12
+    },
+    "music": {
+      "what": "a music bed",
+      "value": true,
+      "of": 1,
+      "yes": 1
+    }
+  },
+  "opening": {
+    "open.cuts": {
+      "what": "cuts in the first 3 s",
+      "value": 0
+    },
+    "open.firstWord": {
+      "what": "first word at (s)",
+      "value": 0.05
+    },
+    "open.words": {
+      "what": "words in the first 3 s",
+      "value": 12
+    },
+    "open.captions": {
+      "what": "captions on screen from the first second",
+      "value": true,
+      "yes": 12,
+      "of": 12
+    }
+  },
+  "exceptions": [
+    {
+      "reel": "ref-4 kallaway-Dd8vo8IxamX.mp4",
+      "key": "captionY",
+      "what": "caption centre (share of height)",
+      "value": 0.493,
+      "majority": 0.637,
+      "say": "caption centre (share of height) 0.49 (most: 0.64)"
+    },
+    {
+      "reel": "ref-6 kallaway-Ddl0CE0uflm.mp4",
+      "key": "captionY",
+      "what": "caption centre (share of height)",
+      "value": 0.349,
+      "majority": 0.637,
+      "say": "caption centre (share of height) 0.35 (most: 0.64)"
+    },
+    {
+      "reel": "ref-9 kallaway-DeFA_f1uwLt.mp4",
+      "key": "captionY",
+      "what": "caption centre (share of height)",
+      "value": 0.496,
+      "majority": 0.637,
+      "say": "caption centre (share of height) 0.5 (most: 0.64)"
+    },
+    {
+      "reel": "ref-12 kallaway-base.mp4",
+      "key": "captionY",
+      "what": "caption centre (share of height)",
+      "value": 0.417,
+      "majority": 0.637,
+      "say": "caption centre (share of height) 0.42 (most: 0.64)"
+    },
+    {
+      "reel": "ref-12 kallaway-base.mp4",
+      "key": "captionSize",
+      "what": "caption size (px at 1080)",
+      "value": 80,
+      "majority": 44,
+      "say": "caption size (px at 1080) 80 (most: 44)"
+    },
+    {
+      "reel": "ref-7 kallaway-DdoQB6gujLO.mp4",
+      "key": "satRatio",
+      "what": "colourfulness (satRatio)",
+      "value": 0.212,
+      "majority": 0.369,
+      "say": "colourfulness (satRatio) 0.21 (most: 0.37)"
+    },
+    {
+      "reel": "ref-12 kallaway-base.mp4",
+      "key": "satRatio",
+      "what": "colourfulness (satRatio)",
+      "value": 0.1,
+      "majority": 0.369,
+      "say": "colourfulness (satRatio) 0.1 (most: 0.37)"
+    }
+  ],
+  "distinct": [
+    {
+      "key": "duration",
+      "score": 2.3104999999999998,
+      "say": "length (s): 91.21 (more than usual: ~45)"
+    },
+    {
+      "key": "wpm",
+      "score": 1.7333333333333334,
+      "say": "words per minute: 217 (more than usual: ~165)"
+    },
+    {
+      "key": "captionSize",
+      "score": 1.25,
+      "say": "caption size (px at 1080): 44 (less than usual: ~64)"
+    }
+  ]
+}

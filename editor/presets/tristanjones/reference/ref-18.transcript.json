@@ -1,0 +1,1589 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 56.307,
+  "seconds": 25.8,
+  "words": [
+    {
+      "text": "If",
+      "start": 0.131,
+      "end": 0.191,
+      "p": 0.756,
+      "i": 0
+    },
+    {
+      "text": "you",
+      "start": 0.211,
+      "end": 0.271,
+      "p": 0.988,
+      "i": 1
+    },
+    {
+      "text": "run",
+      "start": 0.331,
+      "end": 0.431,
+      "p": 0.184,
+      "i": 2
+    },
+    {
+      "text": "an",
+      "start": 0.451,
+      "end": 0.491,
+      "p": 0.422,
+      "i": 3
+    },
+    {
+      "text": "e-commerce",
+      "start": 0.531,
+      "end": 0.832,
+      "p": 0.471,
+      "i": 4
+    },
+    {
+      "text": "brand,",
+      "start": 0.872,
+      "end": 1.192,
+      "p": 0.851,
+      "i": 5
+    },
+    {
+      "text": "then",
+      "start": 1.232,
+      "end": 1.312,
+      "p": 0,
+      "i": 6
+    },
+    {
+      "text": "here's",
+      "start": 1.332,
+      "end": 1.492,
+      "p": 0.181,
+      "i": 7
+    },
+    {
+      "text": "a",
+      "start": 1.512,
+      "end": 1.532,
+      "p": 0.972,
+      "i": 8
+    },
+    {
+      "text": "hack",
+      "start": 1.592,
+      "end": 1.872,
+      "p": 0.909,
+      "i": 9
+    },
+    {
+      "text": "to",
+      "start": 1.912,
+      "end": 1.992,
+      "p": 0.528,
+      "i": 10
+    },
+    {
+      "text": "make",
+      "start": 2.032,
+      "end": 2.152,
+      "p": 0.897,
+      "i": 11
+    },
+    {
+      "text": "every",
+      "start": 2.353,
+      "end": 2.593,
+      "p": 0.673,
+      "i": 12
+    },
+    {
+      "text": "single",
+      "start": 2.653,
+      "end": 2.973,
+      "p": 0.785,
+      "i": 13
+    },
+    {
+      "text": "one",
+      "start": 3.113,
+      "end": 3.253,
+      "p": 0.684,
+      "i": 14
+    },
+    {
+      "text": "of",
+      "start": 3.373,
+      "end": 3.453,
+      "p": 0.506,
+      "i": 15
+    },
+    {
+      "text": "your",
+      "start": 3.473,
+      "end": 3.613,
+      "p": 0.762,
+      "i": 16
+    },
+    {
+      "text": "December",
+      "start": 3.633,
+      "end": 4.034,
+      "p": 0.949,
+      "i": 17
+    },
+    {
+      "text": "emails",
+      "start": 4.094,
+      "end": 4.434,
+      "p": 0.493,
+      "i": 18
+    },
+    {
+      "text": "perform",
+      "start": 4.474,
+      "end": 4.994,
+      "p": 0.866,
+      "i": 19
+    },
+    {
+      "text": "better.",
+      "start": 5.034,
+      "end": 5.335,
+      "p": 0.813,
+      "i": 20
+    },
+    {
+      "text": "In",
+      "start": 5.595,
+      "end": 5.655,
+      "p": 0.986,
+      "i": 21
+    },
+    {
+      "text": "marketing,",
+      "start": 5.715,
+      "end": 6.115,
+      "p": 0.864,
+      "i": 22
+    },
+    {
+      "text": "one",
+      "start": 6.215,
+      "end": 6.275,
+      "p": 0.949,
+      "i": 23
+    },
+    {
+      "text": "of",
+      "start": 6.295,
+      "end": 6.335,
+      "p": 0.649,
+      "i": 24
+    },
+    {
+      "text": "the",
+      "start": 6.355,
+      "end": 6.435,
+      "p": 0.512,
+      "i": 25
+    },
+    {
+      "text": "strongest",
+      "start": 6.475,
+      "end": 6.936,
+      "p": 0.69,
+      "i": 26
+    },
+    {
+      "text": "psychological",
+      "start": 7.176,
+      "end": 7.736,
+      "p": 0.763,
+      "i": 27
+    },
+    {
+      "text": "biases",
+      "start": 7.756,
+      "end": 8.236,
+      "p": 0.718,
+      "i": 28
+    },
+    {
+      "text": "is",
+      "start": 8.256,
+      "end": 8.517,
+      "p": 0.532,
+      "i": 29
+    },
+    {
+      "text": "urgency,",
+      "start": 8.757,
+      "end": 9.177,
+      "p": 0.903,
+      "i": 30
+    },
+    {
+      "text": "making",
+      "start": 9.497,
+      "end": 9.737,
+      "p": 0.971,
+      "i": 31
+    },
+    {
+      "text": "someone",
+      "start": 9.777,
+      "end": 10.058,
+      "p": 0.827,
+      "i": 32
+    },
+    {
+      "text": "feel",
+      "start": 10.098,
+      "end": 10.278,
+      "p": 0.882,
+      "i": 33
+    },
+    {
+      "text": "like",
+      "start": 10.298,
+      "end": 10.398,
+      "p": 0.308,
+      "i": 34
+    },
+    {
+      "text": "they",
+      "start": 10.418,
+      "end": 10.538,
+      "p": 0.889,
+      "i": 35
+    },
+    {
+      "text": "have",
+      "start": 10.578,
+      "end": 10.698,
+      "p": 0.826,
+      "i": 36
+    },
+    {
+      "text": "to",
+      "start": 10.718,
+      "end": 10.798,
+      "p": 0.601,
+      "i": 37
+    },
+    {
+      "text": "do",
+      "start": 10.858,
+      "end": 10.978,
+      "p": 0.871,
+      "i": 38
+    },
+    {
+      "text": "something",
+      "start": 11.018,
+      "end": 11.359,
+      "p": 0.867,
+      "i": 39
+    },
+    {
+      "text": "before",
+      "start": 11.379,
+      "end": 11.699,
+      "p": 0.622,
+      "i": 40
+    },
+    {
+      "text": "the",
+      "start": 11.719,
+      "end": 11.779,
+      "p": 0.88,
+      "i": 41
+    },
+    {
+      "text": "time",
+      "start": 11.819,
+      "end": 11.999,
+      "p": 0.838,
+      "i": 42
+    },
+    {
+      "text": "runs",
+      "start": 12.039,
+      "end": 12.199,
+      "p": 0.681,
+      "i": 43
+    },
+    {
+      "text": "out,",
+      "start": 12.279,
+      "end": 12.399,
+      "p": 0.64,
+      "i": 44
+    },
+    {
+      "text": "before",
+      "start": 12.419,
+      "end": 12.639,
+      "p": 0.895,
+      "i": 45
+    },
+    {
+      "text": "a",
+      "start": 12.679,
+      "end": 12.719,
+      "p": 0.252,
+      "i": 46
+    },
+    {
+      "text": "certain",
+      "start": 12.759,
+      "end": 12.96,
+      "p": 0.354,
+      "i": 47
+    },
+    {
+      "text": "cutoff,",
+      "start": 13,
+      "end": 13.42,
+      "p": 0.921,
+      "i": 48
+    },
+    {
+      "text": "or",
+      "start": 13.62,
+      "end": 13.78,
+      "p": 0.865,
+      "i": 49
+    },
+    {
+      "text": "something",
+      "start": 13.8,
+      "end": 14.06,
+      "p": 0.403,
+      "i": 50
+    },
+    {
+      "text": "like",
+      "start": 14.08,
+      "end": 14.18,
+      "p": 0.124,
+      "i": 51
+    },
+    {
+      "text": "that.",
+      "start": 14.2,
+      "end": 14.361,
+      "p": 0.333,
+      "i": 52
+    },
+    {
+      "text": "And",
+      "start": 14.581,
+      "end": 14.681,
+      "p": 0.909,
+      "i": 53
+    },
+    {
+      "text": "lots",
+      "start": 14.721,
+      "end": 14.881,
+      "p": 0.518,
+      "i": 54
+    },
+    {
+      "text": "of",
+      "start": 14.901,
+      "end": 14.941,
+      "p": 0,
+      "i": 55
+    },
+    {
+      "text": "brands",
+      "start": 14.961,
+      "end": 15.301,
+      "p": 0.658,
+      "i": 56
+    },
+    {
+      "text": "try",
+      "start": 15.341,
+      "end": 15.541,
+      "p": 0.793,
+      "i": 57
+    },
+    {
+      "text": "to",
+      "start": 15.561,
+      "end": 15.641,
+      "p": 0.746,
+      "i": 58
+    },
+    {
+      "text": "create",
+      "start": 15.701,
+      "end": 15.982,
+      "p": 0.772,
+      "i": 59
+    },
+    {
+      "text": "this",
+      "start": 16.022,
+      "end": 16.162,
+      "p": 0.829,
+      "i": 60
+    },
+    {
+      "text": "artificially,",
+      "start": 16.322,
+      "end": 16.942,
+      "p": 0.956,
+      "i": 61
+    },
+    {
+      "text": "but",
+      "start": 17.022,
+      "end": 17.162,
+      "p": 0.433,
+      "i": 62
+    },
+    {
+      "text": "in",
+      "start": 17.202,
+      "end": 17.282,
+      "p": 0.92,
+      "i": 63
+    },
+    {
+      "text": "December,",
+      "start": 17.323,
+      "end": 17.823,
+      "p": 0.938,
+      "i": 64
+    },
+    {
+      "text": "we",
+      "start": 17.843,
+      "end": 18.003,
+      "p": 0.498,
+      "i": 65
+    },
+    {
+      "text": "have",
+      "start": 18.063,
+      "end": 18.223,
+      "p": 0.831,
+      "i": 66
+    },
+    {
+      "text": "a",
+      "start": 18.303,
+      "end": 18.323,
+      "p": 0.993,
+      "i": 67
+    },
+    {
+      "text": "very",
+      "start": 18.443,
+      "end": 18.723,
+      "p": 0.819,
+      "i": 68
+    },
+    {
+      "text": "natural",
+      "start": 18.824,
+      "end": 19.224,
+      "p": 0.799,
+      "i": 69
+    },
+    {
+      "text": "one",
+      "start": 19.344,
+      "end": 19.504,
+      "p": 0.791,
+      "i": 70
+    },
+    {
+      "text": "occur,",
+      "start": 19.564,
+      "end": 19.964,
+      "p": 0.837,
+      "i": 71
+    },
+    {
+      "text": "which",
+      "start": 20.004,
+      "end": 20.144,
+      "p": 0.936,
+      "i": 72
+    },
+    {
+      "text": "is",
+      "start": 20.224,
+      "end": 20.345,
+      "p": 0.686,
+      "i": 73
+    },
+    {
+      "text": "Christmas.",
+      "start": 20.465,
+      "end": 20.805,
+      "p": 0.79,
+      "i": 74
+    },
+    {
+      "text": "People",
+      "start": 20.825,
+      "end": 21.105,
+      "p": 0.537,
+      "i": 75
+    },
+    {
+      "text": "need",
+      "start": 21.125,
+      "end": 21.225,
+      "p": 0.066,
+      "i": 76
+    },
+    {
+      "text": "to",
+      "start": 21.265,
+      "end": 21.325,
+      "p": 0.844,
+      "i": 77
+    },
+    {
+      "text": "order",
+      "start": 21.405,
+      "end": 21.585,
+      "p": 0.912,
+      "i": 78
+    },
+    {
+      "text": "stuff",
+      "start": 21.605,
+      "end": 21.846,
+      "p": 0.686,
+      "i": 79
+    },
+    {
+      "text": "before",
+      "start": 21.906,
+      "end": 22.226,
+      "p": 0.74,
+      "i": 80
+    },
+    {
+      "text": "a",
+      "start": 22.246,
+      "end": 22.266,
+      "p": 0.991,
+      "i": 81
+    },
+    {
+      "text": "certain",
+      "start": 22.326,
+      "end": 22.626,
+      "p": 0.911,
+      "i": 82
+    },
+    {
+      "text": "date,",
+      "start": 22.666,
+      "end": 22.906,
+      "p": 0.638,
+      "i": 83
+    },
+    {
+      "text": "so",
+      "start": 23.146,
+      "end": 23.266,
+      "p": 0.712,
+      "i": 84
+    },
+    {
+      "text": "it",
+      "start": 23.286,
+      "end": 23.327,
+      "p": 0.002,
+      "i": 85
+    },
+    {
+      "text": "arrives",
+      "start": 23.367,
+      "end": 23.767,
+      "p": 0.718,
+      "i": 86
+    },
+    {
+      "text": "before",
+      "start": 23.807,
+      "end": 24.127,
+      "p": 0.873,
+      "i": 87
+    },
+    {
+      "text": "Christmas.",
+      "start": 24.187,
+      "end": 24.567,
+      "p": 0.87,
+      "i": 88
+    },
+    {
+      "text": "So",
+      "start": 24.828,
+      "end": 24.968,
+      "p": 0.868,
+      "i": 89
+    },
+    {
+      "text": "all",
+      "start": 25.168,
+      "end": 25.268,
+      "p": 0.876,
+      "i": 90
+    },
+    {
+      "text": "I",
+      "start": 25.308,
+      "end": 25.368,
+      "p": 0.534,
+      "i": 91
+    },
+    {
+      "text": "want",
+      "start": 25.388,
+      "end": 25.508,
+      "p": 0.886,
+      "i": 92
+    },
+    {
+      "text": "you",
+      "start": 25.528,
+      "end": 25.628,
+      "p": 0.648,
+      "i": 93
+    },
+    {
+      "text": "to",
+      "start": 25.648,
+      "end": 25.688,
+      "p": 0.94,
+      "i": 94
+    },
+    {
+      "text": "do",
+      "start": 25.748,
+      "end": 25.888,
+      "p": 0.878,
+      "i": 95
+    },
+    {
+      "text": "to",
+      "start": 25.928,
+      "end": 25.988,
+      "p": 0.746,
+      "i": 96
+    },
+    {
+      "text": "make",
+      "start": 26.028,
+      "end": 26.148,
+      "p": 0.873,
+      "i": 97
+    },
+    {
+      "text": "the",
+      "start": 26.168,
+      "end": 26.248,
+      "p": 0.701,
+      "i": 98
+    },
+    {
+      "text": "most",
+      "start": 26.288,
+      "end": 26.509,
+      "p": 0.714,
+      "i": 99
+    },
+    {
+      "text": "of",
+      "start": 26.529,
+      "end": 26.589,
+      "p": 0.737,
+      "i": 100
+    },
+    {
+      "text": "this",
+      "start": 26.649,
+      "end": 26.829,
+      "p": 0.904,
+      "i": 101
+    },
+    {
+      "text": "is",
+      "start": 26.929,
+      "end": 27.029,
+      "p": 0.57,
+      "i": 102
+    },
+    {
+      "text": "add",
+      "start": 27.249,
+      "end": 27.389,
+      "p": 0.946,
+      "i": 103
+    },
+    {
+      "text": "a",
+      "start": 27.529,
+      "end": 27.589,
+      "p": 0.669,
+      "i": 104
+    },
+    {
+      "text": "header",
+      "start": 27.81,
+      "end": 28.03,
+      "p": 0.631,
+      "i": 105
+    },
+    {
+      "text": "section",
+      "start": 28.07,
+      "end": 28.41,
+      "p": 0.834,
+      "i": 106
+    },
+    {
+      "text": "to",
+      "start": 28.71,
+      "end": 28.83,
+      "p": 0.744,
+      "i": 107
+    },
+    {
+      "text": "every",
+      "start": 29.011,
+      "end": 29.251,
+      "p": 0.74,
+      "i": 108
+    },
+    {
+      "text": "single",
+      "start": 29.311,
+      "end": 29.631,
+      "p": 0.792,
+      "i": 109
+    },
+    {
+      "text": "one",
+      "start": 29.792,
+      "end": 29.952,
+      "p": 0.825,
+      "i": 110
+    },
+    {
+      "text": "of",
+      "start": 30.052,
+      "end": 30.132,
+      "p": 0.712,
+      "i": 111
+    },
+    {
+      "text": "your",
+      "start": 30.152,
+      "end": 30.292,
+      "p": 0.536,
+      "i": 112
+    },
+    {
+      "text": "emails",
+      "start": 30.372,
+      "end": 30.673,
+      "p": 0.64,
+      "i": 113
+    },
+    {
+      "text": "which",
+      "start": 30.693,
+      "end": 30.873,
+      "p": 0.586,
+      "i": 114
+    },
+    {
+      "text": "highlights",
+      "start": 30.933,
+      "end": 31.314,
+      "p": 0.858,
+      "i": 115
+    },
+    {
+      "text": "when",
+      "start": 31.354,
+      "end": 31.494,
+      "p": 0.915,
+      "i": 116
+    },
+    {
+      "text": "the",
+      "start": 31.514,
+      "end": 31.594,
+      "p": 0.823,
+      "i": 117
+    },
+    {
+      "text": "shipping",
+      "start": 31.634,
+      "end": 31.934,
+      "p": 0.708,
+      "i": 118
+    },
+    {
+      "text": "cutoff",
+      "start": 31.954,
+      "end": 32.315,
+      "p": 0.623,
+      "i": 119
+    },
+    {
+      "text": "hits",
+      "start": 32.355,
+      "end": 32.615,
+      "p": 0.654,
+      "i": 120
+    },
+    {
+      "text": "each",
+      "start": 32.896,
+      "end": 33.036,
+      "p": 0.94,
+      "i": 121
+    },
+    {
+      "text": "day",
+      "start": 33.076,
+      "end": 33.236,
+      "p": 0.898,
+      "i": 122
+    },
+    {
+      "text": "it",
+      "start": 33.256,
+      "end": 33.296,
+      "p": 0.012,
+      "i": 123
+    },
+    {
+      "text": "should",
+      "start": 33.476,
+      "end": 33.637,
+      "p": 0.948,
+      "i": 124
+    },
+    {
+      "text": "get",
+      "start": 33.677,
+      "end": 33.897,
+      "p": 0.796,
+      "i": 125
+    },
+    {
+      "text": "smaller",
+      "start": 34.077,
+      "end": 34.398,
+      "p": 0.896,
+      "i": 126
+    },
+    {
+      "text": "and",
+      "start": 34.458,
+      "end": 34.538,
+      "p": 0.832,
+      "i": 127
+    },
+    {
+      "text": "smaller",
+      "start": 34.578,
+      "end": 34.898,
+      "p": 0.836,
+      "i": 128
+    },
+    {
+      "text": "so",
+      "start": 34.938,
+      "end": 35.098,
+      "p": 0.936,
+      "i": 129
+    },
+    {
+      "text": "10",
+      "start": 35.199,
+      "end": 35.339,
+      "p": 0.758,
+      "i": 130
+    },
+    {
+      "text": "days",
+      "start": 35.359,
+      "end": 35.519,
+      "p": 0.654,
+      "i": 131
+    },
+    {
+      "text": "left",
+      "start": 35.559,
+      "end": 35.839,
+      "p": 0.355,
+      "i": 132
+    },
+    {
+      "text": "nine",
+      "start": 35.9,
+      "end": 36.06,
+      "p": 0.905,
+      "i": 133
+    },
+    {
+      "text": "days",
+      "start": 36.1,
+      "end": 36.3,
+      "p": 0.807,
+      "i": 134
+    },
+    {
+      "text": "left",
+      "start": 36.36,
+      "end": 36.62,
+      "p": 0.653,
+      "i": 135
+    },
+    {
+      "text": "three",
+      "start": 36.801,
+      "end": 36.961,
+      "p": 0.816,
+      "i": 136
+    },
+    {
+      "text": "days",
+      "start": 36.981,
+      "end": 37.161,
+      "p": 0.776,
+      "i": 137
+    },
+    {
+      "text": "left",
+      "start": 37.221,
+      "end": 37.502,
+      "p": 0.356,
+      "i": 138
+    },
+    {
+      "text": "whatever",
+      "start": 37.582,
+      "end": 37.922,
+      "p": 0.852,
+      "i": 139
+    },
+    {
+      "text": "it",
+      "start": 37.962,
+      "end": 38.022,
+      "p": 0.778,
+      "i": 140
+    },
+    {
+      "text": "is",
+      "start": 38.102,
+      "end": 38.203,
+      "p": 0.683,
+      "i": 141
+    },
+    {
+      "text": "add",
+      "start": 38.223,
+      "end": 38.803,
+      "p": 0.517,
+      "i": 142
+    },
+    {
+      "text": "that",
+      "start": 38.843,
+      "end": 39.064,
+      "p": 0.852,
+      "i": 143
+    },
+    {
+      "text": "to",
+      "start": 39.144,
+      "end": 39.304,
+      "p": 0.964,
+      "i": 144
+    },
+    {
+      "text": "your",
+      "start": 39.384,
+      "end": 39.564,
+      "p": 0.891,
+      "i": 145
+    },
+    {
+      "text": "emails",
+      "start": 39.664,
+      "end": 39.985,
+      "p": 0.616,
+      "i": 146
+    },
+    {
+      "text": "and",
+      "start": 40.225,
+      "end": 40.305,
+      "p": 0.921,
+      "i": 147
+    },
+    {
+      "text": "this",
+      "start": 40.325,
+      "end": 40.445,
+      "p": 0.831,
+      "i": 148
+    },
+    {
+      "text": "is",
+      "start": 40.505,
+      "end": 40.546,
+      "p": 0.989,
+      "i": 149
+    },
+    {
+      "text": "going",
+      "start": 40.566,
+      "end": 40.666,
+      "p": 0.008,
+      "i": 150
+    },
+    {
+      "text": "to",
+      "start": 40.686,
+      "end": 40.726,
+      "p": 0.468,
+      "i": 151
+    },
+    {
+      "text": "make",
+      "start": 40.766,
+      "end": 40.926,
+      "p": 0.88,
+      "i": 152
+    },
+    {
+      "text": "every",
+      "start": 41.046,
+      "end": 41.226,
+      "p": 0.871,
+      "i": 153
+    },
+    {
+      "text": "single",
+      "start": 41.266,
+      "end": 41.507,
+      "p": 0.819,
+      "i": 154
+    },
+    {
+      "text": "one",
+      "start": 41.547,
+      "end": 41.627,
+      "p": 0.826,
+      "i": 155
+    },
+    {
+      "text": "of",
+      "start": 41.647,
+      "end": 41.687,
+      "p": 0.837,
+      "i": 156
+    },
+    {
+      "text": "your",
+      "start": 41.707,
+      "end": 41.807,
+      "p": 0.414,
+      "i": 157
+    },
+    {
+      "text": "emails",
+      "start": 41.867,
+      "end": 42.188,
+      "p": 0.607,
+      "i": 158
+    },
+    {
+      "text": "just",
+      "start": 42.208,
+      "end": 42.348,
+      "p": 0.367,
+      "i": 159
+    },
+    {
+      "text": "perform",
+      "start": 42.388,
+      "end": 42.768,
+      "p": 0.939,
+      "i": 160
+    },
+    {
+      "text": "that",
+      "start": 42.788,
+      "end": 43.169,
+      "p": 0.584,
+      "i": 161
+    },
+    {
+      "text": "much",
+      "start": 43.249,
+      "end": 43.489,
+      "p": 0.838,
+      "i": 162
+    },
+    {
+      "text": "better",
+      "start": 43.69,
+      "end": 44.07,
+      "p": 0.827,
+      "i": 163
+    },
+    {
+      "text": "because",
+      "start": 44.19,
+      "end": 44.411,
+      "p": 0.853,
+      "i": 164
+    },
+    {
+      "text": "it's",
+      "start": 44.491,
+      "end": 44.571,
+      "p": 0.709,
+      "i": 165
+    },
+    {
+      "text": "got",
+      "start": 44.611,
+      "end": 44.851,
+      "p": 0.404,
+      "i": 166
+    },
+    {
+      "text": "the",
+      "start": 44.871,
+      "end": 45.031,
+      "p": 0.521,
+      "i": 167
+    },
+    {
+      "text": "urgency",
+      "start": 45.152,
+      "end": 45.552,
+      "p": 0.867,
+      "i": 168
+    },
+    {
+      "text": "built",
+      "start": 45.632,
+      "end": 45.832,
+      "p": 0.44,
+      "i": 169
+    },
+    {
+      "text": "into",
+      "start": 45.913,
+      "end": 46.133,
+      "p": 0.853,
+      "i": 170
+    },
+    {
+      "text": "it",
+      "start": 46.173,
+      "end": 46.253,
+      "p": 0.66,
+      "i": 171
+    },
+    {
+      "text": "and",
+      "start": 46.453,
+      "end": 46.533,
+      "p": 0.845,
+      "i": 172
+    },
+    {
+      "text": "it",
+      "start": 46.573,
+      "end": 46.633,
+      "p": 0.701,
+      "i": 173
+    },
+    {
+      "text": "means",
+      "start": 46.673,
+      "end": 46.794,
+      "p": 0.577,
+      "i": 174
+    },
+    {
+      "text": "your",
+      "start": 46.814,
+      "end": 46.934,
+      "p": 0.748,
+      "i": 175
+    },
+    {
+      "text": "customers",
+      "start": 46.954,
+      "end": 47.314,
+      "p": 0.83,
+      "i": 176
+    },
+    {
+      "text": "are",
+      "start": 47.374,
+      "end": 47.495,
+      "p": 0.513,
+      "i": 177
+    },
+    {
+      "text": "actually",
+      "start": 47.555,
+      "end": 47.755,
+      "p": 0.188,
+      "i": 178
+    },
+    {
+      "text": "going",
+      "start": 47.775,
+      "end": 47.875,
+      "p": 0.337,
+      "i": 179
+    },
+    {
+      "text": "to",
+      "start": 47.895,
+      "end": 47.935,
+      "p": 0.835,
+      "i": 180
+    },
+    {
+      "text": "get",
+      "start": 47.975,
+      "end": 48.055,
+      "p": 0.803,
+      "i": 181
+    },
+    {
+      "text": "their",
+      "start": 48.075,
+      "end": 48.175,
+      "p": 0.218,
+      "i": 182
+    },
+    {
+      "text": "products",
+      "start": 48.195,
+      "end": 48.476,
+      "p": 0.476,
+      "i": 183
+    },
+    {
+      "text": "for",
+      "start": 48.496,
+      "end": 48.596,
+      "p": 0.151,
+      "i": 184
+    },
+    {
+      "text": "christmas",
+      "start": 48.656,
+      "end": 49.057,
+      "p": 0.756,
+      "i": 185
+    },
+    {
+      "text": "they're",
+      "start": 49.077,
+      "end": 49.517,
+      "p": 0.238,
+      "i": 186
+    },
+    {
+      "text": "not",
+      "start": 49.557,
+      "end": 49.677,
+      "p": 0.739,
+      "i": 187
+    },
+    {
+      "text": "going",
+      "start": 49.697,
+      "end": 49.798,
+      "p": 0.261,
+      "i": 188
+    },
+    {
+      "text": "to",
+      "start": 49.818,
+      "end": 49.858,
+      "p": 0.042,
+      "i": 189
+    },
+    {
+      "text": "be",
+      "start": 49.898,
+      "end": 50.058,
+      "p": 0.804,
+      "i": 190
+    },
+    {
+      "text": "emailing",
+      "start": 50.418,
+      "end": 50.799,
+      "p": 0.796,
+      "i": 191
+    },
+    {
+      "text": "customer",
+      "start": 50.819,
+      "end": 51.159,
+      "p": 0.723,
+      "i": 192
+    },
+    {
+      "text": "support",
+      "start": 51.179,
+      "end": 51.56,
+      "p": 0.504,
+      "i": 193
+    },
+    {
+      "text": "because",
+      "start": 51.58,
+      "end": 52.02,
+      "p": 0.506,
+      "i": 194
+    },
+    {
+      "text": "they're",
+      "start": 52.04,
+      "end": 52.181,
+      "p": 0.264,
+      "i": 195
+    },
+    {
+      "text": "pissed",
+      "start": 52.201,
+      "end": 52.361,
+      "p": 0.47,
+      "i": 196
+    },
+    {
+      "text": "off",
+      "start": 52.381,
+      "end": 52.441,
+      "p": 0.001,
+      "i": 197
+    },
+    {
+      "text": "because",
+      "start": 52.461,
+      "end": 52.621,
+      "p": 0.064,
+      "i": 198
+    },
+    {
+      "text": "they",
+      "start": 52.641,
+      "end": 52.741,
+      "p": 0.263,
+      "i": 199
+    },
+    {
+      "text": "didn't",
+      "start": 52.761,
+      "end": 52.882,
+      "p": 0.152,
+      "i": 200
+    },
+    {
+      "text": "arrive",
+      "start": 52.922,
+      "end": 53.322,
+      "p": 0.826,
+      "i": 201
+    },
+    {
+      "text": "and",
+      "start": 53.382,
+      "end": 53.462,
+      "p": 0.913,
+      "i": 202
+    },
+    {
+      "text": "it's",
+      "start": 53.522,
+      "end": 53.602,
+      "p": 0.057,
+      "i": 203
+    },
+    {
+      "text": "going",
+      "start": 53.622,
+      "end": 53.723,
+      "p": 0.007,
+      "i": 204
+    },
+    {
+      "text": "to",
+      "start": 53.743,
+      "end": 53.783,
+      "p": 0.001,
+      "i": 205
+    },
+    {
+      "text": "make",
+      "start": 53.803,
+      "end": 53.883,
+      "p": 0.033,
+      "i": 206
+    },
+    {
+      "text": "your",
+      "start": 53.903,
+      "end": 53.983,
+      "p": 0.006,
+      "i": 207
+    },
+    {
+      "text": "life",
+      "start": 54.023,
+      "end": 54.163,
+      "p": 0.673,
+      "i": 208
+    },
+    {
+      "text": "so",
+      "start": 54.203,
+      "end": 54.303,
+      "p": 0.978,
+      "i": 209
+    },
+    {
+      "text": "much",
+      "start": 54.323,
+      "end": 54.444,
+      "p": 0.277,
+      "i": 210
+    },
+    {
+      "text": "easier",
+      "start": 54.504,
+      "end": 54.784,
+      "p": 0.524,
+      "i": 211
+    },
+    {
+      "text": "and",
+      "start": 54.924,
+      "end": 55.084,
+      "p": 0.833,
+      "i": 212
+    },
+    {
+      "text": "make",
+      "start": 55.385,
+      "end": 55.545,
+      "p": 0.297,
+      "i": 213
+    },
+    {
+      "text": "you",
+      "start": 55.585,
+      "end": 55.825,
+      "p": 0.507,
+      "i": 214
+    },
+    {
+      "text": "more",
+      "start": 55.885,
+      "end": 56.026,
+      "p": 0.548,
+      "i": 215
+    },
+    {
+      "text": "money",
+      "start": 56.046,
+      "end": 56.226,
+      "p": 0.788,
+      "i": 216
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.131,
+      "end": 5.335,
+      "text": "If you run an e-commerce brand, then here's a hack to make every single one of your December emails perform better.",
+      "words": [
+        0,
+        20
+      ]
+    },
+    {
+      "start": 5.595,
+      "end": 14.361,
+      "text": "In marketing, one of the strongest psychological biases is urgency, making someone feel like they have to do something before the time runs out, before a certain cutoff, or something like that.",
+      "words": [
+        21,
+        52
+      ]
+    },
+    {
+      "start": 14.581,
+      "end": 20.805,
+      "text": "And lots of brands try to create this artificially, but in December, we have a very natural one occur, which is Christmas.",
+      "words": [
+        53,
+        74
+      ]
+    },
+    {
+      "start": 20.825,
+      "end": 24.567,
+      "text": "People need to order stuff before a certain date, so it arrives before Christmas.",
+      "words": [
+        75,
+        88
+      ]
+    },
+    {
+      "start": 24.828,
+      "end": 28.41,
+      "text": "So all I want you to do to make the most of this is add a header section",
+      "words": [
+        89,
+        106
+      ]
+    },
+    {
+      "start": 28.71,
+      "end": 56.226,
+      "text": "to every single one of your emails which highlights when the shipping cutoff hits each day it should get smaller and smaller so 10 days left nine days left three days left whatever it is add that to your emails and this is going to make every single one of your emails just perform that much better because it's got the urgency built into it and it means your customers are actually going to get their products for christmas they're not going to be emailing customer support because they're pissed off because they didn't arrive and it's going to make your life so much easier and make you more money",
+      "words": [
+        107,
+        216
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-18.mp4",
+  "size": 13634769
+}

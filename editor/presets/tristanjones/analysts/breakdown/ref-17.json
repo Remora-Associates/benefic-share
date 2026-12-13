@@ -1,0 +1,126 @@
+{
+  "ref": "ref-17",
+  "igId": "Df6suvcig-E",
+  "file": "reference/ref-17.mp4",
+  "duration": 64.57,
+  "fps": 60,
+  "resolution": "1440x2560 (px below are given at 1080x1920 = x0.75)",
+  "layout": "C 'selfie' in the brief, but this one is a LOCKED-OFF seated desk shot (phone or camera on a stand, not handheld). The speaker is matted and sits IN FRONT of every overlay: logos, screenshots and cards live in the upper 10-55% behind his cap. Big bold captions, a section-title chip at the top, checklist chips, UI mockups with small animations, and one full phone-mockup takeover.",
+  "topic": "Designing an email for GTA VI: step 1 assets (Claude + Wispr Flow -> prompts -> Nano Banana Pro), step 2 copy (hero / bridge / CTA), step 3 build in Figma, then the finished email scrolled in a phone.",
+  "method": "9 contact sheets at 4 fps, all read. 30 fps proxy (90x160) with per-region change detection (top / left / right / centre / body) plus background-edge strips for cuts. 60 fps source strips at 10-30 fps around every overlay edge: 0-1 s, 3.6-4.2, 4.45-4.85, 10.1-10.5, 16.95-17.4, 17.95-18.25, 25.8-27, 27.7-28.9, 29.3-29.9, 38.2-38.6, 54.6-55.4, 62.4-63.0. Full-res frames at 19 time points for geometry and pixel sampling. 60 fps caption-swap strip at 1.80-1.95. Word times from ref-17.transcript.json; caption swaps match the word starts to a median -0.04 s.",
+  "geometry": {
+    "face": "Seated, slightly below eye level, warm key light from screen left, dim room. Cap top y~0.24, eyes y~0.42, chin y~0.55, head (cap) width ~0.48, centred x~0.52. The hoodie fills the bottom ~45%.",
+    "headroom": "~0.24 to the cap top. That band is deliberately left for overlays; the overlays tuck BEHIND the cap.",
+    "title_hook": {
+      "text": "'Designing an email for' (white, no box) + GTA VI logo image below it",
+      "text_y": "rows 123-188 px (0.064-0.098), centre ~0.08; x 160-923 px (0.15-0.85), centred",
+      "text_size": "~68 px font (span 65 px including descender), bold / semibold, sentence case, 1 line",
+      "logo": "x 0.225-0.775, y 0.117-0.35 (~594x450 px), behind the speaker's head (the cap covers its lower half)",
+      "visible": "0.0-4.05 s"
+    },
+    "section_chip": {
+      "what": "'Step 1: Assets', 'Step 2: Copywriting', 'Step 3: Build'",
+      "box": "x ~0.30-0.70 (fits the text), y 61-169 px (0.032-0.088); square corners; fill dark grey ~#262626 at ~80% opacity (sampled #363636 over the room)",
+      "text": "white, semibold, ~53 px font, sentence case, 1 line, horizontal padding ~30 px",
+      "behaviour": "held for the whole section; replaced by the next step"
+    },
+    "checklist_chips": {
+      "what": "4 stacked chips: '[check] Pattern interrupt', '[check] On theme for GTA', '[check] On brand', '[check] Black Friday offer'",
+      "box": "each sized to its text, centred on x=0.5. Chip 1 x 294-785 px; chip height 94 px; pitch 120 px (gap ~26 px); first chip top y~30 px (0.016). Square corners. Same dark fill ~#262626 at ~80% (fit from 2 backgrounds: #30302B over #5A554E, #4F5355 over white).",
+      "checkbox": "green square #02BF72 (median sample), ~41 px, black tick, ~8 px left inset; it looks like an emoji-style icon, not Apple's white-tick emoji",
+      "text": "white, bold/semibold, ~50 px font, sentence case"
+    },
+    "captions": {
+      "y_centre": "0.749 (rows 1405-1473 px at 1920). Fixed position in every frame measured.",
+      "size": "~71 px font (glyph span 68 px at 1920). Big.",
+      "weight": "bold",
+      "case": "as spoken, lowercase starts mid-sentence ('so here's our', 'of waiting GTA'), proper nouns capitalised (GTA, Claude, Wispr Flow, Nano Banana Pro, Figma, Black Friday). Numbers as digits ('After 13 years', '6 is finally'). No punctuation.",
+      "colour": "#FFFFFF",
+      "stroke_shadow_box": "no box, no stroke; slight soft shadow at most (the background is mostly dark so it barely shows)",
+      "words_per_caption": "2-3, one line, width 0.43-0.53 of frame",
+      "change": "hard swap (60 fps strip: no fade or scale). 90 swaps in 64 s = 1.4 per s. Median -0.04 s relative to the word start. Chunking is mechanical ('of waiting GTA' / '6 is finally' splits 'GTA 6'), so these are auto-captions. HIDDEN during the phone takeover 54.9-62.85."
+    },
+    "overlay_zone": "Every screenshot and card sits in y 0.03-0.55, x 0.02-0.97, centred, behind the head. Nothing goes below the chin except the phone mockup."
+  },
+  "palette": {
+    "caption_and_titles": "#FFFFFF",
+    "chip_fill": "~#262626 @ ~80% (reads #30302B-#3D3D3D over the room)",
+    "check_green": "#02BF72",
+    "ui_card_dark": "#111111 (Nano Banana Pro card), placeholder tiles #222124",
+    "status_orange": "#DCA062 ('Generating 2/4'); 'Done' is green",
+    "whatsapp_dark_green_bubble": "#183127-ish dark-mode WhatsApp",
+    "gta_logo": "purple-pink gradient #6357C3 / #7258C5 into pink-orange",
+    "scene": "warm tungsten skin and desk, dark hoodie, cool window light on the right"
+  },
+  "type": "Captions, title and chips share one neo-grotesk: bold, single-storey 'g', double-storey 'a', straight-tail 'y'. It is consistent with the Instagram Edits text and caption tool (Instagram Sans-like). Auto-captions give it away (mechanical 3-word chunks). The square-cornered translucent dark text background matches a text-tool 'background' style. The UI cards (Nano Banana Pro panel, 'Prompt' pill) are custom-built mockups, not native text.",
+  "shots": [
+    {"t0": 0.0, "t1": 0.2, "notes": "tighter framing (face larger) for 12 frames, then a cut to the normal framing: a micro punch-out opening"},
+    {"t0": 0.2, "t1": 0.77, "notes": "jump cut at 0.77 between 'years' and 'of'"},
+    {"t0": 0.77, "t1": 3.77, "notes": ""},
+    {"t0": 3.77, "t1": 7.7, "notes": "chat screenshot section"},
+    {"t0": 7.7, "t1": 10.2, "notes": ""},
+    {"t0": 10.2, "t1": 13.53, "notes": "checklist builds"},
+    {"t0": 13.53, "t1": 17.3, "notes": ""},
+    {"t0": 17.3, "t1": 21.0, "notes": "Step 1 begins (a small reframe: background shifts ~1.3% vertically)"},
+    {"t0": 21.0, "t1": 29.6, "notes": "longest take, 8.6 s, covered by 5 overlay changes"},
+    {"t0": 29.6, "t1": 34.0, "notes": ""},
+    {"t0": 34.0, "t1": 38.1, "notes": "Step 2"},
+    {"t0": 38.1, "t1": 46.4, "notes": "hero / bridge / CTA cards"},
+    {"t0": 46.4, "t1": 50.57, "notes": "GTA logo callback"},
+    {"t0": 50.57, "t1": 54.9, "notes": "Step 3"},
+    {"t0": 54.9, "t1": 62.6, "notes": "phone takeover over a dimmed speaker (a cut is hidden under it)"},
+    {"t0": 62.6, "t1": 64.57, "notes": "CTA talking head"}
+  ],
+  "jump_cut_rate": "14 cuts in 64.6 s (one every ~4.6 s). Almost every cut coincides with an overlay change, so the overlays hide the jumps.",
+  "graphics": [
+    {"t_in": 0.0, "t_out": 4.05, "landing_word": "from frame 0; out at the end of 'two days time' (time 3.90)", "what": "hook title 'Designing an email for' + GTA VI logo PNG", "size_pos": "text y0.064-0.098; logo x0.225-0.775, y0.117-0.35, behind head", "radius": "n/a (logo is a cut-out PNG)", "shadow": "none visible", "entrance": "already on at frame 0 (frame 0 is ~60% opacity, so a ~2-frame fade-in)", "exit": "opacity fade ~0.1 s (half at 4.05, gone at 4.1)", "motion_while_on": "none"},
+    {"t_in": 4.58, "t_out": 9.27, "landing_word": "'my clients' (my 4.66) -0.08 s; out on 'building an email' (email 9.40)", "what": "WhatsApp dark-mode chat screenshot: 'Also opinions on a GTA6 themed email?...' with the client's replies", "size_pos": "x0.11-0.885, y0.03-0.516, behind head", "radius": "~20 px (screenshot corners)", "shadow": "none", "entrance": "opacity fade 4.58-4.68 (~0.1 s)", "exit": "fade 9.23-9.30", "motion_while_on": "none"},
+    {"t_in": 10.23, "t_out": 17.05, "landing_word": "chip 1 'Pattern interrupt' lands on 'crazy' (10.32), 0.44 s BEFORE 'pattern' (10.67)", "what": "checklist chip 1 of 4", "size_pos": "top chip, y~30-124 px", "radius": 0, "shadow": "none", "entrance": "opacity fade ~0.07 s (10.233 -> 10.30)", "exit": "all 4 chips fade together ~0.07 s at 17.0-17.07, right after 'offer' (17.01)", "motion_while_on": "none"},
+    {"t_in": 12.03, "t_out": 17.05, "landing_word": "'theme' (12.09) -0.06 s", "what": "chip 2 'On theme for GTA'", "size_pos": "+120 px below chip 1", "radius": 0, "shadow": "none", "entrance": "fade 12.03-12.13 (0.1 s)", "exit": "with the group", "motion_while_on": "none"},
+    {"t_in": 13.63, "t_out": 17.05, "landing_word": "'brand' (13.73) -0.1 s", "what": "chip 3 'On brand'", "size_pos": "+240 px", "radius": 0, "shadow": "none", "entrance": "fade 13.63-13.73", "exit": "with the group", "motion_while_on": "none"},
+    {"t_in": 16.2, "t_out": 17.05, "landing_word": "'Black' (16.23) ~0 s (sheet accuracy ±0.12)", "what": "chip 4 'Black Friday offer'", "size_pos": "+360 px", "radius": 0, "shadow": "none", "entrance": "fade", "exit": "with the group", "motion_while_on": "none"},
+    {"t_in": 17.33, "t_out": 33.95, "landing_word": "'Step' (17.43) -0.1 s, on the jump cut at 17.3", "what": "section chip 'Step 1: Assets'", "size_pos": "x0.30-0.70, y0.032-0.088", "radius": 0, "shadow": "none", "entrance": "fade ~0.07 s", "exit": "replaced by 'Step 2: Copywriting' at 33.9-34.0 (crossfade, on the cut at 34.0)", "motion_while_on": "none"},
+    {"t_in": 18.03, "t_out": 20.9, "landing_word": "image 1 on 'generating' (18.06), image 2 on 'all' (18.60) at 18.63, images 3-4 on 'assets' (19.08) at ~19.0", "what": "2x2 grid of the generated GTA-style assets (bikers, sunset roads)", "size_pos": "x0.035-0.96, y0.115-0.45; each tile ~0.46 wide", "radius": "~16 px", "shadow": "none", "entrance": "each tile opacity-fades ~0.07 s, staggered ~0.4-0.6 s (one per stressed word)", "exit": "fade at 20.9, just before the cut at 21.0", "motion_while_on": "none"},
+    {"t_in": 20.9, "t_out": 22.2, "landing_word": "'go into Claude' (go 21.06, Claude 21.34) -0.16/-0.44 s", "what": "Claude desktop window, dark, 'Let's have a think' prompt box", "size_pos": "x0.04-0.955, y0.13-0.46", "radius": "~20 px", "shadow": "none", "entrance": "fade", "exit": "crossfade 22.17-22.27 into the next", "motion_while_on": "none"},
+    {"t_in": 22.2, "t_out": 23.8, "landing_word": "'whisper' (22.20) 0.0 s", "what": "Wispr Flow app window (white UI)", "size_pos": "x0.04-0.96, y0.13-0.456", "radius": "~20 px", "shadow": "none", "entrance": "crossfade ~0.1 s", "exit": "crossfade 23.77-23.83", "motion_while_on": "none"},
+    {"t_in": 23.8, "t_out": 27.5, "landing_word": "'ideas' (23.58) +0.22 s", "what": "SpongeBob 'writing with pencil' meme still (comic beat for brainstorming)", "size_pos": "x0.17-0.82, y0.118-0.548", "radius": "~0 (rectangular still)", "shadow": "none", "entrance": "crossfade", "exit": "fade ~27.5", "motion_while_on": "none"},
+    {"t_in": 27.55, "t_out": 29.55, "landing_word": "'then I'm going to' (27.44)", "what": "mini Claude window (left, x0.03-0.46) + 'Nano Banana Pro' pill with banana emoji (right, x0.54-0.97), both y~0.135-0.21; then a white 'Prompt' pill (pencil-and-paper emoji) appears on the Claude window at 27.87 ('take' 27.84) and FLIES in an arc up and right onto the Nano Banana pill, landing ~28.7 ('Claude gives' 28.74)", "size_pos": "top band", "radius": "pill ~ full-round (Prompt), cards ~16 px", "shadow": "subtle on the Prompt pill", "entrance": "cards fade in ~0.15 s; the pill pops in, then travels ~0.8 s in an arc (rises ~0.03 of frame height, eases into the target)", "exit": "everything fades ~0.1 s at 29.5, then the cut at 29.6", "motion_while_on": "the Prompt pill's arc is the only real motion graphic in the reel"},
+    {"t_in": 29.65, "t_out": 33.77, "landing_word": "'hand these to' (hand 29.61); counter runs through 'Nanobanana Pro... get everything we need' (30.3-32.7)", "what": "custom 'Nano Banana Pro' generation panel: title left, orange status 'Generating 0/4' right, 4 empty tiles that fill one by one with the assets; the status ticks 1/4, 2/4, 3/4, then green 'Done'", "size_pos": "x0.03-0.97, y0.094-0.279", "radius": "~30 px panel, ~12 px tiles", "shadow": "none visible", "entrance": "fade on the cut at 29.6", "exit": "fade 33.73-33.80 after 'generating' (33.55)", "motion_while_on": "tile fills at ~30.25 / ~31.0 / ~31.5 / ~32.2 (one every ~0.6 s); 'Done' at ~32.25"},
+    {"t_in": 38.35, "t_out": 41.53, "landing_word": "'hero' (38.45) -0.1 s", "what": "hero card: Batman still + label chip 'Hero' (superhero emoji) overlapping the card's top edge, centred on the frame", "size_pos": "card x0.017-0.72, y0.108-0.396; label y~0.105-0.14 at x=0.5", "radius": "~16 px", "shadow": "none", "entrance": "fade 38.33-38.5", "exit": "fade 41.5", "motion_while_on": "none"},
+    {"t_in": 41.65, "t_out": 43.0, "landing_word": "'bridge' (41.88) -0.23 s", "what": "bridge card: Golden Gate photo + label chip 'Bridge' (bridge emoji)", "size_pos": "x0.107-0.89, y0.13-0.41", "radius": "~16 px", "shadow": "none", "entrance": "fade ~0.07 s", "exit": "fade ~0.07 s", "motion_while_on": "none"},
+    {"t_in": 43.15, "t_out": 46.27, "landing_word": "'call' (43.26) -0.1 s", "what": "CTA card: stock man shouting into a megaphone on white + label chip 'Call to action' (megaphone emoji)", "size_pos": "x0.14-0.86, y0.12-0.39", "radius": "~16 px", "shadow": "none", "entrance": "fade", "exit": "fade 46.23-46.3, after 'offer' (46.04)", "motion_while_on": "none"},
+    {"t_in": 47.45, "t_out": 50.45, "landing_word": "'GTA' (47.52) -0.07 s", "what": "GTA VI logo CALLBACK (same asset and slot as the hook)", "size_pos": "x0.23-0.76, y0.107-0.333, behind head", "radius": "n/a", "shadow": "none", "entrance": "fade ~0.15 s", "exit": "fade on 'end' (50.46)", "motion_while_on": "none"},
+    {"t_in": 50.57, "t_out": 54.8, "landing_word": "'Then once I've got' (50.80) -0.23 s, on the cut", "what": "section chip 'Step 3: Build'", "size_pos": "same slot as Step 1/2", "radius": 0, "shadow": "none", "entrance": "on the cut", "exit": "fade ~54.8 as the phone arrives", "motion_while_on": "none"},
+    {"t_in": 51.13, "t_out": 52.85, "landing_word": "'copy' (51.36) / 'assets' (52.05)", "what": "two wide asset images side by side (left 51.13, right 51.33)", "size_pos": "x0.03-0.97, y0.12-0.27", "radius": "~12 px", "shadow": "none", "entrance": "staggered fades 0.2 s apart", "exit": "crossfade into the Figma shot", "motion_while_on": "none"},
+    {"t_in": 52.85, "t_out": 54.75, "landing_word": "'piece the email' (piece 53.09) -0.24 s", "what": "Figma canvas screenshot: email frame selected (blue handles) + asset frames", "size_pos": "x0.10-0.90, y0.118-0.387", "radius": "~12 px", "shadow": "none", "entrance": "crossfade ~0.2 s", "exit": "fade", "motion_while_on": "none"},
+    {"t_in": 54.9, "t_out": 62.75, "landing_word": "slides in on 'Figma.' (54.55) -> lands on 'And there we have it' (55.03); leaves after 'as well' (62.39)", "what": "iPhone mockup (black bezel, dynamic island) showing the finished POV Mounts Black Friday email, scrolling top to bottom", "size_pos": "x0.17-0.83 (0.66 wide), y0.086-0.85, centred, IN FRONT of the speaker", "radius": "phone corners ~0.1 x phone width", "shadow": "none visible; the background is dimmed instead", "entrance": "slide up from below the frame, 54.93 -> ~55.15 (~0.25 s), ease-out with a small settle; at the same time the whole speaker plate dims (background luma 75 -> 48, i.e. ~35-40% black over ~0.35 s); captions and the Step 3 chip are removed", "exit": "slide down 62.57-62.75 (~0.2 s, ease-in), dim lifts 62.5-62.85, caption returns at ~62.85-63.0 ('let me know' 62.95)", "motion_while_on": "steady vertical scroll of the long email inside the screen from ~55.3 to ~61.8 (~6.5 s for the whole email: hero, product rows, tiered-discount bar, footer), and a slight drift of the phone position"}
+  ],
+  "transitions": "Jump cuts (hard) for the speaker; every overlay uses a fast opacity fade or crossfade of ~0.07-0.15 s (4-9 frames at 60 fps); the phone slides vertically. No whip pans, no zoom transitions, no flashes.",
+  "camera": {
+    "handheld": "NO. Phase-correlation shift of the background is 0 px on all but 3 frames (the cuts at 17.3, 34.0 and 50.57, ~1.3% vertical reframes). It is a locked-off camera.",
+    "punch_ins": "Opening 0-0.2 s is tighter, then a cut to the wider framing. Some cuts change the framing slightly (17.3, 34.0, 50.57). No animated zooms."
+  },
+  "sound": {
+    "music": "Likely a quiet music bed: sustained tonal partials at 1-4 kHz run through the whole spectrum, and speech gaps sit at -24..-34 dBFS (overall -16.5). Unconfirmed by ear.",
+    "sfx": "No obvious whooshes or pops at the overlay entrances in the spectrum (no broadband spikes aligned to 10.23 / 12.03 / 13.63 / 55.0). Unconfirmed."
+  },
+  "hook": "0-4.1 s: from frame 0 a white title 'Designing an email for' sits above the GTA VI logo, which tucks behind his cap. Spoken: 'After 13 years of waiting, GTA 6 is finally coming out in two days time'. A 0.2 s tighter opening frame, then cuts at 0.2 and 0.77. Big bold captions from 0.1 s. At 4.05 the title and logo fade, and at 4.58 the client's WhatsApp approval screenshot fades in as proof ('one of my clients just approved...').",
+  "cta": "62.6-64.57: the phone slides away, the dim lifts and he says 'Let me know what you think in the comments.' (62.95-64.35) with captions only. No end card, no keyword CTA. The real payoff is the phone scroll just before it (54.9-62.75).",
+  "blender_notes": [
+    "Layer stack (back to front): 1) background plate (speaker clip), 2) overlay image planes, 3) the speaker MATTE (same clip with an alpha matte: person only, cap included), 4) captions, title chips, checklist chips, 5) phone mockup plus a full-frame black dimmer plane. The matte (layer 3) is what makes logos and cards sit behind his head. Export it from the editor as an RGBA sequence (e.g. RVM/Robust Video Matting or a segmentation pass) and put it on a plane at the same transform as the plate.",
+    "Ortho camera 1080x1920. Overlay cards are image planes with an emission shader and rounded corners: use a Rounded Rectangle mask via a Geometry Nodes 'curve rectangle fillet' or a Principled BSDF alpha from a 2D SDF node group. Radius ~16 px for screenshots, 0 for chips.",
+    "Fade timing at 60 fps: in 4-6 frames (0.07-0.1 s), linear or ease-out; out 4-6 frames. Key the IN frame ~0.1 s (6 frames) before the word start it illustrates (median -0.1 s across 15 overlays).",
+    "Checklist chips: a text object plus a plane behind it (#262626, alpha 0.8, square corners), sized with Geometry Nodes text bounds + padding (h 30 px, v 22 px). Green checkbox: a 41 px plane #02BF72 with a tick curve in #000. Stack pitch 120 px, add one per line on its word, fade in 4 frames; remove all at once.",
+    "Section chip ('Step 1: Assets'): the same construction, centred at y=115 px (0.06), semibold 53 px. Crossfade to the next step on a cut.",
+    "'Prompt' pill flight: an Empty with a Follow Path constraint on a Bezier arc from the Claude window centre (x0.25, y0.17) to the Nano Banana pill (x0.75, y0.17), arc peak ~60 px above; offset 0->100 over ~48 frames (0.8 s at 60 fps), ease in-out; scale-pop at spawn 0 -> 1.1 -> 1.0 in 8 frames.",
+    "Generation panel: a dark plane #111111 with radius 30 px, 4 tile planes #222124 radius 12 px; swap each tile's image texture on frames 1815/1860/1890/1935 (30.25/31.0/31.5/32.25 s); the status text 'Generating n/4' is in #DCA062 and the final 'Done' is green.",
+    "Phone takeover: a phone model (or a PNG bezel plane) with a screen plane whose UV offset animates for the scroll (the email texture is tall; scroll ~6.5 s linear after a 0.3 s hold). Entrance: location y from -1.1 frame height to final in 15 frames (0.25 s) with an ease-out back (overshoot ~2%). Dimmer: a full-frame black plane behind the phone, alpha 0 -> 0.38 over 20 frames. Exit mirrored over 12 frames, ease-in.",
+    "Captions: bold 71 px white at y=1439 px (0.749), hard-swapped every ~0.7 s; hide them for the whole phone section."
+  ],
+  "open_questions": [
+    "Is there a music bed? The spectrum suggests a quiet tonal bed. Needs a listen.",
+    "Are the overlay fades pure opacity, or do they carry a small scale (~3-5%)? At 10-30 fps they read as pure opacity.",
+    "Chip 4 ('Black Friday offer') entrance is only known to ±0.12 s (sheet accuracy).",
+    "The jump at 0.2 s: a cut from a tighter take, or a digital punch-out? The framing differs by ~15%."
+  ]
+}

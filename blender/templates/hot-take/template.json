@@ -1,0 +1,84 @@
+{
+  "name": "hot-take",
+  "version_note": "v1 2026-12-11: split out of storyboards/hot-take/stills.py (v2 paper-burn look, the 2026-12-03 render). Same scene, every look/timing number moved here. Frame numbers below are on the 120-frame base timeline and are rescaled when 'frames' changes.",
+  "fps": 30,
+  "frames": 120,
+  "base_frames": 120,
+  "aspect": [1080, 1920],
+
+  "text": {
+    "comment": "one entry per line, top to bottom. Lines are centred and spaced line_gap apart (metres, frame is 3.0 m tall). Text wider than max_width_m is scaled down to fit.",
+    "lines": ["HOT", "TAKE"],
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "font_comment": "PLACEHOLDER font (Arial Black) until the user picks the series font. Absolute path, a path relative to this folder, or a bare file name in C:/Windows/Fonts.",
+    "size": 0.52,
+    "line_gap": 0.60,
+    "extrude": 0.006,
+    "max_width_m": 1.45
+  },
+
+  "colours": {
+    "comment": "linear RGB 0-1",
+    "paper": [0.74, 0.60, 0.38],
+    "scorch": [0.30, 0.15, 0.05],
+    "char": [0.02, 0.012, 0.008],
+    "ember_edge_dark": [0.6, 0.05, 0.0],
+    "ember_edge_hot": [1.0, 0.38, 0.04],
+    "ember_particles": [1.0, 0.22, 0.02],
+    "smoke": [0.16, 0.155, 0.15],
+    "smoke_flow": [0.3, 0.29, 0.28],
+    "flame_low": [0.25, 0.01, 0.0],
+    "flame_mid": [1.0, 0.22, 0.01],
+    "flame_high": [1.0, 0.45, 0.08],
+    "world": [0.02, 0.02, 0.025]
+  },
+
+  "burn": {
+    "comment": "Seeds are in metres for the default HOT/TAKE layout (ref_bbox = its x/z extent); for other text they are stretched to the new text's extent. reveal: [x, z, frame start, frame end, end radius]. burn: [x, z, scorch start, fully grown, end radius].",
+    "ref_bbox": [-0.5628, 0.5542, -0.4479, 0.4244],
+    "noise_scale": 4.0,
+    "noise_amp": 0.09,
+    "ember_width": 0.022,
+    "scorch_width": 0.11,
+    "ember_strength": 7.0,
+    "reveal": [[-0.32, 0.32, 1, 20, 0.75], [0.25, 0.28, 3, 21, 0.75], [0.30, -0.32, 4, 22, 0.75], [-0.25, -0.28, 6, 22, 0.75]],
+    "burn": [[0.05, -0.29, 40, 90, 0.72], [-0.30, 0.33, 50, 90, 0.62], [0.44, 0.30, 56, 90, 0.5], [-0.46, -0.33, 58, 90, 0.5]]
+  },
+
+  "fire": {
+    "comment": "Mantaflow fire + smoke off the burning band. Frames on the base timeline.",
+    "on": 46,
+    "peak": 74,
+    "off": 94,
+    "flame_emission": 70.0,
+    "flame_emission_TODO": "OPEN CREATIVE DECISION (user's call pending since 2026-12-03): flames kept faint like the AE ref. Raise this (and fuel at peak) for bigger flames once the user decides. Past ~90 AgX blows it to white.",
+    "fuel_peak": 5.0,
+    "smoke_density": 12.0,
+    "dissolve_speed": 90,
+    "resolution": 150,
+    "resolution_comment": "fluid voxel resolution; 150 = the final render, 64 is fine for tests"
+  },
+
+  "embers": {
+    "density": 450.0,
+    "life_frames": [8.0, 30.0],
+    "radius": 0.0022,
+    "emission": 14.0,
+    "emission_comment": "keep low (~14) or AgX turns embers white"
+  },
+
+  "camera": {"lens_mm": 85, "frame_height_m": 3.0, "distance_m": 10.0, "push_in": 0.03, "height_m": -0.25},
+
+  "render": {
+    "engine": "CYCLES",
+    "samples": 32,
+    "denoise": true,
+    "device": "OPTIX"
+  },
+
+  "todo": [
+    "font: placeholder Arial Black until the user picks the series font (set text.font)",
+    "fire.flame_emission: flames intensity is an open creative decision (kept faint)",
+    "smoke clears by ~3.2 s (wanted ~3.7 s at one point); not changed"
+  ]
+}

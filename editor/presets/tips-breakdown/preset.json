@@ -1,0 +1,107 @@
+{
+  "name": "tips-breakdown",
+  "label": "Tips breakdown",
+  "extends": "default",
+  "format": "16:9",
+  "status": "built",
+  "about": "M31 (long-form family): a 16:9 list video (tips, mistakes, steps; 2-10 points) built like a top educational channel: a trailer-dense intro, a chapter marker on each point, side text beside the speaker, impact words, punch-ins of 8-12 % on sentence starts alternating wide / tight. Each video draws a seeded look (chapter marker, side-text card, impact style, punch level) that avoids the last two videos' picks (engine/lib/looks.mjs, benefic look). Written from the study notes (docs/planning/edit-studio-study/D-longform-clips-carousels.md §1.2).",
+  "looks": {
+    "chapter": [
+      "rail",
+      "deck",
+      "pill",
+      "drum",
+      "grid"
+    ],
+    "card": [
+      "glass",
+      "post",
+      "notes",
+      "bubble"
+    ],
+    "impact": [
+      "stack",
+      "outline",
+      "box"
+    ],
+    "punch": [
+      1.08,
+      1.1,
+      1.12
+    ]
+  },
+  "notReproduced": [
+    "3D chapter markers (the five variants are flat 2D: rail, deck, pill, drum, grid)",
+    "the look's motion (blur / slide / wipe / pop) and full-screen entrance (blur / zoom / wipe) keys: each template keeps its own entrance",
+    "full-screen diagrams on a dark stage with an accent floor glow and arc (use the M24 / M30 full-screen graphics for a mechanism)",
+    "impact words on the chest (16:9 overlays sit beside the speaker: float / panel)",
+    "stem-matched word timing from text (Benefic anchors every item to a word number)"
+  ],
+  "card": {
+    "kind": "long",
+    "aspect": "16:9",
+    "blurb": "A YouTube list video: a busy trailer-style intro, a chapter marker on each point, side text and impact words beside you, punch-ins alternating wide and tight. Each video gets its own look, never the same as the last two.",
+    "say": "edit this as tips-breakdown",
+    "tags": [
+      "long",
+      "list",
+      "teaching"
+    ],
+    "cues": [
+      "a list video: tips, mistakes, steps, examples",
+      "you say \"number one\", \"next\", \"lastly\"",
+      "a series where each episode should look a little different"
+    ],
+    "lends": [
+      "pacing",
+      "tokens"
+    ],
+    "mixConflicts": [
+      "its chapter markers and side text sit beside the speaker: a caption look there clashes"
+    ],
+    "pace": "fast",
+    "paceNote": "intro: a graphic every 4-6 s; body: one every 12-20 s with plain stretches; a punch on most sentence starts.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "chapmark",
+          "variant": "deck",
+          "params": {
+            "n": 1,
+            "of": 3
+          },
+          "items": [
+            [
+              "Alta",
+              0.3
+            ]
+          ],
+          "on": 0.4,
+          "off": 3
+        },
+        {
+          "template": "sidetext",
+          "variant": "glass",
+          "items": [
+            [
+              "The pattern",
+              0.2
+            ],
+            [
+              "One feature",
+              0.8
+            ],
+            [
+              "A little bit of proof",
+              1.5
+            ]
+          ],
+          "on": 3.6,
+          "off": 7.6
+        }
+      ],
+      "stillT": 5.8
+    }
+  }
+}

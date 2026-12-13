@@ -1,0 +1,214 @@
+{
+  "id": "remora",
+  "name": "Remora Associates",
+  "created": "2026-12-01T10:23:40.203Z",
+  "brand": {
+    "brandName": "Remora Associates",
+    "asked": [
+      "brandName",
+      "accent",
+      "accent2",
+      "display",
+      "caption"
+    ]
+  },
+  "design": {
+    "colors": {
+      "accent": "#C571D8",
+      "accent2": "#581D5B",
+      "ink": "#F5F0F6",
+      "paper": "#0D070E",
+      "muted": "#AD9FB1",
+      "stroke": "#000000"
+    },
+    "fonts": {
+      "display": {
+        "family": "Manrope",
+        "fallback": "Arial, sans-serif"
+      },
+      "text": {
+        "family": "DM Sans",
+        "fallback": "Arial, sans-serif"
+      },
+      "caption": {
+        "family": "DM Sans",
+        "fallback": "Arial, sans-serif"
+      }
+    },
+    "fontFiles": [
+      {
+        "family": "Manrope",
+        "file": "Manrope-Variable.ttf",
+        "weight": "100 900"
+      },
+      {
+        "family": "DM Sans",
+        "file": "DMSans-Variable.ttf",
+        "weight": "100 900"
+      }
+    ],
+    "css": {
+      "card": "rgba(13,7,14,0.86)",
+      "line": "rgba(245,240,246,0.14)",
+      "field": "radial-gradient(110% 80% at 12% 0%, rgba(88,29,91,0.55) 0%, rgba(88,29,91,0) 60%), linear-gradient(170deg, #211623 0%, #0D070E 100%)"
+    },
+    "calm": true
+  },
+  "source": {
+    "figma": "LOGO file, EMAIL BRAND KIT page (01 Color, 02 Typography)",
+    "at": "2026-12-01",
+    "tokens": {
+      "bg/ground": "#0D070E",
+      "bg/header": "#FFFFFF",
+      "bg/card": "#170D1A",
+      "bg/deep": "#211623",
+      "text/primary": "#F5F0F6",
+      "text/muted": "#AD9FB1",
+      "text/note": "#C571D8",
+      "text/ink": "#581D5B",
+      "action/glow": "#6D2F75",
+      "action/on-glow": "#FAF7FB",
+      "action/outline": "rgba(255,255,255,0.09)",
+      "motif/accent": "#581D5B",
+      "motif/black": "#000000"
+    },
+    "fonts": {
+      "headings": "Manrope Bold",
+      "body": "DM Sans"
+    }
+  },
+  "contrast": {
+    "doc": "CONTRAST.md (Short Form Academy contrast: message + visual), measured 2026-12-03",
+    "pairs": [
+      {
+        "fg": "#F5F0F6",
+        "bg": "#0D070E",
+        "ratio": 17.72,
+        "use": "captions, body, title text on dark"
+      },
+      {
+        "fg": "#0D070E",
+        "bg": "#F5F0F6",
+        "ratio": 17.72,
+        "use": "title-text block (default)"
+      },
+      {
+        "fg": "#AD9FB1",
+        "bg": "#0D070E",
+        "ratio": 7.94,
+        "use": "versus belief side, small labels"
+      },
+      {
+        "fg": "#C571D8",
+        "bg": "#0D070E",
+        "ratio": 6.38,
+        "use": "versus reality side, emphasis, numbers"
+      },
+      {
+        "fg": "#FAF7FB",
+        "bg": "#6D2F75",
+        "ratio": 8.54,
+        "use": "button, alt title block"
+      },
+      {
+        "fg": "#F5F0F6",
+        "bg": "#581D5B",
+        "ratio": 10.72,
+        "use": "text on a purple block"
+      },
+      {
+        "fg": "#C571D8",
+        "bg": "#581D5B",
+        "ratio": 3.86,
+        "use": "large text only"
+      },
+      {
+        "fg": "#0D070E",
+        "bg": "#C571D8",
+        "ratio": 6.38,
+        "use": "text on an accent pill"
+      }
+    ],
+    "never": [
+      {
+        "fg": "#581D5B",
+        "bg": "#0D070E",
+        "ratio": 1.65,
+        "why": "core purple as text, numbers or thin lines on the dark ground: unreadable; fill/ribbon/glow only"
+      },
+      {
+        "fg": "#F5F0F6",
+        "bg": "#C571D8",
+        "ratio": 2.78,
+        "why": "light text on an accent pill: use paper #0D070E text on accent (6.38)"
+      }
+    ],
+    "titleText": {
+      "style": "block",
+      "bg": "#F5F0F6",
+      "fg": "#0D070E",
+      "alt": {
+        "bg": "#6D2F75",
+        "fg": "#FAF7FB"
+      },
+      "words": "3-5",
+      "rule": "brightest thing in the first frame"
+    },
+    "versus": {
+      "belief": {
+        "color": "#AD9FB1",
+        "weight": 400,
+        "strike": true,
+        "strikeOn": "the But"
+      },
+      "reality": {
+        "color": "#C571D8",
+        "weight": 800,
+        "scale": 1.08
+      },
+      "split": {
+        "beliefDesaturate": 0.6,
+        "realityOutline": "#C571D8"
+      }
+    },
+    "hookStun": {
+      "accentPopsPerFrame": 1,
+      "firstFrame": "differs from the feed in brightness or colour; never dark text on the dark ground"
+    },
+    "accent2Note": "design.colors.accent2 (#581D5B) reads 1.65:1 on paper: use accent #C571D8 for numbers until Matthew decides",
+    "message": [
+      {
+        "belief": "Good email marketers know what works",
+        "reality": "Most email agencies guess. Test it instead"
+      },
+      {
+        "belief": "A discount is the fastest way to sell",
+        "reality": "Discounts train customers to wait for the next sale"
+      },
+      {
+        "belief": "Open rate tells you an email worked",
+        "reality": "Judge on orders, not opens"
+      },
+      {
+        "belief": "The flow's attributed revenue is what it earned",
+        "reality": "Some would have bought anyway; a holdout shows what it added"
+      },
+      {
+        "belief": "Growth comes from new customers",
+        "reality": "The second sale is the cheap one; retention is where the money is"
+      },
+      {
+        "belief": "Personalise by guessing from behaviour",
+        "reality": "Ask at signup; zero-party data beats inference"
+      },
+      {
+        "belief": "Best practice is safe",
+        "reality": "Best practice is someone else's test result"
+      },
+      {
+        "belief": "Send more emails to make more money",
+        "reality": "More sends lower response per send"
+      }
+    ]
+  }
+}

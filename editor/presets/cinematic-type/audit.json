@@ -1,0 +1,10 @@
+{
+  "_about": "cinematic-type gates: never two windows of the same kind in a row (sameKindMax 1); every landed state holds 0.5 s; the first window by 1 s; every visible edit cut is a window edge or hidden by the framing.",
+  "gates": true,
+  "firstSwitch": 1,
+  "minHold": 0.5,
+  "sameKindMax": 1,
+  "joins": "must",
+  "textOffFace": true,
+  "coverage": true
+}

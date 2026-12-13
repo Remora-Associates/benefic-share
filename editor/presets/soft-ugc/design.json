@@ -1,0 +1,44 @@
+{
+  "_locked": true,
+  "_about": "soft-ugc: measured (benefic style) + analysts (captions-type.answer.json), verified. Only what differs from presets/default/design.json.",
+  "captions": {
+    "on": true,
+    "look": "pop",
+    "size": {
+      "9:16": 70
+    },
+    "maxWords": 7,
+    "maxChars": {
+      "9:16": 16
+    },
+    "maxLines": 3,
+    "case": "none",
+    "weight": 600,
+    "stroke": 0,
+    "shadow": 14,
+    "box": "none",
+    "position": "lower",
+    "y": 0.66,
+    "color": "ink",
+    "nowColor": "ink",
+    "emphColor": "ink",
+    "emphStyle": "serif",
+    "maxEmphasis": 1,
+    "lineHeight": 1.12,
+    "tracking": -0.01,
+    "_measured": "reference: centre 0.658 (10-90%: 0.226-0.69), ~58px on the shared estimator, 97% of frames, ~6.7 words a phrase, words appear as spoken, no outline, white only"
+  },
+  "fonts": {
+    "caption": {
+      "family": "Inter",
+      "fallback": "Arial, sans-serif"
+    },
+    "serif": {
+      "family": "Instrument Serif",
+      "fallback": "Georgia, serif"
+    }
+  },
+  "css": {
+    "shadow": "rgba(0,0,0,0.55)"
+  }
+}

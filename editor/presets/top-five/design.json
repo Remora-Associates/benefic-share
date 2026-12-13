@@ -1,0 +1,45 @@
+{
+  "_about": "top-five: the pack's medal colours for ranks 1-3 then two greys (the board badges read --gold/--silver/--bronze/--grey1/--grey2); short captions just above the board.",
+  "colors": {
+    "gold": "#FFD54A",
+    "silver": "#D9DDE3",
+    "bronze": "#E3A46F",
+    "grey1": "#8A8F98",
+    "grey2": "#5E636B"
+  },
+  "fontFiles": [
+    {
+      "family": "Inter",
+      "file": "Inter-Variable.ttf",
+      "weight": "100 900"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "InstrumentSerif-Regular.ttf",
+      "weight": "400"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "InstrumentSerif-Italic.ttf",
+      "weight": "400",
+      "style": "italic"
+    }
+  ],
+  "captions": {
+    "on": true,
+    "look": "plain-3-5",
+    "maxWords": 6,
+    "maxLines": 1,
+    "size": {
+      "9:16": 54
+    },
+    "weight": 700,
+    "stroke": 0,
+    "shadow": 16,
+    "case": "none",
+    "position": "auto",
+    "enter": "none",
+    "reveal": "phrase",
+    "_about": "3-6 words, one line, placed by the engine just above the board (they move with it) or under the chin"
+  }
+}

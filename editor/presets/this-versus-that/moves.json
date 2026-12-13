@@ -1,0 +1,22 @@
+{
+  "_about": "this-versus-that: every visible cut alternates the camera 100 % / 107 %, growing from the head top (anchor \"top\") so the head never rises into the chart; no slow pushes, no word steps.",
+  "rules": true,
+  "punchPerMin": 30,
+  "cycle": [
+    0.07
+  ],
+  "push": 0.07,
+  "shortClip": 0.6,
+  "longClip": 999,
+  "alternate": true,
+  "anchor": "top",
+  "wordSteps": {
+    "on": false
+  },
+  "opener": {
+    "on": true,
+    "dur": 0.6,
+    "scale": 1.07,
+    "blur": true
+  }
+}

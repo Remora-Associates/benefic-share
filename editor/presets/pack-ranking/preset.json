@@ -1,0 +1,85 @@
+{
+  "name": "pack-ranking",
+  "label": "Ranking (pack)",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "From the Creator Skill Pack skill \"ranking-format\" (its engine numbers, read from 4 files). M31: the S-F tier table is now reproduced with the M30 board engine (board variant \"tier\"): every tier on screen the whole list, each item card popping on its name and shrinking into its tier row.",
+  "source": {
+    "kind": "pack",
+    "skill": "ranking-format",
+    "sources": [
+      "C:/Users/User/.claude/skills/ranking-format/SKILL.md",
+      "C:/Users/User/.claude/skills/ranking-format/engine/rank_engine.py",
+      "C:/Users/User/.claude/skills/ranking-format/scripts/final.sh",
+      "C:/Users/User/.claude/skills/ranking-format/setup/questions.json"
+    ]
+  },
+  "notReproduced": [],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "A tier-list reel: an S-to-F table on screen the whole time, item cards dropping into their rows as you rank them.",
+    "say": "edit this ranking video",
+    "tags": [
+      "ranking",
+      "list",
+      "energetic",
+      "short"
+    ],
+    "cues": [
+      "you rank things",
+      "tier lists"
+    ],
+    "lends": [
+      "tokens"
+    ],
+    "mixConflicts": [
+      "its captions sit on the tier table: they do not lend"
+    ],
+    "pace": "normal",
+    "paceNote": "one board for the whole list; a card per ranked item.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "board",
+          "variant": "tier",
+          "layout": "top",
+          "items": [
+            [
+              "Alta",
+              0.4
+            ],
+            [
+              "Moku",
+              1.9
+            ],
+            [
+              "Snow",
+              3.4
+            ],
+            [
+              "Proof",
+              4.9
+            ]
+          ],
+          "params": {
+            "slots": [
+              "A",
+              "S",
+              "B",
+              "S"
+            ]
+          },
+          "on": 0.2,
+          "off": 7.8
+        }
+      ],
+      "stillT": 7
+    }
+  },
+  "reproduced": [
+    "M31: the S-F tier table and the cards that shrink into their row = the board template, variant \"tier\" (engine/gfx/boards.js); kinds tier / tierlist"
+  ]
+}

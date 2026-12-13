@@ -1,0 +1,76 @@
+{
+  "ref": "ref-2",
+  "igId": "Df2G2rni8jK",
+  "file": "presets/tristanjones/reference/ref-2.mp4",
+  "duration": 46.02,
+  "fps": "60 container; content changes every 2-3 frames (measured 0-0.5 s) = 25 fps edit timeline",
+  "resolution": "1440x2560 (9:16). px below at 1080x1920 unless marked @1440.",
+  "layout": "A line-art split",
+  "topic": "Black Friday tip 3: Change your pop-up - drop the 10%/15% mystery-discount pop-up, show the site-wide offer ('up to 35% off') with an email sign-up, capture the paid Black Friday traffic and retarget non-buyers by email",
+  "method": "4 fps contact sheets (7, all read) + reference hook sheet + 15 fps strips 0-2, 11-13, 28.6-30.6, 33.3-35.3 s + 30 fps strip 8.6-9.6 s (cut + screenshot entrance) + full-res frames at 0.6/11.6/17.5/30.6/34.0 s (numpy) + 60 fps frame-difference scan 0-0.5 s + speech-onset RMS of the WAV. TRANSCRIPT OFFSET: speech energy starts at 0.46 s, whisper puts 'Next' at 0.52, but the burned caption 'Next thing,' is up at 0.20 s and graphics also land 0.25-0.45 s before whisper times through the reel; leads below are given against whisper times, so subtract ~0.3 s of systematic caption lead when judging.",
+  "geometry": {
+    "split_seam": {"y_frac": 0.400, "y_px": 768, "notes": "identical to ref-1"},
+    "speaker_frame": {"bounds": "x 0-1, y 0-0.400 H", "framing": "same room/set as ref-1 (same day): cap, white tee, chest mic; shot 1 no laptop, title box over the lower chest; shot 2 (after 9.05) laptop lid across the bottom ~20%, person a little smaller", "headroom": "cap top ~0.03-0.04 H", "motion": "static; one jump cut at 9.05 s with a reframe"},
+    "title_box": {"text": ["Black Friday tip 3:", "Change Your Pop-up"], "bounds_frac": "x ~0.21-0.79 (box hugs text), y 0.306-0.385", "bounds_px": "y 587-740", "padding": "as ref-1 (~22 px top, ~30 px sides)", "corner_radius": 0, "fill": "#1B1B1B ~88%", "text_size": "cap 42 px, 2 lines, line pitch 64 px", "weight": "medium/semibold white", "case": "'Black Friday tip 3:' / 'Change Your Pop-up' (title case line 2, 'tip' lower-case)", "timing": "on from frame 0, gone at the 9.05 s camera cut (hard)"},
+    "caption": {"y_frac": "centre 0.456 (0.442-0.471)", "size": "cap ~44 px", "weight": "semibold", "colour": "#FFFFFF", "stroke_shadow_box": "none", "case": "as spoken incl. 'gonna', '10%', '35%', 'pop-up', 'site-wide', 'Meta'", "words_per_caption": "2-4 ('Next thing,', 'which is so important,', 'for absolutely all', 'of our brands,', '15% off pop-up form,')", "how_it_changes": "hard swap per phrase; blank in pauses (e.g. 26.4 s, 46.0 end)"},
+    "graphics_zone": {"bounds_frac": "y 0.51-0.84, x 0.08-0.87", "bounds_px": "y 980-1610", "notes": "phone outlines sit centred, ~0.30 W wide x 0.33 H tall when single"}
+  },
+  "palette": [
+    {"hex": "#080808", "where": "lower background"},
+    {"hex": "#FFFFFF", "where": "captions, title, phone outlines and pictograms"},
+    {"hex": "#00B951", "where": "solid green: 'Sitewide sale' awning banner and phone banner, 'Sign up' button, people/envelopes turned green, shop door, '=' sign (sampled 0,185,79-81)"},
+    {"hex": "#00B158-#00B759", "where": "green hand-drawn ellipse around '50% OFF' on the True Classic screenshot (sampled 0,181,88 / 0,183,89)"},
+    {"hex": "#CA3642 (#C93641-#D2374A)", "where": "red X crossing out the 10% pop-up screenshot and the 10%/15% phones (sampled 201,54,65 / 202,55,66)"},
+    {"hex": "#1B1B1B @ ~88%", "where": "title box"},
+    {"hex": "grey ~#6E6E6E", "where": "small labels ('Mystery discount', 'Your list', 'Ad')"}
+  ],
+  "type": {"caption": "same grotesk as ref-1 (Inter Display / Neue Haas Unica-like semibold)", "graphic_text": "'10% off', '15% off', '35% off' in bold sans white or green inside the phone; tag text green on black with green outline ('35% off' tag)"},
+  "shots": [
+    {"t0": 0.0, "t1": 9.05, "layout": "A split + title box", "notes": "speaker static; graphics = phone outline -> 4 phones -> 2 phones"},
+    {"t0": 9.05, "t1": 46.02, "layout": "A split, no title", "notes": "jump cut on '10%' (whisper 9.38); 37 s single shot, graphics carry all the pacing"}
+  ],
+  "graphics": [
+    {"id": "g1", "t_in": 0.07, "t_out": 4.25, "landing": "frame 2 of the reel (before 'Next' 0.52)", "what": "single phone outline with a pop-up wireframe inside: inner screen rect, 2 thin text lines, a rectangle (email field) and a pill (button)", "drawn": "white 3 px wobbly, phone corner radius ~25 px, earpiece dash at top; inner lines 2 px", "entrance": "phone outline traced as one continuous stroke starting top-right going down the right side, bottom, left side, top (0.07-0.33 s, ease-out); inner screen rect 0.6-0.73; text lines + field + pill 0.8-1.0", "motion_on": "static", "exit": "scales down/moves left as more phones are added (4.25)", "relation": "'pop-up form' wireframe; on screen before he says anything"},
+    {"id": "g2", "t_in": 4.25, "t_out": 7.4, "landing": "'absolutely all our brands' 4.44-5.74", "what": "row of 4 identical phone pop-up wireframes", "drawn": "same as g1, ~0.20 W each", "entrance": "first phone shrinks to the left (4.25), the others draw on left->right 4.5-5.25, ~0.25 s apart ('brands' 5.74)", "motion_on": "static", "exit": "swap 7.4", "relation": "'all our brands' = many"},
+    {"id": "g3", "t_in": 7.4, "t_out": 8.97, "landing": "'we're ditching their typical' 7.6-8.62", "what": "2 phone pop-up wireframes side by side", "entrance": "draw-on, second phone 7.4-7.6", "exit": "HARD out at 8.97 (empty for 1 frame) before the cut", "relation": "set-up for 'typical'"},
+    {"id": "g4", "t_in": 9.0, "t_out": 10.9, "landing": "'10% mystery discount' (whisper 9.38-10.40; caption up at 9.07)", "what": "REAL screenshot of a typical pop-up ('Unlock 10% Off / YOUR FIRST ORDER', email field, 'SIGN UP NOW', model photo) - landscape card x ~0.10-0.90 W", "drawn": "full colour, square corners, no border/shadow", "entrance": "slides in from the right edge 9.0-9.17 (~0.17 s, ease-out, small settle at the end), on the 9.05 camera cut", "motion_on": "red X drawn corner to corner over it at 10.25 on 'discount' 10.40 (lead 0.15): 2 red strokes ~4 px, each ~0.1 s", "exit": "swap 10.9", "relation": "the thing being ditched, real-world proof"},
+    {"id": "g5", "t_in": 10.9, "t_out": 12.6, "landing": "'15% off pop-up form' 11.46-12.18", "what": "two phone wireframes: left phone '10% off' bold white + grey 'Mystery discount' with red X; right phone '15% off'", "entrance": "phones draw on 10.9-11.1 with the left already crossed; '15% off' text fades in 11.0; second red X 12.4-12.5 on 'form' 12.18", "exit": "swap 12.6", "relation": "both typical offers crossed out"},
+    {"id": "g6", "t_in": 12.6, "t_out": 19.3, "landing": "'highlighting their store-wide offer on their pop-up form' 13.20-16.31; '=' on 'email-exclusive' 17.99", "what": "storefront (left) -> arrow -> phone (right). Awning turns into a solid green bar with black 'Sitewide sale'; the phone screen gets the same green 'Sitewide sale' banner; then a green '=' sign replaces the arrow", "drawn": "store white 3 px with scalloped awning; green bar #00B951 + tiny black bold text; '=' green 2 strokes", "entrance": "ground line 12.75 then store 12.9-13.4; green awning fill 14.0 on 'store-wide' 13.96 (lead 0); arrow + phone draw on 15.6-16.0 ('pop-up form' 15.87-16.31); banner in phone 16.25; '=' 18.0-18.25 ('email-exclusive offer' 17.99-18.81)", "motion_on": "static", "exit": "a horizontal line sweeps across the top (19.25) and the scene clears", "relation": "same offer on site and on pop-up"},
+    {"id": "g7", "t_in": 19.4, "t_out": 28.7, "landing": "'site-wide sale' 19.83 / '35% off' 21.43 / 'whack that on' 21.89 / 'email sign-up button' 23.81-24.49 / 'submit' 26.03", "what": "single phone outline (larger, centred) with inner screen; a green-outlined price tag '35% off' pops at top-right, moves INTO the phone and becomes big green '35% off' text; then email field rectangle and a pill button draw in; the button fills green 'Sign up'; a cursor/pointer line taps it with a small circle; a green hand-drawn check mark draws to the right", "drawn": "phone white 3 px; tag green outline 2 px + green text; field white 2 px; button solid #00B951 with black 'Sign up'; check ~5 px green stroke", "entrance": "phone outline traced 19.4-19.9 (~0.4 s); tag pop 21.25 (lead 0.2 vs '35%'); tag slides into screen 21.9-22.6 (~0.6 s ease-in-out) ending as text on 'pop-up' 22.49; field draws 23.5-23.75 ('email' 23.81); button outline 24.0, fill 24.25 ('button' 24.49); tap 25.75 + check draws 26.0 ('submit' 26.03, lead ~0)", "motion_on": "elements accumulate; check stays", "exit": "pushed out left by g8 slide-in 28.73", "relation": "the recommended pop-up, built piece by piece as he lists the parts"},
+    {"id": "g8", "t_in": 28.73, "t_out": 33.2, "landing": "'just saying' 28.75-28.98 / 'up to 35% off' 29.82-30.82", "what": "REAL screenshot of a True Classic Black Friday pop-up (dark card, 'Get Up To 50% OFF', email field, 'Continue')", "drawn": "full colour, x ~0.15-0.85 W, square corners", "entrance": "slides in from the right 28.73-28.8 (~0.1-0.15 s, ease-out); previous phone slides out left at the same time (push)", "motion_on": "green hand-drawn ellipse drawn around 'Get Up To 50% OFF' 29.33-29.4 (~0.1 s) - loose, overlapping start/end like a marker circle; green underline under the email field ~31.9 ('email submit sign' 31.68-32.30)", "exit": "swap 33.2", "relation": "real example of the advice"},
+    {"id": "g9", "t_in": 33.3, "t_out": 35.8, "landing": "'get you' 33.52 / 'really high opt-in rate' 34.09-34.63", "what": "grid 8 x 3 of person pictograms; ~70% of them turn green and get a small envelope icon above the head", "drawn": "white 2-3 px pictograms ~40 px tall; converted = green outline + tiny green envelope", "entrance": "pop in row by row left->right 33.3-33.63 (~1 icon per 1/60-1/30 s); conversions in random order 34.17-35.03", "exit": "swap 35.8", "relation": "opt-in rate as a population"},
+    {"id": "g10", "t_in": 35.8, "t_out": 39.8, "landing": "'all this Black Friday traffic' 35.93-36.75 / 'paying Meta loads' 38.09-39.34", "what": "ad card wireframe (image mountains + sun, text lines, button, tiny 'Ad' label) left; storefront right with green door; small queue of people walks to the door; '£' coins fall out of the ad card", "drawn": "white 3 px; door #00B951; coins = small circles with £", "entrance": "ad card + store draw 35.8-36.3; people + door 36.5; coins drop 38.0-39.5 (gravity, staggered)", "exit": "swap 39.8", "relation": "you pay Meta for the traffic"},
+    {"id": "g11", "t_in": 39.8, "t_out": 42.2, "landing": "'onto your list' 40.16-40.50 / 'capture them' 41.78", "what": "big envelope outline labelled grey 'Your list'; small green people drop into it from above; envelope turns green", "drawn": "envelope white 3 px -> #00B951 outline; label grey -> green", "entrance": "envelope traced 39.8-40.0; people fall in 40.25-41.5 staggered; turns green 41.75 on 'capture' 41.78 (lead 0)", "exit": "store slides/draws in over it 42.25", "relation": ""},
+    {"id": "g12", "t_in": 42.2, "t_out": 46.02, "landing": "'people that don't convert' 42.82-43.36 / 'retarget them with your emails' 44.51-45.53", "what": "storefront left on a ground line; people walk OUT of the door to the right; small envelopes drop onto each person; people + envelopes turn green", "drawn": "white 3 px; green #00B951", "entrance": "store draws 42.25-42.6; people exit 43.0-44.0; envelopes drop 44.25-44.9 ('retarget' 44.51); all green 45.25-45.5 ('emails' 45.53)", "exit": "end of reel (holds green state ~0.5 s)", "relation": "payoff"}
+  ],
+  "transitions": [
+    {"t": 4.25, "type": "re-layout inside a scene (phone shrinks to make room)", "duration": 0.25},
+    {"t": 8.97, "type": "hard clear (1 empty frame) + slide-in from right on the camera cut", "duration": 0.17},
+    {"t": 12.6, "type": "swap + draw-on", "duration": 0.1},
+    {"t": 19.25, "type": "line sweep across the top then new draw-on", "duration": 0.15},
+    {"t": 28.73, "type": "push: screenshot slides in from right while the phone scene exits left", "duration": 0.13},
+    {"general": "line-art scenes swap with a quick fade/clear and rebuild by draw-on; REAL screenshots always enter by sliding in from the right (and leave by a hard swap)."}
+  ],
+  "camera": {"zooms_punch_ins": "none", "shake": "none", "cuts": [9.05], "notes": "one jump cut; title removed there"},
+  "sound": {"music": "no", "sfx": "none visible in the spectrum", "loudness": "-14.2 LUFS, TP -0.8"},
+  "hook": {
+    "0.0-1.0": "split set from frame 0; title box 'Black Friday tip 3: / Change Your Pop-up'; graphics zone empty at frame 0, phone outline starts tracing at 0.07 s and has a pop-up wireframe inside by 1.0 s; caption 'Next thing,' from 0.2",
+    "1.0-3.0": "phone holds; caption 'which is so important,'",
+    "words": "Next thing, which is so important, something we're doing for absolutely all our brands..."
+  },
+  "cta": {"last_5s": "no CTA; 41-46 s store + people retargeted with emails, everything turns green on 'with your emails.'; reel ends ~0.5 s after the last word", "end_card": "none"},
+  "blender_notes": [
+    "Phone wireframe = one closed Grease Pencil stroke (rounded rect, ~25 px radius at 1080) + inner rect + 2 lines + rect + pill; Build modifier Sequential; outline ~7 frames at 25 fps starting top-right, clockwise; inner parts 2-3 frames each.",
+    "Price tag that travels into the phone: object with location keys ~15 frames ease-in-out, swap to text on arrival.",
+    "Hand-drawn ellipse: a single open GP stroke that overshoots its start by ~15%, built in ~3 frames.",
+    "Screenshots: image planes, enter by location X from off-frame right to rest over 4 frames (ease-out, tiny settle); keep square corners, no shadow.",
+    "Population grid (8x3): array of a pictogram; visibility staggered 1 frame per icon; 'convert' = material swap white->#00B951 + small envelope pop above head, random order over ~20 frames.",
+    "Falling coins/people: location keys with ease-in, 8-12 frames, staggered 2-3 frames.",
+    "All flat, no perspective, no camera motion."
+  ],
+  "open_questions": [
+    "Systematic ~0.3 s difference between whisper word times and the burned captions in this reel - whisper or caption timing? Speech energy onset (0.46 s) agrees with whisper, so the captions/graphics here genuinely lead the voice by ~0.25-0.3 s.",
+    "Whether the 4-phone row is a camera zoom-out or a re-layout (looked like the first phone shrinks + moves left; no motion blur seen).",
+    "Exact red/green of screenshot-overlay marks may be affected by compression on the busy screenshot backgrounds."
+  ]
+}

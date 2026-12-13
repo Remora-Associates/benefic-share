@@ -1,0 +1,22 @@
+{
+  "_locked": true,
+  "_about": "soft-ugc: bright, soft, clean, no vignette (colour analyst agrees with the measured numbers). match = the reference numbers; benefic grade solves them per job.",
+  "look": "clean",
+  "intensity": 0.5,
+  "vignette": 0,
+  "match": {
+    "satRatio": 0.234,
+    "neutralWarmth": 3.93,
+    "luma": 136.8
+  },
+  "_measured": {
+    "luma": 136.8,
+    "saturation": 32,
+    "warmth": 23.3,
+    "satRatio": 0.234,
+    "neutralWarmth": 3.93,
+    "clipped": 0.75,
+    "crushed": 0.27,
+    "contrast": 169.3
+  }
+}

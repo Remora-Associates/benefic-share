@@ -1,0 +1,54 @@
+{
+  "findings": [
+    "HOW WORDS APPEAR: phrases BUILD word by word as spoken and the whole phrase is then replaced (hook sheet: 'As a busy mom' appears 0.2-0.6 s word by word, gone by 1.0 s; 'I don't have time to go to the spa' builds 1.2-2.8 s; 'So I bought the spa to me' builds 3.2-4.8 s). Measured 6.7 words per caption and 77 caption changes/min agree with a build-up phrase of ~6-7 words, even though the 4 s sheet only catches 2-3 words (mid-build). This is the engine's 'pop' look.",
+    "HOOK (0-5 s) is a STACKED block of mixed sizes: small line 'I don't have' (lighter, 'have' in serif italic), then a much bigger bold line 'time to go' (about 2x the small size), then a small line 'to the spa' under it. Second hook phrase: small 'So I bought', big bold 'the spa', small 'to me' (right-aligned under the big line, not centred). Placed upper-left/upper-centre (about y 0.18-0.30), over the b-roll, not on the face. At 8 s 'and it completely changed my routine' is the same stack: small 'and it', big 'completely', tiny 'changed', serif italic 'my routine'. At 1:24 'that I have' small with 'have' serif italic, 'that' big bold below.",
+    "BODY CAPTIONS (12 s to end): 2-3 words visible per frame, white, no outline, soft drop shadow only, medium/semibold sans (not heavy), sentence case, no all-caps, centred, one line. Examples: 'in between' 12 s, 'another LED mask' 20 s, 'three times' 24 s, 'of light therapy' 32 s, 'I can do it' 36 s, 'sitting still' 44 s, 'validated' 48 s, 'I do the serum' 56 s, 'really puffy' 1:12, 'at the spa' 1:20, 'return it within' 1:36.",
+    "EMPHASIS is a serif italic word mixed into the sans line, smaller weight/lighter and a little translucent: 'telling myself' (16 s, 'myself' italic... frame shows the whole pair italic), 'renewal masks' (1:00, 'renewal' italic), 'The whole system' (1:16, 'system' italic), 'mom like me' (1:28, 'like me' italic and faded), 'I don't have' (hook, 'have'). Emphasis is NOT a colour change (everything stays white) and not a bigger size in body captions; the big size only appears in the hook stack. Emphasised words are often function/filler words ('have', 'like', 'my'), so they look chosen for rhythm, not by keyword.",
+    "COLOUR: all white. No yellow (measure.json yellow 0), no outline (outline 0), no box. Legibility from a soft shadow; on light backgrounds (8 s, 1:36) the text is faint, which the reference accepts.",
+    "POSITION: measure.json says median y 0.658 (10-90%: 0.226-0.69). Frames confirm two spots: lower-middle (~0.62-0.70, over the chest, under the face) when the speaker is centred (24 s, 1:12, 1:36) and the TOP (~0.22) when the subject/face is low or the b-roll has its content low (12 s, 56 s, 1:04, 1:08, 1:24 text sits at ~0.22-0.25). Captions dodge the subject, not a fixed line. Coverage 97%: nearly continuous.",
+    "SIZE: measure says 58 px, but it was taken on the 720x1280 file; the draft design.json uses 58 as if it were 1080-wide, which would be too small by 1.5x if the measure is literal. From the frames, a body line like 'of light therapy' (16 chars) spans about half the frame width (~0.43-0.5), which at a semibold sans is roughly 62-70 px at 1080. Unsure of the exact value; 66 is my best estimate.",
+    "WIDTH: measured line width 0.43 of frame, narrow column, ~16 chars per line, up to 3 stacked lines in the hook.",
+    "FONT (body and hook-big): a clean neo-grotesque, close to SF Pro / Inter, semibold for body, heavy (800-900) with tight negative tracking for the big hook words. Closest on disk: Inter variable (weights 600 body, 800 big). SERIF accent: high-contrast light italic serif; closest on disk: Instrument Serif Italic (acceptable). If something closer is wanted, free options: 'Instrument Serif' is already near; 'Playfair Display Italic' is heavier; 'Cormorant Garamond Italic' is lighter. No font install is needed."
+  ],
+  "set": {
+    "design.json": {
+      "captions": {
+        "on": true,
+        "look": "pop",
+        "size": { "9:16": 66 },
+        "maxWords": 7,
+        "maxChars": { "9:16": 16 },
+        "maxLines": 3,
+        "case": "none",
+        "weight": 600,
+        "stroke": 0,
+        "shadow": 14,
+        "box": "none",
+        "position": "lower",
+        "y": 0.66,
+        "color": "ink",
+        "nowColor": "ink",
+        "emphColor": "ink",
+        "emphStyle": "serif",
+        "emphScale": 1.3,
+        "maxEmphasis": 1,
+        "lineHeight": 1.12
+      },
+      "fonts": {
+        "caption": { "family": "Inter", "fallback": "Arial, sans-serif" },
+        "serif": { "family": "Instrument Serif", "fallback": "Georgia, serif" }
+      }
+    }
+  },
+  "cannot": [
+    "Per-line mixed sizes in a stacked block (small line / HUGE line / small line, as in the hook 'I don't have / time to go / to the spa' and 'So I bought / the spa / to me'). The engine has one size per caption; 'big' emphasis only scales single words inline (emphStyle big/serif-big), it does not stack them on their own lines. Closest: emphStyle 'big' on the key words, but lines flow, not stack.",
+    "Aligning a small trailing line right under the big line (offset, not centred, 'to me' in the hook). Engine captions are centred.",
+    "Serif italic on arbitrary words chosen for rhythm ('have', 'like me', 'myself'). The engine picks emphasis only by rule (numbers, key terms, mid-sentence proper nouns) or from the 'emphasis' word list in captions config; to mimic, supply a list of words per job.",
+    "Both serif italic AND big bold in the same caption (hook uses both: 'have' italic, 'time to go' big bold). emphStyle is a single choice.",
+    "Translucent / faded serif words (the italic words look about 60-70% opacity) and different weight per word beyond serif emphasis. No per-word opacity knob.",
+    "Tight negative letter-spacing on the big hook words. No tracking knob in CAPTION_DEFAULTS or .cap CSS.",
+    "Hook caption placed in the upper third while body captions go lower and alternate: engine has one usual spot (y) per job; face/graphic avoidance only moves it to under the face, 0.70, bottom, then above the face as a late fallback. The reference's top (~0.22) placement for low subjects would only happen by chance.",
+    "Per-phrase variation of position as a stylistic choice (the reference alternates top/lower even when the face allows both)."
+  ],
+  "confidence": "medium"
+}

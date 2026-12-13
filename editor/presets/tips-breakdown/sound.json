@@ -1,0 +1,5 @@
+{
+  "_about": "tips-breakdown: SFX thinned (nothing within 0.45 s of the last sound); music bed 28 dB under the voice.",
+  "sfx": { "enabled": true, "maxPerMin": 10, "minGap": 0.45 },
+  "music": { "underLu": 28 }
+}

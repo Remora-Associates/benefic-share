@@ -1,0 +1,18 @@
+{
+  "_about": "Pack mix: SFX ~40 per 90 s (≈27/min), whooshes/pops trimmed ~8.5 dB, no two within 0.35 s; music bed ~11 dB under the voice when used. Full-screen cards: a soft swish in and out, not the UI swipe (user note: the swipe felt loud and gimmicky).",
+  "sfx": {
+    "maxPerMin": 27,
+    "minGap": 0.35,
+    "shiftDb": -8.5
+  },
+  "music": {
+    "underLu": 15
+  },
+  "fullscreen": {
+    "in": "swish",
+    "out": "swish"
+  },
+  "levels": {
+    "swish": -7
+  }
+}

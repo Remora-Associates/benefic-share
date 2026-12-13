@@ -1,0 +1,10 @@
+{
+  "_about": "tiktok-style style gates. joins none: the tight cut keeps its jumps on purpose (the pack's tiktok-style has no zooms at all), so hidden joins are not this style's rule; holds, same kind, first switch (the first picture by 6 s: one every 4-6 s, the hook covers the opening), text off the face and caption coverage still gate. sameKindMax 99: pictures are its only window.",
+  "gates": true,
+  "firstSwitch": 6,
+  "minHold": 0.5,
+  "sameKindMax": 99,
+  "joins": "none",
+  "textOffFace": true,
+  "coverage": true
+}

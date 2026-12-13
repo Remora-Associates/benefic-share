@@ -1,0 +1,21 @@
+{
+  "_about": "ear-to-ear: the M30 caption mode (engine/lib/captions.mjs MODES ear-to-ear): 2-4 words a side, words rise in one at a time, plain bold white with a soft shadow, no outline, no box, no accent, punctuation dropped, a pair holds 1.2 s after its last word.",
+  "captions": {
+    "on": true,
+    "look": "ear-to-ear",
+    "weight": 700,
+    "stroke": 0,
+    "shadow": 14,
+    "box": "none",
+    "case": "none",
+    "color": "ink",
+    "nowColor": "ink",
+    "emphColor": "ink",
+    "maxEmphasis": 0,
+    "punctuation": "drop",
+    "enter": "rise",
+    "reveal": "word",
+    "hold": 1.2
+  },
+  "css": { "shadow": "rgba(0,0,0,0.6)" }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "benefic-studio": {
+      "command": "node",
+      "args": ["engine/studio/mcp.mjs"]
+    }
+  }
+}

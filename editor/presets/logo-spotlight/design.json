@@ -1,0 +1,25 @@
+{
+  "_about": "logo-spotlight: off-white cards (#F4F3F1, the ink token) with dark-grey words (the paper token); the circle behind the logo is the accent at ~24 % = a pale tint (set accent to the brand colour). One word of caption at a time at the chin line, rising in.",
+  "colors": {
+    "ink": "#F4F3F1",
+    "paper": "#2B2B2E",
+    "accent": "#7CC24A",
+    "accent2": "#FFD23F",
+    "muted": "#9A9A9F"
+  },
+  "captions": {
+    "on": true,
+    "look": "one-word",
+    "position": "chin",
+    "enter": "rise",
+    "reveal": "word",
+    "weight": 800,
+    "stroke": 0,
+    "shadow": 18,
+    "case": "none",
+    "color": "ink",
+    "emphColor": "accent",
+    "emphStyle": "color",
+    "maxEmphasis": 1
+  }
+}

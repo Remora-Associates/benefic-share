@@ -1,0 +1,86 @@
+{
+  "name": "line-by-line",
+  "label": "Line by line",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "M31 (card family): every line picks its treatment from a table: direct address = the face (framing A 1.0 / B 1.16 alternating), a claim = a black statement card, a named idea = a caps stack, the punchline = the payoff word on an accent block, a story = own B-roll. Off the face by 1.5 s, never the same treatment three times running, every join hidden. Written from the study notes (docs/planning/edit-studio-study/C-reel-styles.md §2 C).",
+  "notReproduced": [
+    "people icons popping in for a group or proportion, and the layers diagram with its grey callback (no M30 template yet)",
+    "the caption pivot (above / below) while a diagram is up"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "Every line gets its own treatment: the face (framing flipping between wide and tight), a black statement card with the key word in the accent, a caps stack, the payoff word on an accent block, a B-roll shot. Off the face in the first 1.5 s, every jump cut hidden. One or two words of caption at the chin line.",
+    "say": "edit this as line-by-line",
+    "tags": [
+      "premium",
+      "teaching",
+      "captions",
+      "energetic",
+      "short"
+    ],
+    "cues": [
+      "claims, rules and a punchline",
+      "a tight script delivered to camera",
+      "jump cuts you want hidden"
+    ],
+    "lends": [
+      "captions",
+      "pacing"
+    ],
+    "mixConflicts": [
+      "its cards are full screen and timed per line: they do not mix with another style's full-screen graphics"
+    ],
+    "pace": "fast",
+    "paceNote": "a new treatment every line, nothing holds over ~7 s.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "statement",
+          "panel": true,
+          "layout": "full",
+          "items": [
+            [
+              "the key distinction",
+              0.5
+            ],
+            [
+              "nobody buys",
+              1.4
+            ],
+            [
+              "just the physical product",
+              2.3
+            ]
+          ],
+          "params": {
+            "key": "nobody"
+          },
+          "on": 0.3,
+          "off": 3.9
+        },
+        {
+          "template": "payoff",
+          "panel": true,
+          "layout": "full",
+          "items": [
+            [
+              "one feature",
+              4.6
+            ],
+            [
+              "proof",
+              5.6
+            ]
+          ],
+          "on": 4.4,
+          "off": 7.8
+        }
+      ],
+      "stillT": 2.9
+    }
+  }
+}

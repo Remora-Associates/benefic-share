@@ -1,0 +1,74 @@
+{
+  "name": "minimal-youtube",
+  "label": "Minimal YouTube",
+  "extends": "default",
+  "format": "16:9",
+  "status": "built",
+  "about": "M31 (long-form family): a quiet YouTube edit with no motion graphics: text on black (a hard cut to a few words while the voice carries on), real pictures beside the speaker for the things named, punch-ins HELD over the loud passages (engine/lib/energy.mjs), an automatic slow zoom over any camera-quiet minute, no SFX, no burned captions. Written from the study notes (docs/planning/edit-studio-study/D-longform-clips-carousels.md §1.5).",
+  "notReproduced": [
+    "pictures easing in from their own frame edge (Benefic's picture slots hard-cut in and out; the picture still sits beside the speaker for 3-8 s)",
+    "the mention scanner feeding a picture search (Claude reads the transcript for named books / people / companies at the beat-map step instead)",
+    "the outline set word by word, left and low (use text on black for a short outline said in under ~8 s)",
+    "the slow zoom's ease (it is a linear creep: over 1-2.5 min the curve can't be seen)"
+  ],
+  "card": {
+    "kind": "long",
+    "aspect": "16:9",
+    "blurb": "A calm long-form YouTube edit: no motion graphics, a few words on black while you keep talking, real pictures beside you for what you name, punch-ins held over the passages you push, a slow zoom when the camera has been still a while.",
+    "say": "edit this as minimal-youtube",
+    "tags": [
+      "long",
+      "minimal",
+      "calm"
+    ],
+    "cues": [
+      "a long YouTube talking head",
+      "you quote books, people or studies",
+      "you want it to feel quiet and considered"
+    ],
+    "lends": [
+      "pacing",
+      "colour"
+    ],
+    "mixConflicts": [
+      "no captions and no SFX by design: a style that lends those changes the look"
+    ],
+    "pace": "calm",
+    "paceNote": "first 30 s: a change every 3-6 s; then a text screen or a picture every 30-60 s, a held punch about once a minute.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "blackout",
+          "panel": true,
+          "layout": "full",
+          "items": [
+            [
+              "Comparing you",
+              0.3
+            ],
+            [
+              "on price",
+              0.9
+            ]
+          ],
+          "on": 0.4,
+          "off": 3.6
+        },
+        {
+          "template": "sidetext",
+          "variant": "notes",
+          "items": [
+            [
+              "The functional product",
+              0.3
+            ]
+          ],
+          "on": 4.4,
+          "off": 7.6
+        }
+      ],
+      "stillT": 2.4
+    }
+  }
+}

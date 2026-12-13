@@ -1,0 +1,689 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 51.408,
+  "seconds": 20.9,
+  "words": [
+    {
+      "text": "Everybody",
+      "start": 0.131,
+      "end": 0.511,
+      "p": 0.887,
+      "i": 0
+    },
+    {
+      "text": "is",
+      "start": 0.571,
+      "end": 0.651,
+      "p": 0.806,
+      "i": 1
+    },
+    {
+      "text": "asking",
+      "start": 0.712,
+      "end": 0.992,
+      "p": 0.863,
+      "i": 2
+    },
+    {
+      "text": "the",
+      "start": 1.032,
+      "end": 1.132,
+      "p": 0.833,
+      "i": 3
+    },
+    {
+      "text": "same",
+      "start": 1.192,
+      "end": 1.452,
+      "p": 0.769,
+      "i": 4
+    },
+    {
+      "text": "question.",
+      "start": 1.592,
+      "end": 2.093,
+      "p": 0.87,
+      "i": 5
+    },
+    {
+      "text": "Can",
+      "start": 2.213,
+      "end": 2.413,
+      "p": 0.885,
+      "i": 6
+    },
+    {
+      "text": "you",
+      "start": 2.453,
+      "end": 2.573,
+      "p": 0.891,
+      "i": 7
+    },
+    {
+      "text": "use",
+      "start": 2.793,
+      "end": 2.973,
+      "p": 0.739,
+      "i": 8
+    },
+    {
+      "text": "an",
+      "start": 3.113,
+      "end": 3.194,
+      "p": 0.691,
+      "i": 9
+    },
+    {
+      "text": "image",
+      "start": 3.354,
+      "end": 3.614,
+      "p": 0.883,
+      "i": 10
+    },
+    {
+      "text": "of",
+      "start": 3.714,
+      "end": 3.794,
+      "p": 0.828,
+      "i": 11
+    },
+    {
+      "text": "Muhammad",
+      "start": 3.854,
+      "end": 4.374,
+      "p": 0.92,
+      "i": 12
+    },
+    {
+      "text": "Ali",
+      "start": 4.475,
+      "end": 4.855,
+      "p": 0.813,
+      "i": 13
+    },
+    {
+      "text": "to",
+      "start": 5.275,
+      "end": 5.375,
+      "p": 0.999,
+      "i": 14
+    },
+    {
+      "text": "promote",
+      "start": 5.495,
+      "end": 5.976,
+      "p": 0.896,
+      "i": 15
+    },
+    {
+      "text": "a",
+      "start": 5.996,
+      "end": 6.016,
+      "p": 0,
+      "i": 16
+    },
+    {
+      "text": "motorcycle",
+      "start": 6.376,
+      "end": 6.937,
+      "p": 0.734,
+      "i": 17
+    },
+    {
+      "text": "brand",
+      "start": 6.957,
+      "end": 7.237,
+      "p": 0.909,
+      "i": 18
+    },
+    {
+      "text": "that",
+      "start": 7.297,
+      "end": 7.417,
+      "p": 0.959,
+      "i": 19
+    },
+    {
+      "text": "helps",
+      "start": 7.537,
+      "end": 7.857,
+      "p": 0.808,
+      "i": 20
+    },
+    {
+      "text": "riders",
+      "start": 7.977,
+      "end": 8.318,
+      "p": 0.894,
+      "i": 21
+    },
+    {
+      "text": "mount",
+      "start": 8.358,
+      "end": 8.578,
+      "p": 0.843,
+      "i": 22
+    },
+    {
+      "text": "their",
+      "start": 8.598,
+      "end": 8.738,
+      "p": 0.734,
+      "i": 23
+    },
+    {
+      "text": "intercom?",
+      "start": 8.798,
+      "end": 9.278,
+      "p": 0.729,
+      "i": 24
+    },
+    {
+      "text": "Yes,",
+      "start": 9.539,
+      "end": 9.859,
+      "p": 0.895,
+      "i": 25
+    },
+    {
+      "text": "of",
+      "start": 10.499,
+      "end": 10.559,
+      "p": 0.838,
+      "i": 26
+    },
+    {
+      "text": "course",
+      "start": 10.639,
+      "end": 10.84,
+      "p": 0.991,
+      "i": 27
+    },
+    {
+      "text": "you",
+      "start": 10.88,
+      "end": 10.96,
+      "p": 0.842,
+      "i": 28
+    },
+    {
+      "text": "can.",
+      "start": 11,
+      "end": 11.16,
+      "p": 0.726,
+      "i": 29
+    },
+    {
+      "text": "That",
+      "start": 33.97,
+      "end": 34.291,
+      "p": 0.575,
+      "i": 30
+    },
+    {
+      "text": "is",
+      "start": 34.331,
+      "end": 34.431,
+      "p": 0.443,
+      "i": 31
+    },
+    {
+      "text": "a",
+      "start": 34.471,
+      "end": 34.531,
+      "p": 0.625,
+      "i": 32
+    },
+    {
+      "text": "banger",
+      "start": 34.571,
+      "end": 34.892,
+      "p": 0.683,
+      "i": 33
+    },
+    {
+      "text": "email.",
+      "start": 34.952,
+      "end": 35.273,
+      "p": 0.612,
+      "i": 34
+    },
+    {
+      "text": "Striking",
+      "start": 35.875,
+      "end": 36.316,
+      "p": 0.802,
+      "i": 35
+    },
+    {
+      "text": "hero",
+      "start": 36.376,
+      "end": 36.717,
+      "p": 0.832,
+      "i": 36
+    },
+    {
+      "text": "section.",
+      "start": 36.737,
+      "end": 37.218,
+      "p": 0.792,
+      "i": 37
+    },
+    {
+      "text": "Bridge",
+      "start": 37.98,
+      "end": 38.24,
+      "p": 0.341,
+      "i": 38
+    },
+    {
+      "text": "section",
+      "start": 38.26,
+      "end": 38.641,
+      "p": 0.928,
+      "i": 39
+    },
+    {
+      "text": "which",
+      "start": 38.681,
+      "end": 38.842,
+      "p": 0.518,
+      "i": 40
+    },
+    {
+      "text": "clearly",
+      "start": 38.902,
+      "end": 39.203,
+      "p": 0.936,
+      "i": 41
+    },
+    {
+      "text": "shows",
+      "start": 39.243,
+      "end": 39.543,
+      "p": 0.774,
+      "i": 42
+    },
+    {
+      "text": "the",
+      "start": 39.584,
+      "end": 39.684,
+      "p": 0.588,
+      "i": 43
+    },
+    {
+      "text": "pros",
+      "start": 39.744,
+      "end": 39.964,
+      "p": 0.789,
+      "i": 44
+    },
+    {
+      "text": "and",
+      "start": 39.984,
+      "end": 40.085,
+      "p": 0.508,
+      "i": 45
+    },
+    {
+      "text": "cons",
+      "start": 40.125,
+      "end": 40.406,
+      "p": 0.724,
+      "i": 46
+    },
+    {
+      "text": "of",
+      "start": 40.446,
+      "end": 40.526,
+      "p": 0.782,
+      "i": 47
+    },
+    {
+      "text": "the",
+      "start": 40.546,
+      "end": 40.626,
+      "p": 0.891,
+      "i": 48
+    },
+    {
+      "text": "two",
+      "start": 40.686,
+      "end": 40.827,
+      "p": 0.869,
+      "i": 49
+    },
+    {
+      "text": "different",
+      "start": 40.867,
+      "end": 41.087,
+      "p": 0.968,
+      "i": 50
+    },
+    {
+      "text": "solutions.",
+      "start": 41.107,
+      "end": 41.648,
+      "p": 0.888,
+      "i": 51
+    },
+    {
+      "text": "And",
+      "start": 42.47,
+      "end": 42.571,
+      "p": 0.881,
+      "i": 52
+    },
+    {
+      "text": "a",
+      "start": 42.651,
+      "end": 42.711,
+      "p": 0.649,
+      "i": 53
+    },
+    {
+      "text": "nice",
+      "start": 42.771,
+      "end": 42.992,
+      "p": 0.737,
+      "i": 54
+    },
+    {
+      "text": "little",
+      "start": 43.032,
+      "end": 43.172,
+      "p": 0.107,
+      "i": 55
+    },
+    {
+      "text": "fun",
+      "start": 43.393,
+      "end": 43.633,
+      "p": 0.769,
+      "i": 56
+    },
+    {
+      "text": "review",
+      "start": 43.713,
+      "end": 44.195,
+      "p": 0.463,
+      "i": 57
+    },
+    {
+      "text": "section.",
+      "start": 44.215,
+      "end": 44.696,
+      "p": 0.901,
+      "i": 58
+    },
+    {
+      "text": "Be",
+      "start": 44.956,
+      "end": 45.197,
+      "p": 0.812,
+      "i": 59
+    },
+    {
+      "text": "more",
+      "start": 45.277,
+      "end": 45.458,
+      "p": 0.97,
+      "i": 60
+    },
+    {
+      "text": "creative",
+      "start": 45.518,
+      "end": 45.939,
+      "p": 0.859,
+      "i": 61
+    },
+    {
+      "text": "with",
+      "start": 45.979,
+      "end": 46.119,
+      "p": 0.95,
+      "i": 62
+    },
+    {
+      "text": "your",
+      "start": 46.159,
+      "end": 46.3,
+      "p": 0.774,
+      "i": 63
+    },
+    {
+      "text": "emails.",
+      "start": 46.38,
+      "end": 46.761,
+      "p": 0.418,
+      "i": 64
+    },
+    {
+      "text": "You'll",
+      "start": 46.781,
+      "end": 46.901,
+      "p": 0.202,
+      "i": 65
+    },
+    {
+      "text": "get",
+      "start": 46.921,
+      "end": 47.041,
+      "p": 0.923,
+      "i": 66
+    },
+    {
+      "text": "less",
+      "start": 47.082,
+      "end": 47.262,
+      "p": 0.704,
+      "i": 67
+    },
+    {
+      "text": "on",
+      "start": 47.302,
+      "end": 47.402,
+      "p": 0.43,
+      "i": 68
+    },
+    {
+      "text": "subs.",
+      "start": 47.442,
+      "end": 47.723,
+      "p": 0.865,
+      "i": 69
+    },
+    {
+      "text": "You'll",
+      "start": 47.743,
+      "end": 47.924,
+      "p": 0.648,
+      "i": 70
+    },
+    {
+      "text": "make",
+      "start": 47.964,
+      "end": 48.325,
+      "p": 0.881,
+      "i": 71
+    },
+    {
+      "text": "more",
+      "start": 48.405,
+      "end": 48.585,
+      "p": 0.918,
+      "i": 72
+    },
+    {
+      "text": "money.",
+      "start": 48.625,
+      "end": 48.886,
+      "p": 0.942,
+      "i": 73
+    },
+    {
+      "text": "And",
+      "start": 48.946,
+      "end": 49.046,
+      "p": 0.7,
+      "i": 74
+    },
+    {
+      "text": "your",
+      "start": 49.066,
+      "end": 49.227,
+      "p": 0.857,
+      "i": 75
+    },
+    {
+      "text": "list",
+      "start": 49.287,
+      "end": 49.487,
+      "p": 0.643,
+      "i": 76
+    },
+    {
+      "text": "will",
+      "start": 49.507,
+      "end": 49.668,
+      "p": 0.718,
+      "i": 77
+    },
+    {
+      "text": "stay",
+      "start": 49.688,
+      "end": 49.908,
+      "p": 0.817,
+      "i": 78
+    },
+    {
+      "text": "way",
+      "start": 49.989,
+      "end": 50.249,
+      "p": 0.831,
+      "i": 79
+    },
+    {
+      "text": "more",
+      "start": 50.309,
+      "end": 50.53,
+      "p": 0.811,
+      "i": 80
+    },
+    {
+      "text": "engaged.",
+      "start": 50.61,
+      "end": 51.171,
+      "p": 0.89,
+      "i": 81
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.131,
+      "end": 2.093,
+      "text": "Everybody is asking the same question.",
+      "words": [
+        0,
+        5
+      ]
+    },
+    {
+      "start": 2.213,
+      "end": 9.278,
+      "text": "Can you use an image of Muhammad Ali to promote a motorcycle brand that helps riders mount their intercom?",
+      "words": [
+        6,
+        24
+      ]
+    },
+    {
+      "start": 9.539,
+      "end": 11.16,
+      "text": "Yes, of course you can.",
+      "words": [
+        25,
+        29
+      ]
+    },
+    {
+      "start": 33.97,
+      "end": 35.273,
+      "text": "That is a banger email.",
+      "words": [
+        30,
+        34
+      ]
+    },
+    {
+      "start": 35.875,
+      "end": 37.218,
+      "text": "Striking hero section.",
+      "words": [
+        35,
+        37
+      ]
+    },
+    {
+      "start": 37.98,
+      "end": 41.648,
+      "text": "Bridge section which clearly shows the pros and cons of the two different solutions.",
+      "words": [
+        38,
+        51
+      ]
+    },
+    {
+      "start": 42.47,
+      "end": 44.696,
+      "text": "And a nice little fun review section.",
+      "words": [
+        52,
+        58
+      ]
+    },
+    {
+      "start": 44.956,
+      "end": 46.761,
+      "text": "Be more creative with your emails.",
+      "words": [
+        59,
+        64
+      ]
+    },
+    {
+      "start": 46.781,
+      "end": 47.723,
+      "text": "You'll get less on subs.",
+      "words": [
+        65,
+        69
+      ]
+    },
+    {
+      "start": 47.743,
+      "end": 48.886,
+      "text": "You'll make more money.",
+      "words": [
+        70,
+        73
+      ]
+    },
+    {
+      "start": 48.946,
+      "end": 51.171,
+      "text": "And your list will stay way more engaged.",
+      "words": [
+        74,
+        81
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-7.mp4",
+  "size": 7771204
+}

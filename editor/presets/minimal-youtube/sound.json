@@ -1,0 +1,5 @@
+{
+  "_about": "minimal-youtube: no SFX; no music unless the setup asks for it (then 25 dB under the voice).",
+  "sfx": { "enabled": false },
+  "music": { "enabled": false, "underLu": 25 }
+}

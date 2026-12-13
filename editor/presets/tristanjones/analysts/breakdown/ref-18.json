@@ -1,0 +1,89 @@
+{
+  "ref": "ref-18",
+  "igId": "DgiPd8joVFn",
+  "file": "reference/ref-18.mp4",
+  "duration": 56.3,
+  "fps": 60,
+  "resolution": "1440x2560 (px below are given at 1080x1920 = x0.75)",
+  "layout": "C selfie, indoor (stairwell), LOCKED-OFF camera, talking head holding a furry lav mic in one hand. A dark title box for the hook sentence only, small low captions, and 3 image overlays in a fixed top slot BEHIND his head (speaker matted in front). The last overlay is an email-header mockup that updates live with the words.",
+  "topic": "December hack: add a shipping-cutoff countdown header to every email (urgency built in: 10 / 9 / 3 days left).",
+  "method": "8 contact sheets at 4 fps, all read. 30 fps proxy frame-diff + local-ratio spikes for cuts. Region-mean timelines at every overlay edge (1-frame resolution). 60 fps crop scan of the email badge to time the 10->9->3 swaps. Full-res frames at 1/8/21.5/30/36.2/37.5/45 s for geometry and pixel samples (title-box edges by row and column luminance profiles). Phase-correlation shift for camera motion. RMS in transcript gaps for sound. Word times from ref-18.transcript.json; caption swaps match the word starts to a median -0.04 s.",
+  "geometry": {
+    "face": "Beanie top y~0.28, eyes y~0.47, chin y~0.64, face width ~0.35, centred x 0.50. Medium close-up, slight low angle, staircase with a glass balustrade behind. The mic hand is often in the lower third.",
+    "headroom": "~0.28 to the beanie top. The band 0.04-0.42 holds the image overlays, which the beanie overlaps.",
+    "title_box": {
+      "text": "'Make every December' / 'email perform better' (2 lines)",
+      "box_px": "x 74-1006, y 167-371 at 1080x1920 (x 0.069-0.931 = 932 px wide, y 0.087-0.193 = 204 px tall)",
+      "padding": "left ~43 px / right ~40 px to the widest line; top ~27 px to the cap top; bottom ~19 px below the descenders",
+      "corner_radius": "0 (square: the corner pixel goes straight from bg 131 to box 30)",
+      "fill": "near-black #1F1E1C sampled (#241F1E / #1E1E1B / #222021). Reads 33 over a bg of 130 and 31 over 115, so opacity ~85-90% (base ~#121212).",
+      "text": "#FFFFFF, semibold/bold, ~73 px font, sentence case, centred, line pitch 89 px, 2 lines",
+      "subtitle_line": "none",
+      "visible": "frame 0 -> 5.467 (hard off on the jump cut after 'perform better.', which ends ~5.3)"
+    },
+    "captions": {
+      "y_centre": "0.782 (rows 1477-1527 px). Fixed; same as ref-16 (0.779).",
+      "size": "~54 px font (glyph span 50 px)",
+      "weight": "medium / semibold",
+      "case": "sentence case: capital at a sentence start ('If you run', 'In marketing', 'And lots of brands', 'So all I want', 'Each day it should'), otherwise lowercase; numbers as digits ('So 10 days left', '9 days left', '3 days left'); no punctuation",
+      "colour": "#FFFFFF",
+      "stroke_shadow_box": "no box or stroke; a soft dark drop shadow, clearly visible over his hand (60 fps strip at 6.85-6.97)",
+      "words_per_caption": "2-4, one line, width 0.30-0.53 of frame",
+      "change": "hard swap, no animation. 68 swaps in 56 s = 1.2 per s. Median -0.04 s relative to the word start (IQR -0.08..+0.02). Captions stay on during overlays (they never collide: overlays end at y 0.42, captions are at 0.78)."
+    },
+    "overlay_slot": "Every image overlay shares one slot: top y=75 px (0.039), bottom y=804 px (0.419), so a fixed height of 729 px. Width follows the image aspect, centred at x=0.5. Square corners, no border, no shadow, no backing. All sit BEHIND the speaker (the beanie covers the bottom edge)."
+  },
+  "palette": {
+    "title_box": "#1F1E1C @ ~87%",
+    "text": "#FFFFFF",
+    "email_mock": "top bar #0A0A0A -> #D00000 red at '3 days'; nav cream #F3EADF; hero beige #CCBFB5; headline black; small accents red; white pill badge",
+    "infographic": "cream #FDEBD3-ish bg, orange brain, navy head silhouette",
+    "scene": "warm wall light, cool blue glass staircase, black beanie and hoodie, pink skin"
+  },
+  "type": "Title box and captions use one neo-grotesk (double-storey 'a', single-storey 'g'): the Instagram Edits text tool style (Instagram Sans-like). The square, near-opaque dark text background matches a native text-tool 'background' option, not a custom graphic. The captions are auto-captions (mechanical 2-4 word chunks, near-perfect word sync). The email header is a real email design (Figma export), with the brand font (condensed heavy display for 'LIGHTER EVERY MILE').",
+  "shots": [
+    {"t0": 0.0, "t1": 5.467, "notes": "hook take with the title box; first ~0.4 s has motion and blur (he settles), then static"},
+    {"t0": 5.467, "t1": 6.9, "notes": "jump cut; the title is gone"},
+    {"t0": 6.9, "t1": 9.567, "notes": "cut + overlay together (shift 10,-24 px proxy = reframe)"},
+    {"t0": 9.567, "t1": 14.467, "notes": ""},
+    {"t0": 14.467, "t1": 20.833, "notes": "possible micro cut at 19.7; the dog overlay enters at 20.333"},
+    {"t0": 20.833, "t1": 24.7, "notes": ""},
+    {"t0": 24.7, "t1": 27.4, "notes": "possible micro cut at 26.4"},
+    {"t0": 27.4, "t1": 32.767, "notes": "email header on"},
+    {"t0": 32.767, "t1": 38.633, "notes": "email header on; countdown swaps"},
+    {"t0": 38.633, "t1": 40.133, "notes": "overlay off on a cut"},
+    {"t0": 40.133, "t1": 46.333, "notes": ""},
+    {"t0": 46.333, "t1": 56.3, "notes": "final 10 s plain talking head to the end"}
+  ],
+  "jump_cut_rate": "~11 cuts in 56 s (one every ~5 s). Overlay ins and outs mostly land on cuts (5.467, 6.9, 9.567, 27.4, 38.633).",
+  "graphics": [
+    {"t_in": 0.0, "t_out": 5.467, "landing_word": "on from frame 0; off after 'perform better.' (better 5.03)", "what": "title box (see geometry)", "size_pos": "x0.069-0.931, y0.087-0.193", "radius": 0, "shadow": "none", "entrance": "present from frame 0", "exit": "hard cut on the jump cut", "motion_while_on": "none"},
+    {"t_in": 6.9, "t_out": 9.567, "landing_word": "'psychological' (7.18) -0.28 s; covers 'biases is urgency'; out on 'making' (9.50) +0.07", "what": "'COGNITIVE BIASES' infographic (brain in a head silhouette, 6 labelled bias boxes)", "size_pos": "x0.161-0.839, y0.039-0.419", "radius": 0, "shadow": "none", "entrance": "hard cut, 1 frame (region mean 113 -> 178 between 6.867 and 6.9), coincides with a jump cut", "exit": "hard cut, 1 frame, on a cut", "motion_while_on": "none"},
+    {"t_in": 20.333, "t_out": 22.9, "landing_word": "'Christmas' (20.46) -0.13 s; out after 'certain date' (22.67) +0.23", "what": "photo: bull terrier wrapped in green tinsel and fairy lights (Christmas gag)", "size_pos": "x0.267-0.736, y0.039-0.419", "radius": 0, "shadow": "none", "entrance": "hard cut, 1 frame", "exit": "hard cut, 1 frame", "motion_while_on": "none"},
+    {"t_in": 27.4, "t_out": 38.633, "landing_word": "'a header section' (a 27.53, header 27.81) -0.13/-0.41 s; out on 'add that' (add 38.22 / that 38.84)", "what": "email header mockup for a fictional running brand 'OVRA': black utility bar 'ORDER BY 18 DEC FOR CHRISTMAS DELIVERY' + white pill badge '10 DAYS LEFT', logo row, nav, red eyebrow 'NEW COLOURWAY - AERO 2 CHALK', headline 'LIGHTER EVERY MILE', body copy (+ a 'SHOP AERO 2' button visible once)", "size_pos": "x0.094-0.906, y0.039-0.419 (the whole slot)", "radius": 0, "shadow": "none", "entrance": "hard cut, 1 frame, on a cut", "exit": "hard cut, 1 frame, on a cut", "motion_while_on": "LIVE UPDATES synced to speech: badge '10 DAYS LEFT' -> '9 DAYS LEFT' at 35.967 ('nine' 35.90, +0.07 s); badge '3 DAYS LEFT' AND the utility bar turns red #D00000 at 36.867 ('three' 36.80, +0.07 s). Hard swaps (single-frame texture swaps)."}
+  ],
+  "transitions": "Hard cuts only. Overlays switch in 1 frame, mostly on a jump cut. No fades, slides, zooms or whips.",
+  "camera": {
+    "handheld": "No. Background phase-correlation shift is 0 except at 3 cuts. Locked-off phone on a stand; he holds the mic, not the phone. The first ~0.4 s shows movement and blur before it settles.",
+    "punch_ins": "Cut-to-cut reframes only (e.g. 6.9: ~10% shift). No animated zooms."
+  },
+  "sound": {
+    "music": "Mostly dry voice: gaps -24..-33 dBFS vs -17.9 overall. Steady tones at ~800 Hz and ~1.5 kHz appear in the last ~5 s (51-56 s) of the spectrum: possibly a music sting or tail coming in at the end. Unconfirmed.",
+    "sfx": "none detected at the overlay cuts",
+    "mic": "external lav mic held in hand (furry windscreen visible). The voice is clean and close."
+  },
+  "hook": "0-5.5 s: the title box 'Make every December / email perform better' from frame 0 (paraphrase of the spoken line). Spoken: 'If you run an e-commerce brand, then here's a hack to make every single one of your December emails perform better.' Captions from frame ~0.1. The title leaves with the jump cut at 5.467, and the first visual (cognitive-biases infographic) hits 1.4 s later.",
+  "cta": "No CTA. The last 5 s are 'and it's going to make your life so much easier and make you more money' on a plain talking head (46.3-56.3). It ends on 'money' (56.05) with ~0.25 s tail and no end card.",
+  "blender_notes": [
+    "Layer stack: plate -> overlay image plane -> speaker matte (person alpha, beanie included) -> title box/captions. The matte is what makes the images sit behind the beanie.",
+    "Overlay slot: one image plane whose height is locked to 729 px (y 75-804 at 1080x1920), centred x; set its width from the image aspect (the Image-as-Plane add-on, then scale). Square corners, emission shader, no shadow. Visibility keys are hard (constant interpolation). At 60 fps the INs are frame 414 (6.9 s), 1220 (20.333 s), 1644 (27.4 s).",
+    "Live email countdown: build the header as 3 texture variants (10 days/black bar, 9 days/black bar, 3 days/red bar) and swap the image with constant-interpolated keys at frames 2158 (35.967 s) and 2212 (36.867 s), i.e. +4 frames after the word start. Or build the bar as a plane (#0A0A0A -> #D00000) with a Text object for the badge number, changed with a driver or keyed.",
+    "Title box: a plane 932x204 px at x=540, y=269 px centre, colour #121212, alpha 0.88, square corners. Two-line white text at ~73 px, line spacing 89 px. Keyed on from frame 0 and off at frame 328 (5.467 s, the first cut).",
+    "Captions: medium 54 px white at y=1502 px (0.782) with a soft shadow (duplicate text, black, alpha ~0.5, offset 0/3 px, compositor blur ~8 px); 2-4 words, hard-swapped."
+  ],
+  "open_questions": [
+    "Tonal energy in the last 5 s: is it music, a sting, or room noise? Needs a listen.",
+    "The cuts at 19.7 and 26.4 are weak in the detector (hand gestures add noise). Treat them as unconfirmed.",
+    "The title-box opacity of ~87% is inferred from two background levels only; it could be fully opaque with a light video compression lift."
+  ]
+}

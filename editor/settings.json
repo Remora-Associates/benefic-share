@@ -1,0 +1,13 @@
+{
+  "slots": {
+    "render": 2,
+    "gpu": 1
+  },
+  "studio": {
+    "parallel": 1
+  },
+  "rubricScripts": {
+    "data": "Z:/Remora Associates/CLAUDE CODE/OS SYSTEM/ROBONUGGET/robonuggets-rubric-scripts/rubric-scripts/app/data",
+    "url": "http://127.0.0.1:50011"
+  }
+}

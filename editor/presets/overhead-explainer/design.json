@@ -1,0 +1,17 @@
+{
+  "_about": "overhead-explainer: white bold captions, soft shadow, no outline, 1-3 words (avg 2, ≤ 16 chars) on one line, sitting on the hair (position hair: the block's top just under the above-head line, head.json lines.overhead); the picture is bottom-anchored right above it.",
+  "captions": {
+    "on": true,
+    "look": "phrase-1-3",
+    "position": "hair",
+    "enter": "none",
+    "reveal": "phrase",
+    "weight": 800,
+    "stroke": 0,
+    "shadow": 16,
+    "case": "none",
+    "color": "ink",
+    "emphColor": "ink",
+    "maxEmphasis": 0
+  }
+}

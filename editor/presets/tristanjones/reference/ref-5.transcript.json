@@ -1,0 +1,1420 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 56.702,
+  "seconds": 35,
+  "words": [
+    {
+      "text": "My",
+      "start": 0.351,
+      "end": 0.451,
+      "p": 0.997,
+      "i": 0
+    },
+    {
+      "text": "first",
+      "start": 0.491,
+      "end": 0.712,
+      "p": 0.8,
+      "i": 1
+    },
+    {
+      "text": "tip,",
+      "start": 0.752,
+      "end": 1.072,
+      "p": 0.595,
+      "i": 2
+    },
+    {
+      "text": "which",
+      "start": 1.132,
+      "end": 1.352,
+      "p": 0.851,
+      "i": 3
+    },
+    {
+      "text": "feels",
+      "start": 1.672,
+      "end": 1.872,
+      "p": 0.893,
+      "i": 4
+    },
+    {
+      "text": "a",
+      "start": 1.892,
+      "end": 1.912,
+      "p": 0.002,
+      "i": 5
+    },
+    {
+      "text": "little",
+      "start": 1.932,
+      "end": 2.093,
+      "p": 0.352,
+      "i": 6
+    },
+    {
+      "text": "bit",
+      "start": 2.113,
+      "end": 2.233,
+      "p": 0.425,
+      "i": 7
+    },
+    {
+      "text": "obvious,",
+      "start": 2.273,
+      "end": 2.613,
+      "p": 0.871,
+      "i": 8
+    },
+    {
+      "text": "but",
+      "start": 2.653,
+      "end": 2.813,
+      "p": 0.91,
+      "i": 9
+    },
+    {
+      "text": "you'd",
+      "start": 2.833,
+      "end": 2.973,
+      "p": 0.654,
+      "i": 10
+    },
+    {
+      "text": "be",
+      "start": 2.993,
+      "end": 3.073,
+      "p": 0.983,
+      "i": 11
+    },
+    {
+      "text": "surprised",
+      "start": 3.093,
+      "end": 3.494,
+      "p": 0.802,
+      "i": 12
+    },
+    {
+      "text": "to",
+      "start": 3.514,
+      "end": 3.594,
+      "p": 0.794,
+      "i": 13
+    },
+    {
+      "text": "hear",
+      "start": 3.634,
+      "end": 3.854,
+      "p": 0.71,
+      "i": 14
+    },
+    {
+      "text": "how",
+      "start": 3.874,
+      "end": 3.994,
+      "p": 0.358,
+      "i": 15
+    },
+    {
+      "text": "many",
+      "start": 4.014,
+      "end": 4.194,
+      "p": 0.624,
+      "i": 16
+    },
+    {
+      "text": "brands",
+      "start": 4.214,
+      "end": 4.595,
+      "p": 0.774,
+      "i": 17
+    },
+    {
+      "text": "don't",
+      "start": 4.735,
+      "end": 4.995,
+      "p": 0.732,
+      "i": 18
+    },
+    {
+      "text": "think",
+      "start": 5.095,
+      "end": 5.295,
+      "p": 0.846,
+      "i": 19
+    },
+    {
+      "text": "to",
+      "start": 5.335,
+      "end": 5.375,
+      "p": 0.947,
+      "i": 20
+    },
+    {
+      "text": "do",
+      "start": 5.435,
+      "end": 5.555,
+      "p": 0.888,
+      "i": 21
+    },
+    {
+      "text": "this,",
+      "start": 5.595,
+      "end": 5.815,
+      "p": 0.888,
+      "i": 22
+    },
+    {
+      "text": "and",
+      "start": 6.196,
+      "end": 6.276,
+      "p": 0.927,
+      "i": 23
+    },
+    {
+      "text": "it's",
+      "start": 6.316,
+      "end": 6.596,
+      "p": 0.731,
+      "i": 24
+    },
+    {
+      "text": "to",
+      "start": 6.636,
+      "end": 6.776,
+      "p": 0.839,
+      "i": 25
+    },
+    {
+      "text": "unsuppress",
+      "start": 6.996,
+      "end": 7.777,
+      "p": 0.818,
+      "i": 26
+    },
+    {
+      "text": "your",
+      "start": 7.817,
+      "end": 7.957,
+      "p": 0.812,
+      "i": 27
+    },
+    {
+      "text": "email",
+      "start": 8.037,
+      "end": 8.317,
+      "p": 0.715,
+      "i": 28
+    },
+    {
+      "text": "list",
+      "start": 8.377,
+      "end": 8.718,
+      "p": 0.768,
+      "i": 29
+    },
+    {
+      "text": "and",
+      "start": 9.098,
+      "end": 9.198,
+      "p": 0.834,
+      "i": 30
+    },
+    {
+      "text": "reengage",
+      "start": 9.278,
+      "end": 9.879,
+      "p": 0.903,
+      "i": 31
+    },
+    {
+      "text": "as",
+      "start": 9.919,
+      "end": 9.999,
+      "p": 0.633,
+      "i": 32
+    },
+    {
+      "text": "many",
+      "start": 10.099,
+      "end": 10.419,
+      "p": 0.825,
+      "i": 33
+    },
+    {
+      "text": "subscribers",
+      "start": 10.459,
+      "end": 11.08,
+      "p": 0.835,
+      "i": 34
+    },
+    {
+      "text": "as",
+      "start": 11.22,
+      "end": 11.3,
+      "p": 0.806,
+      "i": 35
+    },
+    {
+      "text": "possible.",
+      "start": 11.4,
+      "end": 11.84,
+      "p": 0.911,
+      "i": 36
+    },
+    {
+      "text": "Throughout",
+      "start": 11.86,
+      "end": 12.461,
+      "p": 0.357,
+      "i": 37
+    },
+    {
+      "text": "the",
+      "start": 12.481,
+      "end": 12.581,
+      "p": 0.789,
+      "i": 38
+    },
+    {
+      "text": "year,",
+      "start": 12.621,
+      "end": 12.761,
+      "p": 0.793,
+      "i": 39
+    },
+    {
+      "text": "it's",
+      "start": 12.801,
+      "end": 12.921,
+      "p": 0.764,
+      "i": 40
+    },
+    {
+      "text": "really",
+      "start": 12.961,
+      "end": 13.181,
+      "p": 0.887,
+      "i": 41
+    },
+    {
+      "text": "important",
+      "start": 13.241,
+      "end": 13.702,
+      "p": 0.892,
+      "i": 42
+    },
+    {
+      "text": "to",
+      "start": 13.722,
+      "end": 13.782,
+      "p": 0.726,
+      "i": 43
+    },
+    {
+      "text": "keep",
+      "start": 13.882,
+      "end": 14.122,
+      "p": 0.857,
+      "i": 44
+    },
+    {
+      "text": "your",
+      "start": 14.162,
+      "end": 14.322,
+      "p": 0.796,
+      "i": 45
+    },
+    {
+      "text": "list",
+      "start": 14.382,
+      "end": 14.602,
+      "p": 0.555,
+      "i": 46
+    },
+    {
+      "text": "clean",
+      "start": 14.682,
+      "end": 15.023,
+      "p": 0.864,
+      "i": 47
+    },
+    {
+      "text": "and",
+      "start": 15.103,
+      "end": 15.203,
+      "p": 0.825,
+      "i": 48
+    },
+    {
+      "text": "get",
+      "start": 15.283,
+      "end": 15.423,
+      "p": 0.838,
+      "i": 49
+    },
+    {
+      "text": "rid",
+      "start": 15.483,
+      "end": 15.583,
+      "p": 0.842,
+      "i": 50
+    },
+    {
+      "text": "of",
+      "start": 15.623,
+      "end": 15.683,
+      "p": 0.748,
+      "i": 51
+    },
+    {
+      "text": "subscribers",
+      "start": 15.703,
+      "end": 16.584,
+      "p": 0.813,
+      "i": 52
+    },
+    {
+      "text": "who",
+      "start": 16.604,
+      "end": 16.764,
+      "p": 0.09,
+      "i": 53
+    },
+    {
+      "text": "aren't",
+      "start": 16.884,
+      "end": 17.064,
+      "p": 0.562,
+      "i": 54
+    },
+    {
+      "text": "engaged",
+      "start": 17.144,
+      "end": 17.565,
+      "p": 0.736,
+      "i": 55
+    },
+    {
+      "text": "with",
+      "start": 17.585,
+      "end": 17.685,
+      "p": 0.952,
+      "i": 56
+    },
+    {
+      "text": "your",
+      "start": 17.705,
+      "end": 17.845,
+      "p": 0.869,
+      "i": 57
+    },
+    {
+      "text": "emails.",
+      "start": 17.925,
+      "end": 18.305,
+      "p": 0.731,
+      "i": 58
+    },
+    {
+      "text": "However,",
+      "start": 18.706,
+      "end": 19.126,
+      "p": 0.881,
+      "i": 59
+    },
+    {
+      "text": "when",
+      "start": 19.466,
+      "end": 19.606,
+      "p": 0.808,
+      "i": 60
+    },
+    {
+      "text": "it",
+      "start": 19.646,
+      "end": 19.686,
+      "p": 0.998,
+      "i": 61
+    },
+    {
+      "text": "comes",
+      "start": 19.746,
+      "end": 19.967,
+      "p": 0.895,
+      "i": 62
+    },
+    {
+      "text": "to",
+      "start": 20.007,
+      "end": 20.107,
+      "p": 0.54,
+      "i": 63
+    },
+    {
+      "text": "Black",
+      "start": 20.147,
+      "end": 20.347,
+      "p": 0.929,
+      "i": 64
+    },
+    {
+      "text": "Friday,",
+      "start": 20.367,
+      "end": 20.787,
+      "p": 0.778,
+      "i": 65
+    },
+    {
+      "text": "when",
+      "start": 20.867,
+      "end": 21.027,
+      "p": 0.804,
+      "i": 66
+    },
+    {
+      "text": "your",
+      "start": 21.067,
+      "end": 21.207,
+      "p": 0.781,
+      "i": 67
+    },
+    {
+      "text": "offers",
+      "start": 21.248,
+      "end": 21.528,
+      "p": 0.857,
+      "i": 68
+    },
+    {
+      "text": "are",
+      "start": 21.548,
+      "end": 21.648,
+      "p": 0.835,
+      "i": 69
+    },
+    {
+      "text": "live,",
+      "start": 21.728,
+      "end": 22.068,
+      "p": 0.903,
+      "i": 70
+    },
+    {
+      "text": "this",
+      "start": 22.448,
+      "end": 22.589,
+      "p": 0.968,
+      "i": 71
+    },
+    {
+      "text": "is",
+      "start": 22.669,
+      "end": 22.729,
+      "p": 0.968,
+      "i": 72
+    },
+    {
+      "text": "exactly",
+      "start": 22.809,
+      "end": 23.249,
+      "p": 0.906,
+      "i": 73
+    },
+    {
+      "text": "when",
+      "start": 23.269,
+      "end": 23.389,
+      "p": 0.853,
+      "i": 74
+    },
+    {
+      "text": "you",
+      "start": 23.409,
+      "end": 23.509,
+      "p": 0.837,
+      "i": 75
+    },
+    {
+      "text": "want",
+      "start": 23.549,
+      "end": 23.749,
+      "p": 0.771,
+      "i": 76
+    },
+    {
+      "text": "to",
+      "start": 23.789,
+      "end": 23.89,
+      "p": 0.964,
+      "i": 77
+    },
+    {
+      "text": "look",
+      "start": 23.93,
+      "end": 24.11,
+      "p": 0.937,
+      "i": 78
+    },
+    {
+      "text": "at",
+      "start": 24.17,
+      "end": 24.23,
+      "p": 0.876,
+      "i": 79
+    },
+    {
+      "text": "reengaging",
+      "start": 24.39,
+      "end": 25.151,
+      "p": 0.84,
+      "i": 80
+    },
+    {
+      "text": "these",
+      "start": 25.191,
+      "end": 25.351,
+      "p": 0.805,
+      "i": 81
+    },
+    {
+      "text": "emails,",
+      "start": 25.431,
+      "end": 25.791,
+      "p": 0.72,
+      "i": 82
+    },
+    {
+      "text": "sending",
+      "start": 26.191,
+      "end": 26.612,
+      "p": 0.912,
+      "i": 83
+    },
+    {
+      "text": "them",
+      "start": 26.652,
+      "end": 26.852,
+      "p": 0.894,
+      "i": 84
+    },
+    {
+      "text": "your",
+      "start": 27.392,
+      "end": 27.572,
+      "p": 0.774,
+      "i": 85
+    },
+    {
+      "text": "offers,",
+      "start": 27.652,
+      "end": 28.033,
+      "p": 0.981,
+      "i": 86
+    },
+    {
+      "text": "and",
+      "start": 28.473,
+      "end": 28.573,
+      "p": 0.79,
+      "i": 87
+    },
+    {
+      "text": "getting",
+      "start": 28.593,
+      "end": 28.814,
+      "p": 0.898,
+      "i": 88
+    },
+    {
+      "text": "them",
+      "start": 28.854,
+      "end": 28.994,
+      "p": 0.914,
+      "i": 89
+    },
+    {
+      "text": "back",
+      "start": 29.074,
+      "end": 29.314,
+      "p": 0.995,
+      "i": 90
+    },
+    {
+      "text": "into",
+      "start": 29.595,
+      "end": 30.015,
+      "p": 0.753,
+      "i": 91
+    },
+    {
+      "text": "the",
+      "start": 30.075,
+      "end": 30.135,
+      "p": 0.989,
+      "i": 92
+    },
+    {
+      "text": "ecosystem.",
+      "start": 30.276,
+      "end": 30.896,
+      "p": 0.834,
+      "i": 93
+    },
+    {
+      "text": "Simply",
+      "start": 31.237,
+      "end": 31.577,
+      "p": 0.851,
+      "i": 94
+    },
+    {
+      "text": "what",
+      "start": 31.637,
+      "end": 31.798,
+      "p": 0.652,
+      "i": 95
+    },
+    {
+      "text": "I'd",
+      "start": 31.818,
+      "end": 31.878,
+      "p": 0.005,
+      "i": 96
+    },
+    {
+      "text": "recommend",
+      "start": 31.938,
+      "end": 32.318,
+      "p": 0.853,
+      "i": 97
+    },
+    {
+      "text": "doing",
+      "start": 32.358,
+      "end": 32.679,
+      "p": 0.871,
+      "i": 98
+    },
+    {
+      "text": "is",
+      "start": 33.039,
+      "end": 33.139,
+      "p": 0.656,
+      "i": 99
+    },
+    {
+      "text": "unsuppressing",
+      "start": 33.28,
+      "end": 33.88,
+      "p": 0.882,
+      "i": 100
+    },
+    {
+      "text": "those",
+      "start": 33.92,
+      "end": 34.081,
+      "p": 0.797,
+      "i": 101
+    },
+    {
+      "text": "profiles,",
+      "start": 34.141,
+      "end": 34.742,
+      "p": 0.739,
+      "i": 102
+    },
+    {
+      "text": "sending",
+      "start": 35.342,
+      "end": 35.643,
+      "p": 0.907,
+      "i": 103
+    },
+    {
+      "text": "them",
+      "start": 35.683,
+      "end": 35.843,
+      "p": 0.883,
+      "i": 104
+    },
+    {
+      "text": "a",
+      "start": 35.943,
+      "end": 35.983,
+      "p": 0.976,
+      "i": 105
+    },
+    {
+      "text": "plain",
+      "start": 36.063,
+      "end": 36.364,
+      "p": 0.916,
+      "i": 106
+    },
+    {
+      "text": "text",
+      "start": 36.444,
+      "end": 36.744,
+      "p": 0.874,
+      "i": 107
+    },
+    {
+      "text": "email",
+      "start": 36.864,
+      "end": 37.205,
+      "p": 0.521,
+      "i": 108
+    },
+    {
+      "text": "to",
+      "start": 37.445,
+      "end": 37.545,
+      "p": 0.996,
+      "i": 109
+    },
+    {
+      "text": "say,",
+      "start": 37.605,
+      "end": 37.886,
+      "p": 0.888,
+      "i": 110
+    },
+    {
+      "text": "hey,",
+      "start": 38.226,
+      "end": 38.447,
+      "p": 0.877,
+      "i": 111
+    },
+    {
+      "text": "by",
+      "start": 38.627,
+      "end": 38.747,
+      "p": 0.833,
+      "i": 112
+    },
+    {
+      "text": "the",
+      "start": 38.767,
+      "end": 38.847,
+      "p": 0.832,
+      "i": 113
+    },
+    {
+      "text": "way,",
+      "start": 38.907,
+      "end": 39.087,
+      "p": 0.786,
+      "i": 114
+    },
+    {
+      "text": "no,",
+      "start": 39.388,
+      "end": 39.488,
+      "p": 0.81,
+      "i": 115
+    },
+    {
+      "text": "we",
+      "start": 39.508,
+      "end": 39.568,
+      "p": 0.828,
+      "i": 116
+    },
+    {
+      "text": "haven't",
+      "start": 39.588,
+      "end": 39.768,
+      "p": 0.855,
+      "i": 117
+    },
+    {
+      "text": "spoken",
+      "start": 39.788,
+      "end": 40.089,
+      "p": 0.822,
+      "i": 118
+    },
+    {
+      "text": "in",
+      "start": 40.109,
+      "end": 40.169,
+      "p": 0.718,
+      "i": 119
+    },
+    {
+      "text": "a",
+      "start": 40.209,
+      "end": 40.229,
+      "p": 0.975,
+      "i": 120
+    },
+    {
+      "text": "while,",
+      "start": 40.289,
+      "end": 40.589,
+      "p": 0.92,
+      "i": 121
+    },
+    {
+      "text": "but",
+      "start": 40.85,
+      "end": 41.09,
+      "p": 0.831,
+      "i": 122
+    },
+    {
+      "text": "we've",
+      "start": 41.37,
+      "end": 41.491,
+      "p": 0.462,
+      "i": 123
+    },
+    {
+      "text": "got",
+      "start": 41.511,
+      "end": 41.611,
+      "p": 0.336,
+      "i": 124
+    },
+    {
+      "text": "this",
+      "start": 41.631,
+      "end": 41.771,
+      "p": 0.694,
+      "i": 125
+    },
+    {
+      "text": "offer",
+      "start": 41.811,
+      "end": 42.011,
+      "p": 0.834,
+      "i": 126
+    },
+    {
+      "text": "live",
+      "start": 42.071,
+      "end": 42.252,
+      "p": 0.821,
+      "i": 127
+    },
+    {
+      "text": "on",
+      "start": 42.292,
+      "end": 42.352,
+      "p": 0.547,
+      "i": 128
+    },
+    {
+      "text": "the",
+      "start": 42.372,
+      "end": 42.452,
+      "p": 0.766,
+      "i": 129
+    },
+    {
+      "text": "site",
+      "start": 42.492,
+      "end": 42.692,
+      "p": 0.688,
+      "i": 130
+    },
+    {
+      "text": "right",
+      "start": 42.712,
+      "end": 42.913,
+      "p": 0.35,
+      "i": 131
+    },
+    {
+      "text": "now.",
+      "start": 42.953,
+      "end": 43.153,
+      "p": 0.96,
+      "i": 132
+    },
+    {
+      "text": "Take",
+      "start": 43.313,
+      "end": 43.513,
+      "p": 0.873,
+      "i": 133
+    },
+    {
+      "text": "advantage",
+      "start": 43.533,
+      "end": 43.934,
+      "p": 0.783,
+      "i": 134
+    },
+    {
+      "text": "of",
+      "start": 43.954,
+      "end": 44.034,
+      "p": 0.709,
+      "i": 135
+    },
+    {
+      "text": "it.",
+      "start": 44.094,
+      "end": 44.174,
+      "p": 0.844,
+      "i": 136
+    },
+    {
+      "text": "If",
+      "start": 44.535,
+      "end": 44.595,
+      "p": 0.997,
+      "i": 137
+    },
+    {
+      "text": "they",
+      "start": 44.635,
+      "end": 44.755,
+      "p": 0.907,
+      "i": 138
+    },
+    {
+      "text": "open",
+      "start": 44.835,
+      "end": 45.095,
+      "p": 0.873,
+      "i": 139
+    },
+    {
+      "text": "it,",
+      "start": 45.115,
+      "end": 45.176,
+      "p": 0.875,
+      "i": 140
+    },
+    {
+      "text": "if",
+      "start": 45.196,
+      "end": 45.256,
+      "p": 0.598,
+      "i": 141
+    },
+    {
+      "text": "they",
+      "start": 45.276,
+      "end": 45.396,
+      "p": 0.822,
+      "i": 142
+    },
+    {
+      "text": "click",
+      "start": 45.436,
+      "end": 45.676,
+      "p": 0.629,
+      "i": 143
+    },
+    {
+      "text": "it,",
+      "start": 45.696,
+      "end": 45.816,
+      "p": 0.444,
+      "i": 144
+    },
+    {
+      "text": "they're",
+      "start": 45.836,
+      "end": 45.997,
+      "p": 0.323,
+      "i": 145
+    },
+    {
+      "text": "going",
+      "start": 46.017,
+      "end": 46.117,
+      "p": 0.001,
+      "i": 146
+    },
+    {
+      "text": "to",
+      "start": 46.137,
+      "end": 46.177,
+      "p": 0.022,
+      "i": 147
+    },
+    {
+      "text": "go",
+      "start": 46.337,
+      "end": 46.517,
+      "p": 0.845,
+      "i": 148
+    },
+    {
+      "text": "back",
+      "start": 46.557,
+      "end": 46.758,
+      "p": 0.907,
+      "i": 149
+    },
+    {
+      "text": "into",
+      "start": 46.818,
+      "end": 46.978,
+      "p": 0.773,
+      "i": 150
+    },
+    {
+      "text": "the",
+      "start": 47.018,
+      "end": 47.078,
+      "p": 0.967,
+      "i": 151
+    },
+    {
+      "text": "engaged",
+      "start": 47.118,
+      "end": 47.479,
+      "p": 0.781,
+      "i": 152
+    },
+    {
+      "text": "segments",
+      "start": 47.499,
+      "end": 47.879,
+      "p": 0.82,
+      "i": 153
+    },
+    {
+      "text": "and",
+      "start": 47.939,
+      "end": 47.999,
+      "p": 0.907,
+      "i": 154
+    },
+    {
+      "text": "receive",
+      "start": 48.039,
+      "end": 48.36,
+      "p": 0.798,
+      "i": 155
+    },
+    {
+      "text": "the",
+      "start": 48.4,
+      "end": 48.46,
+      "p": 0.991,
+      "i": 156
+    },
+    {
+      "text": "rest",
+      "start": 48.52,
+      "end": 48.68,
+      "p": 0.796,
+      "i": 157
+    },
+    {
+      "text": "of",
+      "start": 48.7,
+      "end": 48.74,
+      "p": 0.332,
+      "i": 158
+    },
+    {
+      "text": "the",
+      "start": 48.76,
+      "end": 48.86,
+      "p": 0.872,
+      "i": 159
+    },
+    {
+      "text": "Black",
+      "start": 48.881,
+      "end": 49.081,
+      "p": 0.798,
+      "i": 160
+    },
+    {
+      "text": "Friday",
+      "start": 49.121,
+      "end": 49.401,
+      "p": 0.528,
+      "i": 161
+    },
+    {
+      "text": "flows",
+      "start": 49.421,
+      "end": 49.762,
+      "p": 0.723,
+      "i": 162
+    },
+    {
+      "text": "and",
+      "start": 50.062,
+      "end": 50.142,
+      "p": 0.896,
+      "i": 163
+    },
+    {
+      "text": "emails.",
+      "start": 50.222,
+      "end": 50.563,
+      "p": 0.695,
+      "i": 164
+    },
+    {
+      "text": "If",
+      "start": 50.923,
+      "end": 51.003,
+      "p": 0.84,
+      "i": 165
+    },
+    {
+      "text": "not,",
+      "start": 51.063,
+      "end": 51.264,
+      "p": 0.936,
+      "i": 166
+    },
+    {
+      "text": "no",
+      "start": 51.384,
+      "end": 51.484,
+      "p": 0.954,
+      "i": 167
+    },
+    {
+      "text": "worries.",
+      "start": 51.504,
+      "end": 51.784,
+      "p": 0.499,
+      "i": 168
+    },
+    {
+      "text": "You",
+      "start": 51.804,
+      "end": 51.905,
+      "p": 0.947,
+      "i": 169
+    },
+    {
+      "text": "can",
+      "start": 51.925,
+      "end": 52.025,
+      "p": 0.843,
+      "i": 170
+    },
+    {
+      "text": "just",
+      "start": 52.045,
+      "end": 52.165,
+      "p": 0.254,
+      "i": 171
+    },
+    {
+      "text": "resuppress",
+      "start": 52.285,
+      "end": 52.786,
+      "p": 0.878,
+      "i": 172
+    },
+    {
+      "text": "them",
+      "start": 52.846,
+      "end": 53.026,
+      "p": 0.994,
+      "i": 173
+    },
+    {
+      "text": "after",
+      "start": 53.146,
+      "end": 53.326,
+      "p": 0.841,
+      "i": 174
+    },
+    {
+      "text": "a",
+      "start": 53.367,
+      "end": 53.387,
+      "p": 0.953,
+      "i": 175
+    },
+    {
+      "text": "couple",
+      "start": 53.427,
+      "end": 53.647,
+      "p": 0.859,
+      "i": 176
+    },
+    {
+      "text": "of",
+      "start": 53.707,
+      "end": 53.747,
+      "p": 0.764,
+      "i": 177
+    },
+    {
+      "text": "attempts",
+      "start": 53.767,
+      "end": 54.188,
+      "p": 0.561,
+      "i": 178
+    },
+    {
+      "text": "and",
+      "start": 54.468,
+      "end": 54.568,
+      "p": 0.806,
+      "i": 179
+    },
+    {
+      "text": "you",
+      "start": 54.588,
+      "end": 54.688,
+      "p": 0.857,
+      "i": 180
+    },
+    {
+      "text": "haven't",
+      "start": 54.708,
+      "end": 54.869,
+      "p": 0.656,
+      "i": 181
+    },
+    {
+      "text": "really",
+      "start": 54.889,
+      "end": 55.089,
+      "p": 0.811,
+      "i": 182
+    },
+    {
+      "text": "lost",
+      "start": 55.129,
+      "end": 55.309,
+      "p": 0.759,
+      "i": 183
+    },
+    {
+      "text": "out",
+      "start": 55.409,
+      "end": 55.529,
+      "p": 0.64,
+      "i": 184
+    },
+    {
+      "text": "on",
+      "start": 55.549,
+      "end": 55.77,
+      "p": 0.636,
+      "i": 185
+    },
+    {
+      "text": "anything",
+      "start": 55.93,
+      "end": 56.25,
+      "p": 0.884,
+      "i": 186
+    },
+    {
+      "text": "at",
+      "start": 56.31,
+      "end": 56.371,
+      "p": 0.942,
+      "i": 187
+    },
+    {
+      "text": "all.",
+      "start": 56.491,
+      "end": 56.591,
+      "p": 0.955,
+      "i": 188
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.351,
+      "end": 11.84,
+      "text": "My first tip, which feels a little bit obvious, but you'd be surprised to hear how many brands don't think to do this, and it's to unsuppress your email list and reengage as many subscribers as possible.",
+      "words": [
+        0,
+        36
+      ]
+    },
+    {
+      "start": 11.86,
+      "end": 18.305,
+      "text": "Throughout the year, it's really important to keep your list clean and get rid of subscribers who aren't engaged with your emails.",
+      "words": [
+        37,
+        58
+      ]
+    },
+    {
+      "start": 18.706,
+      "end": 28.033,
+      "text": "However, when it comes to Black Friday, when your offers are live, this is exactly when you want to look at reengaging these emails, sending them your offers,",
+      "words": [
+        59,
+        86
+      ]
+    },
+    {
+      "start": 28.473,
+      "end": 30.896,
+      "text": "and getting them back into the ecosystem.",
+      "words": [
+        87,
+        93
+      ]
+    },
+    {
+      "start": 31.237,
+      "end": 43.153,
+      "text": "Simply what I'd recommend doing is unsuppressing those profiles, sending them a plain text email to say, hey, by the way, no, we haven't spoken in a while, but we've got this offer live on the site right now.",
+      "words": [
+        94,
+        132
+      ]
+    },
+    {
+      "start": 43.313,
+      "end": 44.174,
+      "text": "Take advantage of it.",
+      "words": [
+        133,
+        136
+      ]
+    },
+    {
+      "start": 44.535,
+      "end": 50.563,
+      "text": "If they open it, if they click it, they're going to go back into the engaged segments and receive the rest of the Black Friday flows and emails.",
+      "words": [
+        137,
+        164
+      ]
+    },
+    {
+      "start": 50.923,
+      "end": 51.784,
+      "text": "If not, no worries.",
+      "words": [
+        165,
+        168
+      ]
+    },
+    {
+      "start": 51.804,
+      "end": 56.591,
+      "text": "You can just resuppress them after a couple of attempts and you haven't really lost out on anything at all.",
+      "words": [
+        169,
+        188
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-5.mp4",
+  "size": 5050085
+}

@@ -1,0 +1,10 @@
+{
+  "_about": "ear-to-ear gates: every MUST join hidden; holds 0.5 s; the first change by 3 s; no graphic kind twice in a row; text off the face (the captions sit beside it); every spoken word captioned once, in order.",
+  "gates": true,
+  "firstSwitch": 3,
+  "minHold": 0.5,
+  "sameKindMax": 1,
+  "joins": "must",
+  "textOffFace": true,
+  "coverage": true
+}

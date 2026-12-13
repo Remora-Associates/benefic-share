@@ -1,0 +1,58 @@
+{
+  "_locked": true,
+  "name": "soft-ugc",
+  "label": "Soft UGC",
+  "extends": "default",
+  "format": "9:16",
+  "status": "verified",
+  "about": "Drafted 2026-11-27 from evd-reel-p2s3.mp4",
+  "source": {
+    "kind": "reference",
+    "refs": [
+      {
+        "title": "evd-reel-p2s3.mp4",
+        "section": null,
+        "local": "evd-reel-p2s3.mp4"
+      }
+    ]
+  },
+  "notReproduced": [
+    "B-roll cutaways over the voice (~70% of the reference is the creator's own B-roll, 21 cuts/min): Benefic has no B-roll track yet",
+    "stacked hook captions with mixed line sizes (small line, huge bold line, small line)",
+    "serif italic and huge bold in the same caption",
+    "per-word fade/blur entrance (Benefic pops words in)",
+    "caption position that alternates top/lower per shot",
+    "one dissolve/white flash at ~8 s"
+  ],
+  "verified": {
+    "at": "2026-11-27T21:38:57.874Z",
+    "job": "_test-raw",
+    "result": "MATCHES 6/7 measures (white balance differs: the test footage's warm wallpaper; the grade stops at a skin-safe limit). Control: the default style DIFFERS 4/7.",
+    "edit": "reference/compare-_test-raw/edit-soft-ugc.mp4"
+  },
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "Bright, soft, clean phone footage: high key, low contrast, no graphics, small white captions on screen almost all the time.",
+    "say": "edit this in my soft UGC style",
+    "tags": [
+      "captions",
+      "minimal",
+      "lifestyle",
+      "personal",
+      "calm",
+      "short"
+    ],
+    "cues": [
+      "UGC and phone footage",
+      "light, airy rooms"
+    ],
+    "lends": [
+      "captions",
+      "colour"
+    ],
+    "pace": "calm",
+    "paceNote": "captions only, no graphics.",
+    "settings": []
+  }
+}

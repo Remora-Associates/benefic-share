@@ -1,0 +1,14 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 23.381,
+  "seconds": 18.2,
+  "words": [],
+  "segments": [],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-8.mp4",
+  "size": 5910870
+}

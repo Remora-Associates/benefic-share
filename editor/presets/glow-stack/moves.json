@@ -1,0 +1,8 @@
+{
+  "_about": "glow-stack camera: every edit cut alternates 100 % / punch-in (one punch size, A/B alternation), long clips push slowly; a short blurred opener.",
+  "rules": true,
+  "cycle": [0.12],
+  "alternate": true,
+  "anchor": "eyes",
+  "opener": { "on": true, "dur": 0.6, "scale": 1.15, "blur": true }
+}

@@ -1,0 +1,26 @@
+{
+  "_about": "tristanjones (2026-12-04, layout A from ref-1..5 frame by frame): one fixed split for the whole reel (no face / B-roll / full-screen layouts). A scene per sentence in the lower field, an element per named noun or number.",
+  "_locked": true,
+  "layout": "split",
+  "sceneEverySec": [3.8, 6.3],
+  "wordsPerScene": 13,
+  "elementEverySec": [0.7, 2.3],
+  "leadSec": 0.1,
+  "maxLeadSec": 0.25,
+  "jumpCutsPerMin": [2, 6],
+  "titleSentences": 1,
+  "cta": "none",
+  "_rules": [
+    "Every noun or number said gets drawn, starting ~0.1 s (max 0.25 s) before its word; the fill / X / green state completes ON the word.",
+    "Scenes change at sentence breaks (caption blank) or exactly on a speaker jump cut; the old scene fades out in ~0.2 s (5 f at 25 fps), the next draws on the next frame.",
+    "A jump cut is the cue for a real screenshot to slide in from the right (0.1-0.17 s, ease-out).",
+    "A repeated noun gets no new graphic: hold the element (5 s+ is fine).",
+    "Green = good / converted / winner; red appears only as an X strike-out over the bad option."
+  ],
+  "_measured": {
+    "cutsPerMin": 5.1,
+    "medianShot": 10.1,
+    "wpm": 210,
+    "_note": "averages across all 3 layouts; layout A alone: 1-4 jump cuts per reel, ~210 wpm, 38-56 s"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "arc-throw",
+  "series_title": ["Old books,", "new inbox."],
+  "fps": 30,
+  "frames": 120,
+  "version_note": "4-second cut (2026-11-30). The 8-second version is template.8s.json.",
+  "aspect": [1080, 1920],
+  "camera": { "lens_mm": 85, "sensor_height_mm": 24, "frame_height_m": 0.9, "fstop": 4.0 },
+  "arc": {
+    "comment": "parabola through centre (0,0) and (+-x, z) just off the bottom corners; screen metres at the focal plane (frame 0.506 x 0.9)",
+    "x": 0.34, "z": -0.80, "bank_factor": 0.35,
+    "depth_left": 0.95, "depth_apex": -0.35, "depth_right": -0.6
+  },
+  "motion": {
+    "comment": "Hermite keys [seconds, value, slope per second]. sx = horizontal screen position; turn = degrees (0/360 = front to camera).",
+    "sx":   [[0.0, -0.36, 0.6], [1.0, -0.01, 0.01], [2.6, 0.012, 0.01], [3.3, 0.36, 0.9]],
+    "turn": [[0.0, -60, 40], [0.8, 30, 220], [1.25, 190, 280], [1.6, 358, 16], [2.6, 366, 8], [3.3, 430, 140]],
+    "hero_float_m": 0.003,
+    "hero_window_s": [1.5, 2.6]
+  },
+  "glint": { "start_s": 1.65, "end_s": 2.1, "strength": 1.15, "width": 0.055, "colour": [1.0, 0.96, 0.88] },
+  "stars": {
+    "comment": "[time_s, x, z, size_m] relative to the book centre at the hero pose; each twinkles for life_s",
+    "life_s": 0.45,
+    "items": [[1.72, 0.095, 0.115, 0.030], [1.84, -0.100, -0.010, 0.022], [1.98, 0.075, -0.125, 0.026], [2.12, -0.060, 0.135, 0.016]],
+    "strength": 4.0,
+    "colour": [1.0, 0.95, 0.82]
+  },
+  "title": {
+    "font": "C:/Windows/Fonts/georgiab.ttf",
+    "size_px": 104,
+    "centre_y_px": 360,
+    "line_gap_px": 18,
+    "colour": [243, 234, 213],
+    "in_start_s": 0.05, "out_start_s": 3.35, "stagger_s": 0.06, "dur_s": 0.4,
+    "blur_px": 14, "rise_px": 26
+  },
+  "render": { "eevee_samples": 64, "motion_blur_shutter": 0.5 }
+}

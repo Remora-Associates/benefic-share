@@ -1,0 +1,21 @@
+{
+  "_about": "kallaway: \"match\" = the reference's measured picture numbers; benefic grade solves exposure/saturation/temperature per job to hit them.",
+  "look": "clean",
+  "intensity": 0.5,
+  "match": {
+    "satRatio": 0.4,
+    "neutralWarmth": 4.4,
+    "luma": 34
+  },
+  "vignette": 0,
+  "_measured": {
+    "luma": 34,
+    "saturation": 11.7,
+    "warmth": 7.4,
+    "satRatio": 0.4,
+    "neutralWarmth": 4.4,
+    "clipped": 0.8,
+    "crushed": 34.9,
+    "contrast": 138.2
+  }
+}

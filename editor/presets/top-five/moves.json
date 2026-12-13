@@ -1,0 +1,12 @@
+{
+  "_about": "M31 board family camera (benefic help moves).",
+  "rules": true,
+  "punchPerMin": 30,
+  "cycle": [
+    0.1,
+    0.1,
+    0.15
+  ],
+  "alternate": true,
+  "anchor": "eyes"
+}

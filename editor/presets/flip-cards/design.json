@@ -1,0 +1,24 @@
+{
+  "_about": "flip-cards: off-white #F4F3F1 (ink) and matte black (paper) swap places on a flip; the win cards are the accent. Words in a light sans; one word of caption at a time at the chin line on the face blocks.",
+  "colors": {
+    "ink": "#F4F3F1",
+    "paper": "#0C0C0D",
+    "accent": "#FF5A36",
+    "accent2": "#FFD23F",
+    "muted": "#9A9A9F"
+  },
+  "captions": {
+    "on": true,
+    "look": "one-word",
+    "position": "chin",
+    "enter": "rise",
+    "reveal": "word",
+    "weight": 700,
+    "stroke": 0,
+    "shadow": 18,
+    "color": "ink",
+    "emphColor": "accent",
+    "emphStyle": "color",
+    "maxEmphasis": 1
+  }
+}

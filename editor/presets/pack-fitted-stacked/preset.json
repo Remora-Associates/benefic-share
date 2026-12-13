@@ -1,0 +1,43 @@
+{
+  "name": "pack-fitted-stacked",
+  "label": "Fitted stacked captions (pack)",
+  "extends": "default",
+  "format": "9:16",
+  "status": "imported",
+  "about": "From the Creator Skill Pack skill \"fitted-stacked-captions\" (its engine numbers, read from 3 files).",
+  "source": {
+    "kind": "pack",
+    "skill": "fitted-stacked-captions",
+    "sources": [
+      "C:/Users/User/.claude/skills/fitted-stacked-captions/SKILL.md",
+      "C:/Users/User/.claude/skills/fitted-stacked-captions/scripts/fit_captions.py",
+      "C:/Users/User/.claude/skills/fitted-stacked-captions/setup/questions.json"
+    ]
+  },
+  "notReproduced": [
+    "fitting words into the anchor word's letter gaps (glyph contours): Benefic draws the anchor bigger on its own line instead",
+    "anchor at 195 px (3.75×) would not fit the phrase box; 2.2× is used"
+  ],
+  "card": {
+    "kind": "caption",
+    "aspect": "9:16",
+    "blurb": "Plain short captions, and on real emphasis one big italic anchor word with the other words fitted tightly around it.",
+    "say": "caption this with fitted stacked captions",
+    "tags": [
+      "captions",
+      "minimal",
+      "short",
+      "personal"
+    ],
+    "cues": [
+      "you only want captions",
+      "a strong talking head"
+    ],
+    "lends": [
+      "captions"
+    ],
+    "pace": "calm",
+    "paceNote": "captions only; emphasis on real stress.",
+    "settings": []
+  }
+}

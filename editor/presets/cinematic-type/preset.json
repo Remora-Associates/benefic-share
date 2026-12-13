@@ -1,0 +1,84 @@
+{
+  "name": "cinematic-type",
+  "label": "Cinematic type",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "M31 (card family): a picture change every ~2-3 s across a rotation of full-frame windows: the face (framing alternating), B-roll, black-and-white B-roll, teal / warm B-roll, an accent type card building word by word, a grey canvas with a floating white UI card. Never two windows of the same kind in a row. One-word captions, about 1 in 6 swapped to a big serif italic. Written from the study notes (docs/planning/edit-studio-study/C-reel-styles.md §2 B).",
+  "notReproduced": [
+    "captions moving huge to the top over the B&W windows (captions keep their chin line)",
+    "the profile cards / posting grid window and the depth ending (the depth ending needs the whole-reel matte)",
+    "the red neon negative word"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "A cinematic rotation: the face, colour B-roll, black-and-white B-roll, accent type cards and a grey canvas with a floating UI card take turns every 2-3 s, never the same kind twice in a row. One word of caption at a time, the odd word in a big serif italic.",
+    "say": "edit this as cinematic-type",
+    "tags": [
+      "premium",
+      "broll",
+      "captions",
+      "energetic",
+      "short"
+    ],
+    "cues": [
+      "you have B-roll to cut to",
+      "a story or a brand film feel",
+      "fast pacing"
+    ],
+    "needs": {
+      "broll": true
+    },
+    "lends": [
+      "captions",
+      "colour"
+    ],
+    "mixConflicts": [
+      "its windows are full frame and change every 2-3 s: they fight any other style's graphics"
+    ],
+    "pace": "fast",
+    "paceNote": "a window change every ~2-3 s, three in the first few seconds.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "typecard",
+          "panel": true,
+          "layout": "full",
+          "items": [
+            [
+              "customers",
+              0.5
+            ],
+            [
+              "comparing you on price",
+              1.3
+            ]
+          ],
+          "on": 0.3,
+          "off": 3.3
+        },
+        {
+          "template": "uicard",
+          "panel": true,
+          "layout": "full",
+          "title": "Customer",
+          "items": [
+            [
+              "Right for me?",
+              4.4
+            ],
+            [
+              "Worth my money?",
+              5.5
+            ]
+          ],
+          "on": 4.2,
+          "off": 7.8
+        }
+      ],
+      "stillT": 2.6
+    }
+  }
+}

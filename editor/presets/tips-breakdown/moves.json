@@ -1,0 +1,12 @@
+{
+  "_about": "tips-breakdown camera: two angles from one camera: hard cuts alternate wide and a punch-in on sentence starts (the join); the punch level is this video's look (8 / 10 / 12 %, plan/look.json); no slow push, no opener, no word steps.",
+  "rules": true,
+  "punchPerMin": 14,
+  "shortClip": 2,
+  "longClip": 99,
+  "cycle": [0.1],
+  "alternate": true,
+  "anchor": "eyes",
+  "wordSteps": { "on": false },
+  "opener": { "on": false }
+}

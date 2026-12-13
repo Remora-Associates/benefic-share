@@ -1,0 +1,30 @@
+{
+  "findings": [
+    "COLOUR: bright, soft, airy, clean phone-UGC picture. Talking-head frames (16-24 s, 1:28-1:36) are pale blue/grey walls, cream doors, light grey-blue sweater: high key, low contrast, gentle. Measured luma 136.8, saturation 32, warmth 23.3 (slightly warm), clipped 0.75 and crushed 0.27 (nothing blown, nothing crushed), so the look is lifted but not harsh.",
+    "COLOUR: no visible vignette in any sheet frame; no teal-orange split, no mono, no heavy film tint. Saturation is modest except for the red/pink LED-mask glow (0 s, 3-5 s, 44 s, 52 s) and the purple LED at 48 s, which are product content, not a grade. Frames agree with the measured numbers.",
+    "COLOUR: 8 s frame is a washed, creamy, faded overlay (looks like a transition or a soft white overlay under the caption), not the base grade. Grain/glow/bloom: unsure, cannot tell at this size.",
+    "AUDIO / MUSIC: no music bed. Fifty-millisecond windows of the whole track: speech median -30 dB, but gaps between words fall to the 5th percentile -45 dB and a minimum of -70 dB (and -79 dB below 100 Hz). A steady bed under the voice would hold the floor up; this floor is near silence. The spectrogram shows only voice harmonics (burst columns up to ~4 kHz, strongest 150-600 Hz) with no steady horizontal lines at any frequency. Only 1 silence (0.13 s at 52.15 s) is below -45 dB for 0.12 s+, which is why the engine called it unmeasurable.",
+    "AUDIO / SFX: probable but sparse. Low-band (<100 Hz) thumps peak at the cut times: 5.0 s (-16.6 dB, louder than the speech RMS), 94.0 s (-16.7 dB), 7.9, 26.45, 88.65 s, and a 0.2 s one; high-band (>6 kHz) bursts at 3.0, 10.1, 17.4, 20.9, 46.1, 60.4, 82.1, 86.8 s. Of 36 cuts, 18 show a >8 dB low-band jump within 0.15 s after the cut and 14 a >8 dB high-band jump (a speech onset can also cause this, so it is an upper bound, not a count). The 5.0 s and 94.0 s thumps sit at hard cuts right after the opening caption build, matching an impact/whoosh on a scene change. No pop/click is visible in pauses because there are no pauses.",
+    "AUDIO / LOUDNESS: -24.3 LUFS integrated, true peak -4.9 dBTP, LRA 3.7 LU. This is the raw reference level (quiet), not a delivery master; the engine masters to -14 LUFS anyway so the reference level should not be copied."
+  ],
+  "set": {
+    "grade.json": {
+      "look": "clean",
+      "intensity": 0.5,
+      "vignette": 0,
+      "match": { "luma": 136.8, "saturation": 32, "warmth": 23.3 }
+    },
+    "sound.json": {
+      "music": { "enabled": false },
+      "sfx": { "enabled": true, "maxPerMin": 11 }
+    }
+  },
+  "cannot": [
+    "Cannot tell SFX kinds (whoosh vs impact vs pop) from a spectrogram; only that transients sit on cut times. Landing roles are left at the engine defaults.",
+    "SFX level relative to voice is unsure: the 5.0 s and 94.0 s low thumps are louder than the speech, the rest are not isolated; sfx.levelDb left at the default.",
+    "Cannot set contrast: the measured 169.3 has no known mapping to grade.json's contrast multiplier, so it stays at the default 1.",
+    "Grain, glow/bloom and the washed-out cream overlay at 8 s are not engine grade features; not reproduced.",
+    "Cannot count SFX exactly: maxPerMin 11 is half of the measured 21.4 cuts/min (the 18-of-36 upper bound), a ceiling, not a measured SFX rate."
+  ],
+  "confidence": "Colour: high for the look/vignette and the measured numbers, low for grain/contrast. Music absent: fairly high (~85%) because the gap floor drops to -45/-70 dB with no tonal lines. SFX present: medium-low (~60%), sparse transient hits on cuts, kinds and levels unknown; maxPerMin 11 is derived from a bound, not measured. A listen would settle it."
+}

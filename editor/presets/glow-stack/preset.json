@@ -1,0 +1,61 @@
+{
+  "name": "glow-stack",
+  "label": "Glow stack",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "M31 (card family): the captions are the graphics. Each sentence or half-sentence is a staggered stack at the chin line, one key word huge in the accent with a glow, the fillers light; every edit cut flips the framing between 100 % and a punch-in. Written from the study notes on the seven-phase kit (docs/planning/edit-studio-study/C-reel-styles.md §2 D).",
+  "notReproduced": [
+    "words measured per font weight for optical balance (the DP grouper balances the lines by width)"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "No graphics but the captions: each line builds as a staggered stack under the chin, one key word big, uppercase and glowing in your accent, the small words light. The framing flips between wide and punched in on every cut.",
+    "say": "edit this as glow-stack",
+    "tags": [
+      "captions",
+      "minimal",
+      "energetic",
+      "short"
+    ],
+    "cues": [
+      "a strong talking head with nothing to show",
+      "punchy statements",
+      "you want captions to do the work"
+    ],
+    "lends": [
+      "captions",
+      "pacing"
+    ],
+    "mixConflicts": [
+      "its captions sit at the chin line and fill the lower third: a style with lower graphics fights them"
+    ],
+    "pace": "normal",
+    "paceNote": "a stack per sentence or half-sentence, a framing change on every cut.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "hook",
+          "panel": false,
+          "layout": "top",
+          "variant": "serif",
+          "items": [
+            [
+              "Every product",
+              0
+            ],
+            [
+              "is two products",
+              0
+            ]
+          ],
+          "on": 0.2,
+          "off": 2.4
+        }
+      ],
+      "stillT": 3.4
+    }
+  }
+}

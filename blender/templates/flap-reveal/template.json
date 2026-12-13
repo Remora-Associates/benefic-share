@@ -1,0 +1,234 @@
+{
+  "name": "flap-reveal",
+  "fps": 30,
+  "frames": 120,
+  "version_note": "v2 2026-11-30: motion redone after the user found v1 unnatural (v1 kept as template.v1.json). Continuous wing cycle, body coupled to the beats, stall-and-turn reveal, drifting hero, smooth clap into a spine-first fall. Every rotation is one-directional. v2.1 (user note): close from f33, closed + turning by f42, front by f47; hero now ~1.5 s. v2.2 (user note): close and turn together; turn starts f36, front by f47. v3 (user note on v5): crisp clap (ease-in slap shut f32-40 + rebound) and a single-axis turn f36-46 instead of stacked pitch+yaw. v3.1 (user note on v6): keep the rise's momentum past f36, snap high at f41, fall f41-45 with a slight tilt into the hero spot. v3.2 (user note on v7): peak + slap at f42, brief hang, then the descent; glint on the close. v3.3 (user note on v8): slower descent with no landing pause/settle; glint starts at f45 during the descent.",
+  "aspect": [
+    1080,
+    1920
+  ],
+  "camera": {
+    "lens_mm": 85,
+    "sensor_height_mm": 24,
+    "frame_height_m": 0.9,
+    "fstop": 4.0
+  },
+  "arc": {
+    "comment": "left half of the arc-throw parabola: sz = z * (sx / x)^2 while sx < 0",
+    "x": 0.34,
+    "z": -0.8
+  },
+  "path": {
+    "comment": "Hermite keys [seconds, value, slope per second], screen metres at the focal plane (frame 0.506 x 0.9)",
+    "sx": [
+      [
+        0.0,
+        -0.36,
+        0.55
+      ],
+      [
+        0.9,
+        -0.06,
+        0.16
+      ],
+      [
+        1.333,
+        0.0,
+        0.03
+      ],
+      [
+        1.6,
+        0.004,
+        0.0
+      ],
+      [
+        3.1,
+        0.004,
+        0.0
+      ],
+      [
+        4.0,
+        -0.02,
+        -0.03
+      ]
+    ],
+    "depth": [
+      [
+        0.0,
+        0.45,
+        -0.5
+      ],
+      [
+        1.0,
+        -0.25,
+        -0.35
+      ],
+      [
+        1.55,
+        -0.35,
+        0.0
+      ],
+      [
+        3.1,
+        -0.35,
+        0.0
+      ],
+      [
+        4.0,
+        -0.28,
+        0.1
+      ]
+    ],
+    "sz_comment": "height: steady climb, peak + slap at f42 (+0.15), short hang, then one slow descent that eases straight into the hero spot by f61 (no dip, no settle)",
+    "sz": [
+      [
+        0.0,
+        -0.62,
+        0.75
+      ],
+      [
+        1.233,
+        0.125,
+        0.35
+      ],
+      [
+        1.367,
+        0.15,
+        0.0
+      ],
+      [
+        1.467,
+        0.145,
+        -0.1
+      ],
+      [
+        2.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "flap": {
+    "comment": "wing angle per side = mid + amp*cos(phase); phase warped so the downstroke is quicker than the upstroke. Fades out (folds shut) over fold_s.",
+    "hz": 1.6,
+    "mid_deg": 95,
+    "amp_deg": 55,
+    "warp": 0.3,
+    "phase0": 2.58,
+    "bob_m": 0.018,
+    "pitch_wobble_deg": 4,
+    "pitch_lag": 0.8,
+    "close_s": [
+      1.1,
+      1.367
+    ],
+    "close_power": 2.2,
+    "rebound_deg": 5,
+    "rebound_s": [
+      1.367,
+      1.53
+    ]
+  },
+  "body": {
+    "comment": "rotation = Ry(fall_roll) * Rz(yaw) * Ry(bank) * Rx(pitch) * BIRD. pitch 90 + yaw -90 = upright, front to camera.",
+    "pitch_fly_deg": 42,
+    "yaw_start_deg": 0,
+    "turn_s": [
+      1.12,
+      1.53
+    ],
+    "turn_to_deg": -88,
+    "hero_creep_deg": -6,
+    "hero_creep_s": [
+      1.4,
+      3.1
+    ],
+    "fall_creep_deg": -8,
+    "fall_creep_s": [
+      3.0,
+      4.0
+    ],
+    "bank_deg": 8,
+    "bank_out_s": [
+      0.6,
+      1.4
+    ],
+    "hero_float_m": 0.004,
+    "drop_tilt_deg": 7,
+    "drop_tilt_s": [
+      1.42,
+      2.0
+    ]
+  },
+  "clap": {
+    "start_s": 3.0,
+    "end_s": 3.32,
+    "open_deg": 30
+  },
+  "fall": {
+    "comment": "gravity-like: angle = -roll_k * tau^2 from roll_start_s; drop = -drop_k * tau^2 from drop_start_s (soft start); covers drift open",
+    "roll_start_s": 3.08,
+    "roll_k": 200,
+    "drop_start_s": 3.18,
+    "drop_k": 1.6,
+    "soft_s": 0.06,
+    "covers_open_deg": 22,
+    "covers_open_s": [
+      3.45,
+      4.0
+    ]
+  },
+  "hero_t": 2.2,
+  "glint": {
+    "start_s": 1.33,
+    "end_s": 1.78,
+    "strength": 1.15,
+    "width": 0.055,
+    "colour": [
+      1.0,
+      0.96,
+      0.88
+    ]
+  },
+  "stars": {
+    "comment": "[time_s, x, z, size_m] relative to the book centre at the hero pose; each twinkles for life_s",
+    "life_s": 0.45,
+    "items": [
+      [
+        1.85,
+        0.095,
+        0.115,
+        0.03
+      ],
+      [
+        2.0,
+        -0.1,
+        -0.01,
+        0.022
+      ],
+      [
+        2.17,
+        0.075,
+        -0.125,
+        0.026
+      ],
+      [
+        2.35,
+        -0.06,
+        0.135,
+        0.016
+      ]
+    ],
+    "strength": 4.0,
+    "colour": [
+      1.0,
+      0.95,
+      0.82
+    ]
+  },
+  "pages_inner_dim": 0.6,
+  "render": {
+    "eevee_samples": 64,
+    "motion_blur_shutter": 0.5
+  }
+}

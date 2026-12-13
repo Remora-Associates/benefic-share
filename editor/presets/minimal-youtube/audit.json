@@ -1,0 +1,10 @@
+{
+  "_about": "minimal-youtube gates: every MUST join hidden (a held punch, a 5 % toggle, a text screen over it); holds 0.5 s; the first change by 3 s (the study: first 30 s a change every 3-6 s, the first inside 3 s); the style has only two graphic kinds (text on black, pictures), so the same kind may come twice in a row.",
+  "gates": true,
+  "firstSwitch": 3,
+  "minHold": 0.5,
+  "sameKindMax": 2,
+  "joins": "must",
+  "textOffFace": true,
+  "coverage": true
+}

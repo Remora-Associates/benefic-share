@@ -1,0 +1,45 @@
+{
+  "name": "pack-split-document",
+  "label": "Split-screen document (pack)",
+  "extends": "default",
+  "format": "16:9",
+  "status": "imported",
+  "about": "From the Creator Skill Pack skill \"split-screen-document-plus-animations\" (its engine numbers, read from 2 files).",
+  "source": {
+    "kind": "pack",
+    "skill": "split-screen-document-plus-animations",
+    "sources": [
+      "C:/Users/User/.claude/skills/split-screen-document-plus-animations/SKILL.md",
+      "C:/Users/User/.claude/skills/split-screen-document-plus-animations/setup/questions.json"
+    ]
+  },
+  "notReproduced": [
+    "the screen recording of the document beside the creator (needs a second video track)"
+  ],
+  "card": {
+    "kind": "long",
+    "aspect": "16:9",
+    "blurb": "A document on the left and you on the right; full screen with graphics only in the gaps; quiet SFX, no music.",
+    "say": "edit this lesson with my document",
+    "tags": [
+      "teaching",
+      "document",
+      "long",
+      "tutorial"
+    ],
+    "cues": [
+      "a lesson filmed with a notes document",
+      "camera plus a tablet or screen"
+    ],
+    "needs": {
+      "inputs": "a camera recording plus the document recording"
+    },
+    "lends": [
+      "tokens",
+      "sound"
+    ],
+    "pace": "calm",
+    "paceNote": "full screen 25-40 % of the time.",
+    "settings": []
+  }
+}

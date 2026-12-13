@@ -1,0 +1,89 @@
+{
+  "ref": "ref-14",
+  "igId": "DcCQVa7idWV",
+  "file": "reference/ref-14.mp4",
+  "duration": 71.07,
+  "fps": 30,
+  "resolution": "720x1280 (downloaded at 720p; px below are given at 720 AND scaled to 1080x1920)",
+  "layout": "C selfie + title box: handheld front-camera selfie by a window, one black title box + bracketed subtitle fixed at the top for the whole reel, no captions",
+  "topic": "Easy hack to increase your email flow performance: make flow discount codes look dynamic (random characters instead of WELCOME10) so later urgency ('expires in 2 hours') is believable",
+  "method": "4 fps contact sheets 0-20 s (2 sheets read at 180 px) + one 4 fps 16x13 sheet 20-71 s (read) + 30 fps 6-frame strips centred on all 8 frame-difference spikes (7.5, 16.97, 24.17, 28.63, 33.77, 41.33, 57.67, 65.17) + full-res frame at 1.0 s. Box/text geometry measured with numpy (dark-pixel and bright-pixel runs). Handheld from phase correlation (10 fps, top quarter masked). Word times from ref-14.transcript.json.",
+  "geometry": {
+    "face": "very close selfie: hair top y~0.30, eyes y~0.56, chin y~0.83; face spans x ~0.06-0.72 (head slightly LEFT of centre, centre x~0.39); window + trees fill the right third, olive curtain the left. Same framing in every shot (cuts are jump cuts, not reframes).",
+    "headroom": "the top 0.28 of the frame is reserved for the title block; head top sits just under the subtitle (gap ~0.02 H)",
+    "title_box": {
+      "bbox_720": "x 84-636, y 184-298",
+      "bbox_frac": "x 0.117-0.883 (w 0.767), y 0.144-0.233 (h 0.089); centred",
+      "bbox_1080": "x 126-954 (w 828), y 276-447 (h 171)",
+      "corner_radius": "~7 px @720 = ~11 px @1080 (0.010 W)",
+      "fill": "#010101 (sampled 1,1,1 / 1,0,2) = pure black, 100% opaque",
+      "padding": "left 17 px @720 (26 @1080), right 19 @720 (28), top 19 @720 (28), bottom ~12 @720 below the descenders (18) - box hugs the text block, width set by the longer line",
+      "text": "'Easy hack to increase  your' / 'email flow performance 📈' - 2 lines, centred, white #FFFFFF, bold/heavy rounded grotesk, sentence case (only first word capitalised), line pitch 43 px @720 (65 @1080), cap height ~27 px @720 -> font size ~38 px @720 (~57 px @1080). Note the accidental double space 'increase  your' (typed by hand).",
+      "emoji": "one Apple 📈 'chart increasing' emoji at the end of line 2, inline, same height as the caps (~36 px @720)",
+      "duration": "on from frame 0 to the last frame (71.07 s); never moves, never changes"
+    },
+    "subtitle": {
+      "text": "(Tweak your discount codes)",
+      "bbox_720": "x 168-551, y 332-357",
+      "bbox_frac": "x 0.233-0.765 (centred, w 0.53), y 0.259-0.279",
+      "bbox_1080": "x 252-827, y 498-536",
+      "gap_below_box": "34 px @720 (51 @1080)",
+      "style": "round brackets around the whole line, sentence case, white #FCFAF6 bold with a thin BLACK outline ~2 px @720 (~3 px @1080) (21% of the pixels in its bbox are <60 luma against a ~120 luma curtain), no box; ~22 px @720 (~33 px @1080) = ~0.58x the title size",
+      "duration": "whole reel, same as the title"
+    },
+    "captions": "none"
+  },
+  "palette": {
+    "title_box": "#010101",
+    "title_text": "#FFFFFF",
+    "subtitle_text": "#FCFAF6 with #000000 stroke",
+    "emoji": "Apple 📈: light grey grid tile, red line #9E0223",
+    "scene": "daylight from the window right: olive-green curtain, sky blue window, white T-shirt; skin pink. Saturated phone look (sat 51.6), no added grade"
+  },
+  "type": {
+    "title": "Looks like a phone app's native text tool with the 'filled background' style: heavy rounded grotesk close to TikTok 'Classic' / Proxima Nova Bold (or Instagram's 'Classic' with background) - not a designed lower-third. Rebuild with Proxima Nova Bold / Montserrat SemiBold-Bold / Inter Bold.",
+    "subtitle": "Same family, bold, with the app's 'outline' style (black stroke).",
+    "case": "sentence case, no trailing punctuation, emoji at the end"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 7.5, "notes": "hook sentence; title + subtitle already on"},
+    {"t0": 7.5, "t1": 16.967, "notes": "jump cut right before 'So flows are basically one-to-one selling' (7.55)"},
+    {"t0": 16.967, "t1": 24.167, "notes": "jump cut after 'cart.' (16.58) at 'They join an email list' (whisper places 'They' 16.88; ~0.1 s drift)"},
+    {"t0": 24.167, "t1": 28.633, "notes": "jump cut before 'So you don't want to give a generic experience' (24.39)"},
+    {"t0": 28.633, "t1": 41.333, "notes": "jump cut on 'A customer knows that the code WELCOME10...' (28.61). A frame-difference spike at 33.77 is a hand passing the lens, probably not a cut (low confidence)"},
+    {"t0": 41.333, "t1": 57.667, "notes": "jump cut before 'This works in the short term' (41.48); longest shot 16.3 s"},
+    {"t0": 57.667, "t1": 65.167, "notes": "jump cut around 'two hours.' / 'And because it looks like a dynamic code' (57.75/58.41)"},
+    {"t0": 65.167, "t1": 71.07, "notes": "jump cut before the closing line 'This is going to take maximum 10 minutes...' (65.32)"}
+  ],
+  "graphics": [
+    {"t_in": 0.0, "t_out": 71.07, "landing_word": "none: on before the first word ('Here's' 0.05)", "what": "black rounded title box with 2 white lines + 📈", "size_pos": "x 0.117-0.883, y 0.144-0.233", "radius": "0.010 W", "shadow": "none", "entrance": "none (on at frame 0)", "exit": "none (on at the last frame)", "motion_while_on": "none: screen-locked while the footage shakes underneath"},
+    {"t_in": 0.0, "t_out": 71.07, "landing_word": "none", "what": "bracketed subtitle '(Tweak your discount codes)' white with black outline", "size_pos": "centred, y 0.259-0.279", "radius": "n/a", "shadow": "black stroke, no drop shadow", "entrance": "none", "exit": "none", "motion_while_on": "none"}
+  ],
+  "transitions": [
+    {"t": [7.5, 16.967, 24.167, 28.633, 41.333, 57.667, 65.167], "kind": "hard jump cuts, all on sentence boundaries (removing breaths/retakes); identical framing either side; no zoom change, no flash, no whoosh"},
+    {"general": "7 cuts in 71 s (~5.9/min), median shot 7.5 s. The title layer never reacts to cuts."}
+  ],
+  "camera": {
+    "handheld": "moderate: phone at arm's length, eye level. Phase-correlation step per 0.1 s 1.5-2.2% of width horizontally, 1.0-1.5% vertically (p95 4.4-7.8% / 2.8-3.6%), cumulative wander up to ~0.3 W within a long shot; slight roll (curtain verticals tilt a few degrees) - visual estimate",
+    "punch_ins": "none (face size identical across every cut)",
+    "zoom": "none"
+  },
+  "sound": {
+    "music": "probably none. measure.json flagged music=true, but the 16 inter-word gaps read -35 to -37 dBFS (with a few -19/-27 breath gaps), ~21 dB under speech, and the spectrogram shows no tonal bed - looks like room tone/phone noise. See open_questions.",
+    "sfx": "none seen or heard in the spectrum",
+    "voice": "phone mic (wired EarPods), LUFS -14.6, 216 wpm, speech share 1.0"
+  },
+  "hook": {"0.0": "title box + subtitle on from frame 0 over a close selfie", "0.05-6.97": "'Here's a ridiculous little trick, which is super, super easy to implement, but it's gonna make all of your discounts and your flows perform way better.'", "first_3s_words": "Here's a ridiculous little trick, which is super, super easy to implement", "device": "title states the promise ('Easy hack...📈'), the bracketed subtitle gives away the answer ('Tweak your discount codes'); spoken hook restates it; first cut at 7.5 s"},
+  "cta": {"last_5s": "65.17-71.07: 'This is going to take maximum 10 minutes to set up per flow and it's going to make a really big difference to your conversions.' No comment-keyword CTA, no end card; title still on."},
+  "blender_notes": [
+    "Plate: selfie on a 1080x1920 plane, 30 fps. Handheld already in the footage; if faking it, Noise on the plate's parent: loc X ~0.018 W, loc Y ~0.012 W, scale ~30 frames; rot Z +-2 deg.",
+    "Title box: a rounded-rect plane 828x171 px (radius 11 px) filled #010101, top edge at 276 px from the top, centred. Two Text objects on top: white, font ~57 px (Proxima Nova Bold / Montserrat Bold), line spacing 65 px, centred; add the 📈 as a separate image plane (36 px) at the end of line 2 because Blender text does not render colour emoji.",
+    "Subtitle: Text object '(Tweak your discount codes)' ~33 px bold white with a black outline (Geometry > Offset/extrude trick or a duplicated black text with a solidify/offset of ~3 px behind it), centred, baseline ~530 px from top.",
+    "Animation: none. Visible frames 0-2132. No keyframes except the cuts in the plate (frames 225, 509, 725, 859, 1240, 1730, 1955)."
+  ],
+  "open_questions": [
+    "Music: measure.json says music=true; gap floors (-35 to -37 dBFS) and the spectrogram suggest no bed. A listen would settle it.",
+    "The 33.77 s spike: hand swipe across the lens or a hidden cut under the hand.",
+    "Exact app font (TikTok 'Classic' vs Instagram 'Classic' with background) can't be proven from pixels; the shapes (single-storey 'a'? no - double-storey 'a', round dots, short 'y' tail) fit Proxima Nova Bold closely."
+  ]
+}

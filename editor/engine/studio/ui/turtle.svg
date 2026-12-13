@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="#b6f067" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+  <title>Benefic</title>
+  <rect x="0.5" y="0.5" width="31" height="31" rx="7" fill="#0e1116" stroke="none"/>
+  <ellipse cx="16" cy="4.6" rx="2.5" ry="2.8"/>
+  <path d="M11.2 9.3 C9.4 6.3 6.9 5 5.6 6.1 C4.5 7.2 6.3 9.6 8.6 11"/>
+  <path d="M20.8 9.3 C22.6 6.3 25.1 5 26.4 6.1 C27.5 7.2 25.7 9.6 23.4 11"/>
+  <path d="M11.2 24.7 C9.4 27.7 6.9 29 5.6 27.9 C4.5 26.8 6.3 24.4 8.6 23"/>
+  <path d="M20.8 24.7 C22.6 27.7 25.1 29 26.4 27.9 C27.5 26.8 25.7 24.4 23.4 23"/>
+  <path d="M15 26.2 L16 29 L17 26.2"/>
+  <ellipse cx="16" cy="17" rx="8.4" ry="9.2"/>
+  <path d="M16 13 L19.3 15.1 V18.9 L16 21 L12.7 18.9 V15.1 Z"/>
+  <path d="M16 13 V7.8 M16 21 V26.2 M19.3 17 H24.4 M12.7 17 H7.6"/>
+</svg>

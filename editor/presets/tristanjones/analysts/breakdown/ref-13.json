@@ -1,0 +1,92 @@
+{
+  "ref": "ref-13",
+  "igId": "Dc8xRVVifPQ",
+  "file": "reference/ref-13.mp4",
+  "duration": 45.72,
+  "fps": 30,
+  "resolution": "720x1280 (downloaded at 720p; px below are given at 720 AND scaled to 1080x1920)",
+  "layout": "C selfie: handheld front-camera phone selfie, extreme close-up talking head, no captions, no title",
+  "topic": "Comment reply: 'Terrible email styling, loads differently in different platforms...' -> he reads it out, mocks it ('damn I must really suck at my job'), flashes client revenue screenshots, then argues image-based emails are fine",
+  "method": "4 fps contact sheets of the whole reel (5 sheets, all read) + 30 fps strips at 0-0.8 s, 11.0-11.8 s (card exit/cut), 11.75-12.05 s (blend cut), 15.2-16.0 s and 15.4-15.65 s (screenshots in), 17.3-18.1 s (screenshots out) + full-res frames at 1.0 s and 16.5 s. Geometry measured with numpy on the full-res PNGs (white-pixel runs). Cuts from mean frame difference (90x160 grey) and checked by eye. Handheld motion from phase correlation (10 fps, top quarter masked). Word times from ref-13.transcript.json.",
+  "geometry": {
+    "face": "extreme close-up: in the hook the face (brow to chin) spans x 0.24-0.85, eyes at y~0.46, chin y~0.78; face height ~0.35-0.40 of frame. Head is centred to slightly right; the cap's crown is usually cropped by the comment card. After the card leaves the cap top drifts between y 0.05 and 0.30 as the phone moves.",
+    "headroom": "little to none: cap touches/leaves the top third; the card sits over the forehead/cap zone (y 0.14-0.33)",
+    "comment_card": {
+      "what": "Instagram's native 'Reply to comment' sticker (white rounded card, commenter avatar, comment text truncated with ellipsis, grey 'Replying to <username>' line). Not built in an editor.",
+      "bbox_720": "x 104-592, y 176-421",
+      "bbox_frac": "x 0.144-0.822 (w 0.678), y 0.1375-0.329 (h 0.191); centre x 0.483 (a hair left of centre)",
+      "bbox_1080": "x 156-888 (w 732), y 264-632 (h 368)",
+      "corner_radius": "~28 px at 720 = ~42 px at 1080 (0.039 of width)",
+      "fill": "#FFFFFF, 100% opaque",
+      "shadow": "none visible (sits on a dark cap so not measurable at the bottom edge)",
+      "avatar": "circle, diameter 56 px @720 (84 @1080, 0.078 W), at x 132-188, y 205-261 (top-left, aligned with first text line)",
+      "padding": "left 28 px @720 to avatar (42 @1080); text column starts x 210 @720 (0.29 W); top ~29 px @720 to first text line",
+      "comment_text": "5 lines, sentence case, regular weight, near-black #131315, line pitch 30 px @720 (45 @1080), cap/x size ~22 px @720 (~33 px @1080), ragged-left aligned, last line cut with '…' ('and most i…')",
+      "reply_line": "'Replying to braedensette', smaller (~0.8x), grey ~#696B6E sampled (IG grey), 1 line, y 373-390 @720",
+      "duration": "on from frame 0 to the jump cut at 11.367 s (11.37 s on screen)"
+    },
+    "results_screenshots": {
+      "what": "3 cropped screenshots of Klaviyo 'Business performance summary' cards (revenue £211,355.74 / $413,074.49 / £96,014.50 etc.), stacked vertically, each placed as an IG image sticker",
+      "bbox_720": "card1 x 82-586 y 97-292; card2 x 84-584 y 320-505; card3 x 90-593 y 536-722",
+      "bbox_frac": "each ~0.70 W wide (504 px @720 = 756 @1080) x ~0.15 H tall (~190 px @720 = 285 @1080); stack spans y 0.076-0.564; left edges jitter 82/84/90 px (hand placed, not aligned); gap between cards ~28-31 px @720 (0.023 H)",
+      "corner_radius": "~12 px @720 = ~18 px @1080 (0.017 W)",
+      "edge": "2 px white rim then the screenshot's own light-grey card border ~#DFE1E1",
+      "shadow": "none visible",
+      "covers": "the speaker's whole head down to the eyes (he deliberately frames below them)"
+    },
+    "title_box": "none",
+    "captions": "none (measure.json caption coverage 0.08 = the comment card text)"
+  },
+  "palette": {
+    "card_white": "#FFFFFF",
+    "comment_text": "#131315",
+    "reply_grey": "#696B6E (sampled, darkest 10% of the grey glyph pixels)",
+    "klaviyo_border": "#DFE1E1",
+    "scene": "warm room: cream wall, orange-lit pine ceiling beams, black hoodie, white wired earphones; skin very pink/red (no grade beyond the phone's own)"
+  },
+  "type": {
+    "comment_card": "Instagram's native sticker font (SF Pro Text / system sans on iOS), regular; not editable typography",
+    "notes": "No on-screen text added by the editor at all in this reel"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 11.367, "notes": "handheld selfie, comment card on top; he reads the comment aloud (0.39-8.26) then 'damn, I must really suck at my job' (9.02-10.86)"},
+    {"t0": 11.367, "t1": 11.9, "notes": "hard jump cut right before 'except' (11.40); card gone on the same frame"},
+    {"t0": 11.9, "t1": 15.467, "notes": "jump cut with a 2-frame blended/ghosted transition (11.85-11.92) on 'no, I...'; 'I don't know what I'm talking about, and just to prove it to you, here are some'"},
+    {"t0": 15.467, "t1": 17.633, "notes": "different take (phone held lower, face from the eyes down); results screenshots on for the whole shot; 'recent client results' 16.46-16.98"},
+    {"t0": 17.633, "t1": 45.72, "notes": "one unbroken 28 s handheld take to the end (argument: inbox providers know you sell, compress images, footer text)"}
+  ],
+  "graphics": [
+    {"t_in": 0.0, "t_out": 11.367, "landing_word": "terrible (0.39) - card is already on at frame 0, 0.39 s before the first word", "what": "IG comment-reply sticker (see geometry.comment_card)", "size_pos": "x 0.144-0.822, y 0.138-0.329", "radius": "0.039 W", "shadow": "none", "entrance": "none: present from frame 0", "exit": "hard cut, disappears on the jump-cut frame 11.367 (after 'job' 10.86-11.2, before 'except' 11.40)", "motion_while_on": "none: locked to the frame while the footage shakes under it"},
+    {"t_in": 15.467, "t_out": 17.633, "landing_word": "here are some (15.04-15.30) -> overlay comes in 0.17 s after 'some' and ~1.0 s BEFORE 'recent client results' (16.46)", "what": "3 stacked Klaviyo revenue screenshots (see geometry.results_screenshots)", "size_pos": "x 0.11-0.82, y 0.076-0.564", "radius": "0.017 W", "shadow": "none", "entrance": "pop on, no animation: cards 2+3 appear on the cut frame 15.467, card 1 (top) one frame later at 15.500 (layer order / sticker timing, ~33 ms stagger)", "exit": "hard cut at 17.633 together with the footage cut (0.65 s after 'results' ends)", "motion_while_on": "none"}
+  ],
+  "transitions": [
+    {"t": 11.367, "kind": "hard jump cut, removes overlay at the same time"},
+    {"t": 11.9, "kind": "jump cut with a ~2-frame cross-blend (ghosted double image visible at 11.87-11.9) - possibly a micro-dissolve or the app's frame blending"},
+    {"t": 15.467, "kind": "hard cut to a different take + overlay on"},
+    {"t": 17.633, "kind": "hard cut back to selfie + overlay off"},
+    {"general": "4 cuts in 45.7 s (3.9-5.3/min); the last 28 s are one take. No zooms, no punch-ins, no speed ramps."}
+  ],
+  "camera": {
+    "handheld": "strong: phone held at arm's length, low angle looking up (ceiling + skylight in frame). Phase-correlation step per 0.1 s ~1.1-1.6% of width (p95 ~3.6-4%), cumulative wander 0.2-0.45 of width per shot; visible roll varies roughly +-5-10 deg (ceiling diagonal changes angle) - visual estimate",
+    "punch_ins": "none (framing changes come from him moving the phone, not from scaling)",
+    "zoom": "none"
+  },
+  "sound": {
+    "music": "none detected: gaps between words sit at -33 to -37 dBFS (~19 dB under speech, steady room/phone-mic floor); spectrum shows no tonal bed",
+    "sfx": "none",
+    "voice": "phone/earphone-mic sound (wired EarPods visible), LUFS -15.2, 208 wpm, speech share 0.99"
+  },
+  "hook": {"0.0": "comment card already on screen over his forehead; extreme close-up selfie", "0.39-8.26": "he reads the hater comment aloud in a sarcastic voice ('Terrible email styling, loads differently in different platforms, no consistency with clicks box, no change on light mode and dark mode')", "first_3s_words": "Terrible email styling, loads differently in different platforms", "device": "comment-reply hook: the viewer reads the criticism while he voices it; no title, no captions"},
+  "cta": {"last_5s": "40.7-45.7: 'you're going to have no problems at all. I promise you, brother, HTML is not the way.' Plain selfie, no overlay, no comment-keyword CTA; ends on the punchline."},
+  "blender_notes": [
+    "Background: the selfie plate on a 9:16 plane (1080x1920, 30 fps). If you need fake handheld on locked footage, put the plate on a parent empty with Noise modifiers on loc X/Y (strength ~0.015 of frame width, scale ~25-40 frames) and rot Z (+-3-6 deg, scale ~60 frames).",
+    "Comment card = one image plane (render of an IG reply sticker or rebuild: white rounded rect 732x368 px @1080, radius 42, 84 px avatar circle, 5 lines of #131315 text 33 px, grey reply line). Place it with its centre at x 0.483, y 0.233 from top. Visibility keyframes only: on at frame 0, off at frame 341 (11.367 s). Constant interpolation, no scale or fade.",
+    "Results stack = three image planes 756x285 px @1080, radius ~18 px, laid out top y 0.076 / 0.250 / 0.419 of height with ~44 px gaps, left edges off by a few px (hand placed). Cards 2 and 3 appear at frame 464, card 1 at frame 465; all off at frame 529. No easing.",
+    "No text layers, no captions, no SFX. The edit is 4 hard cuts; one (frame ~356) has a 2-frame cross-blend."
+  ],
+  "open_questions": [
+    "Is the 2-frame ghosting at 11.87-11.9 s an intentional micro-dissolve or an artefact of Instagram's export? Only one cut has it.",
+    "Whether the comment card had any entrance on the original (IG reply stickers can animate in): frame 0 already shows it fully, so in the published reel it is a cut-on.",
+    "Text sizes are estimated from 720p glyph runs (+-2 px @720)."
+  ]
+}

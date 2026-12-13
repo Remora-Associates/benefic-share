@@ -1,0 +1,75 @@
+{
+  "ref": "ref-3",
+  "igId": "DfkLVkkCC1q",
+  "file": "presets/tristanjones/reference/ref-3.mp4",
+  "duration": 41.45,
+  "fps": "60 container; content changes every 2-3 frames (measured 17.95-18.4 s) = 25 fps edit timeline",
+  "resolution": "1440x2560 (9:16). px below at 1080x1920 unless marked @1440.",
+  "layout": "A line-art split",
+  "topic": "Better pop-up = lower CAC: of 50,000 monthly visitors only 2-4% buy; an average pop-up captures ~3% of the rest, a really good one up to 20%, and retargeting them by email costs a fraction of Meta retargeting",
+  "method": "4 fps contact sheets (6, all read) + reference hook sheet + 30 fps strips 0-1, 8.2-9.2, 29.2-30.2 s + 15 fps strips 5-7, 16.5-18.5, 36.8-38.8 s + full-res frames at 1.0/2.2/7.0/16.0/20.6/28.0/38.0 s (numpy) + 60 fps frame-difference scan 17.95-18.45 s + speech onset from the WAV (0.22-0.3 s, matches whisper 'So' 0.25). Captions lead whisper by ~0.1-0.2 s here.",
+  "geometry": {
+    "split_seam": {"y_frac": 0.400, "y_px": 768, "notes": "row 1023 = 44, row 1024 = 19, row 1025 = 7 @1440: hard edge, same as ref-1/2. Lower background measures 7-8 (#070707-#080808)."},
+    "speaker_frame": {"bounds": "x 0-1, y 0-0.400 H", "framing": "DIFFERENT SET from ref-1/2: dark evening room, warm table lamp + candles on the left, green hoodie, black podcast mic (on a boom arm entering from bottom-left) in front of the chest. Tighter: head + shoulders; hair top ~0.06 H, eyes ~0.18 H (0.44 of the panel), face centred x~0.52. Lower panel corners darker (vignette in the footage itself)", "headroom": "~0.06 H (more headroom than ref-1)", "motion": "static; jump cuts at 5.07, 8.37, 29.57 s with small reframes (visual estimate <=10%)"},
+    "title_box": {"text": ["Better Pop-up = Lower CAC"], "bounds_frac": "x 0.132-0.868, y 0.339-0.385", "bounds_px": "x 142-938, y 652-740 (796 x 88)", "padding": "~22 px above cap top, ~23 px below baseline, ~32 px left/right", "corner_radius": 0, "fill": "#1B1B1B ~88% (renders #191919-#1A1A1A over the dark hoodie)", "text_size": "cap ~42 px (same as ref-1/2), 1 line", "weight": "medium/semibold white", "case": "title case with symbols: 'Better Pop-up = Lower CAC'", "anchor": "same bottom edge y 0.385 as 2-line titles: the box grows UP with more lines", "timing": "on from frame 0, survives the 5.07 cut, removed at the 8.37 s cut (hard)"},
+    "caption": {"y_frac": "centre 0.456 (0.442-0.470)", "size": "cap 44 px (digits 59 @1440)", "weight": "semibold", "colour": "#FFFFFF", "stroke_shadow_box": "none", "case": "as spoken; numbers as digits '50,000', '2%', '4%', '100', '95, 96', '3%', '20%' but 'two to four' spelled out", "words_per_caption": "2-4 ('let's say', 'you've got', '50,000 people', 'landing on your site', 'and then retarget them')", "how_it_changes": "hard swap; a word split across captions when the phrase is long ('an average pop' / '-up form,')"},
+    "graphics_zone": {"bounds_frac": "y 0.49-0.85, x 0.0-0.94 (crowd starts off the left edge)", "bounds_px": "y 940-1640"}
+  },
+  "palette": [
+    {"hex": "#080808", "where": "lower background"},
+    {"hex": "#FFFFFF", "where": "captions, title, line art, big '£' glyph"},
+    {"hex": "#00B951 (#00A050 on small icons)", "where": "solid green shop door; small converted-people icons read #08998F-#009950 because they are thin 2 px strokes (sampled 8,153,91 / 0,160,80)"},
+    {"hex": "#00A35E", "where": "green hand-drawn ellipse round '2.34%' on the Shopify chart (sampled 8,158,94 anti-aliased)"},
+    {"hex": "#E04745 (core #E44745)", "where": "red X over the Meta ad card (sampled 228,71,69 / 225,72,66; brighter than ref-1/2's #CC3742 - same red, thicker stroke so less anti-aliasing)"},
+    {"hex": "#1B1B1B @ ~88%", "where": "title box"},
+    {"hex": "~#9A9A9A -> #FFFFFF", "where": "'£' glyph fades in from grey to white"}
+  ],
+  "type": {"caption": "same grotesk semibold", "title": "same family medium-semibold; the '=' set with normal spacing", "big_glyph": "'£' set in the same sans, heavy/bold, ~218 px tall (0.113 H)"},
+  "shots": [
+    {"t0": 0.0, "t1": 5.07, "layout": "A split + title box", "notes": "graphics zone EMPTY 0-1.25 s"},
+    {"t0": 5.07, "t1": 8.37, "layout": "A split + title box", "notes": "jump cut on 'decent site' (5.00-5.60); title stays; graphic pushes to chart screenshot on the same beat"},
+    {"t0": 8.37, "t1": 29.57, "layout": "A split, no title", "notes": "jump cut on 'every 100 people'; title removed"},
+    {"t0": 29.57, "t1": 41.45, "layout": "A split, no title", "notes": "jump cut on 'really, really good'; screenshot swap on the same frame"}
+  ],
+  "graphics": [
+    {"id": "g1", "t_in": 1.25, "t_out": 5.07, "landing": "'50,000' 1.31 (lead 0.06) / 'landing on your site' 2.51-3.03", "what": "storefront on the right (scalloped awning, window with glint, door) on a long grey ground line; a CROWD of ~40 small person pictograms on the left, walking right towards the door; the door fills solid green; people reaching the door fade to green and vanish inside", "drawn": "store white 3 px wobbly; people white 2 px pictograms ~45 px tall, overlapping at slightly different heights; door #00B951", "entrance": "ground line + awning trace 1.25-1.5, store body + window 1.5-1.75, crowd appears from the left 1.5, door fill 2.0", "motion_on": "crowd walks continuously right 1.5-4.8 (small bob, overlapping figures), entering people tint green at the door", "exit": "pushed off LEFT by the chart sliding in from the right 5.07-5.2", "relation": "50,000 visitors landing on the site"},
+    {"id": "g2", "t_in": 5.07, "t_out": 8.37, "landing": "'decent site conversion rate' 5.00-6.32", "what": "REAL screenshot: white Shopify-style card 'Conversion rate over time 2.34%' with a teal line chart; a green hand-drawn ellipse circles '2.34%'", "drawn": "white card x 0.16-0.84 W, y 0.49-0.85, slight corner rounding (~8 px), no shadow; ellipse ~4 px green marker stroke", "entrance": "push: slides in from the right in ~0.13 s (5.07-5.2, ease-out) pushing g1 out left; ellipse draws 6.40-6.47 (one stroke, ~0.07-0.1 s) on 'rate' 6.32 (lag 0.1)", "motion_on": "static", "exit": "dims to ~35% grey at 8.25 then removed at the 8.37 cut", "relation": "proof of the 2-4% claim"},
+    {"id": "g3", "t_in": 8.5, "t_out": 17.95, "landing": "'every 100 people' 8.82-9.38 / 'two to four' 10.62-11.32 / 'The rest of those people' 13.18-13.88 / 'go away' 16.79-16.97", "what": "10 x 10 grid of tiny person pictograms (100 people); 4 of them turn green at random positions; then the white (non-buying) people break formation and walk off to the right column by column, leaving the 4 green ones floating alone", "drawn": "white 2 px pictograms ~30 px tall, tight grid x 0.2-0.48 W; converted = green outline", "entrance": "grid builds row by row top->bottom, left->right 8.5-9.6 (~1 s, 'every 100 people'); green conversions pop 10.75-11.5 one by one", "motion_on": "12.5-16.0: white people stream off right with a walk cycle, staggered by column; by 16.0 only the 4 green remain", "exit": "4 green fade out 17.95-18.05 (2 frames)", "relation": "2-4% convert, 96% leave"},
+    {"id": "g4", "t_in": 18.03, "t_out": 22.35, "landing": "'have to spend a lot of money' 18.13-19.23 / 'Meta retargeting' 19.63-19.87", "what": "ad card wireframe (rounded rect, landscape doodle of hills + sun, text lines, pill button, tiny grey 'Ad' label); a price tag with '£' pops on its top-right corner; then a big red X crosses the whole card", "drawn": "card white 3 px, ~0.33 W square; tag white outline with £; X red ~5 px", "entrance": "card outline traced 18.03-18.23 (clockwise from top-left, ease-out, measured), contents 18.3-18.6 ('spend' 18.35); £ tag pops 19.25 (lead 0.4 vs 'Meta' 19.63 on caption 'on Meta retargeting'); red X 19.5 on 'retargeting' 19.87 (lead ~0.35)", "motion_on": "static", "exit": "clears 22.35 ('If you've got' blank frame)", "relation": "expensive Meta retargeting"},
+    {"id": "g5", "t_in": 22.75, "t_out": 29.57, "landing": "'average pop-up form' 22.79-23.35 / 'maybe 3%' 24.46-24.74", "what": "REAL screenshot: a website with the 'Unlock 10% Off' pop-up over it (landscape, x ~0.02-0.98 W); a row of 3 small green people appears beneath it", "drawn": "screenshot square corners; people green 2 px", "entrance": "slides in from the right 22.75 (~0.13 s); 1 green person 24.5 then 3 at 24.75 ('3%' 24.74, lead 0)", "motion_on": "static", "exit": "dims to ~30% at 29.57 while g6 slides in", "relation": "average pop-up captures few"},
+    {"id": "g6", "t_in": 29.6, "t_out": 36.6, "landing": "'really, really good pop-up form' 29.73-31.53 / 'up to 20%' 32.77-33.72", "what": "REAL screenshot: tall phone-sized pink/iridescent pop-up 'You've got a mystery offer' with yellow option buttons; beneath it a block of green people grows to ~2 rows x 9", "drawn": "screenshot with thin grey border, x 0.35-0.65 W", "entrance": "slides in from the right 29.6-29.7 (0.1 s) on the camera cut while g5 dims; green people grow in L->R rows 32.5-33.25 (lead ~0.3-0.5 before '20%')", "motion_on": "static", "exit": "clears 36.6", "relation": "good pop-up captures many more"},
+    {"id": "g7", "t_in": 36.7, "t_out": 41.45, "landing": "'fraction' 37.27 / 'I mean' 37.99 / 'a fraction' 38.47-38.69 / 'with Meta' 40.95-41.09", "what": "big solid '£' glyph top-left of the zone; small ad card under it gets a red X; to the right a small envelope icon with a tiny '£' coin under it (cheap email retargeting vs expensive ad)", "drawn": "'£' bold sans white ~218 px tall; card ~0.12 W white 2-3 px; X red; envelope white 2 px ~0.06 W", "entrance": "'£' fades in grey->white 36.75-37.0 (lead 0.3 before 'fraction'); card traced 37.0-37.25; red X 37.75 ('I mean' 37.99, lead 0.2); envelope 38.5 + coin 38.75 ('fraction' 38.69, lead 0)", "motion_on": "static", "exit": "everything dims to ~50% grey at 41.25 (end fade on 'Meta.') and the reel ends at 41.45", "relation": "payoff: a fraction of the cost"}
+  ],
+  "transitions": [
+    {"t": 1.25, "type": "first draw-on out of an empty zone", "duration": 0.25},
+    {"t": 5.07, "type": "push left: screenshot slides in from right, line-art scene pushed out left, on the camera cut", "duration": 0.13},
+    {"t": 8.25, "type": "screenshot dims, then hard clear on the camera cut 8.37, grid builds", "duration": 0.12},
+    {"t": 17.95, "type": "fade out (2 frames) + draw-on", "duration": 0.08},
+    {"t": 22.35, "type": "clear to empty for ~0.4 s, then screenshot slides in", "duration": 0.4},
+    {"t": 29.57, "type": "old screenshot dims to ~30% and stays briefly while the new one slides in from right over it, on the camera cut", "duration": 0.13},
+    {"t": 36.6, "type": "clear + fade-in of '£'", "duration": 0.25},
+    {"t": 41.25, "type": "end: graphics dim to grey", "duration": 0.2}
+  ],
+  "camera": {"zooms_punch_ins": "none", "shake": "none", "cuts": [5.07, 8.37, 29.57], "notes": "each jump cut lands on a graphic change; the cut at 8.37 removes the title"},
+  "sound": {"music": "no", "sfx": "none visible in the spectrum", "loudness": "-14.1 LUFS, TP -1.3"},
+  "hook": {
+    "0.0-1.25": "speaker top with title 'Better Pop-up = Lower CAC'; caption 'let's say' then 'you've got'; graphics zone completely EMPTY black (nothing drawn until the first number is said)",
+    "1.25-3.0": "on '50,000' the store + crowd draw on, crowd walks toward the green door; caption '50,000 people', 'landing on your site'",
+    "words": "So let's say you've got 50,000 people landing on your site every single month."
+  },
+  "cta": {"last_5s": "no CTA; '£' vs crossed-out ad card vs envelope with small coin; graphics dim on the final word 'Meta.' and the reel ends 0.35 s later", "end_card": "none"},
+  "blender_notes": [
+    "Crowd walk: 30-40 instanced pictograms (GP or curve) with a 2-pose walk cycle (legs swap every 3 frames at 25 fps) + x translation; slight random y offsets so they overlap; a material switch to #00B951 + fade when they reach the door x.",
+    "100-person grid: Array modifier 10x10 (or Geometry Nodes grid of instances), visibility revealed row by row over ~25 frames; 4 random instances switch to green; 'walk off' = per-column x translation with column delay ~4 frames, ease-in.",
+    "Screenshot push: image plane enters from x = +1 frame width to rest in 3-4 frames, ease-out; the line-art collection translates -1 frame width in the same frames.",
+    "Dim before swap: multiply the outgoing screenshot's emission/opacity to ~0.3 over 2-3 frames.",
+    "Big '£': a Text object (bold grotesk), emission colour animated #9A9A9A -> #FFFFFF over ~6 frames.",
+    "Red X: two GP strokes, ~5 px, #E04745, each built in 2 frames, second starts when first ends.",
+    "End dim: all graphics opacity 1 -> 0.5 over ~5 frames on the last word."
+  ],
+  "open_questions": [
+    "Different recording set from ref-1/2 (evening, hoodie, podcast mic): the line-art system is identical, so the split template is independent of the shoot.",
+    "Red here (#E04745) is brighter than ref-1/2 (#CC3742): same swatch at a thicker stroke, or a second red? Both are anti-aliased samples.",
+    "Small green people read darker (#009950) than solid fills (#00B951) - assumed anti-aliasing of 2 px strokes, not a second green."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "_about": "tiktok-style camera: none. The tight cut shows its jumps (the minimal look); no opener, no punch-ins, no word steps, no push.",
+  "rules": true,
+  "punchMax": 0,
+  "shortClip": 99,
+  "longClip": 99,
+  "wordSteps": { "on": false },
+  "opener": { "on": false },
+  "headroom": { "on": false },
+  "jumps": { "must": 9, "small": 9 }
+}

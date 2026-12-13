@@ -1,0 +1,50 @@
+{
+  "name": "pack-personal",
+  "label": "Personal reel (pack)",
+  "extends": "default",
+  "format": "9:16",
+  "status": "imported",
+  "about": "From the Creator Skill Pack skill \"personal-short-form-reels\" (its engine numbers, read from 3 files).",
+  "source": {
+    "kind": "pack",
+    "skill": "personal-short-form-reels",
+    "sources": [
+      "C:/Users/User/.claude/skills/personal-short-form-reels/SKILL.md",
+      "C:/Users/User/.claude/skills/personal-short-form-reels/engine/psf.py",
+      "C:/Users/User/.claude/skills/personal-short-form-reels/engine/reel_engine.py"
+    ]
+  },
+  "notReproduced": [
+    "B-roll clips 0.9-1.5 s (Benefic has no B-roll track yet)",
+    "slow zoom out on the creator",
+    "Caveat handwriting notes"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "One word at a time with no pop, italic accents every couple of seconds, about half the reel on your own B-roll.",
+    "say": "edit this as a personal reel",
+    "tags": [
+      "personal",
+      "lifestyle",
+      "broll",
+      "story",
+      "energetic",
+      "short"
+    ],
+    "cues": [
+      "your life, your journey",
+      "you have lots of B-roll"
+    ],
+    "needs": {
+      "broll": true
+    },
+    "lends": [
+      "captions",
+      "tokens"
+    ],
+    "pace": "fast",
+    "paceNote": "~50/50 you and B-roll.",
+    "settings": []
+  }
+}

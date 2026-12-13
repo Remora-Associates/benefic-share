@@ -1,0 +1,7 @@
+{
+  "_about": "Glass cards: a lighter translucent card token.",
+  "css": {
+    "card": "rgba(242,240,236,0.10)",
+    "line": "rgba(242,240,236,0.22)"
+  }
+}

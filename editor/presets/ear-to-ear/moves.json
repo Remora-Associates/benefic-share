@@ -1,0 +1,13 @@
+{
+  "_about": "ear-to-ear camera: the camera rules, gentle: a 6-8 % punch on 2-8 s clips in A/B alternation (every join changes the framing, the captions stay still), a 5 % slow push on clips over 8 s, no opener, no word steps.",
+  "rules": true,
+  "punchPerMin": 12,
+  "shortClip": 2,
+  "longClip": 8,
+  "cycle": [0.06, 0.08],
+  "push": 0.05,
+  "alternate": true,
+  "anchor": "eyes",
+  "wordSteps": { "on": false },
+  "opener": { "on": false }
+}

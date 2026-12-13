@@ -1,0 +1,5 @@
+{
+  "_about": "Pack audit: flags > ~9 scenes/min and > 75 s with nothing.",
+  "maxGraphicsPerMin": 9,
+  "maxBareStretch": 75
+}

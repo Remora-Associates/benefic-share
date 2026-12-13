@@ -1,0 +1,2182 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 64.573,
+  "seconds": 32.7,
+  "words": [
+    {
+      "text": "After",
+      "start": 0.111,
+      "end": 0.271,
+      "p": 0.983,
+      "i": 0
+    },
+    {
+      "text": "13",
+      "start": 0.432,
+      "end": 0.672,
+      "p": 0.772,
+      "i": 1
+    },
+    {
+      "text": "years",
+      "start": 0.692,
+      "end": 0.872,
+      "p": 0.803,
+      "i": 2
+    },
+    {
+      "text": "of",
+      "start": 0.912,
+      "end": 0.972,
+      "p": 0.742,
+      "i": 3
+    },
+    {
+      "text": "waiting,",
+      "start": 1.032,
+      "end": 1.393,
+      "p": 0.933,
+      "i": 4
+    },
+    {
+      "text": "GTA",
+      "start": 1.433,
+      "end": 1.813,
+      "p": 0.829,
+      "i": 5
+    },
+    {
+      "text": "6",
+      "start": 2.034,
+      "end": 2.154,
+      "p": 0.87,
+      "i": 6
+    },
+    {
+      "text": "is",
+      "start": 2.234,
+      "end": 2.314,
+      "p": 0.766,
+      "i": 7
+    },
+    {
+      "text": "finally",
+      "start": 2.374,
+      "end": 2.735,
+      "p": 0.835,
+      "i": 8
+    },
+    {
+      "text": "coming",
+      "start": 2.775,
+      "end": 2.995,
+      "p": 0.915,
+      "i": 9
+    },
+    {
+      "text": "out",
+      "start": 3.095,
+      "end": 3.215,
+      "p": 0.835,
+      "i": 10
+    },
+    {
+      "text": "in",
+      "start": 3.275,
+      "end": 3.376,
+      "p": 0.972,
+      "i": 11
+    },
+    {
+      "text": "two",
+      "start": 3.436,
+      "end": 3.596,
+      "p": 0.891,
+      "i": 12
+    },
+    {
+      "text": "days",
+      "start": 3.636,
+      "end": 3.836,
+      "p": 0.867,
+      "i": 13
+    },
+    {
+      "text": "time",
+      "start": 3.896,
+      "end": 4.177,
+      "p": 0.742,
+      "i": 14
+    },
+    {
+      "text": "and",
+      "start": 4.297,
+      "end": 4.397,
+      "p": 0.876,
+      "i": 15
+    },
+    {
+      "text": "one",
+      "start": 4.477,
+      "end": 4.557,
+      "p": 0.906,
+      "i": 16
+    },
+    {
+      "text": "of",
+      "start": 4.577,
+      "end": 4.617,
+      "p": 0.953,
+      "i": 17
+    },
+    {
+      "text": "my",
+      "start": 4.657,
+      "end": 4.778,
+      "p": 0.775,
+      "i": 18
+    },
+    {
+      "text": "clients",
+      "start": 4.798,
+      "end": 5.158,
+      "p": 0.723,
+      "i": 19
+    },
+    {
+      "text": "just",
+      "start": 5.278,
+      "end": 5.499,
+      "p": 0.833,
+      "i": 20
+    },
+    {
+      "text": "approved",
+      "start": 5.579,
+      "end": 5.999,
+      "p": 0.764,
+      "i": 21
+    },
+    {
+      "text": "for",
+      "start": 6.079,
+      "end": 6.2,
+      "p": 0.906,
+      "i": 22
+    },
+    {
+      "text": "us",
+      "start": 6.28,
+      "end": 6.38,
+      "p": 0.768,
+      "i": 23
+    },
+    {
+      "text": "to",
+      "start": 6.42,
+      "end": 6.52,
+      "p": 0.953,
+      "i": 24
+    },
+    {
+      "text": "build",
+      "start": 6.54,
+      "end": 6.74,
+      "p": 0.509,
+      "i": 25
+    },
+    {
+      "text": "an",
+      "start": 6.78,
+      "end": 6.86,
+      "p": 0.447,
+      "i": 26
+    },
+    {
+      "text": "email",
+      "start": 7.021,
+      "end": 7.261,
+      "p": 0.516,
+      "i": 27
+    },
+    {
+      "text": "around",
+      "start": 7.301,
+      "end": 7.541,
+      "p": 0.989,
+      "i": 28
+    },
+    {
+      "text": "it.",
+      "start": 7.642,
+      "end": 7.742,
+      "p": 0.769,
+      "i": 29
+    },
+    {
+      "text": "So",
+      "start": 7.862,
+      "end": 7.962,
+      "p": 0.932,
+      "i": 30
+    },
+    {
+      "text": "here's",
+      "start": 8.002,
+      "end": 8.142,
+      "p": 0.264,
+      "i": 31
+    },
+    {
+      "text": "our",
+      "start": 8.182,
+      "end": 8.282,
+      "p": 0.82,
+      "i": 32
+    },
+    {
+      "text": "process",
+      "start": 8.302,
+      "end": 8.703,
+      "p": 0.891,
+      "i": 33
+    },
+    {
+      "text": "on",
+      "start": 8.763,
+      "end": 8.843,
+      "p": 0.804,
+      "i": 34
+    },
+    {
+      "text": "building",
+      "start": 8.883,
+      "end": 9.164,
+      "p": 0.597,
+      "i": 35
+    },
+    {
+      "text": "an",
+      "start": 9.184,
+      "end": 9.384,
+      "p": 0.596,
+      "i": 36
+    },
+    {
+      "text": "email",
+      "start": 9.404,
+      "end": 9.544,
+      "p": 0.247,
+      "i": 37
+    },
+    {
+      "text": "which",
+      "start": 9.564,
+      "end": 9.704,
+      "p": 0.25,
+      "i": 38
+    },
+    {
+      "text": "is",
+      "start": 9.724,
+      "end": 9.764,
+      "p": 0,
+      "i": 39
+    },
+    {
+      "text": "going",
+      "start": 9.784,
+      "end": 9.905,
+      "p": 0.288,
+      "i": 40
+    },
+    {
+      "text": "to",
+      "start": 9.925,
+      "end": 9.965,
+      "p": 0.001,
+      "i": 41
+    },
+    {
+      "text": "be",
+      "start": 9.985,
+      "end": 10.065,
+      "p": 0.777,
+      "i": 42
+    },
+    {
+      "text": "a",
+      "start": 10.105,
+      "end": 10.145,
+      "p": 0.515,
+      "i": 43
+    },
+    {
+      "text": "crazy",
+      "start": 10.325,
+      "end": 10.626,
+      "p": 0.946,
+      "i": 44
+    },
+    {
+      "text": "pattern",
+      "start": 10.666,
+      "end": 10.966,
+      "p": 0.61,
+      "i": 45
+    },
+    {
+      "text": "interrupt,",
+      "start": 11.006,
+      "end": 11.387,
+      "p": 0.92,
+      "i": 46
+    },
+    {
+      "text": "it's",
+      "start": 11.407,
+      "end": 11.507,
+      "p": 0.247,
+      "i": 47
+    },
+    {
+      "text": "going",
+      "start": 11.527,
+      "end": 11.667,
+      "p": 0.29,
+      "i": 48
+    },
+    {
+      "text": "to",
+      "start": 11.687,
+      "end": 11.727,
+      "p": 0.004,
+      "i": 49
+    },
+    {
+      "text": "be",
+      "start": 11.747,
+      "end": 11.787,
+      "p": 0,
+      "i": 50
+    },
+    {
+      "text": "on",
+      "start": 11.887,
+      "end": 12.028,
+      "p": 0.833,
+      "i": 51
+    },
+    {
+      "text": "theme",
+      "start": 12.088,
+      "end": 12.388,
+      "p": 0.431,
+      "i": 52
+    },
+    {
+      "text": "for",
+      "start": 12.428,
+      "end": 12.528,
+      "p": 0.301,
+      "i": 53
+    },
+    {
+      "text": "GTA,",
+      "start": 12.548,
+      "end": 13.009,
+      "p": 0.865,
+      "i": 54
+    },
+    {
+      "text": "it's",
+      "start": 13.049,
+      "end": 13.309,
+      "p": 0.508,
+      "i": 55
+    },
+    {
+      "text": "going",
+      "start": 13.329,
+      "end": 13.43,
+      "p": 0.202,
+      "i": 56
+    },
+    {
+      "text": "to",
+      "start": 13.45,
+      "end": 13.49,
+      "p": 0,
+      "i": 57
+    },
+    {
+      "text": "be",
+      "start": 13.51,
+      "end": 13.55,
+      "p": 0.017,
+      "i": 58
+    },
+    {
+      "text": "on",
+      "start": 13.63,
+      "end": 13.71,
+      "p": 0.73,
+      "i": 59
+    },
+    {
+      "text": "brand",
+      "start": 13.73,
+      "end": 13.97,
+      "p": 0.763,
+      "i": 60
+    },
+    {
+      "text": "for",
+      "start": 14.03,
+      "end": 14.11,
+      "p": 0.227,
+      "i": 61
+    },
+    {
+      "text": "the",
+      "start": 14.13,
+      "end": 14.231,
+      "p": 0.301,
+      "i": 62
+    },
+    {
+      "text": "client",
+      "start": 14.251,
+      "end": 14.571,
+      "p": 0.445,
+      "i": 63
+    },
+    {
+      "text": "and",
+      "start": 14.731,
+      "end": 14.851,
+      "p": 0.915,
+      "i": 64
+    },
+    {
+      "text": "it's",
+      "start": 14.952,
+      "end": 15.032,
+      "p": 0.12,
+      "i": 65
+    },
+    {
+      "text": "going",
+      "start": 15.052,
+      "end": 15.152,
+      "p": 0.204,
+      "i": 66
+    },
+    {
+      "text": "to",
+      "start": 15.172,
+      "end": 15.212,
+      "p": 0.002,
+      "i": 67
+    },
+    {
+      "text": "be",
+      "start": 15.232,
+      "end": 15.292,
+      "p": 0.488,
+      "i": 68
+    },
+    {
+      "text": "built",
+      "start": 15.332,
+      "end": 15.593,
+      "p": 0.824,
+      "i": 69
+    },
+    {
+      "text": "around",
+      "start": 15.653,
+      "end": 15.973,
+      "p": 0.843,
+      "i": 70
+    },
+    {
+      "text": "their",
+      "start": 16.013,
+      "end": 16.173,
+      "p": 0.911,
+      "i": 71
+    },
+    {
+      "text": "Black",
+      "start": 16.233,
+      "end": 16.474,
+      "p": 0.765,
+      "i": 72
+    },
+    {
+      "text": "Friday",
+      "start": 16.534,
+      "end": 16.894,
+      "p": 0.93,
+      "i": 73
+    },
+    {
+      "text": "offer.",
+      "start": 17.014,
+      "end": 17.315,
+      "p": 0.965,
+      "i": 74
+    },
+    {
+      "text": "Step",
+      "start": 17.435,
+      "end": 17.655,
+      "p": 0.852,
+      "i": 75
+    },
+    {
+      "text": "one",
+      "start": 17.755,
+      "end": 17.895,
+      "p": 0.725,
+      "i": 76
+    },
+    {
+      "text": "is",
+      "start": 17.975,
+      "end": 18.036,
+      "p": 0.742,
+      "i": 77
+    },
+    {
+      "text": "generating",
+      "start": 18.056,
+      "end": 18.476,
+      "p": 0.884,
+      "i": 78
+    },
+    {
+      "text": "all",
+      "start": 18.596,
+      "end": 18.696,
+      "p": 0.611,
+      "i": 79
+    },
+    {
+      "text": "of",
+      "start": 18.716,
+      "end": 18.776,
+      "p": 0.662,
+      "i": 80
+    },
+    {
+      "text": "the",
+      "start": 18.816,
+      "end": 18.876,
+      "p": 0.96,
+      "i": 81
+    },
+    {
+      "text": "assets",
+      "start": 19.076,
+      "end": 19.497,
+      "p": 0.754,
+      "i": 82
+    },
+    {
+      "text": "for",
+      "start": 19.717,
+      "end": 19.997,
+      "p": 0.51,
+      "i": 83
+    },
+    {
+      "text": "the",
+      "start": 20.017,
+      "end": 20.077,
+      "p": 0.976,
+      "i": 84
+    },
+    {
+      "text": "email.",
+      "start": 20.237,
+      "end": 20.598,
+      "p": 0.787,
+      "i": 85
+    },
+    {
+      "text": "So",
+      "start": 20.618,
+      "end": 20.738,
+      "p": 0.812,
+      "i": 86
+    },
+    {
+      "text": "I'm",
+      "start": 20.758,
+      "end": 20.818,
+      "p": 0.215,
+      "i": 87
+    },
+    {
+      "text": "going",
+      "start": 20.838,
+      "end": 20.938,
+      "p": 0.142,
+      "i": 88
+    },
+    {
+      "text": "to",
+      "start": 20.958,
+      "end": 21.038,
+      "p": 0.194,
+      "i": 89
+    },
+    {
+      "text": "go",
+      "start": 21.058,
+      "end": 21.098,
+      "p": 0.99,
+      "i": 90
+    },
+    {
+      "text": "into",
+      "start": 21.118,
+      "end": 21.278,
+      "p": 0.692,
+      "i": 91
+    },
+    {
+      "text": "Claude",
+      "start": 21.338,
+      "end": 21.719,
+      "p": 0.665,
+      "i": 92
+    },
+    {
+      "text": "and",
+      "start": 21.739,
+      "end": 21.839,
+      "p": 0.22,
+      "i": 93
+    },
+    {
+      "text": "I'm",
+      "start": 21.859,
+      "end": 21.939,
+      "p": 0.264,
+      "i": 94
+    },
+    {
+      "text": "going",
+      "start": 21.979,
+      "end": 22.079,
+      "p": 0.226,
+      "i": 95
+    },
+    {
+      "text": "to",
+      "start": 22.099,
+      "end": 22.159,
+      "p": 0.005,
+      "i": 96
+    },
+    {
+      "text": "whisper",
+      "start": 22.199,
+      "end": 22.499,
+      "p": 0.906,
+      "i": 97
+    },
+    {
+      "text": "flow",
+      "start": 22.539,
+      "end": 22.779,
+      "p": 0.958,
+      "i": 98
+    },
+    {
+      "text": "all",
+      "start": 23.14,
+      "end": 23.26,
+      "p": 0.614,
+      "i": 99
+    },
+    {
+      "text": "of",
+      "start": 23.28,
+      "end": 23.34,
+      "p": 0.738,
+      "i": 100
+    },
+    {
+      "text": "my",
+      "start": 23.38,
+      "end": 23.5,
+      "p": 0.998,
+      "i": 101
+    },
+    {
+      "text": "ideas",
+      "start": 23.58,
+      "end": 23.9,
+      "p": 0.898,
+      "i": 102
+    },
+    {
+      "text": "for",
+      "start": 23.92,
+      "end": 24.041,
+      "p": 0.36,
+      "i": 103
+    },
+    {
+      "text": "the",
+      "start": 24.061,
+      "end": 24.121,
+      "p": 0.261,
+      "i": 104
+    },
+    {
+      "text": "different",
+      "start": 24.141,
+      "end": 24.401,
+      "p": 0.232,
+      "i": 105
+    },
+    {
+      "text": "sections",
+      "start": 24.441,
+      "end": 24.861,
+      "p": 0.883,
+      "i": 106
+    },
+    {
+      "text": "of",
+      "start": 24.921,
+      "end": 25.001,
+      "p": 0.73,
+      "i": 107
+    },
+    {
+      "text": "the",
+      "start": 25.041,
+      "end": 25.101,
+      "p": 0.92,
+      "i": 108
+    },
+    {
+      "text": "emails",
+      "start": 25.202,
+      "end": 25.562,
+      "p": 0.772,
+      "i": 109
+    },
+    {
+      "text": "or",
+      "start": 25.862,
+      "end": 25.942,
+      "p": 0.834,
+      "i": 110
+    },
+    {
+      "text": "the",
+      "start": 25.962,
+      "end": 26.022,
+      "p": 0.938,
+      "i": 111
+    },
+    {
+      "text": "images",
+      "start": 26.082,
+      "end": 26.403,
+      "p": 0.878,
+      "i": 112
+    },
+    {
+      "text": "that",
+      "start": 26.523,
+      "end": 26.643,
+      "p": 0.906,
+      "i": 113
+    },
+    {
+      "text": "we",
+      "start": 26.663,
+      "end": 26.803,
+      "p": 0.796,
+      "i": 114
+    },
+    {
+      "text": "need",
+      "start": 26.823,
+      "end": 27.063,
+      "p": 0.925,
+      "i": 115
+    },
+    {
+      "text": "and",
+      "start": 27.363,
+      "end": 27.423,
+      "p": 0.967,
+      "i": 116
+    },
+    {
+      "text": "then",
+      "start": 27.443,
+      "end": 27.523,
+      "p": 0.067,
+      "i": 117
+    },
+    {
+      "text": "I'm",
+      "start": 27.543,
+      "end": 27.604,
+      "p": 0.27,
+      "i": 118
+    },
+    {
+      "text": "going",
+      "start": 27.624,
+      "end": 27.744,
+      "p": 0.074,
+      "i": 119
+    },
+    {
+      "text": "to",
+      "start": 27.764,
+      "end": 27.804,
+      "p": 0.019,
+      "i": 120
+    },
+    {
+      "text": "take",
+      "start": 27.844,
+      "end": 28.104,
+      "p": 0.91,
+      "i": 121
+    },
+    {
+      "text": "the",
+      "start": 28.144,
+      "end": 28.244,
+      "p": 0.567,
+      "i": 122
+    },
+    {
+      "text": "prompts",
+      "start": 28.304,
+      "end": 28.584,
+      "p": 0.771,
+      "i": 123
+    },
+    {
+      "text": "that",
+      "start": 28.604,
+      "end": 28.704,
+      "p": 0.963,
+      "i": 124
+    },
+    {
+      "text": "Claude",
+      "start": 28.744,
+      "end": 29.005,
+      "p": 0.668,
+      "i": 125
+    },
+    {
+      "text": "gives",
+      "start": 29.025,
+      "end": 29.225,
+      "p": 0.869,
+      "i": 126
+    },
+    {
+      "text": "me",
+      "start": 29.265,
+      "end": 29.425,
+      "p": 0.787,
+      "i": 127
+    },
+    {
+      "text": "and",
+      "start": 29.485,
+      "end": 29.545,
+      "p": 0.393,
+      "i": 128
+    },
+    {
+      "text": "hand",
+      "start": 29.605,
+      "end": 29.845,
+      "p": 0.91,
+      "i": 129
+    },
+    {
+      "text": "these",
+      "start": 29.885,
+      "end": 30.126,
+      "p": 0.8,
+      "i": 130
+    },
+    {
+      "text": "to",
+      "start": 30.166,
+      "end": 30.266,
+      "p": 0.523,
+      "i": 131
+    },
+    {
+      "text": "Nanobanana",
+      "start": 30.306,
+      "end": 30.886,
+      "p": 0.772,
+      "i": 132
+    },
+    {
+      "text": "Pro",
+      "start": 30.926,
+      "end": 31.227,
+      "p": 0.887,
+      "i": 133
+    },
+    {
+      "text": "and",
+      "start": 31.527,
+      "end": 31.607,
+      "p": 0.615,
+      "i": 134
+    },
+    {
+      "text": "that's",
+      "start": 31.627,
+      "end": 31.747,
+      "p": 0.306,
+      "i": 135
+    },
+    {
+      "text": "going",
+      "start": 31.787,
+      "end": 31.887,
+      "p": 0.025,
+      "i": 136
+    },
+    {
+      "text": "to",
+      "start": 31.907,
+      "end": 32.007,
+      "p": 0.529,
+      "i": 137
+    },
+    {
+      "text": "get",
+      "start": 32.027,
+      "end": 32.147,
+      "p": 0.335,
+      "i": 138
+    },
+    {
+      "text": "everything",
+      "start": 32.167,
+      "end": 32.468,
+      "p": 0.227,
+      "i": 139
+    },
+    {
+      "text": "we",
+      "start": 32.508,
+      "end": 32.628,
+      "p": 0.572,
+      "i": 140
+    },
+    {
+      "text": "need.",
+      "start": 32.668,
+      "end": 32.908,
+      "p": 0.579,
+      "i": 141
+    },
+    {
+      "text": "Whilst",
+      "start": 33.068,
+      "end": 33.248,
+      "p": 0.77,
+      "i": 142
+    },
+    {
+      "text": "those",
+      "start": 33.268,
+      "end": 33.428,
+      "p": 0.45,
+      "i": 143
+    },
+    {
+      "text": "are",
+      "start": 33.448,
+      "end": 33.528,
+      "p": 0.24,
+      "i": 144
+    },
+    {
+      "text": "generating",
+      "start": 33.548,
+      "end": 34.069,
+      "p": 0.883,
+      "i": 145
+    },
+    {
+      "text": "I'm",
+      "start": 34.089,
+      "end": 34.169,
+      "p": 0.162,
+      "i": 146
+    },
+    {
+      "text": "going",
+      "start": 34.189,
+      "end": 34.289,
+      "p": 0.193,
+      "i": 147
+    },
+    {
+      "text": "to",
+      "start": 34.309,
+      "end": 34.349,
+      "p": 0.002,
+      "i": 148
+    },
+    {
+      "text": "then",
+      "start": 34.429,
+      "end": 34.669,
+      "p": 0.732,
+      "i": 149
+    },
+    {
+      "text": "work",
+      "start": 34.749,
+      "end": 35.01,
+      "p": 0.873,
+      "i": 150
+    },
+    {
+      "text": "on",
+      "start": 35.07,
+      "end": 35.17,
+      "p": 0.867,
+      "i": 151
+    },
+    {
+      "text": "the",
+      "start": 35.19,
+      "end": 35.25,
+      "p": 0.916,
+      "i": 152
+    },
+    {
+      "text": "copy",
+      "start": 35.33,
+      "end": 35.71,
+      "p": 0.919,
+      "i": 153
+    },
+    {
+      "text": "for",
+      "start": 35.77,
+      "end": 35.87,
+      "p": 0.379,
+      "i": 154
+    },
+    {
+      "text": "the",
+      "start": 35.89,
+      "end": 35.971,
+      "p": 0.458,
+      "i": 155
+    },
+    {
+      "text": "email",
+      "start": 36.051,
+      "end": 36.331,
+      "p": 0.504,
+      "i": 156
+    },
+    {
+      "text": "and",
+      "start": 36.411,
+      "end": 36.491,
+      "p": 0.777,
+      "i": 157
+    },
+    {
+      "text": "there's",
+      "start": 36.511,
+      "end": 36.671,
+      "p": 0.088,
+      "i": 158
+    },
+    {
+      "text": "three",
+      "start": 36.791,
+      "end": 37.292,
+      "p": 0.668,
+      "i": 159
+    },
+    {
+      "text": "main",
+      "start": 37.352,
+      "end": 37.592,
+      "p": 0.924,
+      "i": 160
+    },
+    {
+      "text": "sections.",
+      "start": 37.652,
+      "end": 38.112,
+      "p": 0.893,
+      "i": 161
+    },
+    {
+      "text": "There's",
+      "start": 38.152,
+      "end": 38.313,
+      "p": 0.088,
+      "i": 162
+    },
+    {
+      "text": "a",
+      "start": 38.353,
+      "end": 38.393,
+      "p": 0.494,
+      "i": 163
+    },
+    {
+      "text": "hero",
+      "start": 38.453,
+      "end": 38.753,
+      "p": 0.908,
+      "i": 164
+    },
+    {
+      "text": "section",
+      "start": 38.773,
+      "end": 39.153,
+      "p": 0.913,
+      "i": 165
+    },
+    {
+      "text": "which",
+      "start": 39.193,
+      "end": 39.333,
+      "p": 0.988,
+      "i": 166
+    },
+    {
+      "text": "is",
+      "start": 39.413,
+      "end": 39.453,
+      "p": 0.666,
+      "i": 167
+    },
+    {
+      "text": "going",
+      "start": 39.473,
+      "end": 39.574,
+      "p": 0.142,
+      "i": 168
+    },
+    {
+      "text": "to",
+      "start": 39.594,
+      "end": 39.634,
+      "p": 0.01,
+      "i": 169
+    },
+    {
+      "text": "be",
+      "start": 39.654,
+      "end": 39.734,
+      "p": 0.514,
+      "i": 170
+    },
+    {
+      "text": "the",
+      "start": 39.774,
+      "end": 39.834,
+      "p": 0.455,
+      "i": 171
+    },
+    {
+      "text": "call",
+      "start": 39.894,
+      "end": 40.094,
+      "p": 0.935,
+      "i": 172
+    },
+    {
+      "text": "out,",
+      "start": 40.154,
+      "end": 40.254,
+      "p": 0.776,
+      "i": 173
+    },
+    {
+      "text": "the",
+      "start": 40.274,
+      "end": 40.354,
+      "p": 0.423,
+      "i": 174
+    },
+    {
+      "text": "big",
+      "start": 40.414,
+      "end": 40.614,
+      "p": 0.839,
+      "i": 175
+    },
+    {
+      "text": "pattern",
+      "start": 40.634,
+      "end": 40.935,
+      "p": 0.412,
+      "i": 176
+    },
+    {
+      "text": "interrupt,",
+      "start": 40.975,
+      "end": 41.475,
+      "p": 0.899,
+      "i": 177
+    },
+    {
+      "text": "the",
+      "start": 41.755,
+      "end": 41.855,
+      "p": 0.226,
+      "i": 178
+    },
+    {
+      "text": "bridge",
+      "start": 41.876,
+      "end": 42.136,
+      "p": 0.42,
+      "i": 179
+    },
+    {
+      "text": "section",
+      "start": 42.156,
+      "end": 42.556,
+      "p": 0.854,
+      "i": 180
+    },
+    {
+      "text": "and",
+      "start": 42.576,
+      "end": 42.636,
+      "p": 0.006,
+      "i": 181
+    },
+    {
+      "text": "then",
+      "start": 42.696,
+      "end": 42.796,
+      "p": 0.618,
+      "i": 182
+    },
+    {
+      "text": "there's",
+      "start": 42.816,
+      "end": 42.956,
+      "p": 0.008,
+      "i": 183
+    },
+    {
+      "text": "going",
+      "start": 42.976,
+      "end": 43.077,
+      "p": 0,
+      "i": 184
+    },
+    {
+      "text": "to",
+      "start": 43.097,
+      "end": 43.137,
+      "p": 0,
+      "i": 185
+    },
+    {
+      "text": "be",
+      "start": 43.157,
+      "end": 43.197,
+      "p": 0.085,
+      "i": 186
+    },
+    {
+      "text": "a",
+      "start": 43.217,
+      "end": 43.237,
+      "p": 0.003,
+      "i": 187
+    },
+    {
+      "text": "call",
+      "start": 43.257,
+      "end": 43.457,
+      "p": 0.603,
+      "i": 188
+    },
+    {
+      "text": "to",
+      "start": 43.477,
+      "end": 43.517,
+      "p": 0.111,
+      "i": 189
+    },
+    {
+      "text": "action",
+      "start": 43.577,
+      "end": 43.777,
+      "p": 0.849,
+      "i": 190
+    },
+    {
+      "text": "at",
+      "start": 43.797,
+      "end": 43.877,
+      "p": 0.561,
+      "i": 191
+    },
+    {
+      "text": "the",
+      "start": 43.917,
+      "end": 43.977,
+      "p": 0.997,
+      "i": 192
+    },
+    {
+      "text": "end",
+      "start": 44.077,
+      "end": 44.258,
+      "p": 0.751,
+      "i": 193
+    },
+    {
+      "text": "which",
+      "start": 44.358,
+      "end": 44.518,
+      "p": 0.869,
+      "i": 194
+    },
+    {
+      "text": "is",
+      "start": 44.538,
+      "end": 44.578,
+      "p": 0.02,
+      "i": 195
+    },
+    {
+      "text": "built",
+      "start": 44.618,
+      "end": 44.798,
+      "p": 0.308,
+      "i": 196
+    },
+    {
+      "text": "around",
+      "start": 44.818,
+      "end": 45.038,
+      "p": 0.63,
+      "i": 197
+    },
+    {
+      "text": "the",
+      "start": 45.058,
+      "end": 45.118,
+      "p": 0.26,
+      "i": 198
+    },
+    {
+      "text": "brand's",
+      "start": 45.158,
+      "end": 45.459,
+      "p": 0.734,
+      "i": 199
+    },
+    {
+      "text": "Black",
+      "start": 45.499,
+      "end": 45.679,
+      "p": 0.99,
+      "i": 200
+    },
+    {
+      "text": "Friday",
+      "start": 45.739,
+      "end": 45.999,
+      "p": 0.445,
+      "i": 201
+    },
+    {
+      "text": "offer",
+      "start": 46.039,
+      "end": 46.299,
+      "p": 0.928,
+      "i": 202
+    },
+    {
+      "text": "which",
+      "start": 46.339,
+      "end": 46.479,
+      "p": 0.836,
+      "i": 203
+    },
+    {
+      "text": "actually",
+      "start": 46.539,
+      "end": 46.82,
+      "p": 0.908,
+      "i": 204
+    },
+    {
+      "text": "fits",
+      "start": 46.94,
+      "end": 47.2,
+      "p": 0.866,
+      "i": 205
+    },
+    {
+      "text": "the",
+      "start": 47.3,
+      "end": 47.44,
+      "p": 0.903,
+      "i": 206
+    },
+    {
+      "text": "GTA",
+      "start": 47.52,
+      "end": 47.941,
+      "p": 0.819,
+      "i": 207
+    },
+    {
+      "text": "theme",
+      "start": 48.001,
+      "end": 48.281,
+      "p": 0.639,
+      "i": 208
+    },
+    {
+      "text": "incredibly",
+      "start": 48.361,
+      "end": 48.921,
+      "p": 0.512,
+      "i": 209
+    },
+    {
+      "text": "well",
+      "start": 48.982,
+      "end": 49.202,
+      "p": 0.783,
+      "i": 210
+    },
+    {
+      "text": "and",
+      "start": 49.262,
+      "end": 49.342,
+      "p": 0.876,
+      "i": 211
+    },
+    {
+      "text": "you're",
+      "start": 49.362,
+      "end": 49.482,
+      "p": 0.436,
+      "i": 212
+    },
+    {
+      "text": "going",
+      "start": 49.502,
+      "end": 49.602,
+      "p": 0,
+      "i": 213
+    },
+    {
+      "text": "to",
+      "start": 49.622,
+      "end": 49.662,
+      "p": 0,
+      "i": 214
+    },
+    {
+      "text": "see",
+      "start": 49.682,
+      "end": 49.742,
+      "p": 0.332,
+      "i": 215
+    },
+    {
+      "text": "what",
+      "start": 49.762,
+      "end": 49.922,
+      "p": 0.574,
+      "i": 216
+    },
+    {
+      "text": "I",
+      "start": 49.942,
+      "end": 49.962,
+      "p": 0.062,
+      "i": 217
+    },
+    {
+      "text": "mean",
+      "start": 50.022,
+      "end": 50.203,
+      "p": 0.857,
+      "i": 218
+    },
+    {
+      "text": "at",
+      "start": 50.223,
+      "end": 50.263,
+      "p": 0.014,
+      "i": 219
+    },
+    {
+      "text": "the",
+      "start": 50.303,
+      "end": 50.383,
+      "p": 0.908,
+      "i": 220
+    },
+    {
+      "text": "end.",
+      "start": 50.463,
+      "end": 50.603,
+      "p": 0.955,
+      "i": 221
+    },
+    {
+      "text": "Then",
+      "start": 50.803,
+      "end": 50.923,
+      "p": 0.855,
+      "i": 222
+    },
+    {
+      "text": "once",
+      "start": 50.964,
+      "end": 51.044,
+      "p": 0.784,
+      "i": 223
+    },
+    {
+      "text": "I've",
+      "start": 51.064,
+      "end": 51.144,
+      "p": 0.002,
+      "i": 224
+    },
+    {
+      "text": "got",
+      "start": 51.164,
+      "end": 51.244,
+      "p": 0.187,
+      "i": 225
+    },
+    {
+      "text": "the",
+      "start": 51.264,
+      "end": 51.344,
+      "p": 0.524,
+      "i": 226
+    },
+    {
+      "text": "copy",
+      "start": 51.364,
+      "end": 51.745,
+      "p": 0.921,
+      "i": 227
+    },
+    {
+      "text": "and",
+      "start": 51.805,
+      "end": 51.886,
+      "p": 0.881,
+      "i": 228
+    },
+    {
+      "text": "the",
+      "start": 51.926,
+      "end": 51.986,
+      "p": 0.947,
+      "i": 229
+    },
+    {
+      "text": "assets,",
+      "start": 52.046,
+      "end": 52.407,
+      "p": 0.945,
+      "i": 230
+    },
+    {
+      "text": "it's",
+      "start": 52.427,
+      "end": 52.547,
+      "p": 0.252,
+      "i": 231
+    },
+    {
+      "text": "just",
+      "start": 52.567,
+      "end": 52.688,
+      "p": 0.676,
+      "i": 232
+    },
+    {
+      "text": "time",
+      "start": 52.728,
+      "end": 52.948,
+      "p": 0.542,
+      "i": 233
+    },
+    {
+      "text": "to",
+      "start": 52.968,
+      "end": 53.068,
+      "p": 0.506,
+      "i": 234
+    },
+    {
+      "text": "piece",
+      "start": 53.088,
+      "end": 53.289,
+      "p": 0.52,
+      "i": 235
+    },
+    {
+      "text": "the",
+      "start": 53.309,
+      "end": 53.409,
+      "p": 0.52,
+      "i": 236
+    },
+    {
+      "text": "email",
+      "start": 53.449,
+      "end": 53.63,
+      "p": 0.405,
+      "i": 237
+    },
+    {
+      "text": "together",
+      "start": 53.65,
+      "end": 53.97,
+      "p": 0.854,
+      "i": 238
+    },
+    {
+      "text": "inside",
+      "start": 54.071,
+      "end": 54.412,
+      "p": 0.909,
+      "i": 239
+    },
+    {
+      "text": "of",
+      "start": 54.432,
+      "end": 54.472,
+      "p": 0.128,
+      "i": 240
+    },
+    {
+      "text": "Figma.",
+      "start": 54.552,
+      "end": 54.933,
+      "p": 0.876,
+      "i": 241
+    },
+    {
+      "text": "And",
+      "start": 55.033,
+      "end": 55.093,
+      "p": 0.94,
+      "i": 242
+    },
+    {
+      "text": "there",
+      "start": 55.113,
+      "end": 55.233,
+      "p": 0.411,
+      "i": 243
+    },
+    {
+      "text": "we",
+      "start": 55.253,
+      "end": 55.314,
+      "p": 0.94,
+      "i": 244
+    },
+    {
+      "text": "have",
+      "start": 55.354,
+      "end": 55.494,
+      "p": 0.974,
+      "i": 245
+    },
+    {
+      "text": "it.",
+      "start": 55.534,
+      "end": 55.614,
+      "p": 0.893,
+      "i": 246
+    },
+    {
+      "text": "This",
+      "start": 55.634,
+      "end": 55.755,
+      "p": 0.724,
+      "i": 247
+    },
+    {
+      "text": "is",
+      "start": 55.775,
+      "end": 55.815,
+      "p": 0.229,
+      "i": 248
+    },
+    {
+      "text": "a",
+      "start": 55.935,
+      "end": 55.995,
+      "p": 0.491,
+      "i": 249
+    },
+    {
+      "text": "sick",
+      "start": 56.055,
+      "end": 56.296,
+      "p": 0.934,
+      "i": 250
+    },
+    {
+      "text": "email.",
+      "start": 56.356,
+      "end": 56.697,
+      "p": 0.623,
+      "i": 251
+    },
+    {
+      "text": "I",
+      "start": 56.757,
+      "end": 56.817,
+      "p": 0.932,
+      "i": 252
+    },
+    {
+      "text": "think",
+      "start": 56.857,
+      "end": 56.997,
+      "p": 0.813,
+      "i": 253
+    },
+    {
+      "text": "it's",
+      "start": 57.038,
+      "end": 57.118,
+      "p": 0.238,
+      "i": 254
+    },
+    {
+      "text": "going",
+      "start": 57.138,
+      "end": 57.238,
+      "p": 0.2,
+      "i": 255
+    },
+    {
+      "text": "to",
+      "start": 57.258,
+      "end": 57.318,
+      "p": 0.006,
+      "i": 256
+    },
+    {
+      "text": "be",
+      "start": 57.338,
+      "end": 57.378,
+      "p": 0,
+      "i": 257
+    },
+    {
+      "text": "great",
+      "start": 57.438,
+      "end": 57.699,
+      "p": 0.935,
+      "i": 258
+    },
+    {
+      "text": "for",
+      "start": 57.739,
+      "end": 57.799,
+      "p": 0.171,
+      "i": 259
+    },
+    {
+      "text": "list",
+      "start": 57.839,
+      "end": 58.06,
+      "p": 0.868,
+      "i": 260
+    },
+    {
+      "text": "engagement.",
+      "start": 58.08,
+      "end": 58.641,
+      "p": 0.858,
+      "i": 261
+    },
+    {
+      "text": "It's",
+      "start": 58.721,
+      "end": 58.802,
+      "p": 0.27,
+      "i": 262
+    },
+    {
+      "text": "going",
+      "start": 58.822,
+      "end": 58.962,
+      "p": 0.18,
+      "i": 263
+    },
+    {
+      "text": "to",
+      "start": 58.982,
+      "end": 59.062,
+      "p": 0.22,
+      "i": 264
+    },
+    {
+      "text": "be",
+      "start": 59.082,
+      "end": 59.122,
+      "p": 0.002,
+      "i": 265
+    },
+    {
+      "text": "a",
+      "start": 59.142,
+      "end": 59.162,
+      "p": 0.001,
+      "i": 266
+    },
+    {
+      "text": "great",
+      "start": 59.223,
+      "end": 59.483,
+      "p": 0.896,
+      "i": 267
+    },
+    {
+      "text": "pattern",
+      "start": 59.523,
+      "end": 59.824,
+      "p": 0.438,
+      "i": 268
+    },
+    {
+      "text": "interrupt,",
+      "start": 59.844,
+      "end": 60.225,
+      "p": 0.865,
+      "i": 269
+    },
+    {
+      "text": "and",
+      "start": 60.265,
+      "end": 60.345,
+      "p": 0.581,
+      "i": 270
+    },
+    {
+      "text": "it's",
+      "start": 60.385,
+      "end": 60.486,
+      "p": 0.67,
+      "i": 271
+    },
+    {
+      "text": "probably",
+      "start": 60.546,
+      "end": 60.746,
+      "p": 0.312,
+      "i": 272
+    },
+    {
+      "text": "going",
+      "start": 60.766,
+      "end": 60.866,
+      "p": 0.024,
+      "i": 273
+    },
+    {
+      "text": "to",
+      "start": 60.906,
+      "end": 60.947,
+      "p": 0.02,
+      "i": 274
+    },
+    {
+      "text": "make",
+      "start": 60.967,
+      "end": 61.087,
+      "p": 0.92,
+      "i": 275
+    },
+    {
+      "text": "a",
+      "start": 61.127,
+      "end": 61.147,
+      "p": 0.981,
+      "i": 276
+    },
+    {
+      "text": "hell",
+      "start": 61.187,
+      "end": 61.348,
+      "p": 0.545,
+      "i": 277
+    },
+    {
+      "text": "of",
+      "start": 61.388,
+      "end": 61.428,
+      "p": 0.857,
+      "i": 278
+    },
+    {
+      "text": "a",
+      "start": 61.448,
+      "end": 61.468,
+      "p": 0,
+      "i": 279
+    },
+    {
+      "text": "lot",
+      "start": 61.488,
+      "end": 61.628,
+      "p": 0.757,
+      "i": 280
+    },
+    {
+      "text": "of",
+      "start": 61.668,
+      "end": 61.728,
+      "p": 0.343,
+      "i": 281
+    },
+    {
+      "text": "money",
+      "start": 61.768,
+      "end": 61.969,
+      "p": 0.862,
+      "i": 282
+    },
+    {
+      "text": "as",
+      "start": 62.209,
+      "end": 62.35,
+      "p": 0.443,
+      "i": 283
+    },
+    {
+      "text": "well.",
+      "start": 62.39,
+      "end": 62.63,
+      "p": 0.857,
+      "i": 284
+    },
+    {
+      "text": "Let",
+      "start": 62.951,
+      "end": 63.031,
+      "p": 0.334,
+      "i": 285
+    },
+    {
+      "text": "me",
+      "start": 63.071,
+      "end": 63.132,
+      "p": 0.459,
+      "i": 286
+    },
+    {
+      "text": "know",
+      "start": 63.152,
+      "end": 63.272,
+      "p": 0.59,
+      "i": 287
+    },
+    {
+      "text": "what",
+      "start": 63.292,
+      "end": 63.372,
+      "p": 0.097,
+      "i": 288
+    },
+    {
+      "text": "you",
+      "start": 63.392,
+      "end": 63.472,
+      "p": 0.187,
+      "i": 289
+    },
+    {
+      "text": "think",
+      "start": 63.492,
+      "end": 63.713,
+      "p": 0.622,
+      "i": 290
+    },
+    {
+      "text": "in",
+      "start": 63.813,
+      "end": 63.873,
+      "p": 0.541,
+      "i": 291
+    },
+    {
+      "text": "the",
+      "start": 63.893,
+      "end": 63.954,
+      "p": 0.023,
+      "i": 292
+    },
+    {
+      "text": "comments.",
+      "start": 63.974,
+      "end": 64.354,
+      "p": 0.96,
+      "i": 293
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.111,
+      "end": 7.742,
+      "text": "After 13 years of waiting, GTA 6 is finally coming out in two days time and one of my clients just approved for us to build an email around it.",
+      "words": [
+        0,
+        29
+      ]
+    },
+    {
+      "start": 7.862,
+      "end": 17.315,
+      "text": "So here's our process on building an email which is going to be a crazy pattern interrupt, it's going to be on theme for GTA, it's going to be on brand for the client and it's going to be built around their Black Friday offer.",
+      "words": [
+        30,
+        74
+      ]
+    },
+    {
+      "start": 17.435,
+      "end": 20.598,
+      "text": "Step one is generating all of the assets for the email.",
+      "words": [
+        75,
+        85
+      ]
+    },
+    {
+      "start": 20.618,
+      "end": 32.908,
+      "text": "So I'm going to go into Claude and I'm going to whisper flow all of my ideas for the different sections of the emails or the images that we need and then I'm going to take the prompts that Claude gives me and hand these to Nanobanana Pro and that's going to get everything we need.",
+      "words": [
+        86,
+        141
+      ]
+    },
+    {
+      "start": 33.068,
+      "end": 38.112,
+      "text": "Whilst those are generating I'm going to then work on the copy for the email and there's three main sections.",
+      "words": [
+        142,
+        161
+      ]
+    },
+    {
+      "start": 38.152,
+      "end": 50.603,
+      "text": "There's a hero section which is going to be the call out, the big pattern interrupt, the bridge section and then there's going to be a call to action at the end which is built around the brand's Black Friday offer which actually fits the GTA theme incredibly well and you're going to see what I mean at the end.",
+      "words": [
+        162,
+        221
+      ]
+    },
+    {
+      "start": 50.803,
+      "end": 54.933,
+      "text": "Then once I've got the copy and the assets, it's just time to piece the email together inside of Figma.",
+      "words": [
+        222,
+        241
+      ]
+    },
+    {
+      "start": 55.033,
+      "end": 55.614,
+      "text": "And there we have it.",
+      "words": [
+        242,
+        246
+      ]
+    },
+    {
+      "start": 55.634,
+      "end": 56.697,
+      "text": "This is a sick email.",
+      "words": [
+        247,
+        251
+      ]
+    },
+    {
+      "start": 56.757,
+      "end": 58.641,
+      "text": "I think it's going to be great for list engagement.",
+      "words": [
+        252,
+        261
+      ]
+    },
+    {
+      "start": 58.721,
+      "end": 62.63,
+      "text": "It's going to be a great pattern interrupt, and it's probably going to make a hell of a lot of money as well.",
+      "words": [
+        262,
+        284
+      ]
+    },
+    {
+      "start": 62.951,
+      "end": 64.354,
+      "text": "Let me know what you think in the comments.",
+      "words": [
+        285,
+        293
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-17.mp4",
+  "size": 14462186
+}

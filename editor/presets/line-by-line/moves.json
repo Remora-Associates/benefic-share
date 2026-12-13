@@ -1,0 +1,9 @@
+{
+  "_about": "line-by-line camera: the face lines alternate framing A (1.0) and B (1.16) on every cut; no opener blur (the first card comes by 1.5 s); no word steps (the framing only changes on a cut).",
+  "rules": true,
+  "cycle": [0.16],
+  "alternate": true,
+  "anchor": "eyes",
+  "opener": { "on": false },
+  "wordSteps": { "on": false }
+}

@@ -1,0 +1,1856 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 69.124,
+  "seconds": 22.8,
+  "words": [
+    {
+      "text": "This",
+      "start": 0.051,
+      "end": 0.171,
+      "p": 0.76,
+      "i": 0
+    },
+    {
+      "text": "is",
+      "start": 0.211,
+      "end": 0.291,
+      "p": 0.61,
+      "i": 1
+    },
+    {
+      "text": "one",
+      "start": 0.311,
+      "end": 0.371,
+      "p": 0.114,
+      "i": 2
+    },
+    {
+      "text": "of",
+      "start": 0.392,
+      "end": 0.432,
+      "p": 0.143,
+      "i": 3
+    },
+    {
+      "text": "the",
+      "start": 0.452,
+      "end": 0.532,
+      "p": 0.833,
+      "i": 4
+    },
+    {
+      "text": "easiest",
+      "start": 0.652,
+      "end": 0.952,
+      "p": 0.821,
+      "i": 5
+    },
+    {
+      "text": "techniques",
+      "start": 0.992,
+      "end": 1.433,
+      "p": 0.773,
+      "i": 6
+    },
+    {
+      "text": "for",
+      "start": 1.513,
+      "end": 1.633,
+      "p": 0.967,
+      "i": 7
+    },
+    {
+      "text": "becoming",
+      "start": 1.673,
+      "end": 2.074,
+      "p": 0.83,
+      "i": 8
+    },
+    {
+      "text": "a",
+      "start": 2.214,
+      "end": 2.274,
+      "p": 0.666,
+      "i": 9
+    },
+    {
+      "text": "better",
+      "start": 2.334,
+      "end": 2.615,
+      "p": 0.858,
+      "i": 10
+    },
+    {
+      "text": "storyteller.",
+      "start": 2.655,
+      "end": 3.236,
+      "p": 0.772,
+      "i": 11
+    },
+    {
+      "text": "It's",
+      "start": 3.316,
+      "end": 3.436,
+      "p": 0.852,
+      "i": 12
+    },
+    {
+      "text": "called",
+      "start": 3.476,
+      "end": 3.736,
+      "p": 0.899,
+      "i": 13
+    },
+    {
+      "text": "using",
+      "start": 4.037,
+      "end": 4.297,
+      "p": 0.815,
+      "i": 14
+    },
+    {
+      "text": "anchor",
+      "start": 4.517,
+      "end": 4.778,
+      "p": 0.841,
+      "i": 15
+    },
+    {
+      "text": "terms.",
+      "start": 4.818,
+      "end": 5.118,
+      "p": 0.901,
+      "i": 16
+    },
+    {
+      "text": "I've",
+      "start": 5.279,
+      "end": 5.379,
+      "p": 0.887,
+      "i": 17
+    },
+    {
+      "text": "gotten",
+      "start": 5.419,
+      "end": 5.599,
+      "p": 0.774,
+      "i": 18
+    },
+    {
+      "text": "billions",
+      "start": 5.699,
+      "end": 6.06,
+      "p": 0.867,
+      "i": 19
+    },
+    {
+      "text": "of",
+      "start": 6.1,
+      "end": 6.16,
+      "p": 0.758,
+      "i": 20
+    },
+    {
+      "text": "views",
+      "start": 6.18,
+      "end": 6.4,
+      "p": 0.538,
+      "i": 21
+    },
+    {
+      "text": "on",
+      "start": 6.46,
+      "end": 6.52,
+      "p": 0.81,
+      "i": 22
+    },
+    {
+      "text": "my",
+      "start": 6.56,
+      "end": 6.661,
+      "p": 0.834,
+      "i": 23
+    },
+    {
+      "text": "own",
+      "start": 6.761,
+      "end": 6.881,
+      "p": 0.613,
+      "i": 24
+    },
+    {
+      "text": "content,",
+      "start": 6.941,
+      "end": 7.321,
+      "p": 0.863,
+      "i": 25
+    },
+    {
+      "text": "and",
+      "start": 7.382,
+      "end": 7.442,
+      "p": 0.997,
+      "i": 26
+    },
+    {
+      "text": "this",
+      "start": 7.482,
+      "end": 7.582,
+      "p": 0.989,
+      "i": 27
+    },
+    {
+      "text": "is",
+      "start": 7.602,
+      "end": 7.662,
+      "p": 0.284,
+      "i": 28
+    },
+    {
+      "text": "one",
+      "start": 7.702,
+      "end": 7.762,
+      "p": 0.999,
+      "i": 29
+    },
+    {
+      "text": "of",
+      "start": 7.782,
+      "end": 7.842,
+      "p": 0.748,
+      "i": 30
+    },
+    {
+      "text": "the",
+      "start": 7.862,
+      "end": 7.922,
+      "p": 0.999,
+      "i": 31
+    },
+    {
+      "text": "core",
+      "start": 7.962,
+      "end": 8.203,
+      "p": 0.628,
+      "i": 32
+    },
+    {
+      "text": "principles",
+      "start": 8.243,
+      "end": 8.663,
+      "p": 0.765,
+      "i": 33
+    },
+    {
+      "text": "I",
+      "start": 8.744,
+      "end": 8.824,
+      "p": 0.749,
+      "i": 34
+    },
+    {
+      "text": "always",
+      "start": 8.944,
+      "end": 9.224,
+      "p": 0.759,
+      "i": 35
+    },
+    {
+      "text": "use.",
+      "start": 9.344,
+      "end": 9.485,
+      "p": 0.802,
+      "i": 36
+    },
+    {
+      "text": "When",
+      "start": 9.665,
+      "end": 9.765,
+      "p": 0.886,
+      "i": 37
+    },
+    {
+      "text": "you",
+      "start": 9.785,
+      "end": 9.885,
+      "p": 0.801,
+      "i": 38
+    },
+    {
+      "text": "introduce",
+      "start": 9.905,
+      "end": 10.246,
+      "p": 0.885,
+      "i": 39
+    },
+    {
+      "text": "a",
+      "start": 10.366,
+      "end": 10.406,
+      "p": 0.685,
+      "i": 40
+    },
+    {
+      "text": "new",
+      "start": 10.466,
+      "end": 10.626,
+      "p": 0.747,
+      "i": 41
+    },
+    {
+      "text": "concept,",
+      "start": 10.706,
+      "end": 11.187,
+      "p": 0.91,
+      "i": 42
+    },
+    {
+      "text": "the",
+      "start": 11.387,
+      "end": 11.467,
+      "p": 0.834,
+      "i": 43
+    },
+    {
+      "text": "easiest",
+      "start": 11.628,
+      "end": 11.948,
+      "p": 0.799,
+      "i": 44
+    },
+    {
+      "text": "way",
+      "start": 12.008,
+      "end": 12.108,
+      "p": 0.858,
+      "i": 45
+    },
+    {
+      "text": "to",
+      "start": 12.128,
+      "end": 12.208,
+      "p": 0.664,
+      "i": 46
+    },
+    {
+      "text": "build",
+      "start": 12.229,
+      "end": 12.449,
+      "p": 0.731,
+      "i": 47
+    },
+    {
+      "text": "understanding",
+      "start": 12.509,
+      "end": 13.09,
+      "p": 0.767,
+      "i": 48
+    },
+    {
+      "text": "is",
+      "start": 13.19,
+      "end": 13.27,
+      "p": 0.756,
+      "i": 49
+    },
+    {
+      "text": "by",
+      "start": 13.31,
+      "end": 13.47,
+      "p": 0.751,
+      "i": 50
+    },
+    {
+      "text": "relating",
+      "start": 13.59,
+      "end": 14.071,
+      "p": 0.837,
+      "i": 51
+    },
+    {
+      "text": "it",
+      "start": 14.131,
+      "end": 14.191,
+      "p": 0.758,
+      "i": 52
+    },
+    {
+      "text": "to",
+      "start": 14.251,
+      "end": 14.352,
+      "p": 0.696,
+      "i": 53
+    },
+    {
+      "text": "an",
+      "start": 14.392,
+      "end": 14.432,
+      "p": 0.998,
+      "i": 54
+    },
+    {
+      "text": "existing",
+      "start": 14.492,
+      "end": 15.013,
+      "p": 0.812,
+      "i": 55
+    },
+    {
+      "text": "thing",
+      "start": 15.073,
+      "end": 15.273,
+      "p": 0.907,
+      "i": 56
+    },
+    {
+      "text": "the",
+      "start": 15.393,
+      "end": 15.493,
+      "p": 0.928,
+      "i": 57
+    },
+    {
+      "text": "viewer",
+      "start": 15.533,
+      "end": 15.793,
+      "p": 0.84,
+      "i": 58
+    },
+    {
+      "text": "already",
+      "start": 15.853,
+      "end": 16.073,
+      "p": 0.928,
+      "i": 59
+    },
+    {
+      "text": "knows.",
+      "start": 16.133,
+      "end": 16.394,
+      "p": 0.834,
+      "i": 60
+    },
+    {
+      "text": "You're",
+      "start": 16.574,
+      "end": 16.734,
+      "p": 0.694,
+      "i": 61
+    },
+    {
+      "text": "anchoring",
+      "start": 16.814,
+      "end": 17.114,
+      "p": 0.856,
+      "i": 62
+    },
+    {
+      "text": "something",
+      "start": 17.154,
+      "end": 17.454,
+      "p": 0.714,
+      "i": 63
+    },
+    {
+      "text": "new",
+      "start": 17.514,
+      "end": 17.714,
+      "p": 0.835,
+      "i": 64
+    },
+    {
+      "text": "to",
+      "start": 17.994,
+      "end": 18.095,
+      "p": 0.992,
+      "i": 65
+    },
+    {
+      "text": "something",
+      "start": 18.155,
+      "end": 18.455,
+      "p": 0.831,
+      "i": 66
+    },
+    {
+      "text": "known.",
+      "start": 18.575,
+      "end": 18.775,
+      "p": 0.721,
+      "i": 67
+    },
+    {
+      "text": "For",
+      "start": 18.875,
+      "end": 18.955,
+      "p": 0.832,
+      "i": 68
+    },
+    {
+      "text": "example,",
+      "start": 18.995,
+      "end": 19.275,
+      "p": 0.936,
+      "i": 69
+    },
+    {
+      "text": "if",
+      "start": 19.295,
+      "end": 19.355,
+      "p": 0.746,
+      "i": 70
+    },
+    {
+      "text": "I",
+      "start": 19.395,
+      "end": 19.435,
+      "p": 0.998,
+      "i": 71
+    },
+    {
+      "text": "was",
+      "start": 19.475,
+      "end": 19.575,
+      "p": 0.864,
+      "i": 72
+    },
+    {
+      "text": "teaching",
+      "start": 19.615,
+      "end": 19.896,
+      "p": 0.832,
+      "i": 73
+    },
+    {
+      "text": "you",
+      "start": 19.916,
+      "end": 20.036,
+      "p": 0.79,
+      "i": 74
+    },
+    {
+      "text": "how",
+      "start": 20.076,
+      "end": 20.256,
+      "p": 0.917,
+      "i": 75
+    },
+    {
+      "text": "social",
+      "start": 20.376,
+      "end": 20.676,
+      "p": 0.924,
+      "i": 76
+    },
+    {
+      "text": "media",
+      "start": 20.696,
+      "end": 20.956,
+      "p": 0.884,
+      "i": 77
+    },
+    {
+      "text": "algorithms",
+      "start": 21.076,
+      "end": 21.476,
+      "p": 0.735,
+      "i": 78
+    },
+    {
+      "text": "worked,",
+      "start": 21.517,
+      "end": 21.777,
+      "p": 0.897,
+      "i": 79
+    },
+    {
+      "text": "I",
+      "start": 21.997,
+      "end": 22.057,
+      "p": 0.668,
+      "i": 80
+    },
+    {
+      "text": "might",
+      "start": 22.077,
+      "end": 22.257,
+      "p": 0.866,
+      "i": 81
+    },
+    {
+      "text": "relate",
+      "start": 22.357,
+      "end": 22.717,
+      "p": 0.842,
+      "i": 82
+    },
+    {
+      "text": "it",
+      "start": 22.757,
+      "end": 22.797,
+      "p": 0.996,
+      "i": 83
+    },
+    {
+      "text": "to",
+      "start": 22.897,
+      "end": 23.037,
+      "p": 0.792,
+      "i": 84
+    },
+    {
+      "text": "a",
+      "start": 23.077,
+      "end": 23.097,
+      "p": 0.987,
+      "i": 85
+    },
+    {
+      "text": "casino",
+      "start": 23.177,
+      "end": 23.738,
+      "p": 0.984,
+      "i": 86
+    },
+    {
+      "text": "and",
+      "start": 23.858,
+      "end": 23.938,
+      "p": 0.83,
+      "i": 87
+    },
+    {
+      "text": "the",
+      "start": 23.958,
+      "end": 24.018,
+      "p": 0.993,
+      "i": 88
+    },
+    {
+      "text": "psychology",
+      "start": 24.058,
+      "end": 24.678,
+      "p": 0.809,
+      "i": 89
+    },
+    {
+      "text": "tricks",
+      "start": 24.738,
+      "end": 24.958,
+      "p": 0.866,
+      "i": 90
+    },
+    {
+      "text": "they",
+      "start": 24.998,
+      "end": 25.159,
+      "p": 0.924,
+      "i": 91
+    },
+    {
+      "text": "use",
+      "start": 25.279,
+      "end": 25.459,
+      "p": 0.814,
+      "i": 92
+    },
+    {
+      "text": "to",
+      "start": 25.499,
+      "end": 25.579,
+      "p": 0.858,
+      "i": 93
+    },
+    {
+      "text": "keep",
+      "start": 25.619,
+      "end": 25.819,
+      "p": 0.782,
+      "i": 94
+    },
+    {
+      "text": "gamblers",
+      "start": 25.859,
+      "end": 26.339,
+      "p": 0.77,
+      "i": 95
+    },
+    {
+      "text": "gambling.",
+      "start": 26.379,
+      "end": 26.759,
+      "p": 0.791,
+      "i": 96
+    },
+    {
+      "text": "A",
+      "start": 26.88,
+      "end": 26.9,
+      "p": 0.993,
+      "i": 97
+    },
+    {
+      "text": "casino",
+      "start": 26.94,
+      "end": 27.3,
+      "p": 0.975,
+      "i": 98
+    },
+    {
+      "text": "and",
+      "start": 27.34,
+      "end": 27.42,
+      "p": 0.371,
+      "i": 99
+    },
+    {
+      "text": "gambling",
+      "start": 27.46,
+      "end": 27.82,
+      "p": 0.87,
+      "i": 100
+    },
+    {
+      "text": "is",
+      "start": 27.86,
+      "end": 27.92,
+      "p": 0.886,
+      "i": 101
+    },
+    {
+      "text": "something",
+      "start": 27.96,
+      "end": 28.22,
+      "p": 0.889,
+      "i": 102
+    },
+    {
+      "text": "you",
+      "start": 28.26,
+      "end": 28.4,
+      "p": 0.85,
+      "i": 103
+    },
+    {
+      "text": "already",
+      "start": 28.52,
+      "end": 28.801,
+      "p": 0.771,
+      "i": 104
+    },
+    {
+      "text": "understand.",
+      "start": 28.861,
+      "end": 29.401,
+      "p": 0.802,
+      "i": 105
+    },
+    {
+      "text": "So",
+      "start": 29.501,
+      "end": 29.641,
+      "p": 0.869,
+      "i": 106
+    },
+    {
+      "text": "using",
+      "start": 29.861,
+      "end": 30.101,
+      "p": 0.878,
+      "i": 107
+    },
+    {
+      "text": "it",
+      "start": 30.141,
+      "end": 30.201,
+      "p": 0.748,
+      "i": 108
+    },
+    {
+      "text": "as",
+      "start": 30.322,
+      "end": 30.402,
+      "p": 0.675,
+      "i": 109
+    },
+    {
+      "text": "a",
+      "start": 30.462,
+      "end": 30.502,
+      "p": 0.698,
+      "i": 110
+    },
+    {
+      "text": "frame",
+      "start": 30.642,
+      "end": 31.022,
+      "p": 0.743,
+      "i": 111
+    },
+    {
+      "text": "makes",
+      "start": 31.262,
+      "end": 31.462,
+      "p": 0.811,
+      "i": 112
+    },
+    {
+      "text": "it",
+      "start": 31.502,
+      "end": 31.562,
+      "p": 0.75,
+      "i": 113
+    },
+    {
+      "text": "easier",
+      "start": 31.722,
+      "end": 32.022,
+      "p": 0.717,
+      "i": 114
+    },
+    {
+      "text": "to",
+      "start": 32.083,
+      "end": 32.163,
+      "p": 0.577,
+      "i": 115
+    },
+    {
+      "text": "understand",
+      "start": 32.223,
+      "end": 32.683,
+      "p": 0.703,
+      "i": 116
+    },
+    {
+      "text": "algorithms.",
+      "start": 32.843,
+      "end": 33.303,
+      "p": 0.747,
+      "i": 117
+    },
+    {
+      "text": "Building",
+      "start": 33.523,
+      "end": 33.743,
+      "p": 0.864,
+      "i": 118
+    },
+    {
+      "text": "this",
+      "start": 33.763,
+      "end": 33.864,
+      "p": 0.893,
+      "i": 119
+    },
+    {
+      "text": "kind",
+      "start": 33.884,
+      "end": 34.024,
+      "p": 0.832,
+      "i": 120
+    },
+    {
+      "text": "of",
+      "start": 34.044,
+      "end": 34.104,
+      "p": 0.748,
+      "i": 121
+    },
+    {
+      "text": "comparative",
+      "start": 34.164,
+      "end": 34.684,
+      "p": 0.845,
+      "i": 122
+    },
+    {
+      "text": "relationship",
+      "start": 34.724,
+      "end": 35.284,
+      "p": 0.861,
+      "i": 123
+    },
+    {
+      "text": "between",
+      "start": 35.344,
+      "end": 35.785,
+      "p": 0.871,
+      "i": 124
+    },
+    {
+      "text": "terms",
+      "start": 35.865,
+      "end": 36.225,
+      "p": 0.777,
+      "i": 125
+    },
+    {
+      "text": "is",
+      "start": 36.405,
+      "end": 36.485,
+      "p": 0.67,
+      "i": 126
+    },
+    {
+      "text": "a",
+      "start": 36.525,
+      "end": 36.565,
+      "p": 0.496,
+      "i": 127
+    },
+    {
+      "text": "cheat",
+      "start": 36.645,
+      "end": 36.865,
+      "p": 0.625,
+      "i": 128
+    },
+    {
+      "text": "code",
+      "start": 36.905,
+      "end": 37.145,
+      "p": 0.747,
+      "i": 129
+    },
+    {
+      "text": "in",
+      "start": 37.265,
+      "end": 37.345,
+      "p": 0.839,
+      "i": 130
+    },
+    {
+      "text": "increasing",
+      "start": 37.546,
+      "end": 38.066,
+      "p": 0.846,
+      "i": 131
+    },
+    {
+      "text": "comprehension",
+      "start": 38.126,
+      "end": 38.746,
+      "p": 0.855,
+      "i": 132
+    },
+    {
+      "text": "in",
+      "start": 38.826,
+      "end": 38.906,
+      "p": 0.734,
+      "i": 133
+    },
+    {
+      "text": "your",
+      "start": 38.926,
+      "end": 39.066,
+      "p": 0.743,
+      "i": 134
+    },
+    {
+      "text": "stories.",
+      "start": 39.106,
+      "end": 39.467,
+      "p": 0.888,
+      "i": 135
+    },
+    {
+      "text": "And",
+      "start": 39.627,
+      "end": 39.687,
+      "p": 0.992,
+      "i": 136
+    },
+    {
+      "text": "when",
+      "start": 39.727,
+      "end": 39.827,
+      "p": 0.96,
+      "i": 137
+    },
+    {
+      "text": "comprehension",
+      "start": 39.887,
+      "end": 40.367,
+      "p": 0.856,
+      "i": 138
+    },
+    {
+      "text": "goes",
+      "start": 40.407,
+      "end": 40.567,
+      "p": 0.79,
+      "i": 139
+    },
+    {
+      "text": "up,",
+      "start": 40.667,
+      "end": 40.747,
+      "p": 0.994,
+      "i": 140
+    },
+    {
+      "text": "so",
+      "start": 41.128,
+      "end": 41.248,
+      "p": 0.836,
+      "i": 141
+    },
+    {
+      "text": "do",
+      "start": 41.268,
+      "end": 41.328,
+      "p": 0.502,
+      "i": 142
+    },
+    {
+      "text": "the",
+      "start": 41.368,
+      "end": 41.428,
+      "p": 0.985,
+      "i": 143
+    },
+    {
+      "text": "views.",
+      "start": 41.468,
+      "end": 41.708,
+      "p": 0.884,
+      "i": 144
+    },
+    {
+      "text": "So",
+      "start": 41.968,
+      "end": 42.048,
+      "p": 0.95,
+      "i": 145
+    },
+    {
+      "text": "here's",
+      "start": 42.088,
+      "end": 42.228,
+      "p": 0.852,
+      "i": 146
+    },
+    {
+      "text": "what",
+      "start": 42.248,
+      "end": 42.328,
+      "p": 0.75,
+      "i": 147
+    },
+    {
+      "text": "you",
+      "start": 42.348,
+      "end": 42.468,
+      "p": 0.809,
+      "i": 148
+    },
+    {
+      "text": "do",
+      "start": 42.488,
+      "end": 42.588,
+      "p": 0.808,
+      "i": 149
+    },
+    {
+      "text": "if",
+      "start": 42.628,
+      "end": 42.669,
+      "p": 1,
+      "i": 150
+    },
+    {
+      "text": "you",
+      "start": 42.689,
+      "end": 42.769,
+      "p": 0.835,
+      "i": 151
+    },
+    {
+      "text": "want",
+      "start": 42.809,
+      "end": 42.909,
+      "p": 0.869,
+      "i": 152
+    },
+    {
+      "text": "to",
+      "start": 42.929,
+      "end": 42.989,
+      "p": 0.747,
+      "i": 153
+    },
+    {
+      "text": "use",
+      "start": 43.049,
+      "end": 43.149,
+      "p": 0.873,
+      "i": 154
+    },
+    {
+      "text": "this",
+      "start": 43.189,
+      "end": 43.309,
+      "p": 0.86,
+      "i": 155
+    },
+    {
+      "text": "for",
+      "start": 43.329,
+      "end": 43.409,
+      "p": 0.907,
+      "i": 156
+    },
+    {
+      "text": "yourself.",
+      "start": 43.449,
+      "end": 43.789,
+      "p": 0.9,
+      "i": 157
+    },
+    {
+      "text": "Whenever",
+      "start": 43.909,
+      "end": 44.129,
+      "p": 0.919,
+      "i": 158
+    },
+    {
+      "text": "you're",
+      "start": 44.149,
+      "end": 44.269,
+      "p": 0.166,
+      "i": 159
+    },
+    {
+      "text": "introducing",
+      "start": 44.289,
+      "end": 44.71,
+      "p": 0.712,
+      "i": 160
+    },
+    {
+      "text": "something",
+      "start": 44.77,
+      "end": 45.05,
+      "p": 0.836,
+      "i": 161
+    },
+    {
+      "text": "new,",
+      "start": 45.13,
+      "end": 45.29,
+      "p": 0.995,
+      "i": 162
+    },
+    {
+      "text": "ask",
+      "start": 45.591,
+      "end": 45.731,
+      "p": 0.999,
+      "i": 163
+    },
+    {
+      "text": "yourself,",
+      "start": 45.771,
+      "end": 46.091,
+      "p": 0.94,
+      "i": 164
+    },
+    {
+      "text": "what",
+      "start": 46.292,
+      "end": 46.412,
+      "p": 0.899,
+      "i": 165
+    },
+    {
+      "text": "is",
+      "start": 46.452,
+      "end": 46.512,
+      "p": 0.757,
+      "i": 166
+    },
+    {
+      "text": "something",
+      "start": 46.572,
+      "end": 46.893,
+      "p": 0.861,
+      "i": 167
+    },
+    {
+      "text": "else",
+      "start": 46.973,
+      "end": 47.133,
+      "p": 0.772,
+      "i": 168
+    },
+    {
+      "text": "that",
+      "start": 47.173,
+      "end": 47.313,
+      "p": 0.867,
+      "i": 169
+    },
+    {
+      "text": "works",
+      "start": 47.374,
+      "end": 47.614,
+      "p": 0.8,
+      "i": 170
+    },
+    {
+      "text": "in",
+      "start": 47.714,
+      "end": 47.794,
+      "p": 0.834,
+      "i": 171
+    },
+    {
+      "text": "a",
+      "start": 47.814,
+      "end": 47.854,
+      "p": 0.497,
+      "i": 172
+    },
+    {
+      "text": "similar",
+      "start": 47.955,
+      "end": 48.315,
+      "p": 0.778,
+      "i": 173
+    },
+    {
+      "text": "way",
+      "start": 48.355,
+      "end": 48.576,
+      "p": 0.839,
+      "i": 174
+    },
+    {
+      "text": "that",
+      "start": 48.716,
+      "end": 48.856,
+      "p": 0.803,
+      "i": 175
+    },
+    {
+      "text": "more",
+      "start": 48.976,
+      "end": 49.237,
+      "p": 0.751,
+      "i": 176
+    },
+    {
+      "text": "of",
+      "start": 49.277,
+      "end": 49.337,
+      "p": 0.749,
+      "i": 177
+    },
+    {
+      "text": "my",
+      "start": 49.397,
+      "end": 49.557,
+      "p": 0.996,
+      "i": 178
+    },
+    {
+      "text": "audience",
+      "start": 49.678,
+      "end": 50.038,
+      "p": 0.844,
+      "i": 179
+    },
+    {
+      "text": "already",
+      "start": 50.178,
+      "end": 50.459,
+      "p": 0.838,
+      "i": 180
+    },
+    {
+      "text": "understands?",
+      "start": 50.539,
+      "end": 51.12,
+      "p": 0.766,
+      "i": 181
+    },
+    {
+      "text": "Then",
+      "start": 51.32,
+      "end": 51.561,
+      "p": 0.854,
+      "i": 182
+    },
+    {
+      "text": "frame",
+      "start": 51.841,
+      "end": 52.222,
+      "p": 0.875,
+      "i": 183
+    },
+    {
+      "text": "a",
+      "start": 52.342,
+      "end": 52.402,
+      "p": 0.67,
+      "i": 184
+    },
+    {
+      "text": "comparison",
+      "start": 52.482,
+      "end": 53.123,
+      "p": 0.872,
+      "i": 185
+    },
+    {
+      "text": "between",
+      "start": 53.204,
+      "end": 53.624,
+      "p": 0.784,
+      "i": 186
+    },
+    {
+      "text": "those",
+      "start": 53.684,
+      "end": 53.845,
+      "p": 0.861,
+      "i": 187
+    },
+    {
+      "text": "two",
+      "start": 53.885,
+      "end": 54.045,
+      "p": 0.725,
+      "i": 188
+    },
+    {
+      "text": "things",
+      "start": 54.085,
+      "end": 54.326,
+      "p": 0.789,
+      "i": 189
+    },
+    {
+      "text": "as",
+      "start": 54.506,
+      "end": 54.606,
+      "p": 0.695,
+      "i": 190
+    },
+    {
+      "text": "early",
+      "start": 54.746,
+      "end": 54.987,
+      "p": 0.671,
+      "i": 191
+    },
+    {
+      "text": "as",
+      "start": 55.027,
+      "end": 55.107,
+      "p": 0.66,
+      "i": 192
+    },
+    {
+      "text": "possible",
+      "start": 55.167,
+      "end": 55.588,
+      "p": 0.759,
+      "i": 193
+    },
+    {
+      "text": "in",
+      "start": 55.708,
+      "end": 55.768,
+      "p": 0.814,
+      "i": 194
+    },
+    {
+      "text": "the",
+      "start": 55.788,
+      "end": 55.888,
+      "p": 0.853,
+      "i": 195
+    },
+    {
+      "text": "story.",
+      "start": 55.928,
+      "end": 56.209,
+      "p": 0.936,
+      "i": 196
+    },
+    {
+      "text": "It",
+      "start": 56.289,
+      "end": 56.349,
+      "p": 0.906,
+      "i": 197
+    },
+    {
+      "text": "sounds",
+      "start": 56.369,
+      "end": 56.549,
+      "p": 0.978,
+      "i": 198
+    },
+    {
+      "text": "basic,",
+      "start": 56.589,
+      "end": 56.83,
+      "p": 0.763,
+      "i": 199
+    },
+    {
+      "text": "but",
+      "start": 56.85,
+      "end": 56.95,
+      "p": 0.242,
+      "i": 200
+    },
+    {
+      "text": "I'm",
+      "start": 56.97,
+      "end": 57.07,
+      "p": 0.647,
+      "i": 201
+    },
+    {
+      "text": "telling",
+      "start": 57.09,
+      "end": 57.251,
+      "p": 1,
+      "i": 202
+    },
+    {
+      "text": "you,",
+      "start": 57.291,
+      "end": 57.371,
+      "p": 0.992,
+      "i": 203
+    },
+    {
+      "text": "this",
+      "start": 57.411,
+      "end": 57.551,
+      "p": 0.834,
+      "i": 204
+    },
+    {
+      "text": "one",
+      "start": 57.791,
+      "end": 57.892,
+      "p": 0.704,
+      "i": 205
+    },
+    {
+      "text": "little",
+      "start": 57.932,
+      "end": 58.132,
+      "p": 0.915,
+      "i": 206
+    },
+    {
+      "text": "change",
+      "start": 58.192,
+      "end": 58.473,
+      "p": 0.839,
+      "i": 207
+    },
+    {
+      "text": "will",
+      "start": 58.513,
+      "end": 58.673,
+      "p": 0.488,
+      "i": 208
+    },
+    {
+      "text": "dramatically",
+      "start": 58.713,
+      "end": 59.354,
+      "p": 0.784,
+      "i": 209
+    },
+    {
+      "text": "increase",
+      "start": 59.514,
+      "end": 59.975,
+      "p": 0.88,
+      "i": 210
+    },
+    {
+      "text": "your",
+      "start": 60.035,
+      "end": 60.196,
+      "p": 0.876,
+      "i": 211
+    },
+    {
+      "text": "content",
+      "start": 60.256,
+      "end": 60.676,
+      "p": 0.918,
+      "i": 212
+    },
+    {
+      "text": "performance",
+      "start": 60.737,
+      "end": 61.318,
+      "p": 0.912,
+      "i": 213
+    },
+    {
+      "text": "and",
+      "start": 61.498,
+      "end": 61.598,
+      "p": 0.831,
+      "i": 214
+    },
+    {
+      "text": "conversion.",
+      "start": 61.678,
+      "end": 62.159,
+      "p": 0.834,
+      "i": 215
+    },
+    {
+      "text": "Comment",
+      "start": 62.259,
+      "end": 62.52,
+      "p": 0.589,
+      "i": 216
+    },
+    {
+      "text": "story,",
+      "start": 62.54,
+      "end": 62.84,
+      "p": 0.797,
+      "i": 217
+    },
+    {
+      "text": "I'll",
+      "start": 62.88,
+      "end": 63,
+      "p": 0.922,
+      "i": 218
+    },
+    {
+      "text": "send",
+      "start": 63.02,
+      "end": 63.161,
+      "p": 0.556,
+      "i": 219
+    },
+    {
+      "text": "through",
+      "start": 63.181,
+      "end": 63.341,
+      "p": 0.384,
+      "i": 220
+    },
+    {
+      "text": "a",
+      "start": 63.361,
+      "end": 63.401,
+      "p": 0.843,
+      "i": 221
+    },
+    {
+      "text": "list",
+      "start": 63.481,
+      "end": 63.702,
+      "p": 0.989,
+      "i": 222
+    },
+    {
+      "text": "of",
+      "start": 63.802,
+      "end": 63.882,
+      "p": 0.832,
+      "i": 223
+    },
+    {
+      "text": "a",
+      "start": 63.922,
+      "end": 63.962,
+      "p": 0.498,
+      "i": 224
+    },
+    {
+      "text": "bunch",
+      "start": 64.002,
+      "end": 64.202,
+      "p": 0.787,
+      "i": 225
+    },
+    {
+      "text": "of",
+      "start": 64.223,
+      "end": 64.263,
+      "p": 1,
+      "i": 226
+    },
+    {
+      "text": "other",
+      "start": 64.323,
+      "end": 64.503,
+      "p": 0.926,
+      "i": 227
+    },
+    {
+      "text": "storytelling",
+      "start": 64.543,
+      "end": 65.104,
+      "p": 0.801,
+      "i": 228
+    },
+    {
+      "text": "hacks",
+      "start": 65.224,
+      "end": 65.565,
+      "p": 0.808,
+      "i": 229
+    },
+    {
+      "text": "and",
+      "start": 65.645,
+      "end": 65.745,
+      "p": 0.779,
+      "i": 230
+    },
+    {
+      "text": "principles",
+      "start": 65.805,
+      "end": 66.286,
+      "p": 0.812,
+      "i": 231
+    },
+    {
+      "text": "that",
+      "start": 66.526,
+      "end": 66.647,
+      "p": 0.866,
+      "i": 232
+    },
+    {
+      "text": "are",
+      "start": 66.687,
+      "end": 66.787,
+      "p": 0.684,
+      "i": 233
+    },
+    {
+      "text": "absolute",
+      "start": 66.907,
+      "end": 67.268,
+      "p": 0.768,
+      "i": 234
+    },
+    {
+      "text": "cheat",
+      "start": 67.328,
+      "end": 67.548,
+      "p": 0.656,
+      "i": 235
+    },
+    {
+      "text": "codes",
+      "start": 67.568,
+      "end": 67.829,
+      "p": 0.93,
+      "i": 236
+    },
+    {
+      "text": "for",
+      "start": 67.889,
+      "end": 68.029,
+      "p": 0.816,
+      "i": 237
+    },
+    {
+      "text": "improving",
+      "start": 68.069,
+      "end": 68.47,
+      "p": 0.922,
+      "i": 238
+    },
+    {
+      "text": "your",
+      "start": 68.49,
+      "end": 68.63,
+      "p": 0.796,
+      "i": 239
+    },
+    {
+      "text": "stories.",
+      "start": 68.67,
+      "end": 69.011,
+      "p": 0.852,
+      "i": 240
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.051,
+      "end": 3.236,
+      "text": "This is one of the easiest techniques for becoming a better storyteller.",
+      "words": [
+        0,
+        11
+      ]
+    },
+    {
+      "start": 3.316,
+      "end": 5.118,
+      "text": "It's called using anchor terms.",
+      "words": [
+        12,
+        16
+      ]
+    },
+    {
+      "start": 5.279,
+      "end": 9.485,
+      "text": "I've gotten billions of views on my own content, and this is one of the core principles I always use.",
+      "words": [
+        17,
+        36
+      ]
+    },
+    {
+      "start": 9.665,
+      "end": 15.273,
+      "text": "When you introduce a new concept, the easiest way to build understanding is by relating it to an existing thing",
+      "words": [
+        37,
+        56
+      ]
+    },
+    {
+      "start": 15.393,
+      "end": 16.394,
+      "text": "the viewer already knows.",
+      "words": [
+        57,
+        60
+      ]
+    },
+    {
+      "start": 16.574,
+      "end": 18.775,
+      "text": "You're anchoring something new to something known.",
+      "words": [
+        61,
+        67
+      ]
+    },
+    {
+      "start": 18.875,
+      "end": 26.759,
+      "text": "For example, if I was teaching you how social media algorithms worked, I might relate it to a casino and the psychology tricks they use to keep gamblers gambling.",
+      "words": [
+        68,
+        96
+      ]
+    },
+    {
+      "start": 26.88,
+      "end": 29.401,
+      "text": "A casino and gambling is something you already understand.",
+      "words": [
+        97,
+        105
+      ]
+    },
+    {
+      "start": 29.501,
+      "end": 33.303,
+      "text": "So using it as a frame makes it easier to understand algorithms.",
+      "words": [
+        106,
+        117
+      ]
+    },
+    {
+      "start": 33.523,
+      "end": 39.467,
+      "text": "Building this kind of comparative relationship between terms is a cheat code in increasing comprehension in your stories.",
+      "words": [
+        118,
+        135
+      ]
+    },
+    {
+      "start": 39.627,
+      "end": 41.708,
+      "text": "And when comprehension goes up, so do the views.",
+      "words": [
+        136,
+        144
+      ]
+    },
+    {
+      "start": 41.968,
+      "end": 43.789,
+      "text": "So here's what you do if you want to use this for yourself.",
+      "words": [
+        145,
+        157
+      ]
+    },
+    {
+      "start": 43.909,
+      "end": 45.29,
+      "text": "Whenever you're introducing something new,",
+      "words": [
+        158,
+        162
+      ]
+    },
+    {
+      "start": 45.591,
+      "end": 51.12,
+      "text": "ask yourself, what is something else that works in a similar way that more of my audience already understands?",
+      "words": [
+        163,
+        181
+      ]
+    },
+    {
+      "start": 51.32,
+      "end": 56.209,
+      "text": "Then frame a comparison between those two things as early as possible in the story.",
+      "words": [
+        182,
+        196
+      ]
+    },
+    {
+      "start": 56.289,
+      "end": 62.159,
+      "text": "It sounds basic, but I'm telling you, this one little change will dramatically increase your content performance and conversion.",
+      "words": [
+        197,
+        215
+      ]
+    },
+    {
+      "start": 62.259,
+      "end": 69.011,
+      "text": "Comment story, I'll send through a list of a bunch of other storytelling hacks and principles that are absolute cheat codes for improving your stories.",
+      "words": [
+        216,
+        240
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\kallaway\\reference\\ref-1.mp4",
+  "size": 9645543
+}

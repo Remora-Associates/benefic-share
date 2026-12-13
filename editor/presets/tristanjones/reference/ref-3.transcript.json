@@ -1,0 +1,1125 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 41.446,
+  "seconds": 26.4,
+  "words": [
+    {
+      "text": "So",
+      "start": 0.251,
+      "end": 0.351,
+      "p": 0.922,
+      "i": 0
+    },
+    {
+      "text": "let's",
+      "start": 0.391,
+      "end": 0.511,
+      "p": 0.339,
+      "i": 1
+    },
+    {
+      "text": "say",
+      "start": 0.531,
+      "end": 0.772,
+      "p": 0.86,
+      "i": 2
+    },
+    {
+      "text": "you've",
+      "start": 0.852,
+      "end": 1.032,
+      "p": 0.857,
+      "i": 3
+    },
+    {
+      "text": "got",
+      "start": 1.092,
+      "end": 1.292,
+      "p": 0.868,
+      "i": 4
+    },
+    {
+      "text": "50,000",
+      "start": 1.312,
+      "end": 2.033,
+      "p": 0.73,
+      "i": 5
+    },
+    {
+      "text": "people",
+      "start": 2.073,
+      "end": 2.393,
+      "p": 0.742,
+      "i": 6
+    },
+    {
+      "text": "landing",
+      "start": 2.513,
+      "end": 2.753,
+      "p": 0.941,
+      "i": 7
+    },
+    {
+      "text": "on",
+      "start": 2.833,
+      "end": 2.893,
+      "p": 0.694,
+      "i": 8
+    },
+    {
+      "text": "your",
+      "start": 2.913,
+      "end": 2.994,
+      "p": 0.032,
+      "i": 9
+    },
+    {
+      "text": "site",
+      "start": 3.034,
+      "end": 3.254,
+      "p": 0.629,
+      "i": 10
+    },
+    {
+      "text": "every",
+      "start": 3.374,
+      "end": 3.554,
+      "p": 0.83,
+      "i": 11
+    },
+    {
+      "text": "single",
+      "start": 3.594,
+      "end": 3.834,
+      "p": 0.85,
+      "i": 12
+    },
+    {
+      "text": "month.",
+      "start": 3.874,
+      "end": 4.095,
+      "p": 0.921,
+      "i": 13
+    },
+    {
+      "text": "And",
+      "start": 4.315,
+      "end": 4.395,
+      "p": 0.877,
+      "i": 14
+    },
+    {
+      "text": "if",
+      "start": 4.475,
+      "end": 4.535,
+      "p": 0.998,
+      "i": 15
+    },
+    {
+      "text": "you've",
+      "start": 4.555,
+      "end": 4.735,
+      "p": 0.836,
+      "i": 16
+    },
+    {
+      "text": "got",
+      "start": 4.775,
+      "end": 4.895,
+      "p": 0.727,
+      "i": 17
+    },
+    {
+      "text": "a",
+      "start": 4.915,
+      "end": 4.955,
+      "p": 0.621,
+      "i": 18
+    },
+    {
+      "text": "decent",
+      "start": 4.995,
+      "end": 5.356,
+      "p": 0.812,
+      "i": 19
+    },
+    {
+      "text": "site",
+      "start": 5.596,
+      "end": 5.816,
+      "p": 0.582,
+      "i": 20
+    },
+    {
+      "text": "conversion",
+      "start": 5.856,
+      "end": 6.256,
+      "p": 0.983,
+      "i": 21
+    },
+    {
+      "text": "rate",
+      "start": 6.316,
+      "end": 6.497,
+      "p": 0.641,
+      "i": 22
+    },
+    {
+      "text": "of",
+      "start": 6.537,
+      "end": 6.617,
+      "p": 0.375,
+      "i": 23
+    },
+    {
+      "text": "between",
+      "start": 6.717,
+      "end": 6.977,
+      "p": 0.837,
+      "i": 24
+    },
+    {
+      "text": "2%",
+      "start": 6.997,
+      "end": 7.237,
+      "p": 0.611,
+      "i": 25
+    },
+    {
+      "text": "and",
+      "start": 7.297,
+      "end": 7.377,
+      "p": 0.92,
+      "i": 26
+    },
+    {
+      "text": "4%,",
+      "start": 7.437,
+      "end": 7.978,
+      "p": 0.663,
+      "i": 27
+    },
+    {
+      "text": "then",
+      "start": 8.238,
+      "end": 8.518,
+      "p": 0.856,
+      "i": 28
+    },
+    {
+      "text": "every",
+      "start": 8.819,
+      "end": 9.019,
+      "p": 0.853,
+      "i": 29
+    },
+    {
+      "text": "100",
+      "start": 9.099,
+      "end": 9.359,
+      "p": 0.774,
+      "i": 30
+    },
+    {
+      "text": "people",
+      "start": 9.379,
+      "end": 9.599,
+      "p": 0.911,
+      "i": 31
+    },
+    {
+      "text": "that",
+      "start": 9.619,
+      "end": 9.719,
+      "p": 0.196,
+      "i": 32
+    },
+    {
+      "text": "land",
+      "start": 9.739,
+      "end": 9.9,
+      "p": 0.855,
+      "i": 33
+    },
+    {
+      "text": "on",
+      "start": 9.92,
+      "end": 10,
+      "p": 0.624,
+      "i": 34
+    },
+    {
+      "text": "your",
+      "start": 10.02,
+      "end": 10.12,
+      "p": 0.987,
+      "i": 35
+    },
+    {
+      "text": "site,",
+      "start": 10.14,
+      "end": 10.42,
+      "p": 0.711,
+      "i": 36
+    },
+    {
+      "text": "two",
+      "start": 10.62,
+      "end": 10.9,
+      "p": 0.849,
+      "i": 37
+    },
+    {
+      "text": "to",
+      "start": 11.181,
+      "end": 11.301,
+      "p": 0.83,
+      "i": 38
+    },
+    {
+      "text": "four",
+      "start": 11.321,
+      "end": 11.501,
+      "p": 0.84,
+      "i": 39
+    },
+    {
+      "text": "of",
+      "start": 11.521,
+      "end": 11.561,
+      "p": 0.956,
+      "i": 40
+    },
+    {
+      "text": "them",
+      "start": 11.601,
+      "end": 11.761,
+      "p": 0.93,
+      "i": 41
+    },
+    {
+      "text": "are",
+      "start": 11.841,
+      "end": 11.901,
+      "p": 0.823,
+      "i": 42
+    },
+    {
+      "text": "going",
+      "start": 11.921,
+      "end": 12.021,
+      "p": 0.167,
+      "i": 43
+    },
+    {
+      "text": "to",
+      "start": 12.041,
+      "end": 12.101,
+      "p": 0.374,
+      "i": 44
+    },
+    {
+      "text": "convert",
+      "start": 12.121,
+      "end": 12.442,
+      "p": 0.613,
+      "i": 45
+    },
+    {
+      "text": "and",
+      "start": 12.482,
+      "end": 12.582,
+      "p": 0.777,
+      "i": 46
+    },
+    {
+      "text": "buy.",
+      "start": 12.602,
+      "end": 12.842,
+      "p": 0.867,
+      "i": 47
+    },
+    {
+      "text": "The",
+      "start": 13.182,
+      "end": 13.282,
+      "p": 0.993,
+      "i": 48
+    },
+    {
+      "text": "rest",
+      "start": 13.362,
+      "end": 13.543,
+      "p": 0.932,
+      "i": 49
+    },
+    {
+      "text": "of",
+      "start": 13.583,
+      "end": 13.643,
+      "p": 0.71,
+      "i": 50
+    },
+    {
+      "text": "those",
+      "start": 13.683,
+      "end": 13.843,
+      "p": 0.887,
+      "i": 51
+    },
+    {
+      "text": "people,",
+      "start": 13.883,
+      "end": 14.243,
+      "p": 0.783,
+      "i": 52
+    },
+    {
+      "text": "the",
+      "start": 14.664,
+      "end": 15.064,
+      "p": 0.596,
+      "i": 53
+    },
+    {
+      "text": "95,",
+      "start": 15.084,
+      "end": 15.144,
+      "p": 0.995,
+      "i": 54
+    },
+    {
+      "text": "96",
+      "start": 15.584,
+      "end": 15.725,
+      "p": 0.896,
+      "i": 55
+    },
+    {
+      "text": "people,",
+      "start": 15.765,
+      "end": 16.125,
+      "p": 0.86,
+      "i": 56
+    },
+    {
+      "text": "they're",
+      "start": 16.145,
+      "end": 16.545,
+      "p": 0.133,
+      "i": 57
+    },
+    {
+      "text": "going",
+      "start": 16.565,
+      "end": 16.665,
+      "p": 0.318,
+      "i": 58
+    },
+    {
+      "text": "to",
+      "start": 16.685,
+      "end": 16.745,
+      "p": 0.584,
+      "i": 59
+    },
+    {
+      "text": "go",
+      "start": 16.785,
+      "end": 16.906,
+      "p": 0.998,
+      "i": 60
+    },
+    {
+      "text": "away",
+      "start": 16.966,
+      "end": 17.246,
+      "p": 0.903,
+      "i": 61
+    },
+    {
+      "text": "and",
+      "start": 17.506,
+      "end": 17.626,
+      "p": 0.786,
+      "i": 62
+    },
+    {
+      "text": "you're",
+      "start": 17.666,
+      "end": 17.866,
+      "p": 0.528,
+      "i": 63
+    },
+    {
+      "text": "going",
+      "start": 17.886,
+      "end": 18.006,
+      "p": 0.036,
+      "i": 64
+    },
+    {
+      "text": "to",
+      "start": 18.027,
+      "end": 18.107,
+      "p": 0.881,
+      "i": 65
+    },
+    {
+      "text": "have",
+      "start": 18.127,
+      "end": 18.247,
+      "p": 0.17,
+      "i": 66
+    },
+    {
+      "text": "to",
+      "start": 18.267,
+      "end": 18.327,
+      "p": 0.248,
+      "i": 67
+    },
+    {
+      "text": "spend",
+      "start": 18.347,
+      "end": 18.647,
+      "p": 0.836,
+      "i": 68
+    },
+    {
+      "text": "a",
+      "start": 18.907,
+      "end": 18.947,
+      "p": 0.889,
+      "i": 69
+    },
+    {
+      "text": "lot",
+      "start": 18.987,
+      "end": 19.107,
+      "p": 0.739,
+      "i": 70
+    },
+    {
+      "text": "of",
+      "start": 19.127,
+      "end": 19.167,
+      "p": 0.948,
+      "i": 71
+    },
+    {
+      "text": "money",
+      "start": 19.228,
+      "end": 19.428,
+      "p": 0.822,
+      "i": 72
+    },
+    {
+      "text": "on",
+      "start": 19.508,
+      "end": 19.588,
+      "p": 0.37,
+      "i": 73
+    },
+    {
+      "text": "meta",
+      "start": 19.628,
+      "end": 19.848,
+      "p": 0.676,
+      "i": 74
+    },
+    {
+      "text": "retargeting",
+      "start": 19.868,
+      "end": 20.409,
+      "p": 0.712,
+      "i": 75
+    },
+    {
+      "text": "to",
+      "start": 20.449,
+      "end": 20.509,
+      "p": 0.834,
+      "i": 76
+    },
+    {
+      "text": "get",
+      "start": 20.529,
+      "end": 20.629,
+      "p": 0.885,
+      "i": 77
+    },
+    {
+      "text": "them",
+      "start": 20.649,
+      "end": 20.769,
+      "p": 0.887,
+      "i": 78
+    },
+    {
+      "text": "back",
+      "start": 20.809,
+      "end": 21.029,
+      "p": 0.96,
+      "i": 79
+    },
+    {
+      "text": "on",
+      "start": 21.209,
+      "end": 21.269,
+      "p": 0.994,
+      "i": 80
+    },
+    {
+      "text": "your",
+      "start": 21.329,
+      "end": 21.51,
+      "p": 0.908,
+      "i": 81
+    },
+    {
+      "text": "site.",
+      "start": 21.59,
+      "end": 21.85,
+      "p": 0.864,
+      "i": 82
+    },
+    {
+      "text": "If",
+      "start": 22.351,
+      "end": 22.391,
+      "p": 0.996,
+      "i": 83
+    },
+    {
+      "text": "you've",
+      "start": 22.411,
+      "end": 22.531,
+      "p": 0.515,
+      "i": 84
+    },
+    {
+      "text": "got",
+      "start": 22.551,
+      "end": 22.671,
+      "p": 0.709,
+      "i": 85
+    },
+    {
+      "text": "an",
+      "start": 22.691,
+      "end": 22.732,
+      "p": 0.983,
+      "i": 86
+    },
+    {
+      "text": "average",
+      "start": 22.792,
+      "end": 23.052,
+      "p": 0.862,
+      "i": 87
+    },
+    {
+      "text": "pop-up",
+      "start": 23.092,
+      "end": 23.333,
+      "p": 0.716,
+      "i": 88
+    },
+    {
+      "text": "form,",
+      "start": 23.353,
+      "end": 23.634,
+      "p": 0.986,
+      "i": 89
+    },
+    {
+      "text": "you're",
+      "start": 23.674,
+      "end": 23.854,
+      "p": 0.799,
+      "i": 90
+    },
+    {
+      "text": "able",
+      "start": 23.894,
+      "end": 24.035,
+      "p": 0.805,
+      "i": 91
+    },
+    {
+      "text": "to",
+      "start": 24.075,
+      "end": 24.115,
+      "p": 1,
+      "i": 92
+    },
+    {
+      "text": "collect",
+      "start": 24.155,
+      "end": 24.416,
+      "p": 0.828,
+      "i": 93
+    },
+    {
+      "text": "maybe",
+      "start": 24.456,
+      "end": 24.696,
+      "p": 0.883,
+      "i": 94
+    },
+    {
+      "text": "3%",
+      "start": 24.736,
+      "end": 24.917,
+      "p": 0.75,
+      "i": 95
+    },
+    {
+      "text": "of",
+      "start": 24.997,
+      "end": 25.077,
+      "p": 0.3,
+      "i": 96
+    },
+    {
+      "text": "that",
+      "start": 25.137,
+      "end": 25.458,
+      "p": 0.473,
+      "i": 97
+    },
+    {
+      "text": "traffic",
+      "start": 25.478,
+      "end": 25.979,
+      "p": 0.869,
+      "i": 98
+    },
+    {
+      "text": "and",
+      "start": 26.08,
+      "end": 26.16,
+      "p": 0.885,
+      "i": 99
+    },
+    {
+      "text": "then",
+      "start": 26.2,
+      "end": 26.42,
+      "p": 0.797,
+      "i": 100
+    },
+    {
+      "text": "retarget",
+      "start": 26.521,
+      "end": 27.062,
+      "p": 0.845,
+      "i": 101
+    },
+    {
+      "text": "them",
+      "start": 27.102,
+      "end": 27.262,
+      "p": 0.831,
+      "i": 102
+    },
+    {
+      "text": "with",
+      "start": 27.302,
+      "end": 27.423,
+      "p": 0.875,
+      "i": 103
+    },
+    {
+      "text": "your",
+      "start": 27.443,
+      "end": 27.563,
+      "p": 0.862,
+      "i": 104
+    },
+    {
+      "text": "flows,",
+      "start": 27.583,
+      "end": 27.944,
+      "p": 0.736,
+      "i": 105
+    },
+    {
+      "text": "your",
+      "start": 27.964,
+      "end": 28.084,
+      "p": 0.857,
+      "i": 106
+    },
+    {
+      "text": "campaigns.",
+      "start": 28.124,
+      "end": 28.726,
+      "p": 0.858,
+      "i": 107
+    },
+    {
+      "text": "If",
+      "start": 29.107,
+      "end": 29.167,
+      "p": 0.756,
+      "i": 108
+    },
+    {
+      "text": "you",
+      "start": 29.187,
+      "end": 29.327,
+      "p": 0.925,
+      "i": 109
+    },
+    {
+      "text": "have",
+      "start": 29.347,
+      "end": 29.468,
+      "p": 0.864,
+      "i": 110
+    },
+    {
+      "text": "a",
+      "start": 29.508,
+      "end": 29.548,
+      "p": 0.499,
+      "i": 111
+    },
+    {
+      "text": "really,",
+      "start": 29.728,
+      "end": 30.129,
+      "p": 0.824,
+      "i": 112
+    },
+    {
+      "text": "really",
+      "start": 30.37,
+      "end": 30.791,
+      "p": 0.721,
+      "i": 113
+    },
+    {
+      "text": "good",
+      "start": 30.871,
+      "end": 31.091,
+      "p": 0.851,
+      "i": 114
+    },
+    {
+      "text": "pop-up",
+      "start": 31.192,
+      "end": 31.512,
+      "p": 0.756,
+      "i": 115
+    },
+    {
+      "text": "form,",
+      "start": 31.532,
+      "end": 31.813,
+      "p": 0.952,
+      "i": 116
+    },
+    {
+      "text": "you're",
+      "start": 31.853,
+      "end": 32.014,
+      "p": 0.909,
+      "i": 117
+    },
+    {
+      "text": "able",
+      "start": 32.054,
+      "end": 32.214,
+      "p": 0.746,
+      "i": 118
+    },
+    {
+      "text": "to",
+      "start": 32.234,
+      "end": 32.294,
+      "p": 0.75,
+      "i": 119
+    },
+    {
+      "text": "capture",
+      "start": 32.314,
+      "end": 32.675,
+      "p": 0.861,
+      "i": 120
+    },
+    {
+      "text": "up",
+      "start": 32.775,
+      "end": 32.996,
+      "p": 0.726,
+      "i": 121
+    },
+    {
+      "text": "to",
+      "start": 33.397,
+      "end": 33.537,
+      "p": 0.653,
+      "i": 122
+    },
+    {
+      "text": "20%",
+      "start": 33.718,
+      "end": 33.898,
+      "p": 0.863,
+      "i": 123
+    },
+    {
+      "text": "of",
+      "start": 33.918,
+      "end": 33.978,
+      "p": 0.749,
+      "i": 124
+    },
+    {
+      "text": "them",
+      "start": 34.018,
+      "end": 34.179,
+      "p": 0.865,
+      "i": 125
+    },
+    {
+      "text": "and",
+      "start": 34.52,
+      "end": 34.58,
+      "p": 0.999,
+      "i": 126
+    },
+    {
+      "text": "then",
+      "start": 34.62,
+      "end": 34.76,
+      "p": 0.916,
+      "i": 127
+    },
+    {
+      "text": "retarget",
+      "start": 34.88,
+      "end": 35.482,
+      "p": 0.933,
+      "i": 128
+    },
+    {
+      "text": "them,",
+      "start": 35.522,
+      "end": 35.783,
+      "p": 0.775,
+      "i": 129
+    },
+    {
+      "text": "which",
+      "start": 36.043,
+      "end": 36.183,
+      "p": 0.903,
+      "i": 130
+    },
+    {
+      "text": "is",
+      "start": 36.244,
+      "end": 36.304,
+      "p": 0.746,
+      "i": 131
+    },
+    {
+      "text": "going",
+      "start": 36.324,
+      "end": 36.444,
+      "p": 0.9,
+      "i": 132
+    },
+    {
+      "text": "to",
+      "start": 36.464,
+      "end": 36.524,
+      "p": 0.724,
+      "i": 133
+    },
+    {
+      "text": "be",
+      "start": 36.564,
+      "end": 36.685,
+      "p": 0.905,
+      "i": 134
+    },
+    {
+      "text": "a",
+      "start": 36.825,
+      "end": 36.885,
+      "p": 0.714,
+      "i": 135
+    },
+    {
+      "text": "fraction,",
+      "start": 37.266,
+      "end": 37.807,
+      "p": 0.883,
+      "i": 136
+    },
+    {
+      "text": "and",
+      "start": 37.847,
+      "end": 37.948,
+      "p": 0.896,
+      "i": 137
+    },
+    {
+      "text": "I",
+      "start": 37.988,
+      "end": 38.048,
+      "p": 0.738,
+      "i": 138
+    },
+    {
+      "text": "mean",
+      "start": 38.088,
+      "end": 38.349,
+      "p": 0.871,
+      "i": 139
+    },
+    {
+      "text": "a",
+      "start": 38.469,
+      "end": 38.509,
+      "p": 0.999,
+      "i": 140
+    },
+    {
+      "text": "fraction",
+      "start": 38.689,
+      "end": 39.15,
+      "p": 0.907,
+      "i": 141
+    },
+    {
+      "text": "of",
+      "start": 39.231,
+      "end": 39.311,
+      "p": 0.836,
+      "i": 142
+    },
+    {
+      "text": "the",
+      "start": 39.331,
+      "end": 39.411,
+      "p": 0.823,
+      "i": 143
+    },
+    {
+      "text": "cost",
+      "start": 39.451,
+      "end": 39.752,
+      "p": 0.947,
+      "i": 144
+    },
+    {
+      "text": "that",
+      "start": 39.852,
+      "end": 39.992,
+      "p": 0.351,
+      "i": 145
+    },
+    {
+      "text": "it",
+      "start": 40.013,
+      "end": 40.053,
+      "p": 0.234,
+      "i": 146
+    },
+    {
+      "text": "costs",
+      "start": 40.073,
+      "end": 40.313,
+      "p": 0.81,
+      "i": 147
+    },
+    {
+      "text": "to",
+      "start": 40.353,
+      "end": 40.454,
+      "p": 0.996,
+      "i": 148
+    },
+    {
+      "text": "retarget",
+      "start": 40.514,
+      "end": 40.915,
+      "p": 0.443,
+      "i": 149
+    },
+    {
+      "text": "with",
+      "start": 40.955,
+      "end": 41.075,
+      "p": 0.81,
+      "i": 150
+    },
+    {
+      "text": "Meta.",
+      "start": 41.095,
+      "end": 41.416,
+      "p": 0.897,
+      "i": 151
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.251,
+      "end": 4.095,
+      "text": "So let's say you've got 50,000 people landing on your site every single month.",
+      "words": [
+        0,
+        13
+      ]
+    },
+    {
+      "start": 4.315,
+      "end": 12.842,
+      "text": "And if you've got a decent site conversion rate of between 2% and 4%, then every 100 people that land on your site, two to four of them are going to convert and buy.",
+      "words": [
+        14,
+        47
+      ]
+    },
+    {
+      "start": 13.182,
+      "end": 21.85,
+      "text": "The rest of those people, the 95, 96 people, they're going to go away and you're going to have to spend a lot of money on meta retargeting to get them back on your site.",
+      "words": [
+        48,
+        82
+      ]
+    },
+    {
+      "start": 22.351,
+      "end": 28.726,
+      "text": "If you've got an average pop-up form, you're able to collect maybe 3% of that traffic and then retarget them with your flows, your campaigns.",
+      "words": [
+        83,
+        107
+      ]
+    },
+    {
+      "start": 29.107,
+      "end": 41.416,
+      "text": "If you have a really, really good pop-up form, you're able to capture up to 20% of them and then retarget them, which is going to be a fraction, and I mean a fraction of the cost that it costs to retarget with Meta.",
+      "words": [
+        108,
+        151
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-3.mp4",
+  "size": 4565252
+}

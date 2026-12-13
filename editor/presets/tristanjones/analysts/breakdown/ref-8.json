@@ -1,0 +1,65 @@
+{
+ "ref": "ref-8",
+ "igId": "DesSFlECBXA",
+ "file": "reference/ref-8.mp4",
+ "duration": 23.4,
+ "fps": 30,
+ "resolution": "1080x1920",
+ "layout": "B design split, design TOP (0-0.467), speaker BOTTOM (0.467-1.0), one fixed label bar centred on the seam for the whole reel. No voice, no captions.",
+ "topic": "POV: emails your customers actually read - speed-build of a FEISTY protein-soda welcome email (pink/green brutalist) in Figma, while the speaker works on a laptop on the sofa.",
+ "method": "4 x 4 fps contact sheets (all read) + 15 fps strip 22.6-23.4 + full-res frames at 1/12/23.2 s; seam and label box from row-edge scans and per-row dark-pixel extents; label opacity checked over two different backgrounds; per-half cut detection at 30 fps; colours from pixel medians. Transcript is empty (music only).",
+ "geometry": {
+  "seam": {"y_frac": 0.4667, "y_px_1080x1920": 896, "type": "hard edge hidden behind the label bar"},
+  "design_half": "TOP 0-896 px, full-bleed crop of a Figma screen recording (dark UI #2C2C2C-#3B383C canvas). Email frame occupies the left ~55% (x 50-565 at the close zoom), Figma's right Design panel visible on the right (x ~815-1080, Position/Layout/Fill values readable), floating bottom toolbar visible. No margin, no mockup.",
+  "speaker_half": "BOTTOM 896-1920 (1024 px). Wide, dark, locked-off room shot from behind/beside a sofa: speaker small (cap, seen from the side/back) at left x~0.15, y~0.70, on a laptop; TV glowing on the right edge, window centre. Sped-up time-lapse (people shift, TV content flickers every frame). Not a talking head.",
+  "label": {
+   "text": "POV: emails your customers actually read",
+   "box_px": {"x0": 57, "x1": 1024, "y0": 860, "y1": 942, "w": 967, "h": 82},
+   "box_frac": {"x0": 0.053, "x1": 0.948, "y0": 0.448, "y1": 0.491},
+   "centre": "box centre y 901 vs seam 896: centred on the join; centred in x",
+   "radius_px": "~18",
+   "fill": "#000000, fully opaque (pure black over both the grey canvas and the room)",
+   "padding_px": {"left": 22, "right": 23, "top_to_cap": 23, "bottom_from_descender": 16},
+   "text": {"colour": "#FFFFFF", "size": "glyph bbox incl. descenders 43 px (883-926) -> cap ~33 px -> font ~46 px", "weight": "bold", "case": "'POV:' caps, rest lowercase sentence", "tracking": "normal"}
+  },
+  "caption": "none (no speech)"
+ },
+ "palette": {"figma_canvas": "#3B383C", "figma_panel": "#262327", "email_pink": "#FD00BD", "email_green": "#00FF00 (fill value readable in Figma panel '00FF00')", "email_blue_stroke": "#1C00FF (readable '1C00FF')", "label_box": "#000000", "label_text": "#FFFFFF", "room": "near-black #180808 with warm highlights"},
+ "type": {"label": "bold grotesque, Instagram-native text-with-background look (SF Pro / IG Classic class; guess)", "design": "condensed heavy sans headlines in the recorded email ('PROTEIN THAT DOESN'T TASTE LIKE CHALK')"},
+ "shots": [
+  {"t0": 0.0, "t1": 2.23, "top": "zoomed-out Figma canvas: blank white email frame + moodboard assets (pink/blue/green swatches, model photo, cans, logos)", "bottom": "room time-lapse", "notes": "opening = empty frame (before state)"},
+  {"t0": 2.23, "t1": 4.5, "top": "pink 'FEISTY.' header bar placed, zoom out to check, hero portrait dropped in", "bottom": "time-lapse", "notes": "first cut 2.23"},
+  {"t0": 4.5, "t1": 7.5, "top": "'WELCOME TO FEISTY / GET 15% OFF / YOUR FIRST ORDER' typed and recoloured, green code/CTA bars, 'USE CODE' dashed box", "bottom": "time-lapse", "notes": "music filter opens at ~6.2 s"},
+  {"t0": 7.5, "t1": 10.5, "top": "CLAIM NOW button; zoom out to the whole email (8.25); stockist logo strip (Selfridges/Soho House/Zapp/Whole Foods); pink section frame + colour picker", "bottom": "time-lapse", "notes": ""},
+  {"t0": 10.5, "t1": 15.0, "top": "'PROTEIN THAT DOESN'T TASTE LIKE CHALK' + tilted can; green bar placed (12.0, '438 x 60' badge) then pink bullet bars filled one by one (10G PLANT PROTEIN, CRISP & CLEAR, ALLERGEN FREE, LOW SUGAR, CLEAN INGREDIENTS, EASY TO DIGEST)", "bottom": "time-lapse", "notes": ""},
+  {"t0": 15.0, "t1": 19.5, "top": "'Don't forget to claim 15% OFF' + code box + CLAIM NOW; 'FIND YOUR FLAVOUR' section with three cans; 'SHOP MIXED PACK'", "bottom": "time-lapse", "notes": ""},
+  {"t0": 19.5, "t1": 23.4, "top": "green marquee code strip, logo strip, pink footer: SHOP PROTEIN SODA / WHY FEISTY? / OUR STORY buttons, big 'FEISTY' wordmark", "bottom": "time-lapse; last frames darken (~23.3)", "notes": "ends on the finished footer, no reveal"}
+ ],
+ "graphics": [
+  {"kind": "POV label bar on the seam", "t_in": 0.0, "t_out": 23.4, "landing": "present from frame 0", "anim": "none: no entrance, no exit, never changes"}
+ ],
+ "design_half": {
+  "mode": "sped-up Figma screen recording with jump cuts; build order top-to-bottom of the email",
+  "cut_rate": "34 cuts in 23.4 s (87/min); intervals 0.3-1.47 s, typical 0.3-0.7 s (first hold 2.2 s); not locked to the beat (phase coherence R 0.17)",
+  "zoom": "alternates between a close view (email ~0.48 W, panel visible) and quick zoom-outs to the whole email (8.25, 9.25, 13.6, 17.0, 18.5, 21.0) as 'progress checks' every ~3-4 s",
+  "scroll": "canvas scrolls down as each new section is built; no smooth demo scroll",
+  "cursor": "Figma cursor + selection handles + blue size badges + colour picker panels all visible",
+  "swaps_per_second": "~1.5 cuts/s plus in-shot zoom/scroll"
+ },
+ "transitions": [{"general": "all hard cuts; the two halves cut independently (top 30-fps diff shows ~178 change frames, bottom only ~28 jumps); no transitions on the label"}],
+ "camera": "speaker: locked-off wide time-lapse, no zoom. Design: Figma viewport only",
+ "sound": {"music": "music only, no voice. 0-6.2 s low-pass filtered (no content above ~1.5 kHz), filter opens/drops at ~6.2 s to full band; short dip ~22.5-23.0", "sfx": "none seen", "loudness": "LUFS -14.2"},
+ "hook": {"0-3": "label 'POV: emails your customers actually read' from frame 0 over an empty frame + moodboard; first cut at 2.23 starts the build", "audio_hook": "muffled music that opens at 6.2 s"},
+ "cta": {"20-23.4": "no CTA text; ends on the finished footer (FEISTY wordmark, three buttons) still being tweaked"},
+ "blender_notes": [
+  "Top band 1080x896: video-texture plane of the real Figma time-lapse; Blender fake = layered section PNGs revealed one per cut (alpha 0->1 in 1 frame) on a #3B383C plane, with a static image of the Figma right panel on the right.",
+  "Progress-check zoom-outs: cut (not animate) between two ortho_scale values every ~3-4 s.",
+  "Bottom band 1080x1024: time-lapse video plane, darkened grade.",
+  "Label = rounded rectangle plane (967x82 px, radius 18, #000000, emission 1) with white bold text object, parented to the camera and centred on the seam at y=896. No animation."
+ ],
+ "open_questions": [
+  "Time-lapse factor of both halves.",
+  "Whether the label is Instagram's native text-with-background (font would then be IG's) or burned in an editor.",
+  "Track name / why the filter-open drop at 6.2 s is not matched by a design-half event (cuts at 5.93 and 6.43 straddle it)."
+ ]
+}

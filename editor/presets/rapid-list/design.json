@@ -1,0 +1,27 @@
+{
+  "_about": "rapid-list: no captions (the list is the captions); --send is the comment-box send button (the pack's purple).",
+  "colors": {
+    "send": "#7C5CFF"
+  },
+  "fontFiles": [
+    {
+      "family": "Inter",
+      "file": "Inter-Variable.ttf",
+      "weight": "100 900"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "InstrumentSerif-Regular.ttf",
+      "weight": "400"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "InstrumentSerif-Italic.ttf",
+      "weight": "400",
+      "style": "italic"
+    }
+  ],
+  "captions": {
+    "on": false
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "ref": "ref-7",
+  "file": ".cache/kallaway-reels/study/kallaway-DdoQB6gujLO.mp4",
+  "duration": 87.75,
+  "fps": 23.976,
+  "topic": "Three types of authority (demonstrated > owned > borrowed); stop leaning on borrowed authority. CTA: comment 'authority' for a doc.",
+  "method": "4 fps contact sheets (216x384, 10x6, timestamped) for the whole reel; 12-20 fps bursts at 0-1.4 s (hook) and 20.1-20.9 s (header promotion); full-res frames at 1.0, 17.25, 66.5 s; pixel sampling of panel bounds and title red; colour stats re-measured per segment (see colourNote).",
+  "geometry": {
+    "panel": "x 0.066-0.934 (w 0.87), top edge y~0.735, bleeds off the bottom; top corners rounded ~0.025 W (~28 px); 16:9 footage scaled to panel width, speaker centred",
+    "breakout": "cap/head always above the panel top (~0.04 H); raised hands/arms break out up to ~0.12 H above the edge (17.25, 20.0, 66.5). Matte is a rough rotoscope: visibly stepped/jaggy edge around the arm at 66.5 s, no feather, no glow",
+    "graphicsField": "y 0-0.70: dark charcoal (#050505-#0a0a0a) with faint square grid; TWO segments use a LIGHT canvas instead: off-white #e4e4e1 with a faint grey square grid (0-1.25 s and 60.1-68.1 s)",
+    "titleBlock": "centred, top at y~0.09-0.10 on dark, ~0.08 on light; 2 lines",
+    "caption": "panel layout: centre y~0.665 (just above the panel top, the cap overlaps it); fullface: y~0.64 (mid-chest)",
+    "red": "#BB0001 (pure red) for title bars and accents"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 1.25, "layout": "panel", "notes": "LIGHT canvas (off-white grid paper). Panel 0.066-0.934 x, top 0.735. Head + waving right hand break out. Caption black (on light bg)."},
+    {"t0": 1.25, "t1": 4.13, "layout": "fullface", "notes": "face fills frame, cap top at ~0.05 H; hard cut on 'is because'. Reframe/jump (slightly wider, head lower) at ~3.0 s on 'borrowed authority' with the serif-italic caption. Not mirrored."},
+    {"t0": 4.13, "t1": 6.59, "layout": "panel", "notes": "dark field; title 'The Problem With High-Profile Personal Brands' + scrolling profile-card marquee"},
+    {"t0": 6.59, "t1": 9.01, "layout": "fullface", "notes": "same framing as 1.25; 'and this is a huge problem I see over and over'"},
+    {"t0": 9.01, "t1": 27.32, "layout": "panel", "notes": "longest panel stretch (18 s): list -> gauge -> header promotion -> profile grids. Hand breakouts at 15.75-18.5 (he gestures up to the gauge)."},
+    {"t0": 27.32, "t1": 30.95, "layout": "fullface", "notes": "'And borrowed authority is when you justify your claim with someone else's proof'"},
+    {"t0": 30.95, "t1": 36.66, "layout": "panel", "notes": "'For example' -> Video Script document builds"},
+    {"t0": 36.66, "t1": 40.46, "layout": "fullface", "notes": "'In my next line I wanna add proof...'; graphic is held off screen and resumes unchanged"},
+    {"t0": 40.46, "t1": 57.68, "layout": "panel", "notes": "same Video Script graphic continues (state preserved across the fullface cut)"},
+    {"t0": 57.68, "t1": 60.10, "layout": "fullface", "notes": "slightly tighter framing than 1.25 (face larger, ~5%): 'In this era borrowed authority is no longer good enough'"},
+    {"t0": 60.10, "t1": 68.11, "layout": "panel", "notes": "LIGHT canvas again; title black; big arm breakout 65.25-67.0 pointing at the graphic"},
+    {"t0": 68.11, "t1": 72.49, "layout": "fullface", "notes": "'Now, as a beginner... it's okay to use borrowed authority'"},
+    {"t0": 72.49, "t1": 75.08, "layout": "panel", "notes": "'Sprint To Your Own Results' follower counter"},
+    {"t0": 75.08, "t1": 76.62, "layout": "fullface", "notes": "1.5 s 'to owned or demonstrated.'"},
+    {"t0": 76.62, "t1": 81.04, "layout": "panel", "notes": "'The Trap Of Borrowed Proof'"},
+    {"t0": 81.04, "t1": 87.75, "layout": "panel", "notes": "CTA block (graphic swap, not a layout cut)"}
+  ],
+  "fullfaceShare": 0.24,
+  "titles": [
+    {"t0": 0.0, "t1": 1.25, "lines": ["The Real Reason Why", "Your Videos Flop"], "styling": "light canvas: line 1 near-black bold grotesk; line 2 white bold on solid red bar (#BB0001). No serif word.", "entrance": "both lines type in parallel word by word from frame 0 ('The'+'Your' at 0.04, 'Real'+'Videos' ~0.17, 'Reason'+'Flop' ~0.25, 'Why' ~0.33); each word fades up from ~30% grey in ~80 ms; red bar grows L->R with line 2. Done by ~0.4 s, i.e. while 'The reason your' is spoken.", "exit": "hard cut to fullface at 1.25", "relation": "paraphrase of the spoken hook ('The reason your videos are flopping')"},
+    {"t0": 4.13, "t1": 6.59, "lines": ["The Problem With High-Profile", "Personal Brands"], "styling": "white bold sans; 'High-Profile' serif italic; line 2 bigger; no red bar", "entrance": "type-on word by word over ~0.3 s from the cut", "exit": "hard cut", "relation": "paraphrase of 'I've worked on dozens of high-profile personal brands and this is a huge problem'"},
+    {"t0": 9.01, "t1": 20.6, "lines": ["3 Types Of Authority", "You Can Build"], "styling": "line 1 white bold small + 'Authority' serif italic; line 2 much bigger white bold; no bar", "entrance": "typed word by word 9.0-9.55 ('3 Types' on 'three types' 9.32, 'You' 9.25, 'Can Build' 9.5)", "exit": "fades out 20.25-20.75 while list row 1 slides up into the title slot (shared-element promotion)", "relation": "section header, near-quote of 'three types of authority you can build in your videos'"},
+    {"t0": 20.5, "t1": 23.75, "lines": ["1 Demonstrated Authority"], "styling": "promoted list row used as header pill: dark glass bar, red left accent, white number + white bold label", "entrance": "row 1 of the list moves up ~0.3 H and grows ~10% (20.1-20.6); other rows + gauge + title fade", "exit": "fade 23.5-23.75", "relation": "sub-section header = the term being defined"},
+    {"t0": 24.0, "t1": 27.3, "lines": ["2 Owned Authority"], "styling": "same header pill", "entrance": "slides in from the right with a white light-sweep (shine) across the bar, 23.75-24.25, on 'Owned authority' 24.05", "exit": "hard cut to fullface", "relation": "sub-section header"},
+    {"t0": 31.0, "t1": 57.68, "lines": ["The Borrowed", "Authority Trap"], "styling": "'The' white bold, 'Borrowed' serif italic, line 2 white bold larger; no bar", "entrance": "word by word 31.0-32.0 starting on 'For example' (30.95)", "exit": "hard cut at 57.68 (survives the fullface cutaway 36.66-40.46)", "relation": "named-concept title invented by the editor (not spoken)"},
+    {"t0": 60.1, "t1": 68.11, "lines": ["Stop Being A", "Derivative Curator"], "styling": "light canvas: near-black bold, 'Derivative' serif italic; 'Curator' fades from grey to black last", "entrance": "word by word 60.1-60.75 on 'because everybody'", "exit": "hard cut", "relation": "imperative built from a phrase spoken LATER ('derivative curator' at 64.05): the title anticipates the line"},
+    {"t0": 72.5, "t1": 75.08, "lines": ["Sprint To Your", "Own Results"], "styling": "white bold, 'Results' serif italic", "entrance": "type-on from the cut", "exit": "hard cut", "relation": "near-quote of 'sprint to building your own results' (72.0-73.5)"},
+    {"t0": 76.62, "t1": 81.04, "lines": ["The Trap Of", "Borrowed Proof"], "styling": "white bold, 'Proof' serif italic", "entrance": "word by word 76.75-77.0", "exit": "fade on CTA", "relation": "paraphrase of 'authority built on the back of someone else's proof'"},
+    {"t0": 81.04, "t1": 87.75, "lines": ["Comment “Authority”", "To Get This Doc"], "styling": "white bold; the keyword in serif italic inside curly quotes", "entrance": "word by word 81.0-81.5 on 'Comment authority'", "exit": "end of reel", "relation": "CTA restated verbatim-ish"}
+  ],
+  "graphics": [
+    {"t0": 0.0, "t1": 1.25, "kind": "thumbnail grid", "what": "6 real reel thumbnails (other creators) in a 3x2 grid under the title, on the light canvas", "triggers": [{"word": "The reason", "t": 0.03, "el": "thumbnails pop in one by one, ~80 ms apart (0.0-0.45)"}, {"word": "videos", "t": 0.35, "el": "red colour-tint washes over each thumb in turn + dark view-count pills with eye icon (3,945 / 11.5K / 5,769 / 2,033 / 5,601 / 9,340) pop under them 0.45-1.0"}, {"word": "flopping", "t": 0.77, "el": "last tints/pills land"}], "motion": "scale-pop + fade per tile, staggered; tint is a red multiply fade", "colours": "red tint, dark pills, white text"},
+    {"t0": 4.13, "t1": 6.59, "kind": "screenshot marquee", "what": "row of Instagram-profile cards (avatar ring, name, follower stats, bio) running across the frame centre", "triggers": [{"word": "I've worked", "t": 4.21, "el": "row present at the cut"}, {"word": "dozens", "t": 4.78, "el": "row keeps scrolling"}], "motion": "continuous slow horizontal scroll right->left (~0.15 W/s); slight blur on entry", "colours": "dark glass cards, white text, avatar rings"},
+    {"t0": 9.01, "t1": 20.6, "kind": "list", "what": "3 numbered rows (dark glass bars, red left accent, 1/2/3) whose labels start as green-blurred placeholders", "triggers": [{"word": "There are", "t": 9.04, "el": "rows rise in, blurred"}, {"word": "Demonstrated", "t": 12.06, "el": "row 1 resolves to 'Demonstrated Authority' via a white shine sweep L->R (11.75-12.0, ~0.2 s BEFORE the word)"}, {"word": "owned", "t": 13.34, "el": "row 2 'Owned Authority' resolves 13.0-13.25"}, {"word": "borrowed", "t": 14.5, "el": "row 3 'Borrowed Authority' resolves 14.0-14.25"}], "motion": "blur-to-sharp reveal with a light sweep; rows otherwise static", "colours": "charcoal bars, red accent, green blur placeholder, white text"},
+    {"t0": 15.5, "t1": 20.6, "kind": "chart (gauge)", "what": "vertical thermometer bar right of the list, with 'Best'/'Worst' bracket labels", "triggers": [{"word": "signal", "t": 15.62, "el": "empty rounded outline appears"}, {"word": "trust", "t": 16.0, "el": "fills bottom-up with red->orange->yellow->green gradient 16.5-17.5 ('in this order')"}, {"word": "best", "t": 18.19, "el": "'Best' label + bracket line at the top"}, {"word": "worst", "t": 19.55, "el": "'Worst' label + bracket at the bottom (19.25)"}], "motion": "fill grows upward ~1 s ease-out; labels fade in with bracket draw-on", "colours": "red-yellow-green gradient, white labels"},
+    {"t0": 20.75, "t1": 23.75, "kind": "screenshot grid", "what": "Instagram profile cards (client accounts) in a 2-column grid under the header pill", "triggers": [{"word": "is when", "t": 20.99, "el": "card 1"}, {"word": "share proof", "t": 21.31, "el": "cards 2-3"}, {"word": "results", "t": 22.27, "el": "cards 4-6 (one every ~0.25 s)"}], "motion": "each card fades + scales up from ~90%, soft white glow halo", "colours": "dark cards with white glow"},
+    {"t0": 24.0, "t1": 27.3, "kind": "phone/screenshot stack", "what": "his own profiles stacked vertically: Instagram (kallawaymarketing), Instagram (kallaway), YouTube channel header", "triggers": [{"word": "share proof", "t": 25.03, "el": "IG card 1 (24.25)"}, {"word": "proof of", "t": 25.29, "el": "card 2 (25.25)"}, {"word": "you've", "t": 26.07, "el": "YouTube card (26.0)"}], "motion": "each slides down/fades into the stack, stack re-centres", "colours": "dark UI screenshots"},
+    {"t0": 31.0, "t1": 57.68, "kind": "document / script mockup", "what": "'Video Script' card (serif italic header) full of grey placeholder lines; labelled sections are inserted line by line as he narrates his example script", "triggers": [{"word": "my hook", "t": 31.87, "el": "red dot + 'Hook' label (31.75)"}, {"word": "this is the only...", "t": 32.89, "el": "hook sentence TYPEWRITES in sync with his speech 32.9-36.3"}, {"word": "Demonstrated authority", "t": 40.52, "el": "yellow square + 'Demonstrated Authority' label wipes in (40.5) with dotted connector drawn down from the Hook dot"}, {"word": "I taught", "t": 42.52, "el": "quote typewrites in serif italic 42.5-46.5"}, {"word": "Owned authority", "t": 47.01, "el": "purple square + 'Owned Authority' (47.0); quote types 48.5-52.3"}, {"word": "borrowed authority", "t": 53.02, "el": "cyan square + 'Borrowed Authority' (52.75-53.0); quote types 54.6-57.2 ('Hormozi used this...')"}], "motion": "labels wipe in through a blurred highlight bar; text typewriter at speech rate; card itself static for 26 s", "colours": "almost pure greyscale (white/grey lines) + small red/yellow/purple/cyan bullets"},
+    {"t0": 60.1, "t1": 68.11, "kind": "thumbnail cluster -> node-graph", "what": "light canvas: reel thumbnails of many creators feeding curved cables into one 'source' card of 3 creators (@kallawaymarketing, @hormozi, @garyvee) that plays video", "triggers": [{"word": "because", "t": 60.16, "el": "first thumbs pop in"}, {"word": "everybody", "t": 60.66, "el": "6-thumb cluster complete"}, {"word": "borrowing from", "t": 61.34, "el": "thumbs fly into one row at the top (61.25-61.75)"}, {"word": "the same", "t": 62.18, "el": "dark source card drops in below; curved grey cables draw from each thumb down to it (62.0-62.25)"}, {"word": "derivative", "t": 64.05, "el": "thumbs turn green-tinted, cables turn red (63.75)"}, {"word": "go to the source", "t": 65.71, "el": "thumbs + cables fade 65.5-66.25; source card scales up ~1.3x and recentres; hormozi tile plays"}], "motion": "pop-in, fly-to-row, cable draw-on, tint, scale-up focus", "colours": "off-white canvas, grey cables -> red, green tint"},
+    {"t0": 72.5, "t1": 75.08, "kind": "stat/number (profile counter)", "what": "blank profile card (@youraccount) with a red followers pill and an empty posts grid", "triggers": [{"word": "to building", "t": 72.7, "el": "card pops in, pill starts at 50.0K"}, {"word": "ascend", "t": 74.56, "el": "counter reaches 494.3K"}], "motion": "rolling counter ~180K/s, ease-out", "colours": "dark card, red pill, white digits"},
+    {"t0": 76.62, "t1": 81.04, "kind": "node-graph (profile cards)", "what": "small IG header card (37 posts, followers creeping 58.0K->64.8K) on top; two big creator profiles (95K and 4.9M followers, red follower pills) rise underneath, joined by an arc line", "triggers": [{"word": "It's very tough", "t": 76.67, "el": "small card"}, {"word": "your authority", "t": 77.93, "el": "big cards slide up from the bottom (77.75-78.0)"}, {"word": "on the back of", "t": 79.35, "el": "arc connector visible"}], "motion": "slow counter, slide-up, card shifts up as stack grows", "colours": "dark cards, blue follow buttons, red pills"},
+    {"t0": 81.04, "t1": 87.75, "kind": "CTA document stack", "what": "dark glass card into which doc page thumbnails drop one at a time (8 pages)", "triggers": [{"word": "Comment", "t": 81.09, "el": "first page"}, {"word": "full doc", "t": 82.42, "el": "pages 3-4"}, {"word": "different ways", "t": 83.56, "el": "pages 5-6"}, {"word": "proof to", "t": 84.64, "el": "pages 7-8"}], "motion": "each page appears green-highlighted then settles to white (~0.25 s)", "colours": "white pages, green flash"}
+  ],
+  "captions": {
+    "panel": {"position": "centred, y~0.665 just above the panel top edge (cap overlaps it)", "wordsPerCaption": "1-2 (3 for names e.g. 'Demonstrated Authority')", "case": "as spoken, keeps punctuation ('worst.', 'order,'); key terms Title Case", "weight": "bold/heavy", "font": "tight grotesk (Inter Display / SF Pro Display Bold guess)", "colour": "white on dark field; BLACK on the light canvas (0-1.25, 60.1-68.1)", "emphasis": "the 3 authority terms rendered in white serif italic ('Demonstrated Authority,' 12.0-13.0, 'Owned Authority,' 13.5-14.0, 'Borrowed Authority.' 15.0)", "animation": "hard swap per chunk, no pop/scale", "hidden": "never"},
+    "fullface": {"position": "centred, y~0.64 (mid-chest)", "wordsPerCaption": "1-2", "case": "as spoken", "weight": "bold", "font": "same grotesk", "colour": "white, no stroke/box, maybe faint shadow", "emphasis": "'Borrowed Authority.' in serif italic Title Case 3.0-4.1", "animation": "hard swap", "hidden": "never"}
+  },
+  "transitions": [
+    {"t": 1.25, "kind": "hard cut", "notes": "light canvas panel -> fullface, mid-sentence on 'is because'"},
+    {"t": 3.0, "kind": "reframe (jump/zoom change) inside fullface", "notes": "lands with the serif-italic key term"},
+    {"t": "4.13/6.59/9.01/27.32/30.95/36.66/40.46/57.68/60.10/68.11/72.49/75.08/76.62", "kind": "hard cuts between panel and fullface", "notes": "all on sentence starts; graphics resume where they were after a fullface cutaway (36.66-40.46)"},
+    {"t": 20.25, "kind": "shared-element promotion", "notes": "list row 1 moves up + grows into header slot while title/rows/gauge fade (~0.5 s)"},
+    {"t": 23.75, "kind": "clear + slide-in", "notes": "everything fades, new header pill slides from right with shine sweep"},
+    {"t": 61.5, "kind": "rearrange", "notes": "thumbnails fly into a row; source card enters (no cut)"},
+    {"t": 65.75, "kind": "focus scale-up", "notes": "context fades, the focal card scales up and recentres"},
+    {"t": 81.04, "kind": "fade/replace", "notes": "graphic + title swap to CTA within the panel layout"}
+  ],
+  "hook": {
+    "visual": "Frame 0 is already the panel layout but on a LIGHT off-white grid canvas (pattern interrupt vs the rest of the dark reel): red-bar title types in by 0.4 s, 6 competitor reel thumbnails pop in a grid, then each turns red with a low view count pill by 1.0 s. Hard cut at 1.25 to a tight fullface; at 3.0 a reframe lands with 'Borrowed Authority.' in serif italic.",
+    "words": "The reason your videos are flopping is because you're using way too much borrowed authority. (0.03-3.55)",
+    "firstCut": 1.25
+  },
+  "sfxCues": [
+    {"t": 0.05, "what": "title type-on / red bar whoosh", "confidence": "visual guess"},
+    {"t": 0.5, "what": "tick/pop series as thumbnails tint red and view pills pop", "confidence": "visual guess"},
+    {"t": 1.25, "what": "cut hit into fullface", "confidence": "visual guess"},
+    {"t": 9.0, "what": "list rows rise in (soft whoosh)", "confidence": "visual guess"},
+    {"t": 11.9, "what": "shine sweep reveal x3 (11.9, 13.1, 14.1)", "confidence": "visual guess"},
+    {"t": 16.5, "what": "riser while the gauge fills", "confidence": "visual guess"},
+    {"t": 21.0, "what": "pops as profile cards appear (21.0-22.25)", "confidence": "visual guess"},
+    {"t": 24.0, "what": "whoosh + shine as header slides in", "confidence": "visual guess"},
+    {"t": 32.9, "what": "keyboard typing under the typewriter text (32.9-36.3, 42.5-46.5, 48.5-52.3, 54.6-57.2)", "confidence": "visual guess"},
+    {"t": 62.0, "what": "cable draw-on swish", "confidence": "visual guess"},
+    {"t": 72.7, "what": "counter tick roll (72.7-74.6)", "confidence": "visual guess"},
+    {"t": 81.1, "what": "pops as doc pages drop (81.1-84.8)", "confidence": "visual guess"}
+  ],
+  "rules": [
+    {"rule": "Panel layout is the default (76% of runtime); fullface is a 1.5-4 s cutaway for the 'punchline/claim' sentences, never for list items.", "evidence": [1.25, 6.59, 27.32, 36.66, 57.68, 68.11, 75.08]},
+    {"rule": "A light (off-white grid) canvas is used as a pattern interrupt for the hook and for one mid-reel 'villain' beat; on it all text flips to black.", "evidence": [0.0, 60.1]},
+    {"rule": "Every new section/sub-section of the script gets a new 2-line title on the cut that starts it; titles paraphrase the spoken line or name the concept, and one word is serif italic.", "evidence": [4.13, 9.01, 31.0, 60.1, 72.5, 76.62, 81.04]},
+    {"rule": "In an enumerated section the list item itself becomes the header (shared-element promotion) and the title is dropped.", "evidence": [20.25, 24.0]},
+    {"rule": "List labels are pre-laid as blurred placeholders and resolve ~0.2 s BEFORE the term is spoken.", "evidence": [11.9, 13.1, 14.1]},
+    {"rule": "When he quotes example script lines, the text typewrites in sync with his speech inside a document mockup.", "evidence": [32.9, 42.5, 48.5, 54.6]},
+    {"rule": "Numbers that grow are shown as rolling counters (followers) rather than static stats.", "evidence": [72.5, 76.62]},
+    {"rule": "A graphic survives a fullface cutaway and resumes in the same state.", "evidence": [36.66, 40.46]},
+    {"rule": "Captions: 1-2 words, hard swaps, key coined terms in serif italic.", "evidence": [3.0, 12.0, 15.0]}
+  ],
+  "colourNote": "Why satRatio 0.21 (vs 0.34-0.41 for ref-8/9): satRatio = mean(max-min)/mean(luma) over the whole reel. (1) The two light-canvas segments (19 of 176 sampled frames) have luma ~142 vs ~34 elsewhere and almost no saturation: excluding them lifts satRatio 0.212 -> 0.278. (2) The 26 s 'Video Script' graphic is near-greyscale white lines (graphics-field satRatio 0.026 at 41-57 s vs 0.17-0.21 for ref-8/9's red/green/glow graphics). (3) The footage grade is the SAME as ref-8/9 (fullface satRatio 0.43-0.44 vs 0.46-0.48; black tee vs black hoodie). So it is a content/palette difference, not a grade difference: don't derive a grade target from ref-7's whole-reel number."
+}

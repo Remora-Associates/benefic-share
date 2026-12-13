@@ -1,0 +1,7 @@
+{
+  "_about": "Pack: a visual on every named thing, about every 2 s.",
+  "maxGraphicsPerMin": 12,
+  "maxGraphicShare": 0.7,
+  "minCleanGap": 1,
+  "maxBareStretch": 5
+}

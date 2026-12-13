@@ -1,0 +1,1433 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 64.457,
+  "seconds": 27.4,
+  "words": [
+    {
+      "text": "Back",
+      "start": 0.031,
+      "end": 0.211,
+      "p": 0.946,
+      "i": 0
+    },
+    {
+      "text": "in",
+      "start": 0.251,
+      "end": 0.491,
+      "p": 0.883,
+      "i": 1
+    },
+    {
+      "text": "2012",
+      "start": 0.531,
+      "end": 1.232,
+      "p": 0.768,
+      "i": 2
+    },
+    {
+      "text": "Patagonia",
+      "start": 1.292,
+      "end": 1.852,
+      "p": 0.815,
+      "i": 3
+    },
+    {
+      "text": "cracked",
+      "start": 1.932,
+      "end": 2.192,
+      "p": 0.629,
+      "i": 4
+    },
+    {
+      "text": "the",
+      "start": 2.212,
+      "end": 2.312,
+      "p": 0.222,
+      "i": 5
+    },
+    {
+      "text": "code",
+      "start": 2.372,
+      "end": 2.632,
+      "p": 0.778,
+      "i": 6
+    },
+    {
+      "text": "on",
+      "start": 2.692,
+      "end": 2.773,
+      "p": 0.856,
+      "i": 7
+    },
+    {
+      "text": "getting",
+      "start": 2.813,
+      "end": 3.093,
+      "p": 0.909,
+      "i": 8
+    },
+    {
+      "text": "lifetime",
+      "start": 3.213,
+      "end": 3.773,
+      "p": 0.651,
+      "i": 9
+    },
+    {
+      "text": "customers.",
+      "start": 3.853,
+      "end": 4.353,
+      "p": 0.903,
+      "i": 10
+    },
+    {
+      "text": "Patagonia",
+      "start": 4.413,
+      "end": 4.894,
+      "p": 0.829,
+      "i": 11
+    },
+    {
+      "text": "understood",
+      "start": 5.014,
+      "end": 5.494,
+      "p": 0.851,
+      "i": 12
+    },
+    {
+      "text": "that",
+      "start": 5.514,
+      "end": 5.654,
+      "p": 0.737,
+      "i": 13
+    },
+    {
+      "text": "expensive",
+      "start": 5.694,
+      "end": 6.194,
+      "p": 0.867,
+      "i": 14
+    },
+    {
+      "text": "and",
+      "start": 6.234,
+      "end": 6.314,
+      "p": 0.834,
+      "i": 15
+    },
+    {
+      "text": "well",
+      "start": 6.374,
+      "end": 6.575,
+      "p": 0.871,
+      "i": 16
+    },
+    {
+      "text": "made",
+      "start": 6.615,
+      "end": 6.795,
+      "p": 0.754,
+      "i": 17
+    },
+    {
+      "text": "outdoor",
+      "start": 6.835,
+      "end": 7.175,
+      "p": 0.811,
+      "i": 18
+    },
+    {
+      "text": "gear",
+      "start": 7.195,
+      "end": 7.375,
+      "p": 0.769,
+      "i": 19
+    },
+    {
+      "text": "equals",
+      "start": 7.475,
+      "end": 7.775,
+      "p": 0.752,
+      "i": 20
+    },
+    {
+      "text": "infrequent",
+      "start": 7.875,
+      "end": 8.476,
+      "p": 0.937,
+      "i": 21
+    },
+    {
+      "text": "purchases",
+      "start": 8.516,
+      "end": 8.976,
+      "p": 0.76,
+      "i": 22
+    },
+    {
+      "text": "bringing",
+      "start": 9.056,
+      "end": 9.296,
+      "p": 0.87,
+      "i": 23
+    },
+    {
+      "text": "down",
+      "start": 9.376,
+      "end": 9.636,
+      "p": 0.96,
+      "i": 24
+    },
+    {
+      "text": "order",
+      "start": 9.716,
+      "end": 9.896,
+      "p": 0.827,
+      "i": 25
+    },
+    {
+      "text": "count",
+      "start": 9.936,
+      "end": 10.177,
+      "p": 0.786,
+      "i": 26
+    },
+    {
+      "text": "and",
+      "start": 10.277,
+      "end": 10.437,
+      "p": 0.753,
+      "i": 27
+    },
+    {
+      "text": "LTV.",
+      "start": 10.557,
+      "end": 11.117,
+      "p": 0.712,
+      "i": 28
+    },
+    {
+      "text": "But",
+      "start": 11.317,
+      "end": 11.417,
+      "p": 0.949,
+      "i": 29
+    },
+    {
+      "text": "instead",
+      "start": 11.457,
+      "end": 11.737,
+      "p": 0.838,
+      "i": 30
+    },
+    {
+      "text": "of",
+      "start": 11.757,
+      "end": 11.817,
+      "p": 0.75,
+      "i": 31
+    },
+    {
+      "text": "simply",
+      "start": 11.858,
+      "end": 12.158,
+      "p": 0.76,
+      "i": 32
+    },
+    {
+      "text": "chasing",
+      "start": 12.218,
+      "end": 12.618,
+      "p": 0.835,
+      "i": 33
+    },
+    {
+      "text": "new",
+      "start": 12.698,
+      "end": 12.818,
+      "p": 0.997,
+      "i": 34
+    },
+    {
+      "text": "customers",
+      "start": 12.878,
+      "end": 13.378,
+      "p": 0.851,
+      "i": 35
+    },
+    {
+      "text": "they",
+      "start": 13.498,
+      "end": 13.638,
+      "p": 0.787,
+      "i": 36
+    },
+    {
+      "text": "developed",
+      "start": 13.679,
+      "end": 13.999,
+      "p": 0.981,
+      "i": 37
+    },
+    {
+      "text": "a",
+      "start": 14.059,
+      "end": 14.099,
+      "p": 0.498,
+      "i": 38
+    },
+    {
+      "text": "low",
+      "start": 14.139,
+      "end": 14.359,
+      "p": 0.921,
+      "i": 39
+    },
+    {
+      "text": "ticket",
+      "start": 14.419,
+      "end": 14.659,
+      "p": 0.947,
+      "i": 40
+    },
+    {
+      "text": "range",
+      "start": 14.699,
+      "end": 14.899,
+      "p": 0.81,
+      "i": 41
+    },
+    {
+      "text": "of",
+      "start": 14.939,
+      "end": 15.019,
+      "p": 0.741,
+      "i": 42
+    },
+    {
+      "text": "consumable",
+      "start": 15.059,
+      "end": 15.7,
+      "p": 0.934,
+      "i": 43
+    },
+    {
+      "text": "products",
+      "start": 15.76,
+      "end": 16.14,
+      "p": 0.855,
+      "i": 44
+    },
+    {
+      "text": "to",
+      "start": 16.56,
+      "end": 16.64,
+      "p": 0.772,
+      "i": 45
+    },
+    {
+      "text": "keep",
+      "start": 16.66,
+      "end": 16.82,
+      "p": 0.836,
+      "i": 46
+    },
+    {
+      "text": "customers",
+      "start": 16.88,
+      "end": 17.241,
+      "p": 0.867,
+      "i": 47
+    },
+    {
+      "text": "engaged",
+      "start": 17.301,
+      "end": 17.701,
+      "p": 0.866,
+      "i": 48
+    },
+    {
+      "text": "between",
+      "start": 17.781,
+      "end": 18.281,
+      "p": 0.74,
+      "i": 49
+    },
+    {
+      "text": "those",
+      "start": 18.341,
+      "end": 18.502,
+      "p": 0.924,
+      "i": 50
+    },
+    {
+      "text": "big",
+      "start": 18.642,
+      "end": 18.842,
+      "p": 0.804,
+      "i": 51
+    },
+    {
+      "text": "purchases.",
+      "start": 18.982,
+      "end": 19.502,
+      "p": 0.903,
+      "i": 52
+    },
+    {
+      "text": "This",
+      "start": 19.622,
+      "end": 19.842,
+      "p": 0.889,
+      "i": 53
+    },
+    {
+      "text": "is",
+      "start": 19.983,
+      "end": 20.063,
+      "p": 0.708,
+      "i": 54
+    },
+    {
+      "text": "Patagonia",
+      "start": 20.123,
+      "end": 20.723,
+      "p": 0.763,
+      "i": 55
+    },
+    {
+      "text": "Provisions,",
+      "start": 20.763,
+      "end": 21.304,
+      "p": 0.887,
+      "i": 56
+    },
+    {
+      "text": "a",
+      "start": 21.524,
+      "end": 21.564,
+      "p": 0.687,
+      "i": 57
+    },
+    {
+      "text": "range",
+      "start": 21.644,
+      "end": 21.884,
+      "p": 0.826,
+      "i": 58
+    },
+    {
+      "text": "of",
+      "start": 21.924,
+      "end": 21.984,
+      "p": 0.749,
+      "i": 59
+    },
+    {
+      "text": "organic",
+      "start": 22.044,
+      "end": 22.444,
+      "p": 0.889,
+      "i": 60
+    },
+    {
+      "text": "food",
+      "start": 22.504,
+      "end": 22.685,
+      "p": 0.988,
+      "i": 61
+    },
+    {
+      "text": "and",
+      "start": 22.725,
+      "end": 22.805,
+      "p": 0.76,
+      "i": 62
+    },
+    {
+      "text": "drink",
+      "start": 22.825,
+      "end": 23.045,
+      "p": 0.898,
+      "i": 63
+    },
+    {
+      "text": "which",
+      "start": 23.085,
+      "end": 23.225,
+      "p": 0.88,
+      "i": 64
+    },
+    {
+      "text": "loyal",
+      "start": 23.325,
+      "end": 23.545,
+      "p": 0.701,
+      "i": 65
+    },
+    {
+      "text": "customers",
+      "start": 23.585,
+      "end": 23.945,
+      "p": 0.851,
+      "i": 66
+    },
+    {
+      "text": "can",
+      "start": 23.965,
+      "end": 24.066,
+      "p": 0.883,
+      "i": 67
+    },
+    {
+      "text": "buy",
+      "start": 24.106,
+      "end": 24.326,
+      "p": 0.751,
+      "i": 68
+    },
+    {
+      "text": "again",
+      "start": 24.406,
+      "end": 24.766,
+      "p": 0.927,
+      "i": 69
+    },
+    {
+      "text": "and",
+      "start": 24.906,
+      "end": 25.026,
+      "p": 0.836,
+      "i": 70
+    },
+    {
+      "text": "again.",
+      "start": 25.086,
+      "end": 25.467,
+      "p": 0.978,
+      "i": 71
+    },
+    {
+      "text": "The",
+      "start": 25.667,
+      "end": 25.767,
+      "p": 0.719,
+      "i": 72
+    },
+    {
+      "text": "products",
+      "start": 25.787,
+      "end": 26.107,
+      "p": 0.841,
+      "i": 73
+    },
+    {
+      "text": "fit",
+      "start": 26.167,
+      "end": 26.307,
+      "p": 0.869,
+      "i": 74
+    },
+    {
+      "text": "the",
+      "start": 26.327,
+      "end": 26.407,
+      "p": 0.841,
+      "i": 75
+    },
+    {
+      "text": "brand",
+      "start": 26.447,
+      "end": 26.687,
+      "p": 0.87,
+      "i": 76
+    },
+    {
+      "text": "like",
+      "start": 26.707,
+      "end": 26.828,
+      "p": 0.909,
+      "i": 77
+    },
+    {
+      "text": "an",
+      "start": 26.848,
+      "end": 26.908,
+      "p": 0.77,
+      "i": 78
+    },
+    {
+      "text": "absolute",
+      "start": 26.948,
+      "end": 27.308,
+      "p": 0.554,
+      "i": 79
+    },
+    {
+      "text": "glove,",
+      "start": 27.328,
+      "end": 27.588,
+      "p": 0.969,
+      "i": 80
+    },
+    {
+      "text": "being",
+      "start": 27.628,
+      "end": 27.788,
+      "p": 0.931,
+      "i": 81
+    },
+    {
+      "text": "kind",
+      "start": 27.848,
+      "end": 28.028,
+      "p": 0.527,
+      "i": 82
+    },
+    {
+      "text": "in",
+      "start": 28.048,
+      "end": 28.109,
+      "p": 0.458,
+      "i": 83
+    },
+    {
+      "text": "the",
+      "start": 28.129,
+      "end": 28.189,
+      "p": 0.03,
+      "i": 84
+    },
+    {
+      "text": "environment,",
+      "start": 28.229,
+      "end": 28.749,
+      "p": 0.74,
+      "i": 85
+    },
+    {
+      "text": "healthy",
+      "start": 28.809,
+      "end": 29.129,
+      "p": 0.927,
+      "i": 86
+    },
+    {
+      "text": "and",
+      "start": 29.269,
+      "end": 29.409,
+      "p": 0.678,
+      "i": 87
+    },
+    {
+      "text": "ethically",
+      "start": 29.53,
+      "end": 29.91,
+      "p": 0.784,
+      "i": 88
+    },
+    {
+      "text": "produced.",
+      "start": 29.97,
+      "end": 30.39,
+      "p": 0.944,
+      "i": 89
+    },
+    {
+      "text": "All",
+      "start": 30.85,
+      "end": 30.991,
+      "p": 0.676,
+      "i": 90
+    },
+    {
+      "text": "values",
+      "start": 31.031,
+      "end": 31.391,
+      "p": 0.777,
+      "i": 91
+    },
+    {
+      "text": "which",
+      "start": 31.411,
+      "end": 31.551,
+      "p": 0.891,
+      "i": 92
+    },
+    {
+      "text": "Patagonia",
+      "start": 31.591,
+      "end": 32.031,
+      "p": 0.743,
+      "i": 93
+    },
+    {
+      "text": "has",
+      "start": 32.071,
+      "end": 32.231,
+      "p": 0.844,
+      "i": 94
+    },
+    {
+      "text": "historically",
+      "start": 32.272,
+      "end": 32.812,
+      "p": 0.874,
+      "i": 95
+    },
+    {
+      "text": "represented.",
+      "start": 32.912,
+      "end": 33.592,
+      "p": 0.898,
+      "i": 96
+    },
+    {
+      "text": "This",
+      "start": 33.873,
+      "end": 34.073,
+      "p": 0.911,
+      "i": 97
+    },
+    {
+      "text": "is",
+      "start": 34.213,
+      "end": 34.293,
+      "p": 0.699,
+      "i": 98
+    },
+    {
+      "text": "a",
+      "start": 34.333,
+      "end": 34.393,
+      "p": 0.656,
+      "i": 99
+    },
+    {
+      "text": "retention",
+      "start": 34.453,
+      "end": 35.014,
+      "p": 0.81,
+      "i": 100
+    },
+    {
+      "text": "powerhouse",
+      "start": 35.034,
+      "end": 35.954,
+      "p": 0.745,
+      "i": 101
+    },
+    {
+      "text": "for",
+      "start": 35.974,
+      "end": 36.054,
+      "p": 0.389,
+      "i": 102
+    },
+    {
+      "text": "Patagonia.",
+      "start": 36.114,
+      "end": 36.735,
+      "p": 0.879,
+      "i": 103
+    },
+    {
+      "text": "Firstly,",
+      "start": 37.215,
+      "end": 37.696,
+      "p": 0.924,
+      "i": 104
+    },
+    {
+      "text": "the",
+      "start": 37.816,
+      "end": 37.936,
+      "p": 0.857,
+      "i": 105
+    },
+    {
+      "text": "consumables",
+      "start": 37.956,
+      "end": 38.477,
+      "p": 0.903,
+      "i": 106
+    },
+    {
+      "text": "themselves",
+      "start": 38.517,
+      "end": 38.898,
+      "p": 0.946,
+      "i": 107
+    },
+    {
+      "text": "will",
+      "start": 38.918,
+      "end": 39.038,
+      "p": 0.285,
+      "i": 108
+    },
+    {
+      "text": "generate",
+      "start": 39.058,
+      "end": 39.379,
+      "p": 0.6,
+      "i": 109
+    },
+    {
+      "text": "a",
+      "start": 39.399,
+      "end": 39.439,
+      "p": 0.411,
+      "i": 110
+    },
+    {
+      "text": "fairly",
+      "start": 39.539,
+      "end": 39.839,
+      "p": 0.841,
+      "i": 111
+    },
+    {
+      "text": "significant",
+      "start": 39.879,
+      "end": 40.42,
+      "p": 0.853,
+      "i": 112
+    },
+    {
+      "text": "amount",
+      "start": 40.46,
+      "end": 40.741,
+      "p": 0.868,
+      "i": 113
+    },
+    {
+      "text": "of",
+      "start": 40.761,
+      "end": 40.821,
+      "p": 0.754,
+      "i": 114
+    },
+    {
+      "text": "revenue.",
+      "start": 40.881,
+      "end": 41.261,
+      "p": 0.885,
+      "i": 115
+    },
+    {
+      "text": "But",
+      "start": 41.482,
+      "end": 41.602,
+      "p": 0.281,
+      "i": 116
+    },
+    {
+      "text": "secondly,",
+      "start": 41.662,
+      "end": 42.123,
+      "p": 0.958,
+      "i": 117
+    },
+    {
+      "text": "these",
+      "start": 42.163,
+      "end": 42.323,
+      "p": 0.715,
+      "i": 118
+    },
+    {
+      "text": "small",
+      "start": 42.403,
+      "end": 42.724,
+      "p": 0.882,
+      "i": 119
+    },
+    {
+      "text": "repeat",
+      "start": 42.764,
+      "end": 43.104,
+      "p": 0.958,
+      "i": 120
+    },
+    {
+      "text": "purchases",
+      "start": 43.164,
+      "end": 43.725,
+      "p": 0.825,
+      "i": 121
+    },
+    {
+      "text": "keep",
+      "start": 43.805,
+      "end": 43.986,
+      "p": 0.901,
+      "i": 122
+    },
+    {
+      "text": "customers",
+      "start": 44.026,
+      "end": 44.406,
+      "p": 0.811,
+      "i": 123
+    },
+    {
+      "text": "very",
+      "start": 44.466,
+      "end": 44.707,
+      "p": 0.882,
+      "i": 124
+    },
+    {
+      "text": "engaged",
+      "start": 44.747,
+      "end": 45.087,
+      "p": 0.643,
+      "i": 125
+    },
+    {
+      "text": "with",
+      "start": 45.107,
+      "end": 45.248,
+      "p": 0.681,
+      "i": 126
+    },
+    {
+      "text": "the",
+      "start": 45.308,
+      "end": 45.368,
+      "p": 0.238,
+      "i": 127
+    },
+    {
+      "text": "brand,",
+      "start": 45.388,
+      "end": 45.708,
+      "p": 0.662,
+      "i": 128
+    },
+    {
+      "text": "strengthening",
+      "start": 45.949,
+      "end": 46.389,
+      "p": 0.55,
+      "i": 129
+    },
+    {
+      "text": "trust",
+      "start": 46.469,
+      "end": 46.79,
+      "p": 0.815,
+      "i": 130
+    },
+    {
+      "text": "and",
+      "start": 46.89,
+      "end": 46.97,
+      "p": 0.847,
+      "i": 131
+    },
+    {
+      "text": "taking",
+      "start": 47.03,
+      "end": 47.371,
+      "p": 0.846,
+      "i": 132
+    },
+    {
+      "text": "them",
+      "start": 47.391,
+      "end": 47.531,
+      "p": 0.798,
+      "i": 133
+    },
+    {
+      "text": "from",
+      "start": 47.551,
+      "end": 47.671,
+      "p": 0.917,
+      "i": 134
+    },
+    {
+      "text": "customers",
+      "start": 47.731,
+      "end": 48.212,
+      "p": 0.812,
+      "i": 135
+    },
+    {
+      "text": "to",
+      "start": 48.252,
+      "end": 48.372,
+      "p": 0.569,
+      "i": 136
+    },
+    {
+      "text": "loyal",
+      "start": 48.432,
+      "end": 48.773,
+      "p": 0.95,
+      "i": 137
+    },
+    {
+      "text": "lifetime",
+      "start": 48.833,
+      "end": 49.254,
+      "p": 0.524,
+      "i": 138
+    },
+    {
+      "text": "fans.",
+      "start": 49.294,
+      "end": 49.654,
+      "p": 0.875,
+      "i": 139
+    },
+    {
+      "text": "Meaning",
+      "start": 49.795,
+      "end": 50.035,
+      "p": 0.909,
+      "i": 140
+    },
+    {
+      "text": "when",
+      "start": 50.055,
+      "end": 50.155,
+      "p": 0.979,
+      "i": 141
+    },
+    {
+      "text": "they",
+      "start": 50.175,
+      "end": 50.295,
+      "p": 0.828,
+      "i": 142
+    },
+    {
+      "text": "do",
+      "start": 50.335,
+      "end": 50.456,
+      "p": 0.984,
+      "i": 143
+    },
+    {
+      "text": "need",
+      "start": 50.496,
+      "end": 50.656,
+      "p": 0.94,
+      "i": 144
+    },
+    {
+      "text": "another",
+      "start": 50.716,
+      "end": 50.956,
+      "p": 0.923,
+      "i": 145
+    },
+    {
+      "text": "expensive",
+      "start": 50.996,
+      "end": 51.397,
+      "p": 0.95,
+      "i": 146
+    },
+    {
+      "text": "waterproof",
+      "start": 51.417,
+      "end": 51.898,
+      "p": 0.757,
+      "i": 147
+    },
+    {
+      "text": "or",
+      "start": 51.938,
+      "end": 52.018,
+      "p": 0.64,
+      "i": 148
+    },
+    {
+      "text": "fancy",
+      "start": 52.038,
+      "end": 52.338,
+      "p": 0.848,
+      "i": 149
+    },
+    {
+      "text": "bag,",
+      "start": 52.378,
+      "end": 52.659,
+      "p": 0.893,
+      "i": 150
+    },
+    {
+      "text": "Patagonia",
+      "start": 52.979,
+      "end": 53.64,
+      "p": 0.954,
+      "i": 151
+    },
+    {
+      "text": "is",
+      "start": 53.721,
+      "end": 53.821,
+      "p": 0.778,
+      "i": 152
+    },
+    {
+      "text": "exactly",
+      "start": 53.881,
+      "end": 54.321,
+      "p": 0.948,
+      "i": 153
+    },
+    {
+      "text": "who",
+      "start": 54.402,
+      "end": 54.522,
+      "p": 0.901,
+      "i": 154
+    },
+    {
+      "text": "they",
+      "start": 54.542,
+      "end": 54.662,
+      "p": 0.866,
+      "i": 155
+    },
+    {
+      "text": "turn",
+      "start": 54.722,
+      "end": 54.962,
+      "p": 0.807,
+      "i": 156
+    },
+    {
+      "text": "to.",
+      "start": 55.002,
+      "end": 55.143,
+      "p": 0.816,
+      "i": 157
+    },
+    {
+      "text": "One",
+      "start": 55.583,
+      "end": 55.684,
+      "p": 0.574,
+      "i": 158
+    },
+    {
+      "text": "thing",
+      "start": 55.704,
+      "end": 55.864,
+      "p": 0.761,
+      "i": 159
+    },
+    {
+      "text": "I'd",
+      "start": 55.904,
+      "end": 56.004,
+      "p": 0.247,
+      "i": 160
+    },
+    {
+      "text": "suggest",
+      "start": 56.024,
+      "end": 56.385,
+      "p": 0.792,
+      "i": 161
+    },
+    {
+      "text": "Patagonia",
+      "start": 56.405,
+      "end": 56.945,
+      "p": 0.767,
+      "i": 162
+    },
+    {
+      "text": "could",
+      "start": 57.026,
+      "end": 57.226,
+      "p": 0.866,
+      "i": 163
+    },
+    {
+      "text": "try",
+      "start": 57.306,
+      "end": 57.606,
+      "p": 0.901,
+      "i": 164
+    },
+    {
+      "text": "is",
+      "start": 57.667,
+      "end": 57.727,
+      "p": 0.638,
+      "i": 165
+    },
+    {
+      "text": "a",
+      "start": 57.787,
+      "end": 57.867,
+      "p": 0.672,
+      "i": 166
+    },
+    {
+      "text": "subscription",
+      "start": 57.927,
+      "end": 58.688,
+      "p": 0.87,
+      "i": 167
+    },
+    {
+      "text": "to",
+      "start": 59.069,
+      "end": 59.249,
+      "p": 0.824,
+      "i": 168
+    },
+    {
+      "text": "the",
+      "start": 59.269,
+      "end": 59.369,
+      "p": 0.782,
+      "i": 169
+    },
+    {
+      "text": "food",
+      "start": 59.389,
+      "end": 59.61,
+      "p": 0.816,
+      "i": 170
+    },
+    {
+      "text": "and",
+      "start": 59.65,
+      "end": 59.73,
+      "p": 0.704,
+      "i": 171
+    },
+    {
+      "text": "drink,",
+      "start": 59.77,
+      "end": 60.05,
+      "p": 0.718,
+      "i": 172
+    },
+    {
+      "text": "which",
+      "start": 60.251,
+      "end": 60.391,
+      "p": 0.848,
+      "i": 173
+    },
+    {
+      "text": "will",
+      "start": 60.411,
+      "end": 60.551,
+      "p": 0.764,
+      "i": 174
+    },
+    {
+      "text": "add",
+      "start": 60.611,
+      "end": 60.711,
+      "p": 0.942,
+      "i": 175
+    },
+    {
+      "text": "a",
+      "start": 60.751,
+      "end": 60.791,
+      "p": 0.511,
+      "i": 176
+    },
+    {
+      "text": "channel",
+      "start": 60.811,
+      "end": 61.112,
+      "p": 0.917,
+      "i": 177
+    },
+    {
+      "text": "of",
+      "start": 61.172,
+      "end": 61.272,
+      "p": 0.851,
+      "i": 178
+    },
+    {
+      "text": "recurring",
+      "start": 61.312,
+      "end": 61.753,
+      "p": 0.852,
+      "i": 179
+    },
+    {
+      "text": "revenue",
+      "start": 61.793,
+      "end": 62.133,
+      "p": 0.754,
+      "i": 180
+    },
+    {
+      "text": "and",
+      "start": 62.194,
+      "end": 62.274,
+      "p": 0.954,
+      "i": 181
+    },
+    {
+      "text": "yet",
+      "start": 62.314,
+      "end": 62.474,
+      "p": 0.96,
+      "i": 182
+    },
+    {
+      "text": "another",
+      "start": 62.554,
+      "end": 62.975,
+      "p": 0.853,
+      "i": 183
+    },
+    {
+      "text": "layer",
+      "start": 63.035,
+      "end": 63.315,
+      "p": 0.939,
+      "i": 184
+    },
+    {
+      "text": "of",
+      "start": 63.435,
+      "end": 63.576,
+      "p": 0.739,
+      "i": 185
+    },
+    {
+      "text": "retention.",
+      "start": 63.596,
+      "end": 64.277,
+      "p": 0.877,
+      "i": 186
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.031,
+      "end": 4.353,
+      "text": "Back in 2012 Patagonia cracked the code on getting lifetime customers.",
+      "words": [
+        0,
+        10
+      ]
+    },
+    {
+      "start": 4.413,
+      "end": 11.117,
+      "text": "Patagonia understood that expensive and well made outdoor gear equals infrequent purchases bringing down order count and LTV.",
+      "words": [
+        11,
+        28
+      ]
+    },
+    {
+      "start": 11.317,
+      "end": 16.14,
+      "text": "But instead of simply chasing new customers they developed a low ticket range of consumable products",
+      "words": [
+        29,
+        44
+      ]
+    },
+    {
+      "start": 16.56,
+      "end": 19.502,
+      "text": "to keep customers engaged between those big purchases.",
+      "words": [
+        45,
+        52
+      ]
+    },
+    {
+      "start": 19.622,
+      "end": 25.467,
+      "text": "This is Patagonia Provisions, a range of organic food and drink which loyal customers can buy again and again.",
+      "words": [
+        53,
+        71
+      ]
+    },
+    {
+      "start": 25.667,
+      "end": 30.39,
+      "text": "The products fit the brand like an absolute glove, being kind in the environment, healthy and ethically produced.",
+      "words": [
+        72,
+        89
+      ]
+    },
+    {
+      "start": 30.85,
+      "end": 33.592,
+      "text": "All values which Patagonia has historically represented.",
+      "words": [
+        90,
+        96
+      ]
+    },
+    {
+      "start": 33.873,
+      "end": 36.735,
+      "text": "This is a retention powerhouse for Patagonia.",
+      "words": [
+        97,
+        103
+      ]
+    },
+    {
+      "start": 37.215,
+      "end": 41.261,
+      "text": "Firstly, the consumables themselves will generate a fairly significant amount of revenue.",
+      "words": [
+        104,
+        115
+      ]
+    },
+    {
+      "start": 41.482,
+      "end": 49.654,
+      "text": "But secondly, these small repeat purchases keep customers very engaged with the brand, strengthening trust and taking them from customers to loyal lifetime fans.",
+      "words": [
+        116,
+        139
+      ]
+    },
+    {
+      "start": 49.795,
+      "end": 55.143,
+      "text": "Meaning when they do need another expensive waterproof or fancy bag, Patagonia is exactly who they turn to.",
+      "words": [
+        140,
+        157
+      ]
+    },
+    {
+      "start": 55.583,
+      "end": 64.277,
+      "text": "One thing I'd suggest Patagonia could try is a subscription to the food and drink, which will add a channel of recurring revenue and yet another layer of retention.",
+      "words": [
+        158,
+        186
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-6.mp4",
+  "size": 5189770
+}

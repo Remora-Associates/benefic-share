@@ -1,0 +1,71 @@
+{
+  "ref": "ref-16",
+  "igId": "DdxKBOYCHLI",
+  "file": "reference/ref-16.mp4",
+  "duration": 103.73,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "layout": "C selfie (outdoor, walking, handheld). No title, no chips, three B-roll cards in the first 14 s, then 90 s of plain talking head with small captions.",
+  "topic": "Story: climbing accident (35 m fall, airlifted, operation). He could only work, so he made big progress. Lesson: 'seasons of focus'.",
+  "method": "14 contact sheets at 4 fps, all read. Frame-difference scan at 30 fps (90x160 proxy) for cuts and overlay edges, plus a hoodie-centroid jump detector, because walking makes plain frame-diff useless (median diff 9.8). 30 fps strips at 10 candidate cuts. Region-mean timelines at the 3 B-roll entrances and exits. Full-res frames at 3.0/9.0/12.0/30.0 s to measure the card and caption geometry and to sample pixels. Phase-correlation shift of the top 30% of the frame for handheld amplitude. Audio: RMS in transcript gaps plus the spectrum image. Word times from ref-16.transcript.json (WhisperX). Caption swaps sit within ~0.08 s of the word starts, so the transcript is trusted here.",
+  "geometry": {
+    "frame": "1080x1920 native (the only one of the three that is not 1440x2560).",
+    "face": "Arm's-length selfie, very close. Hair top y~0.10-0.25 (it moves with the walk), eyes y~0.35-0.40, chin y~0.58-0.62, face width ~0.45-0.6 of frame, centred x~0.5 ±0.08. Wired white earbuds, black hoodie fills the bottom 40%. Shot from slightly below with sky and trees behind.",
+    "headroom": "0.08-0.25 of frame height. It changes constantly because the shot is handheld while walking.",
+    "title_box": "none",
+    "captions": {
+      "y_centre": "0.779 (y=1496 px). Rows 1478-1515 measured on 4 frames, identical every time, so the position is fixed. It sits on the hoodie chest, just under the chin and the B-roll card bottom.",
+      "size": "glyph span ascender to descender 37 px, so font size ~40 px at 1920 (0.021 of height). Small.",
+      "weight": "medium / semibold, not bold",
+      "case": "all lowercase except 'I' and contractions ('a little over', 'three months ago', 'I had a climbing'). Proper capitalisation only on 'I'. No punctuation.",
+      "colour": "#FFFFFF",
+      "stroke_shadow_box": "no box, no stroke; a faint soft drop shadow (best visible over sky)",
+      "width": "~250-580 px (0.23-0.54 of width), centred x=0.5",
+      "words_per_caption": "2-4 (median 3). One line only.",
+      "change": "hard swap, no animation. 113 swaps in 103 s = 1.1 per s. Swaps lead the word start by a median 0.08 s (IQR -0.14..+0.03). Chunking is mechanical and splits mid-phrase, even mid-word: 'you need to just designate y' / 'our focus to one thing' at ~54 s. That points to an auto-caption tool, with no hand edit."
+    },
+    "broll_card": "Vertical 9:16 photo or video card. x 216-864 px (0.20-0.80), y 192-1344 px (0.10-0.70), 648x1152 (aspect 0.5625). Centred horizontally, upper 60%. Square corners, no border, no shadow, no dimming. Sits IN FRONT of the speaker and covers his face, which peeks out on the right."
+  },
+  "palette": {
+    "caption": "#FFFFFF",
+    "scene": "natural daylight: sky #E6EFF0-#DBECFA, greens, black hoodie",
+    "climbing_photo_sky": "#34496E (sampled at the card's top-left corner)"
+  },
+  "type": "Caption looks like the Instagram Edits / Instagram auto-caption style: a neo-grotesk close to Instagram Sans or SF Pro, medium weight, lowercase, small. It is almost certainly the native auto-caption tool (mid-word line breaks, the y never changes). Not a custom font.",
+  "shots": [
+    {"t0": 0.0, "t1": 19.27, "notes": "Walking selfie, park with trees behind. Jump cuts at ~0.47, ~6.13, 8.23 (a framing jump just before the helicopter B-roll), and probably 12.2 / 13.7."},
+    {"t0": 19.27, "t1": 49.87, "notes": "New location: open sky, power lines and hedges. Clear jump cuts at 19.27, 19.87, 26.37, 30.95, 35.6. Candidates at 20.9, 23.8, 30.2, 31.9, 36.5, 39.3."},
+    {"t0": 49.87, "t1": 73.93, "notes": "New take: trees close behind (49.87 is a strong cut, diff 55). Candidates at 55.9, 59.7, 62.2, 70.1."},
+    {"t0": 73.93, "t1": 96.9, "notes": "Sky with a big tree at the edge. Cuts at 73.93 and 83.97, candidates 90.7, 94.5."},
+    {"t0": 96.9, "t1": 103.73, "notes": "Under an oak canopy, looking up. Ends on the last word 'thing.' (103.38) with no tail, no end card, no CTA."}
+  ],
+  "jump_cut_rate": "~25-30 cuts in 104 s (one every ~3.5-4 s). They are jump cuts inside a continuous walk, used to remove pauses. 6 are high confidence (8.23, 19.27, 30.95, 35.6, 49.87, 73.93) and the rest come from a centroid detector at medium confidence. The location changes 4 times, so it was recorded in several takes on the same walk.",
+  "graphics": [
+    {"t_in": 2.467, "t_out": 4.933, "landing_word": "climbing (2.23) +0.24 s; held through 'accident which nearly killed me' (ends 4.81)", "what": "still photo: him lead-climbing a granite ridge, blue sky", "size_pos": "9:16 card x0.20-0.80, y0.10-0.70", "radius": 0, "shadow": "none", "entrance": "hard cut, 1 frame (region mean 150 -> 109 between 2.433 and 2.467)", "exit": "hard cut, 1 frame, at the sentence end", "motion_while_on": "none (static; the region mean is constant to ±1)"},
+    {"t_in": 8.367, "t_out": 9.733, "landing_word": "airlifted (8.36) 0.0 s; out after 'mountains' (9.10)", "what": "photo inside the rescue helicopter (seats, stretcher)", "size_pos": "same card slot", "radius": 0, "shadow": "none", "entrance": "hard cut, 1 frame; it follows a jump cut at 8.233 by 4 frames", "exit": "hard cut", "motion_while_on": "none seen"},
+    {"t_in": 11.4, "t_out": 13.733, "landing_word": "emergency (11.32) +0.08 s; out on 'fine' (13.78) -0.05 s", "what": "hospital-bed selfie video (stitched nose and cheek, ECG pads). The content moves and zooms towards his face, so it is a phone video clip, not a still.", "size_pos": "same card slot", "radius": 0, "shadow": "none", "entrance": "hard cut", "exit": "hard cut", "motion_while_on": "the clip plays inside the card"}
+  ],
+  "transitions": "Only hard cuts: jump cuts between takes and 1-frame B-roll in/out. No zooms, no whips, no fades.",
+  "camera": {
+    "handheld": "Yes, phone at arm's length while walking. Measured global shift of the background is a median 1.1% of frame width per frame (~12 px at 1080, 30 fps) and p90 2.5%. Constant bob, sway and small rotation. Background motion blur in places (e.g. 49-50 s).",
+    "punch_ins": "None added in edit. Framing jumps at cuts come from his own arm moving, not a digital zoom (no scaling of the grain/caption)."
+  },
+  "sound": {
+    "music": "No music audible in the spectrum. A dense low-frequency bed (20-300 Hz) runs the whole time: wind and handling noise from the earbud mic.",
+    "speech_vs_gaps": "Overall -17.4 dBFS; transcript gaps -17 to -26 dBFS, i.e. the noise floor is almost as loud as the voice. Raw phone audio, no cleanup.",
+    "sfx": "none detected"
+  },
+  "hook": "0-3 s: no title, no graphic. He walks and talks straight into the story: 'A little over three months ago, I had a climbing accident which nearly killed me.' The caption is on from ~0.2 s. The first B-roll proof (the climbing photo) cuts in at 2.47 s on 'climbing'. The hook is the story itself plus a photo receipt.",
+  "cta": "None. The last 5 s are 'where you're not really that focused and you're not putting all of your time and energy into that one thing.' It ends on the final word with no end card.",
+  "blender_notes": [
+    "There is almost nothing to build: the speaker plate is a full-frame image sequence. The B-roll card is one 9:16 image or movie plane (648x1152 px in a 1080x1920 ortho camera, centred x, top at 192 px) with an emission shader and no shadow. Keyframe its visibility in 1 frame: frame 74 on / 148 off at 30 fps for card 1, 251/292 for card 2, 342/412 for card 3.",
+    "The card sits IN FRONT of the person (no matte). Do not hold out the head.",
+    "Caption: a Text object, white emission, ~40 px cap at y=1496 px (0.779), lowercase, swapped by hard visibility keys every ~0.9 s (27 frames at 30 fps). Optional soft shadow: a duplicate text, black, alpha 0.35, blurred in the compositor (Blur 6 px).",
+    "Handheld can't be added in Blender. It is in the plate. If you are faking a static plate, use a Noise modifier on camera location x/y (strength ~1% of frame width, scale ~8-12 frames) plus 0.5° rotation noise."
+  ],
+  "open_questions": [
+    "Exact jump-cut list: the walking motion hides cuts from frame-diff. 6 are certain; the rest are detector candidates.",
+    "Whether the helicopter card is a still or a short clip (no motion was measured in its 1.37 s).",
+    "Possible very low music bed under the wind noise. Nothing tonal is visible in the spectrum, but the noise floor could mask it."
+  ]
+}

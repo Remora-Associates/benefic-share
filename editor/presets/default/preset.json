@@ -1,0 +1,33 @@
+{
+  "name": "default",
+  "label": "Benefic default",
+  "status": "base",
+  "about": "The base settings every style builds on.",
+  "card": {
+    "kind": "reel",
+    "aspect": "any",
+    "blurb": "Benefic's own look: pop captions on every line, graphics on the beat map, a clean LUT grade and SFX on every graphic.",
+    "say": "edit this",
+    "tags": [
+      "business",
+      "teaching",
+      "list",
+      "short",
+      "long"
+    ],
+    "cues": [
+      "any talking-head video",
+      "when you have no style in mind"
+    ],
+    "lends": [
+      "captions",
+      "tokens",
+      "colour",
+      "sound",
+      "pacing"
+    ],
+    "pace": "normal",
+    "paceNote": "about 6 graphics a minute at most, never more than 35 % of the runtime.",
+    "settings": []
+  }
+}

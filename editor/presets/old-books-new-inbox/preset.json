@@ -1,0 +1,43 @@
+{
+  "name": "old-books-new-inbox",
+  "label": "Old Books, New Inbox",
+  "extends": "pack-personal",
+  "format": "9:16",
+  "status": "approved",
+  "about": "Made from the approved edit \"Old Books, New Inbox your best claim your worst subject line\" (2026-12-01): pack-personal plus every note from that review, baked in.",
+  "source": {
+    "kind": "job",
+    "job": "Old Books, New Inbox your best claim your worst subject line"
+  },
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "Calm talking-head reel: one low word-at-a-time caption, flat cards, full-screen moments on the night-class board with your head rising out of a rounded panel, quoted ads shown as a scrolling document, soft swooshes.",
+    "say": "use the old books, new inbox style",
+    "tags": [
+      "personal",
+      "teaching",
+      "business",
+      "calm",
+      "short"
+    ],
+    "cues": [
+      "you explain an idea to camera",
+      "you quote an ad, headline or document"
+    ],
+    "needs": {},
+    "lends": [
+      "captions",
+      "tokens",
+      "sound"
+    ],
+    "pace": "medium",
+    "paceNote": "Mostly you on camera; 3 night-class full-screen moments in ~90 s.",
+    "settings": [],
+    "preview": {
+      "still": "still.jpg",
+      "loop": "loop.mp4",
+      "from": "the approved export, 0:19.5-0:27.5 (B04 night-class doc scroll)"
+    }
+  }
+}

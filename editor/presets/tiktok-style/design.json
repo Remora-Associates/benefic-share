@@ -1,0 +1,11 @@
+{
+  "_about": "tiktok-style: TikTok outline captions (M30 look tiktok: 2 lines x 2-5 words, ≤ 28 chars a line, 56 px never over 60, the outline a ring of text-shadows, never across a sentence end, full stops and commas dropped, ?/! kept) at one fixed spot on the chin line. Inter stands in for TikTok Sans (no font downloads). The boxed hook: black boxes hugging white text (ink/paper tokens).",
+  "captions": {
+    "on": true,
+    "look": "tiktok",
+    "position": "chin",
+    "case": "none",
+    "color": "ink",
+    "punctuation": "drop"
+  }
+}

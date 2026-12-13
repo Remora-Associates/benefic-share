@@ -1,0 +1,17 @@
+{
+  "_about": "below-head-explainer: white bold captions with a soft shadow (no outline), 1-3 words on ONE line with the block's top on the chin line (head.json lines.chin), the whole phrase at once; the picture box sits right under it.",
+  "captions": {
+    "on": true,
+    "look": "phrase-1-3",
+    "position": "chin",
+    "enter": "none",
+    "reveal": "phrase",
+    "weight": 800,
+    "stroke": 0,
+    "shadow": 16,
+    "case": "none",
+    "color": "ink",
+    "emphColor": "ink",
+    "maxEmphasis": 0
+  }
+}

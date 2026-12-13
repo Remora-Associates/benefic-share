@@ -1,0 +1,14 @@
+{
+  "_about": "minimal-youtube camera: no punch cycle and no opener (shortClip / longClip out of reach); a MUST-hide join toggles a gentle 5 % framing; punch-ins HELD over loud passages (10 %, 4-20 s, about 1 a minute, 8 s apart; relaxTo = the dB used when a levelled voice has nothing 2.5 dB over its minute); a slow zoom over any stretch > 60 s with no camera event (7 % at 1 min to 10 % at 2.5 min). punchPerMin counts the join toggles too.",
+  "rules": true,
+  "punchPerMin": 20,
+  "shortClip": 999,
+  "longClip": 999,
+  "cycle": [0.05],
+  "alternate": true,
+  "anchor": "eyes",
+  "wordSteps": { "on": false },
+  "opener": { "on": false },
+  "held": { "on": true, "scale": 1.1, "min": 4, "max": 20, "perMin": 1, "gap": 8, "minDb": 2.5, "relaxTo": 1 },
+  "slowZoom": { "on": true, "after": 60, "from": 0.07, "to": 0.1, "full": 150 }
+}

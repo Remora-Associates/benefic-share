@@ -1,0 +1,248 @@
+{
+  "_about": "kallaway, Remora brand (2026-12-03): Kallaway Marketing's layout, motion and pacing (12 reels studied frame by frame) in the Remora Associates brand kit (assets/kits/remora: kit.json + CONTRAST.md). Fills (title bar, pills, pulses) = glow #6D2F75 with light text (8.5:1); proof / numbers / results = accent #C571D8 (6.4:1 on the ground; dark text on it); problem / old-way words = muted (CONTRAST.md B3 belief side); never purple text on the dark ground. Kallaway's original values: _kallawayReference.",
+  "_locked": true,
+  "colors": {
+    "ink": "#F5F0F6",
+    "paper": "#0D070E",
+    "accent": "#6D2F75",
+    "accent2": "#C571D8",
+    "muted": "#AD9FB1",
+    "stroke": "#000000",
+    "warnText": "#AD9FB1",
+    "lightInk": "#0D070E",
+    "lightPaper": "#F5F0F6",
+    "lightMuted": "#6B5E6F",
+    "lightGood": "#581D5B",
+    "sheet": "#E9E1EB",
+    "lightEmph": "#581D5B"
+  },
+  "css": {
+    "card": "rgba(23,13,26,0.92)",
+    "line": "rgba(245,240,246,0.85)",
+    "dots": "rgba(245,240,246,0.10)",
+    "dotPitch": "20px",
+    "glass": "linear-gradient(180deg, rgba(33,22,35,0.94) 0%, rgba(13,7,14,0.94) 100%)",
+    "glow": "0 0 18px rgba(245,240,246,0.16)",
+    "shadow": "rgba(0,0,0,0.5)",
+    "lift": "0 14px 36px rgba(0,0,0,0.6)",
+    "field": "#0D070E",
+    "lightDots": "rgba(13,7,14,0.10)",
+    "lightLine": "rgba(13,7,14,0.75)",
+    "streak": "rgba(245,240,246,0.9)",
+    "ghost": "rgba(245,240,246,0.32)",
+    "redGlow": "0 0 24px rgba(109,47,117,0.75)",
+    "goodGlow": "0 0 22px rgba(197,113,216,0.5)",
+    "edgeGlow": "0 0 14px rgba(245,240,246,0.2), 0 0 2px rgba(245,240,246,0.5)",
+    "placeholder": "linear-gradient(160deg, rgba(66,48,70,0.9) 0%, rgba(23,13,26,0.95) 100%)",
+    "chip": "linear-gradient(180deg, rgba(48,34,52,0.95) 0%, rgba(23,13,26,0.95) 60%, rgba(13,7,14,0.95) 100%)"
+  },
+  "themes": {
+    "light": {
+      "_about": "Remora light: the header white/ink ground, dark titles and captions, emphasis = core purple #581D5B text (12:1 on white), no bar.",
+      "colors": {
+        "ink": "#0D070E",
+        "paper": "#F5F0F6",
+        "muted": "#6B5E6F",
+        "accent": "#6D2F75",
+        "accent2": "#581D5B",
+        "stroke": "#FFFFFF"
+      },
+      "css": {
+        "dots": "rgba(13,7,14,0.10)",
+        "card": "rgba(255,255,255,0.95)",
+        "line": "rgba(13,7,14,0.75)",
+        "field": "#F5F0F6"
+      }
+    }
+  },
+  "fonts": {
+    "display": {
+      "family": "Manrope",
+      "weight": 800,
+      "tracking": "-0.03em",
+      "fallback": "Arial, sans-serif"
+    },
+    "text": {
+      "family": "DM Sans",
+      "weight": 700,
+      "tracking": "-0.01em",
+      "fallback": "Arial, sans-serif"
+    },
+    "caption": {
+      "family": "DM Sans",
+      "weight": 800,
+      "tracking": "-0.02em",
+      "fallback": "Arial, sans-serif"
+    },
+    "serif": {
+      "family": "Instrument Serif",
+      "style": "italic",
+      "fallback": "Georgia, serif",
+      "_note": "not in the Remora kit (it has no serif): kept as the style's emphasis face, Kallaway's signature. Drop it for an all-sans look."
+    }
+  },
+  "title": {
+    "_about": "K3 kw-scene title: measured on full-res frames (type analyst).",
+    "size": 56,
+    "lineHeight": 1.04,
+    "top": 132,
+    "mark": "bar",
+    "markLine": 2,
+    "bar": {
+      "padY": 13,
+      "padX": 22,
+      "radius": 0
+    },
+    "enter": "type",
+    "enterDur": 0.5,
+    "cursor": true
+  },
+  "panel": {
+    "_about": "K2 panel layout: the speaker's wide shot, matted so head and hands break out above the top edge.",
+    "x": 70,
+    "w": 940,
+    "top": 1408,
+    "radius": 36,
+    "roundBottom": false
+  },
+  "captions": {
+    "on": true,
+    "look": "phrase-1-3",
+    "enter": "none",
+    "reveal": "phrase",
+    "size": {
+      "9:16": 52
+    },
+    "maxWords": 3,
+    "position": "auto",
+    "y": 0.662,
+    "case": "asis",
+    "stroke": 4,
+    "shadow": 0.25,
+    "box": "none",
+    "color": "ink",
+    "nowColor": "ink",
+    "emphColor": "ink",
+    "emphStyle": "serif",
+    "emphScale": {
+      "panel": 1,
+      "face": 1.5
+    },
+    "maxEmphasis": 1,
+    "maxLines": 1,
+    "_measured": "baseline y≈1305 (0.672) in both layouts; real font ~52 px (the study's estimator reads ~44 for the same text); 1-3 words, hard swaps, never hidden; key term = the whole phrase in Instrument Serif Italic",
+    "_brand": "Remora CONTRAST.md B5: ink captions with a thin black stroke (they sit on footage on full-face shots)."
+  },
+  "_k3": "K3 (2026-12-03): light-theme colours (lightInk/lightPaper/lightMuted/lightGood) are real tokens so check-page accepts them; kw-scene swaps them in for theme 'light'. sheet = the CTA card grey. css streak/ghost/redGlow/goodGlow/edgeGlow/placeholder/chip = kw-scene kit surfaces. warnText (2026-12-03) = the problem / old-way text tone (Remora: muted; Kallaway: his red).",
+  "_kallawayReference": {
+    "_about": "Kallaway Marketing's own measured look (K1/K3, 2026-12-03), kept for the K6 side-by-side with his reels. Swap these back in to see the original.",
+    "colors": {
+      "ink": "#FFFFFF",
+      "paper": "#000000",
+      "accent": "#BC0000",
+      "accent2": "#2BD96B",
+      "muted": "#8A8A8A",
+      "stroke": "#000000",
+      "lightInk": "#111111",
+      "lightPaper": "#E1E1DE",
+      "lightMuted": "#7A7A78",
+      "lightGood": "#1E9E4F",
+      "sheet": "#D9D9D6",
+      "lightEmph": "#BC0000",
+      "warnText": "#BC0000"
+    },
+    "css": {
+      "card": "rgba(18,18,20,0.92)",
+      "line": "rgba(255,255,255,0.85)",
+      "dots": "rgba(255,255,255,0.11)",
+      "dotPitch": "20px",
+      "glass": "linear-gradient(180deg, rgba(40,40,44,0.92) 0%, rgba(14,14,16,0.92) 100%)",
+      "glow": "0 0 18px rgba(255,255,255,0.18)",
+      "shadow": "rgba(0,0,0,0.45)",
+      "lift": "0 14px 36px rgba(0,0,0,0.6)",
+      "field": "#000000",
+      "lightDots": "rgba(0,0,0,0.10)",
+      "lightLine": "rgba(0,0,0,0.75)",
+      "streak": "rgba(255,255,255,0.9)",
+      "ghost": "rgba(255,255,255,0.32)",
+      "redGlow": "0 0 22px rgba(188,0,0,0.55)",
+      "goodGlow": "0 0 22px rgba(43,217,107,0.55)",
+      "edgeGlow": "0 0 14px rgba(255,255,255,0.22), 0 0 2px rgba(255,255,255,0.5)",
+      "placeholder": "linear-gradient(160deg, rgba(70,70,76,0.9) 0%, rgba(28,28,32,0.95) 100%)",
+      "chip": "linear-gradient(180deg, rgba(52,52,58,0.95) 0%, rgba(20,20,24,0.95) 60%, rgba(12,12,14,0.95) 100%)"
+    },
+    "fonts": {
+      "display": {
+        "family": "Inter",
+        "weight": 800,
+        "tracking": "-0.035em",
+        "fallback": "Arial, sans-serif"
+      },
+      "text": {
+        "family": "Inter",
+        "weight": 700,
+        "tracking": "-0.02em",
+        "fallback": "Arial, sans-serif"
+      },
+      "caption": {
+        "family": "Inter",
+        "weight": 800,
+        "tracking": "-0.03em",
+        "fallback": "Arial, sans-serif"
+      },
+      "serif": {
+        "family": "Instrument Serif",
+        "style": "italic",
+        "fallback": "Georgia, serif"
+      }
+    },
+    "themes": {
+      "light": {
+        "_about": "ref-12 (older reels): light grey grid ground, black titles and captions, emphasis = red text, no bar.",
+        "colors": {
+          "ink": "#111111",
+          "paper": "#E1E1DE",
+          "muted": "#7A7A78",
+          "accent": "#BC0000",
+          "accent2": "#1E9E4F",
+          "stroke": "#FFFFFF"
+        },
+        "css": {
+          "dots": "rgba(0,0,0,0.10)",
+          "card": "rgba(255,255,255,0.95)",
+          "line": "rgba(0,0,0,0.75)",
+          "field": "#E1E1DE"
+        }
+      }
+    },
+    "captionStroke": 0
+  },
+  "fontFiles": [
+    {
+      "family": "Manrope",
+      "file": "Manrope-Variable.ttf",
+      "weight": "100 900"
+    },
+    {
+      "family": "DM Sans",
+      "file": "DMSans-Variable.ttf",
+      "weight": "100 900"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "InstrumentSerif-Regular.ttf",
+      "weight": "400"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "InstrumentSerif-Italic.ttf",
+      "weight": "400",
+      "style": "italic"
+    },
+    {
+      "family": "Inter",
+      "file": "Inter-Variable.ttf",
+      "weight": "100 900"
+    }
+  ]
+}

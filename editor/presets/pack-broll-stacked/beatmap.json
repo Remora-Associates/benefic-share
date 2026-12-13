@@ -1,0 +1,5 @@
+{
+  "_about": "Pack: B-roll ≤ 35% of runtime, stacks 2-4 per minute.",
+  "maxGraphicShare": 0.35,
+  "maxGraphicsPerMin": 4
+}

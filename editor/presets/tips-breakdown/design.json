@@ -1,0 +1,6 @@
+{
+  "_about": "tips-breakdown: dark stage, one accent; no burned captions (the side text and chapter markers carry the words); Inter for everything, the serif for small asides.",
+  "colors": { "ink": "#FFFFFF", "paper": "#0D0F14", "accent": "#3D8BFF", "accent2": "#FFD54A", "muted": "#9AA3B2", "stroke": "#000000" },
+  "css": { "card": "rgba(13,15,20,0.82)", "line": "rgba(255,255,255,0.22)" },
+  "captions": { "on": false }
+}

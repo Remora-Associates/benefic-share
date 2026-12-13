@@ -1,0 +1,103 @@
+{
+  "ref": "ref-10",
+  "igId": "Db3w9qqCY0l",
+  "file": "reference/ref-10.mp4",
+  "duration": 81.77,
+  "fps": 30,
+  "resolution": "720x1280 (all px below are given at 720x1280 AND scaled x1.5 to 1080x1920)",
+  "layout": "C selfie + title box (outdoor, walking)",
+  "topic": "Focus on these 3 things to see success with email marketing: foundations first (pop-up within 6 s, long flows, 2 campaigns/week), optimise design later",
+  "method": "4 fps contact sheets (11 sheets, all read) + 30 fps strips around 0-1 s, every scene-score hit (7.6, 12.4, 21.53, 33.77, 45.97, 69.8, 76.13) and every overlay in/out (49.57, 53.73, 54.6, 59.87, 61.27, 65.2); full-res frames at 2.0/15/50.5/56/62 s measured with numpy (dark/white run scans for box edges, pixel samples for hex). Phase-correlation shake estimate at 10 fps on the lower 60% of frame. Word times from ref-10.transcript.json.",
+  "geometry": {
+    "face": "extreme close selfie, phone held low (looking up at him, sky behind). Head (hair top to chin) spans y~0.23-0.73 when the title is gone (f15) and y~0.31-0.64 under the title (f2.0); eyes y~0.42-0.48; head width ~0.55-0.65 of frame, centred x~0.45-0.5 but wandering +-0.1 with the walk. Black hoodie + white wired EarPods fill the bottom 30%.",
+    "headroom": "0.20-0.30 of frame is sky above the hair; title box and every overlay card live in that sky band (y 0.07-0.48) and overlap the top of the hair/forehead, never the eyes-to-mouth area.",
+    "titleBox": {
+      "y": "0.117-0.259 (150-332 px @720; 225-498 @1080)",
+      "shape": "per-line black rounded rectangles merged into one shape, TikTok/IG 'text background' style: line 1 is narrower, lines 2-3 share one wider rect; where the narrow line meets the wider one the joint is a concave fillet (inverse rounded corner)",
+      "width": "line 1 x 0.221-0.779 (403 px @720 = 603 @1080, 0.56 W); lines 2-3 x 0.147-0.851 (508 px @720 = 761 @1080, 0.705 W); centred on x=0.5",
+      "padding": "top ~23 px @720 (35 @1080) above ascenders; sides ~18-26 px @720 (27-39 @1080); bottom ~13 px @720 below descenders",
+      "cornerRadius": "~10 px @720 (~15 @1080), same radius on concave joins",
+      "fill": "#010101 (sampled 1,1,1 / 2,2,0), 100% opaque",
+      "text": "white #FFFFFF, semibold/bold rounded-geometric grotesk, sentence case ('Focus on these 3 / things to see success / with email marketing'), 3 lines, centre aligned, digit '3' not spelled out",
+      "textSize": "ascender-to-baseline 33 px @720 => em ~45 px @720 (~68 @1080); line pitch 51 px @720 (76 @1080) => line-height ~1.13",
+      "emoji": "none",
+      "stays": "0.00 -> 7.60 s (exactly the first shot); removed by the first jump cut, no animation in or out. Screen-locked: does not move with the handheld shake."
+    },
+    "subtitle": {
+      "text": "*exact playbook at 46 seconds*",
+      "y": "0.277-0.297 (354-380 px @720; 531-570 @1080), 22 px @720 gap under the box",
+      "x": "0.17-0.83, centred",
+      "style": "white text, same font family, bold, thin black outline/stroke ~1.5-2 px @720 (~2-3 @1080), no box; wrapped in asterisks (not brackets); lower case",
+      "size": "em ~24-25 px @720 (~36 @1080), ~0.55x the title",
+      "role": "retention pointer: a jump cut at 45.97 s opens the '3 components' section (word 'And there's three components' 46.64) - the promise is accurate to 0.03 s"
+    },
+    "captions": "none. No word captions anywhere in the reel."
+  },
+  "palette": {
+    "titleFill": "#010101",
+    "titleText": "#FFFFFF",
+    "subtitleStroke": "#000000 (approx)",
+    "sky": "#6B92CE (sampled 107,146,206 at f15 top)",
+    "hoodie": "#09080F",
+    "popupCard": "#ACD4FB light blue (Heights pop-up screenshot) with navy buttons #020071",
+    "flowListCard": "#FDFDFD white",
+    "figmaBoard": "#1E1E1E (sampled 30,30,30) Figma dark canvas"
+  },
+  "type": {
+    "title": "Looks like the phone app's native text tool (TikTok 'Classic' / Instagram-style text with background ON), not a designed motion title: Proxima-Nova/TikTok-Sans-like semibold, per-line rounded background with concave joins. Rebuild with TikTok Sans SemiBold, Proxima Nova Semibold or Inter SemiBold.",
+    "subtitle": "same family, outline (stroke) text style - also matches the native app/CapCut stroke style",
+    "confidence": "medium-low on exact app; high on anatomy"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 7.6, "notes": "hook shot; title + subtitle on; walking past telegraph pole, hand gestures"},
+    {"t0": 7.6, "t1": 21.53, "notes": "hard jump cut in the pause after 'time?' (7.30) before 'It's easy' (7.86); new location (trees), same framing; title gone"},
+    {"t0": 21.53, "t1": 45.97, "notes": "jump cut after 'dialed.' (21.09) before 'Coming from' (21.63)"},
+    {"t0": 45.97, "t1": 69.8, "notes": "jump cut inside 0.82 s pause after 'optimize.' (45.40) before 'And there's three components' (46.64) = the '46 seconds' playbook start; all 3 overlay cards live in this shot"},
+    {"t0": 69.8, "t1": 81.77, "notes": "jump cut inside the 1.0 s pause after 'just get them out.' (69.41) before 'And this is going to do a lot of the work' (70.54); runs to the end"}
+  ],
+  "graphics": [
+    {"t_in": 49.57, "t_out": 53.73, "landingWord": "pop-up (49.40) -> +0.17 s lag", "exitWord": "after 'site.' (53.48), before 'You need' (54.04)", "what": "screenshot of a real client pop-up (Heights: 'You've got an extra 5% OFF', 4 navy pill buttons GUT HEALTH / IMPROVED SLEEP / LONGEVITY / MORE ENERGY)", "position": "x 0.50-0.89, y 0.067-0.448 (361-640 / 86-573 px @720; 542-960 / 129-860 @1080), right of centre, over the top of his head", "size": "0.39 W x 0.38 H (419x731 @1080)", "cornerRadius": "~10-12 px @720 (~16 @1080), it is the pop-up's own rounded corners", "shadow": "none visible", "entrance": "hard cut-in, 1 frame, full size, no fade/scale/slide (checked at 30 fps)", "exit": "hard cut-out, 1 frame", "motionWhileOn": "none - screen-locked while the camera shakes", "notes": "he points up-right at the spot 0.15 s BEFORE it appears (49.43) - the gesture is performed for the overlay"},
+    {"t_in": 54.6, "t_out": 59.87, "landingWord": "these flows (54.82/55.14) -> -0.2/-0.5 s lead", "exitWord": "'send' (59.88) = start of the next item", "what": "plain screenshot of a notes/doc list with a macOS arrow cursor still in it: Welcome flow (6-8 emails), Cart abandoned (3-6), Checkout abandoned (3-6), Site abandoned (1-3), Browse abandoned (2-3), Post purchase (4-6), Win back (2-3)", "position": "x 0.106-0.639, y 0.080-0.383 (76-460 / 102-490 px @720; 114-690 / 153-735 @1080), LEFT of centre", "size": "0.53 W x 0.30 H (576x582 @1080)", "cornerRadius": "~8 px @720 (~12 @1080)", "shadow": "none", "entrance": "hard cut-in, 1 frame", "exit": "hard cut-out, 1 frame, not on a camera cut", "motionWhileOn": "none"},
+    {"t_in": 61.27, "t_out": 65.2, "landingWord": "two campaigns (61.31/61.53) -> -0.04/-0.26 s lead", "exitWord": "after 'three to four,' (64.73), before 'but' (65.39)", "what": "Figma canvas screenshot: 6 email designs as tall columns on the dark Figma background", "position": "x 0.236-0.907, y 0.100-0.480 (170-653 / 128-614 px @720; 255-980 / 192-921 @1080), right of centre", "size": "0.67 W x 0.38 H (725x729 @1080)", "cornerRadius": "~8-10 px @720 (~13 @1080)", "shadow": "none", "entrance": "hard cut-in", "exit": "hard cut-out", "motionWhileOn": "none"}
+  ],
+  "transitions": [
+    {"t": 7.6, "kind": "hard jump cut on a sentence boundary; also removes the title"},
+    {"t": 21.53, "kind": "hard jump cut, sentence boundary"},
+    {"t": 45.97, "kind": "hard jump cut, sentence boundary, keeps ~0.15 s + 0.65 s of the pause around it"},
+    {"t": 69.8, "kind": "hard jump cut inside a 1.0 s pause"},
+    {"general": "only hard cuts; no zooms, whips, fades, punch-ins or B-roll. Cuts join separate walking takes (location changes), not tight breath-trims: pauses of 0.6-1.06 s are left in (15.5, 26.8, 43.5, 56.0, 76.5 s)"}
+  ],
+  "camera": {
+    "handheld": "front camera held at arm's length while walking; low angle; constant walk bob. Phase-correlation (10 fps, lower 60% of frame): median 3.0% of width per 0.1 s (~32 px @1080), p90 5.7%, spikes to 18% on hand/turn moments. Horizon tilts up to ~10-15 deg.",
+    "punchIns": "none. Framing never changes scale at a cut; no digital zoom.",
+    "lens": "phone front camera, sharp, natural daylight, no grade visible beyond phone default (warm skin, saturated blue sky)"
+  },
+  "sound": {
+    "music": "none detected (spectrum: speech formants only; no tonal/rhythmic lines in pauses)",
+    "sfx": "none",
+    "voice": "wired EarPods mic (visible); outdoor wind/ambient floor ~-40 to -45 dBFS RMS in pauses, speech ~-14 to -19 dBFS; 210 wpm",
+    "edits": "audio cuts with the picture; no crossfade beds"
+  },
+  "hook": {
+    "0.0-3.0": "title box + '*exact playbook at 46 seconds*' are on from frame 0 (no animation); he talks straight to camera mid-gesture (hand already moving at 0.0)",
+    "words": "When you're setting up your email marketing strategy for your brand, what's actually the most important stuff to focus on and where should you be spending your time?",
+    "device": "question hook spoken + statement title on screen + timestamp promise subtitle; the title is a paraphrase answer-promise ('Focus on these 3 things...'), not the spoken words"
+  },
+  "cta": {
+    "last5s": "76.8-81.77: 'But don't let getting hung up on that stop you from doing anything in the first place.' - plain talking head, no text, no end card, no 'follow/comment' ask. Video ends ~0.2 s after the last word ends (81.57).",
+    "cta": "none"
+  },
+  "blender_notes": [
+    "Scene 1080x1920 @30 fps, footage as a background image-sequence/movie plane (or VSE strip). Everything else is screen-locked flat planes in front of an orthographic camera - do NOT parent overlays to the shaky footage.",
+    "Title box: Text object (TikTok Sans/Proxima Nova Semibold, ~68 px em, line spacing ~1.13, centred, white emission) over a black emission mesh built per line: rounded rect per line (radius 15 px, padding 27-39 px side / 35 top), union the rects (Boolean or Geometry Nodes 'Fill Curve' on a 2D Curve with fillet 15 px) so the narrow line's join to the wide line gets a concave fillet. Place box top at 225 px, centre x=540.",
+    "Subtitle: second Text object ~36 px, white fill + black 2-3 px outline (Text > Geometry Offset/Extrude won't do it - use a duplicated text with Solidify/'Offset' or a Geometry Nodes curve-to-mesh outline, black, behind it), wrapped in asterisks, 22 px under the box.",
+    "Title timing: visible frames 0-227 (0-7.6 s), hide on frame 228 with CONSTANT interpolation (hide_render keyframes). No ease.",
+    "Overlay cards: Import Images as Planes (emission, alpha), apply rounded corners with a rounded-rect alpha mask (or the image's own corners), no shadow. Popup: frames 1487-1612 at x 542-960 / y 129-860 px; flow list: frames 1638-1795 at x 114-690 / y 153-735; Figma board: frames 1838-1955 at x 255-980 / y 192-921. Visibility keyed CONSTANT: on for the first frame at full size, off on the last - no scale/opacity curve (measured: 1-frame pop in and out).",
+    "If a softer Blender version is wanted, the closest faithful variant is still a 1-frame pop; do not add overshoot curves - that would break the native, un-designed look."
+  ],
+  "open_questions": [
+    "Exact app that made the text (TikTok in-app editor vs CapCut vs Instagram Edits) - anatomy matches TikTok's background text; font not confirmed.",
+    "Whether the jump cuts join separate takes or one continuous walk with segments removed (location changes suggest separate takes or long removed stretches).",
+    "Whether a very low music bed exists under the wind floor (nothing visible in the spectrum; treat as none)."
+  ]
+}

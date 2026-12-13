@@ -1,0 +1,80 @@
+{
+  "name": "overhead-explainer",
+  "label": "Overhead explainer",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "M31 (phrase-picture family): a fast news-style explainer with one real picture at a time ABOVE the head, bottom-anchored and growing upward to its own shape, a new one on the first word of every phrase (holds 1.2-1.4 s); 1-3 word captions sitting on the hair; word steps, 1-2 punch-ins, the picture hidden during every zoom; a pinned-top headroom push when there is no room over the head. Rebuilt from the study notes on the pack's overhead-explainer (no pack code).",
+  "notReproduced": [
+    "the eased push (0.7 s to 112 %): allowed at most once by the pack, not planned by the camera rules here (zero pushes)",
+    "a list run at 0.6 s an item inside one slot (pictures here hold ≥ 0.8 s, the style's minPictureHold)",
+    "rebuilt UI pictures (Google Calendar, IG comments, Finder): use the M24 interface kits as a graphic instead",
+    "Apple Vision head-top measuring: YuNet + head.json stand in (more exact with the whole-reel matte)"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "A news-style explainer: one real picture at a time above your head, changing on every phrase, short captions sitting on your hair.",
+    "say": "edit this as overhead-explainer",
+    "tags": [
+      "teaching",
+      "broll",
+      "news",
+      "energetic",
+      "short"
+    ],
+    "cues": [
+      "you name lots of real things (brands, products, places)",
+      "room above the head (or a push makes it)"
+    ],
+    "lends": [
+      "captions",
+      "pacing"
+    ],
+    "mixConflicts": [
+      "its pictures take the space above the head where top graphics and hooks go"
+    ],
+    "pace": "fast",
+    "paceNote": "a new picture every ~1.3 s; 1-2 punch-ins, 2-3 word steps.",
+    "settings": [],
+    "sample": {
+      "graphics": [],
+      "slot": {
+        "anchor": "overhead",
+        "aspect": "auto",
+        "w": 570,
+        "h": 340
+      },
+      "pictures": [
+        {
+          "file": "assets/samples/bunny.png",
+          "on": 0.3,
+          "off": 1.6
+        },
+        {
+          "file": "assets/samples/bee.jpg",
+          "on": 1.6,
+          "off": 2.9,
+          "fy": 0.4
+        },
+        {
+          "file": "assets/samples/traffic.jpg",
+          "on": 2.9,
+          "off": 4.2
+        },
+        {
+          "file": "assets/samples/insect.jpg",
+          "on": 4.2,
+          "off": 5.5
+        },
+        {
+          "file": "assets/samples/bunny.png",
+          "on": 5.5,
+          "off": 7.8,
+          "fx": 0.3
+        }
+      ],
+      "stillT": 3.5
+    }
+  }
+}

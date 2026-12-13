@@ -1,0 +1,26 @@
+{
+  "_about": "cinematic-type: a cool near-black, an accent type card (accent fill, serif italic headline + sans lines), a grey canvas (the muted token, near #EEE) with a white UI card. Captions: one word at a time at the chin line; an emphasised word (gfx.json captions.emphasis, ~1 in 5-8 words, plus names and numbers) becomes a big serif italic (Instrument Serif Italic).",
+  "colors": {
+    "ink": "#FFFFFF",
+    "paper": "#101114",
+    "accent": "#E8553B",
+    "accent2": "#FFD23F",
+    "muted": "#E6E6E3"
+  },
+  "captions": {
+    "on": true,
+    "look": "one-word",
+    "position": "chin",
+    "enter": "blur",
+    "reveal": "word",
+    "size": { "9:16": 92 },
+    "weight": 800,
+    "stroke": 0,
+    "shadow": 20,
+    "color": "ink",
+    "emphColor": "ink",
+    "emphStyle": "serif-big",
+    "emphScale": 1.5,
+    "maxEmphasis": 1
+  }
+}

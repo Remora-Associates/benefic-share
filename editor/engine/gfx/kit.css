@@ -1,0 +1,130 @@
+/* M30 card kit + board engine (engine/gfx/cards.js, boards.js). Colours and fonts ONLY from design tokens (var(--...)).
+   Geometry is set in the scripts (px × --u); this file holds colours, fonts and weights. */
+
+/* ---------- card kit (full-screen cards) ---------- */
+.k-bg { position: absolute; inset: 0; }
+.k-word, .k-line, .k-caps, .k-pay, .k-tc-line, .k-sp-text, .k-ui-text, .k-paper-line { font-family: var(--font-display); }
+.k-fill-ink { background: var(--ink); }
+.k-fill-paper { background: var(--paper); }
+.k-fill-accent { background: var(--accent); }
+.k-txt-ink { color: var(--ink); }
+.k-txt-paper { color: var(--paper); }
+.k-txt-accent { color: var(--accent); }
+
+/* flip cards */
+.k-flip-card { position: absolute; inset: 0; transform-origin: 50% 50%; }
+.k-word { position: absolute; left: 0; right: 0; text-align: center; font-weight: 300; line-height: 1.04; white-space: nowrap; letter-spacing: -.01em; }
+.k-word.s-bold { font-weight: 800; }
+.k-word.s-it { font-family: var(--font-serif); font-style: italic; font-weight: 400; }
+.k-word.s-thinit { font-weight: 200; font-style: italic; }
+.k-word.s-big { font-weight: 800; }
+
+/* statement / caps / payoff */
+.k-stack { position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.k-line { color: var(--ink); font-weight: 800; line-height: 1.02; letter-spacing: -.025em; white-space: nowrap; }
+.k-line .k-key { color: var(--accent); }
+.k-caps { color: var(--ink); font-weight: 900; text-transform: uppercase; line-height: .98; letter-spacing: -.01em; white-space: nowrap; }
+.k-caps.k-l2 { color: var(--accent); }
+.k-set { font-family: var(--font-text); color: var(--muted); font-weight: 500; line-height: 1.1; white-space: nowrap; }
+.k-block { background: var(--accent); box-shadow: var(--lift); display: inline-block; }
+.k-pay { color: var(--ink); font-weight: 900; text-transform: uppercase; line-height: 1; white-space: nowrap; letter-spacing: -.02em; }
+
+/* type card */
+.k-tc { position: absolute; display: block; }
+.k-tc-line { color: var(--ink); font-weight: 800; line-height: 1.04; letter-spacing: -.02em; }
+.k-tc-line.k-head { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: 0; }
+.k-tc-w { display: inline-block; }
+
+/* paper card */
+.k-ghost { position: absolute; border-radius: 50%; background: var(--muted); }
+.k-disc { position: absolute; border-radius: 50%; background: var(--accent); }
+.k-paper-line { position: absolute; left: 0; right: 0; text-align: center; color: var(--paper); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; }
+.k-obj { position: absolute; display: flex; align-items: center; justify-content: center; }
+.k-obj img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.k-obj-word { color: var(--ink); font-family: var(--font-display); font-weight: 900; text-transform: uppercase; white-space: nowrap; }
+
+/* logo spotlight */
+.k-sp-circle { position: absolute; border-radius: 50%; background: var(--accent); }
+.k-sp-circle.k-alt { background: var(--accent2); }
+.k-sp-ring { position: absolute; border-radius: 50%; border-style: solid; border-color: var(--accent); }
+.k-sp-logo { position: absolute; display: flex; align-items: center; justify-content: center; }
+.k-sp-logo img { width: 100%; height: 100%; object-fit: contain; }   /* an SVG without its own size fills the box too */
+.k-sp-mark { color: var(--paper); font-weight: 900; white-space: nowrap; letter-spacing: -.02em; }
+.k-sp-text { position: absolute; left: 0; right: 0; text-align: center; color: var(--paper); line-height: 1.08; white-space: nowrap; }
+.k-sp-text.k-thin { font-weight: 300; }
+.k-sp-text.k-bold { font-weight: 800; }
+.k-sp-text.k-small { font-family: var(--font-text); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.k-sp-card { position: absolute; background: var(--ink); border-radius: calc(44px * var(--u)); box-shadow: var(--lift); }
+.k-sp-dot { position: absolute; border-radius: 50%; }
+.v-dark .k-sp-text, .v-dark .k-sp-mark { color: var(--ink); }
+
+/* grey canvas + UI card */
+.k-grey { background: var(--muted); }
+.k-ui { position: absolute; background: var(--ink); border-radius: calc(36px * var(--u)); box-shadow: var(--lift); overflow: hidden; }
+.k-ui-bar { display: flex; align-items: center; gap: calc(14px * var(--u)); }
+.k-ui-dot { border-radius: 50%; }
+.k-ui-title { font-family: var(--font-text); font-weight: 600; color: var(--paper); opacity: .5; white-space: nowrap; }   /* M31: paper at half strength reads on the white card whatever the muted token is (cinematic-type uses a pale muted canvas) */
+.k-ui-row { display: flex; align-items: center; }
+.k-ui-tick { flex: none; border-radius: 50%; background: var(--accent); }
+.k-ui-text { color: var(--paper); font-weight: 700; line-height: 1.12; }
+
+/* ---------- board engine ---------- */
+.bd { position: relative; }
+.bd-panel { position: absolute; inset: 0; background: var(--card); border: calc(2px * var(--u)) solid var(--line); border-radius: calc(30px * var(--u)); box-shadow: var(--lift); }
+.bd-title { position: absolute; font-family: var(--font-serif); font-style: italic; color: var(--ink); white-space: nowrap; display: flex; align-items: center; }
+.bd-row { position: absolute; border-radius: calc(18px * var(--u)); background: var(--line); overflow: hidden; }
+.bd-flash { position: absolute; inset: 0; background: var(--accent); opacity: 0; }
+.bd-badge { position: absolute; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--font-text); font-weight: 900; color: var(--paper); }
+.bd-badge.r1 { background: var(--gold, var(--accent2)); }
+.bd-badge.r2 { background: var(--silver, var(--muted)); }
+.bd-badge.r3 { background: var(--bronze, var(--accent)); }
+.bd-badge.rn { background: var(--ink); }
+.bd-tier { position: absolute; border-radius: calc(16px * var(--u)); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-weight: 900; color: var(--paper); }
+.bd-tier.t0 { background: var(--accent); }
+.bd-tier.t1 { background: var(--accent2); }
+.bd-tier.t2 { background: var(--ink); }
+.bd-tier.t3 { background: var(--muted); }
+.bd-tier.t4 { background: var(--muted); opacity: .7; }
+.bd-tier.t5 { background: var(--paper); color: var(--ink); border: calc(3px * var(--u)) solid var(--line); }
+.bd-chip { position: absolute; border-radius: calc(14px * var(--u)); background: var(--line); overflow: hidden; }
+.bd-head { position: absolute; display: flex; align-items: center; justify-content: center; font-family: var(--font-serif); font-style: italic; color: var(--ink); white-space: nowrap; transform-origin: 50% 60%; }
+.bd-head.c0 { color: var(--accent2); }
+.bd-head.c1 { color: var(--accent); }
+.bd-rule, .bd-divider { position: absolute; background: var(--line); }
+.bd-cell { position: absolute; border-radius: calc(18px * var(--u)); overflow: hidden; }
+.bd-cell .bd-cfill { position: absolute; inset: 0; }
+.bd-cell.c0 .bd-cfill { background: var(--accent); }
+.bd-cell.c1 .bd-cfill { background: var(--accent2); }
+.bd-cell.c2 .bd-cfill { background: var(--ink); }
+.bd-cell.c3 .bd-cfill { background: var(--muted); }
+.bd-pointer { position: absolute; border: calc(6px * var(--u)) solid var(--ink); border-radius: calc(22px * var(--u)); }
+.bd-label { position: absolute; display: flex; align-items: center; font-family: var(--font-display); font-weight: 800; color: var(--ink); white-space: nowrap; line-height: 1.05; }
+.bd-cell .bd-label, .bd-label.on-light { color: var(--paper); }
+.bd-label.in-cell { justify-content: center; text-align: center; white-space: normal; }
+.bd-thumb { position: absolute; border-radius: calc(10px * var(--u)); overflow: hidden; }
+.bd-thumb img, .bd-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bd-card { position: absolute; background: var(--ink); border-radius: calc(26px * var(--u)); box-shadow: var(--lift); overflow: hidden; transform-origin: 0 0; }
+.bd-card.txt { background: var(--accent); display: flex; align-items: center; justify-content: center; }
+.bd-card-text { font-family: var(--font-display); font-weight: 900; color: var(--ink); white-space: nowrap; text-align: center; }
+.bd-card-bar { position: absolute; left: 0; right: 0; bottom: 0; background: var(--paper); display: flex; align-items: center; justify-content: center; }
+.bd-card-bar .bd-card-text { color: var(--ink); }
+/* M31: top5 ranks 4-5 in the style's greys; the rapid list (example card, "full list" document, comment-box pill) */
+.bd-badge.rn.r4 { background: var(--grey1, var(--ink)); }
+.bd-badge.rn.r5 { background: var(--grey2, var(--ink)); }
+.bd-ex { position: absolute; border-radius: calc(22px * var(--u)); overflow: hidden; background: var(--accent); box-shadow: var(--lift); transform-origin: 50% 50%; }
+.bd-ex-face { position: absolute; inset: 0; }
+.bd-ex-face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.bd-ex-num { position: absolute; left: 8%; top: 4%; font-family: var(--font-display); font-weight: 900; color: var(--paper); line-height: 1; }
+.bd-ex-text { position: absolute; left: 7%; right: 7%; bottom: 8%; font-family: var(--font-display); font-weight: 900; color: var(--ink); line-height: 1.02; white-space: normal; overflow-wrap: anywhere; }
+.bd-ex-face.pic .bd-ex-text { background: var(--paper); padding: 4% 5%; border-radius: calc(10px * var(--u)); }
+.bd-doc { position: absolute; background: var(--ink); border-radius: calc(20px * var(--u)); overflow: hidden; box-shadow: var(--lift); }
+.bd-doc-lines { position: absolute; inset: 0; filter: blur(calc(5px * var(--u))); }
+.bd-doc-line { position: absolute; left: 7%; height: 5%; border-radius: calc(8px * var(--u)); background: var(--muted); }
+.bd-pill { position: absolute; display: flex; align-items: center; gap: calc(18px * var(--u)); padding: 0 calc(14px * var(--u)); box-sizing: border-box; background: var(--ink); border-radius: 999px; box-shadow: var(--lift); }
+.bd-pill-av { flex: none; border-radius: 50%; background: var(--accent); }
+.bd-pill-txt { flex: none; font-family: var(--font-display); font-weight: 900; color: var(--paper); letter-spacing: .02em; white-space: nowrap; }
+.bd-pill-caret { flex: none; width: calc(4px * var(--u)); background: var(--paper); margin-left: calc(-14px * var(--u)); }
+.bd-pill-send { flex: none; margin-left: auto; border-radius: 50%; background: var(--send, var(--accent)); position: relative; }
+.bd-pill-send::after { content: ''; position: absolute; left: 36%; top: 28%; width: 0; height: 0; border-style: solid; border-width: calc(13px * var(--u)) 0 calc(13px * var(--u)) calc(20px * var(--u)); border-color: transparent transparent transparent var(--ink); }
+
+.k-tc-line + .k-tc-line { margin-top: calc(18px * var(--u)); }

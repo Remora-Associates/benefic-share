@@ -1,0 +1,2074 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 82.337,
+  "seconds": 21.7,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.171,
+      "end": 0.251,
+      "p": 0.833,
+      "i": 0
+    },
+    {
+      "text": "reason",
+      "start": 0.271,
+      "end": 0.431,
+      "p": 0.854,
+      "i": 1
+    },
+    {
+      "text": "your",
+      "start": 0.451,
+      "end": 0.531,
+      "p": 0.304,
+      "i": 2
+    },
+    {
+      "text": "personal",
+      "start": 0.571,
+      "end": 0.832,
+      "p": 0.909,
+      "i": 3
+    },
+    {
+      "text": "brand",
+      "start": 0.852,
+      "end": 1.112,
+      "p": 0.876,
+      "i": 4
+    },
+    {
+      "text": "is",
+      "start": 1.272,
+      "end": 1.372,
+      "p": 0.82,
+      "i": 5
+    },
+    {
+      "text": "not",
+      "start": 1.412,
+      "end": 1.572,
+      "p": 0.734,
+      "i": 6
+    },
+    {
+      "text": "growing",
+      "start": 1.632,
+      "end": 1.953,
+      "p": 0.853,
+      "i": 7
+    },
+    {
+      "text": "is",
+      "start": 2.133,
+      "end": 2.193,
+      "p": 0.956,
+      "i": 8
+    },
+    {
+      "text": "because",
+      "start": 2.233,
+      "end": 2.413,
+      "p": 0.65,
+      "i": 9
+    },
+    {
+      "text": "you",
+      "start": 2.473,
+      "end": 2.613,
+      "p": 0.822,
+      "i": 10
+    },
+    {
+      "text": "haven't",
+      "start": 2.653,
+      "end": 2.893,
+      "p": 0.803,
+      "i": 11
+    },
+    {
+      "text": "figured",
+      "start": 2.913,
+      "end": 3.154,
+      "p": 0.859,
+      "i": 12
+    },
+    {
+      "text": "out",
+      "start": 3.194,
+      "end": 3.314,
+      "p": 0.806,
+      "i": 13
+    },
+    {
+      "text": "your",
+      "start": 3.434,
+      "end": 3.634,
+      "p": 0.739,
+      "i": 14
+    },
+    {
+      "text": "content",
+      "start": 3.734,
+      "end": 4.255,
+      "p": 0.94,
+      "i": 15
+    },
+    {
+      "text": "formulas.",
+      "start": 4.395,
+      "end": 4.895,
+      "p": 0.826,
+      "i": 16
+    },
+    {
+      "text": "I",
+      "start": 5.155,
+      "end": 5.195,
+      "p": 0.896,
+      "i": 17
+    },
+    {
+      "text": "grew",
+      "start": 5.235,
+      "end": 5.396,
+      "p": 0.729,
+      "i": 18
+    },
+    {
+      "text": "this",
+      "start": 5.416,
+      "end": 5.556,
+      "p": 0.652,
+      "i": 19
+    },
+    {
+      "text": "account",
+      "start": 5.596,
+      "end": 5.856,
+      "p": 0.833,
+      "i": 20
+    },
+    {
+      "text": "from",
+      "start": 5.896,
+      "end": 6.036,
+      "p": 0.75,
+      "i": 21
+    },
+    {
+      "text": "zero",
+      "start": 6.156,
+      "end": 6.496,
+      "p": 0.899,
+      "i": 22
+    },
+    {
+      "text": "to",
+      "start": 6.536,
+      "end": 6.637,
+      "p": 0.832,
+      "i": 23
+    },
+    {
+      "text": "100,000",
+      "start": 6.677,
+      "end": 7.277,
+      "p": 0.644,
+      "i": 24
+    },
+    {
+      "text": "followers",
+      "start": 7.317,
+      "end": 7.737,
+      "p": 0.876,
+      "i": 25
+    },
+    {
+      "text": "in",
+      "start": 7.878,
+      "end": 7.938,
+      "p": 0.996,
+      "i": 26
+    },
+    {
+      "text": "just",
+      "start": 7.978,
+      "end": 8.178,
+      "p": 0.697,
+      "i": 27
+    },
+    {
+      "text": "140",
+      "start": 8.418,
+      "end": 8.698,
+      "p": 0.747,
+      "i": 28
+    },
+    {
+      "text": "days.",
+      "start": 9.059,
+      "end": 9.299,
+      "p": 0.913,
+      "i": 29
+    },
+    {
+      "text": "And",
+      "start": 9.459,
+      "end": 9.539,
+      "p": 0.856,
+      "i": 30
+    },
+    {
+      "text": "the",
+      "start": 9.579,
+      "end": 9.639,
+      "p": 1,
+      "i": 31
+    },
+    {
+      "text": "reason",
+      "start": 9.699,
+      "end": 9.939,
+      "p": 0.735,
+      "i": 32
+    },
+    {
+      "text": "I",
+      "start": 9.959,
+      "end": 9.999,
+      "p": 0.764,
+      "i": 33
+    },
+    {
+      "text": "was",
+      "start": 10.039,
+      "end": 10.14,
+      "p": 0.871,
+      "i": 34
+    },
+    {
+      "text": "able",
+      "start": 10.26,
+      "end": 10.42,
+      "p": 0.806,
+      "i": 35
+    },
+    {
+      "text": "to",
+      "start": 10.46,
+      "end": 10.5,
+      "p": 1,
+      "i": 36
+    },
+    {
+      "text": "do",
+      "start": 10.56,
+      "end": 10.7,
+      "p": 0.873,
+      "i": 37
+    },
+    {
+      "text": "it",
+      "start": 10.74,
+      "end": 10.8,
+      "p": 0.75,
+      "i": 38
+    },
+    {
+      "text": "is",
+      "start": 10.92,
+      "end": 10.98,
+      "p": 0.802,
+      "i": 39
+    },
+    {
+      "text": "because",
+      "start": 11,
+      "end": 11.22,
+      "p": 0.791,
+      "i": 40
+    },
+    {
+      "text": "I",
+      "start": 11.26,
+      "end": 11.3,
+      "p": 0.599,
+      "i": 41
+    },
+    {
+      "text": "was",
+      "start": 11.341,
+      "end": 11.421,
+      "p": 0.93,
+      "i": 42
+    },
+    {
+      "text": "obsessively",
+      "start": 11.481,
+      "end": 12.201,
+      "p": 0.766,
+      "i": 43
+    },
+    {
+      "text": "focused",
+      "start": 12.281,
+      "end": 12.642,
+      "p": 0.94,
+      "i": 44
+    },
+    {
+      "text": "on",
+      "start": 12.782,
+      "end": 12.842,
+      "p": 0.849,
+      "i": 45
+    },
+    {
+      "text": "my",
+      "start": 12.882,
+      "end": 13.022,
+      "p": 0.852,
+      "i": 46
+    },
+    {
+      "text": "content",
+      "start": 13.102,
+      "end": 13.522,
+      "p": 0.973,
+      "i": 47
+    },
+    {
+      "text": "formulas",
+      "start": 13.582,
+      "end": 14.083,
+      "p": 0.764,
+      "i": 48
+    },
+    {
+      "text": "from",
+      "start": 14.303,
+      "end": 14.483,
+      "p": 0.807,
+      "i": 49
+    },
+    {
+      "text": "day",
+      "start": 14.543,
+      "end": 14.723,
+      "p": 0.724,
+      "i": 50
+    },
+    {
+      "text": "one.",
+      "start": 14.843,
+      "end": 14.964,
+      "p": 0.687,
+      "i": 51
+    },
+    {
+      "text": "A",
+      "start": 15.104,
+      "end": 15.124,
+      "p": 0.995,
+      "i": 52
+    },
+    {
+      "text": "content",
+      "start": 15.184,
+      "end": 15.504,
+      "p": 0.882,
+      "i": 53
+    },
+    {
+      "text": "formula",
+      "start": 15.544,
+      "end": 15.944,
+      "p": 0.833,
+      "i": 54
+    },
+    {
+      "text": "is",
+      "start": 16.064,
+      "end": 16.165,
+      "p": 0.798,
+      "i": 55
+    },
+    {
+      "text": "topic",
+      "start": 16.265,
+      "end": 16.685,
+      "p": 0.873,
+      "i": 56
+    },
+    {
+      "text": "plus",
+      "start": 16.845,
+      "end": 17.125,
+      "p": 0.861,
+      "i": 57
+    },
+    {
+      "text": "format",
+      "start": 17.205,
+      "end": 17.646,
+      "p": 0.847,
+      "i": 58
+    },
+    {
+      "text": "plus",
+      "start": 17.726,
+      "end": 17.986,
+      "p": 0.851,
+      "i": 59
+    },
+    {
+      "text": "visual",
+      "start": 18.026,
+      "end": 18.386,
+      "p": 0.908,
+      "i": 60
+    },
+    {
+      "text": "layout.",
+      "start": 18.406,
+      "end": 18.667,
+      "p": 0.391,
+      "i": 61
+    },
+    {
+      "text": "Most",
+      "start": 18.827,
+      "end": 19.067,
+      "p": 0.685,
+      "i": 62
+    },
+    {
+      "text": "prolific",
+      "start": 19.127,
+      "end": 19.628,
+      "p": 0.803,
+      "i": 63
+    },
+    {
+      "text": "personal",
+      "start": 19.668,
+      "end": 19.988,
+      "p": 0.804,
+      "i": 64
+    },
+    {
+      "text": "brands",
+      "start": 20.028,
+      "end": 20.348,
+      "p": 0.844,
+      "i": 65
+    },
+    {
+      "text": "have",
+      "start": 20.388,
+      "end": 20.528,
+      "p": 0.904,
+      "i": 66
+    },
+    {
+      "text": "three",
+      "start": 20.628,
+      "end": 20.849,
+      "p": 0.718,
+      "i": 67
+    },
+    {
+      "text": "to",
+      "start": 20.869,
+      "end": 20.929,
+      "p": 0.748,
+      "i": 68
+    },
+    {
+      "text": "four",
+      "start": 20.949,
+      "end": 21.149,
+      "p": 0.548,
+      "i": 69
+    },
+    {
+      "text": "topics,",
+      "start": 21.189,
+      "end": 21.609,
+      "p": 0.925,
+      "i": 70
+    },
+    {
+      "text": "two",
+      "start": 22.01,
+      "end": 22.21,
+      "p": 0.692,
+      "i": 71
+    },
+    {
+      "text": "to",
+      "start": 22.23,
+      "end": 22.29,
+      "p": 0.748,
+      "i": 72
+    },
+    {
+      "text": "three",
+      "start": 22.33,
+      "end": 22.53,
+      "p": 0.788,
+      "i": 73
+    },
+    {
+      "text": "formats,",
+      "start": 22.61,
+      "end": 23.07,
+      "p": 0.879,
+      "i": 74
+    },
+    {
+      "text": "and",
+      "start": 23.251,
+      "end": 23.351,
+      "p": 0.874,
+      "i": 75
+    },
+    {
+      "text": "one",
+      "start": 23.531,
+      "end": 23.651,
+      "p": 0.753,
+      "i": 76
+    },
+    {
+      "text": "to",
+      "start": 23.691,
+      "end": 23.791,
+      "p": 0.843,
+      "i": 77
+    },
+    {
+      "text": "two",
+      "start": 23.851,
+      "end": 24.011,
+      "p": 0.948,
+      "i": 78
+    },
+    {
+      "text": "visual",
+      "start": 24.091,
+      "end": 24.452,
+      "p": 0.874,
+      "i": 79
+    },
+    {
+      "text": "layouts.",
+      "start": 24.472,
+      "end": 24.792,
+      "p": 0.665,
+      "i": 80
+    },
+    {
+      "text": "Each",
+      "start": 25.052,
+      "end": 25.192,
+      "p": 0.794,
+      "i": 81
+    },
+    {
+      "text": "of",
+      "start": 25.232,
+      "end": 25.272,
+      "p": 0.998,
+      "i": 82
+    },
+    {
+      "text": "those",
+      "start": 25.312,
+      "end": 25.473,
+      "p": 0.912,
+      "i": 83
+    },
+    {
+      "text": "combinations",
+      "start": 25.533,
+      "end": 26.213,
+      "p": 0.835,
+      "i": 84
+    },
+    {
+      "text": "makes",
+      "start": 26.294,
+      "end": 26.494,
+      "p": 0.897,
+      "i": 85
+    },
+    {
+      "text": "up",
+      "start": 26.594,
+      "end": 26.654,
+      "p": 0.996,
+      "i": 86
+    },
+    {
+      "text": "a",
+      "start": 26.674,
+      "end": 26.694,
+      "p": 0,
+      "i": 87
+    },
+    {
+      "text": "proven",
+      "start": 26.954,
+      "end": 27.395,
+      "p": 0.832,
+      "i": 88
+    },
+    {
+      "text": "content",
+      "start": 27.475,
+      "end": 27.895,
+      "p": 0.88,
+      "i": 89
+    },
+    {
+      "text": "formula.",
+      "start": 27.936,
+      "end": 28.356,
+      "p": 0.85,
+      "i": 90
+    },
+    {
+      "text": "Now",
+      "start": 28.456,
+      "end": 28.536,
+      "p": 0.861,
+      "i": 91
+    },
+    {
+      "text": "here's",
+      "start": 28.576,
+      "end": 28.736,
+      "p": 0.586,
+      "i": 92
+    },
+    {
+      "text": "why",
+      "start": 28.757,
+      "end": 28.877,
+      "p": 0.883,
+      "i": 93
+    },
+    {
+      "text": "this",
+      "start": 28.917,
+      "end": 29.017,
+      "p": 0.876,
+      "i": 94
+    },
+    {
+      "text": "is",
+      "start": 29.057,
+      "end": 29.117,
+      "p": 0.893,
+      "i": 95
+    },
+    {
+      "text": "so",
+      "start": 29.157,
+      "end": 29.257,
+      "p": 0.874,
+      "i": 96
+    },
+    {
+      "text": "helpful.",
+      "start": 29.297,
+      "end": 29.577,
+      "p": 0.965,
+      "i": 97
+    },
+    {
+      "text": "Once",
+      "start": 29.658,
+      "end": 29.798,
+      "p": 0.335,
+      "i": 98
+    },
+    {
+      "text": "you",
+      "start": 29.818,
+      "end": 29.878,
+      "p": 1,
+      "i": 99
+    },
+    {
+      "text": "have",
+      "start": 29.918,
+      "end": 30.038,
+      "p": 0.8,
+      "i": 100
+    },
+    {
+      "text": "a",
+      "start": 30.078,
+      "end": 30.138,
+      "p": 0.334,
+      "i": 101
+    },
+    {
+      "text": "set",
+      "start": 30.318,
+      "end": 30.539,
+      "p": 0.908,
+      "i": 102
+    },
+    {
+      "text": "of",
+      "start": 30.619,
+      "end": 30.699,
+      "p": 0.685,
+      "i": 103
+    },
+    {
+      "text": "proven",
+      "start": 30.799,
+      "end": 31.139,
+      "p": 0.754,
+      "i": 104
+    },
+    {
+      "text": "content",
+      "start": 31.179,
+      "end": 31.52,
+      "p": 0.863,
+      "i": 105
+    },
+    {
+      "text": "formulas,",
+      "start": 31.54,
+      "end": 32.02,
+      "p": 0.869,
+      "i": 106
+    },
+    {
+      "text": "you",
+      "start": 32.261,
+      "end": 32.421,
+      "p": 0.785,
+      "i": 107
+    },
+    {
+      "text": "create",
+      "start": 32.481,
+      "end": 32.801,
+      "p": 0.757,
+      "i": 108
+    },
+    {
+      "text": "guardrails",
+      "start": 32.921,
+      "end": 33.562,
+      "p": 0.796,
+      "i": 109
+    },
+    {
+      "text": "that",
+      "start": 33.622,
+      "end": 33.722,
+      "p": 0.986,
+      "i": 110
+    },
+    {
+      "text": "you",
+      "start": 33.742,
+      "end": 33.843,
+      "p": 0.999,
+      "i": 111
+    },
+    {
+      "text": "can",
+      "start": 33.863,
+      "end": 34.023,
+      "p": 0.785,
+      "i": 112
+    },
+    {
+      "text": "scale",
+      "start": 34.183,
+      "end": 34.563,
+      "p": 0.799,
+      "i": 113
+    },
+    {
+      "text": "creative",
+      "start": 34.664,
+      "end": 35.204,
+      "p": 0.757,
+      "i": 114
+    },
+    {
+      "text": "within.",
+      "start": 35.264,
+      "end": 35.625,
+      "p": 0.941,
+      "i": 115
+    },
+    {
+      "text": "If",
+      "start": 35.765,
+      "end": 35.845,
+      "p": 0.841,
+      "i": 116
+    },
+    {
+      "text": "I",
+      "start": 35.905,
+      "end": 35.965,
+      "p": 0.731,
+      "i": 117
+    },
+    {
+      "text": "know",
+      "start": 36.005,
+      "end": 36.125,
+      "p": 0.952,
+      "i": 118
+    },
+    {
+      "text": "I",
+      "start": 36.185,
+      "end": 36.285,
+      "p": 0.984,
+      "i": 119
+    },
+    {
+      "text": "only",
+      "start": 36.386,
+      "end": 36.566,
+      "p": 0.889,
+      "i": 120
+    },
+    {
+      "text": "cover",
+      "start": 36.626,
+      "end": 36.886,
+      "p": 0.832,
+      "i": 121
+    },
+    {
+      "text": "four",
+      "start": 36.946,
+      "end": 37.167,
+      "p": 0.744,
+      "i": 122
+    },
+    {
+      "text": "topics",
+      "start": 37.227,
+      "end": 37.587,
+      "p": 0.849,
+      "i": 123
+    },
+    {
+      "text": "across",
+      "start": 37.667,
+      "end": 37.947,
+      "p": 0.697,
+      "i": 124
+    },
+    {
+      "text": "two",
+      "start": 38.008,
+      "end": 38.128,
+      "p": 0.906,
+      "i": 125
+    },
+    {
+      "text": "different",
+      "start": 38.168,
+      "end": 38.408,
+      "p": 0.882,
+      "i": 126
+    },
+    {
+      "text": "formats,",
+      "start": 38.428,
+      "end": 38.829,
+      "p": 0.821,
+      "i": 127
+    },
+    {
+      "text": "then",
+      "start": 39.009,
+      "end": 39.129,
+      "p": 0.501,
+      "i": 128
+    },
+    {
+      "text": "that's",
+      "start": 39.149,
+      "end": 39.329,
+      "p": 0.914,
+      "i": 129
+    },
+    {
+      "text": "only",
+      "start": 39.369,
+      "end": 39.569,
+      "p": 0.81,
+      "i": 130
+    },
+    {
+      "text": "eight",
+      "start": 39.81,
+      "end": 39.99,
+      "p": 0.737,
+      "i": 131
+    },
+    {
+      "text": "possible",
+      "start": 40.09,
+      "end": 40.491,
+      "p": 0.819,
+      "i": 132
+    },
+    {
+      "text": "buckets",
+      "start": 40.551,
+      "end": 40.891,
+      "p": 0.911,
+      "i": 133
+    },
+    {
+      "text": "for",
+      "start": 40.931,
+      "end": 41.051,
+      "p": 0.939,
+      "i": 134
+    },
+    {
+      "text": "me",
+      "start": 41.071,
+      "end": 41.171,
+      "p": 0.678,
+      "i": 135
+    },
+    {
+      "text": "to",
+      "start": 41.191,
+      "end": 41.271,
+      "p": 0.522,
+      "i": 136
+    },
+    {
+      "text": "come",
+      "start": 41.352,
+      "end": 41.532,
+      "p": 0.824,
+      "i": 137
+    },
+    {
+      "text": "up",
+      "start": 41.572,
+      "end": 41.652,
+      "p": 0.832,
+      "i": 138
+    },
+    {
+      "text": "with",
+      "start": 41.692,
+      "end": 41.812,
+      "p": 0.892,
+      "i": 139
+    },
+    {
+      "text": "new",
+      "start": 41.872,
+      "end": 41.992,
+      "p": 0.563,
+      "i": 140
+    },
+    {
+      "text": "ideas.",
+      "start": 42.072,
+      "end": 42.413,
+      "p": 0.989,
+      "i": 141
+    },
+    {
+      "text": "So",
+      "start": 42.613,
+      "end": 42.733,
+      "p": 0.941,
+      "i": 142
+    },
+    {
+      "text": "if",
+      "start": 42.833,
+      "end": 42.873,
+      "p": 1,
+      "i": 143
+    },
+    {
+      "text": "you're",
+      "start": 42.913,
+      "end": 43.093,
+      "p": 0.816,
+      "i": 144
+    },
+    {
+      "text": "struggling",
+      "start": 43.113,
+      "end": 43.453,
+      "p": 0.943,
+      "i": 145
+    },
+    {
+      "text": "to",
+      "start": 43.493,
+      "end": 43.573,
+      "p": 0.57,
+      "i": 146
+    },
+    {
+      "text": "grow",
+      "start": 43.593,
+      "end": 43.773,
+      "p": 0.994,
+      "i": 147
+    },
+    {
+      "text": "your",
+      "start": 43.793,
+      "end": 43.914,
+      "p": 0.774,
+      "i": 148
+    },
+    {
+      "text": "personal",
+      "start": 43.954,
+      "end": 44.234,
+      "p": 0.83,
+      "i": 149
+    },
+    {
+      "text": "brand,",
+      "start": 44.274,
+      "end": 44.534,
+      "p": 0.699,
+      "i": 150
+    },
+    {
+      "text": "it's",
+      "start": 44.634,
+      "end": 44.754,
+      "p": 0.827,
+      "i": 151
+    },
+    {
+      "text": "either",
+      "start": 44.914,
+      "end": 45.094,
+      "p": 0.912,
+      "i": 152
+    },
+    {
+      "text": "because",
+      "start": 45.134,
+      "end": 45.454,
+      "p": 0.702,
+      "i": 153
+    },
+    {
+      "text": "your",
+      "start": 45.794,
+      "end": 45.954,
+      "p": 0.818,
+      "i": 154
+    },
+    {
+      "text": "topics",
+      "start": 46.014,
+      "end": 46.415,
+      "p": 0.985,
+      "i": 155
+    },
+    {
+      "text": "aren't",
+      "start": 46.475,
+      "end": 46.615,
+      "p": 0.915,
+      "i": 156
+    },
+    {
+      "text": "validated,",
+      "start": 46.655,
+      "end": 47.235,
+      "p": 0.868,
+      "i": 157
+    },
+    {
+      "text": "your",
+      "start": 47.515,
+      "end": 47.675,
+      "p": 0.834,
+      "i": 158
+    },
+    {
+      "text": "formats",
+      "start": 47.795,
+      "end": 48.255,
+      "p": 0.807,
+      "i": 159
+    },
+    {
+      "text": "aren't",
+      "start": 48.335,
+      "end": 48.495,
+      "p": 0.805,
+      "i": 160
+    },
+    {
+      "text": "validated,",
+      "start": 48.535,
+      "end": 49.056,
+      "p": 0.91,
+      "i": 161
+    },
+    {
+      "text": "your",
+      "start": 49.316,
+      "end": 49.496,
+      "p": 0.821,
+      "i": 162
+    },
+    {
+      "text": "visual",
+      "start": 49.576,
+      "end": 49.976,
+      "p": 0.933,
+      "i": 163
+    },
+    {
+      "text": "layouts",
+      "start": 50.036,
+      "end": 50.416,
+      "p": 0.947,
+      "i": 164
+    },
+    {
+      "text": "aren't",
+      "start": 50.516,
+      "end": 50.696,
+      "p": 0.755,
+      "i": 165
+    },
+    {
+      "text": "working,",
+      "start": 50.756,
+      "end": 51.116,
+      "p": 0.887,
+      "i": 166
+    },
+    {
+      "text": "or",
+      "start": 51.517,
+      "end": 51.617,
+      "p": 0.592,
+      "i": 167
+    },
+    {
+      "text": "you",
+      "start": 52.017,
+      "end": 52.157,
+      "p": 0.907,
+      "i": 168
+    },
+    {
+      "text": "don't",
+      "start": 52.197,
+      "end": 52.417,
+      "p": 0.74,
+      "i": 169
+    },
+    {
+      "text": "have",
+      "start": 52.477,
+      "end": 52.657,
+      "p": 0.75,
+      "i": 170
+    },
+    {
+      "text": "the",
+      "start": 52.697,
+      "end": 52.817,
+      "p": 0.746,
+      "i": 171
+    },
+    {
+      "text": "base",
+      "start": 52.897,
+      "end": 53.177,
+      "p": 0.976,
+      "i": 172
+    },
+    {
+      "text": "content",
+      "start": 53.257,
+      "end": 53.717,
+      "p": 0.946,
+      "i": 173
+    },
+    {
+      "text": "skills",
+      "start": 53.738,
+      "end": 54.058,
+      "p": 0.883,
+      "i": 174
+    },
+    {
+      "text": "to",
+      "start": 54.118,
+      "end": 54.218,
+      "p": 0.994,
+      "i": 175
+    },
+    {
+      "text": "execute",
+      "start": 54.418,
+      "end": 54.878,
+      "p": 0.751,
+      "i": 176
+    },
+    {
+      "text": "those",
+      "start": 54.918,
+      "end": 55.138,
+      "p": 0.826,
+      "i": 177
+    },
+    {
+      "text": "three",
+      "start": 55.218,
+      "end": 55.518,
+      "p": 0.847,
+      "i": 178
+    },
+    {
+      "text": "at",
+      "start": 55.658,
+      "end": 55.738,
+      "p": 0.832,
+      "i": 179
+    },
+    {
+      "text": "a",
+      "start": 55.778,
+      "end": 55.818,
+      "p": 0.846,
+      "i": 180
+    },
+    {
+      "text": "minimum",
+      "start": 55.898,
+      "end": 56.259,
+      "p": 0.867,
+      "i": 181
+    },
+    {
+      "text": "quality",
+      "start": 56.339,
+      "end": 56.699,
+      "p": 0.804,
+      "i": 182
+    },
+    {
+      "text": "level.",
+      "start": 56.759,
+      "end": 57.019,
+      "p": 0.945,
+      "i": 183
+    },
+    {
+      "text": "The",
+      "start": 57.119,
+      "end": 57.239,
+      "p": 0.776,
+      "i": 184
+    },
+    {
+      "text": "most",
+      "start": 57.279,
+      "end": 57.479,
+      "p": 0.6,
+      "i": 185
+    },
+    {
+      "text": "helpful",
+      "start": 57.559,
+      "end": 57.899,
+      "p": 0.997,
+      "i": 186
+    },
+    {
+      "text": "strategy",
+      "start": 57.939,
+      "end": 58.359,
+      "p": 0.711,
+      "i": 187
+    },
+    {
+      "text": "exercise",
+      "start": 58.399,
+      "end": 58.8,
+      "p": 0.876,
+      "i": 188
+    },
+    {
+      "text": "you",
+      "start": 58.82,
+      "end": 58.92,
+      "p": 0.855,
+      "i": 189
+    },
+    {
+      "text": "can",
+      "start": 58.94,
+      "end": 59.06,
+      "p": 0.997,
+      "i": 190
+    },
+    {
+      "text": "run",
+      "start": 59.1,
+      "end": 59.3,
+      "p": 0.69,
+      "i": 191
+    },
+    {
+      "text": "is",
+      "start": 59.54,
+      "end": 59.62,
+      "p": 0.726,
+      "i": 192
+    },
+    {
+      "text": "scanning",
+      "start": 59.74,
+      "end": 60.18,
+      "p": 0.948,
+      "i": 193
+    },
+    {
+      "text": "your",
+      "start": 60.22,
+      "end": 60.36,
+      "p": 0.674,
+      "i": 194
+    },
+    {
+      "text": "niche",
+      "start": 60.42,
+      "end": 60.68,
+      "p": 0.674,
+      "i": 195
+    },
+    {
+      "text": "to",
+      "start": 60.74,
+      "end": 60.82,
+      "p": 0.989,
+      "i": 196
+    },
+    {
+      "text": "figure",
+      "start": 60.86,
+      "end": 61.1,
+      "p": 0.893,
+      "i": 197
+    },
+    {
+      "text": "out",
+      "start": 61.14,
+      "end": 61.261,
+      "p": 0.87,
+      "i": 198
+    },
+    {
+      "text": "what",
+      "start": 61.361,
+      "end": 61.521,
+      "p": 0.801,
+      "i": 199
+    },
+    {
+      "text": "content",
+      "start": 61.621,
+      "end": 62.001,
+      "p": 0.856,
+      "i": 200
+    },
+    {
+      "text": "formulas",
+      "start": 62.041,
+      "end": 62.481,
+      "p": 0.829,
+      "i": 201
+    },
+    {
+      "text": "are",
+      "start": 62.561,
+      "end": 62.661,
+      "p": 0.689,
+      "i": 202
+    },
+    {
+      "text": "working",
+      "start": 62.701,
+      "end": 63.061,
+      "p": 0.786,
+      "i": 203
+    },
+    {
+      "text": "and",
+      "start": 63.361,
+      "end": 63.461,
+      "p": 0.812,
+      "i": 204
+    },
+    {
+      "text": "where",
+      "start": 63.501,
+      "end": 63.682,
+      "p": 0.83,
+      "i": 205
+    },
+    {
+      "text": "there",
+      "start": 63.722,
+      "end": 63.862,
+      "p": 0.901,
+      "i": 206
+    },
+    {
+      "text": "might",
+      "start": 63.902,
+      "end": 64.042,
+      "p": 0.955,
+      "i": 207
+    },
+    {
+      "text": "be",
+      "start": 64.062,
+      "end": 64.162,
+      "p": 0.679,
+      "i": 208
+    },
+    {
+      "text": "white",
+      "start": 64.222,
+      "end": 64.422,
+      "p": 0.924,
+      "i": 209
+    },
+    {
+      "text": "space.",
+      "start": 64.442,
+      "end": 64.722,
+      "p": 0.945,
+      "i": 210
+    },
+    {
+      "text": "I",
+      "start": 64.962,
+      "end": 65.022,
+      "p": 0.679,
+      "i": 211
+    },
+    {
+      "text": "personally",
+      "start": 65.082,
+      "end": 65.423,
+      "p": 0.806,
+      "i": 212
+    },
+    {
+      "text": "did",
+      "start": 65.483,
+      "end": 65.624,
+      "p": 0.867,
+      "i": 213
+    },
+    {
+      "text": "this",
+      "start": 65.644,
+      "end": 65.784,
+      "p": 0.803,
+      "i": 214
+    },
+    {
+      "text": "exercise",
+      "start": 65.844,
+      "end": 66.346,
+      "p": 0.73,
+      "i": 215
+    },
+    {
+      "text": "in",
+      "start": 66.486,
+      "end": 66.566,
+      "p": 0.931,
+      "i": 216
+    },
+    {
+      "text": "the",
+      "start": 66.586,
+      "end": 66.686,
+      "p": 0.831,
+      "i": 217
+    },
+    {
+      "text": "beginning",
+      "start": 66.726,
+      "end": 67.127,
+      "p": 0.809,
+      "i": 218
+    },
+    {
+      "text": "and",
+      "start": 67.208,
+      "end": 67.268,
+      "p": 0.998,
+      "i": 219
+    },
+    {
+      "text": "so",
+      "start": 67.308,
+      "end": 67.408,
+      "p": 0.748,
+      "i": 220
+    },
+    {
+      "text": "was",
+      "start": 67.428,
+      "end": 67.548,
+      "p": 0.495,
+      "i": 221
+    },
+    {
+      "text": "able",
+      "start": 67.649,
+      "end": 67.809,
+      "p": 0.731,
+      "i": 222
+    },
+    {
+      "text": "to",
+      "start": 67.829,
+      "end": 67.889,
+      "p": 0.774,
+      "i": 223
+    },
+    {
+      "text": "find",
+      "start": 67.929,
+      "end": 68.11,
+      "p": 0.75,
+      "i": 224
+    },
+    {
+      "text": "winning",
+      "start": 68.19,
+      "end": 68.431,
+      "p": 0.923,
+      "i": 225
+    },
+    {
+      "text": "content",
+      "start": 68.491,
+      "end": 68.811,
+      "p": 0.922,
+      "i": 226
+    },
+    {
+      "text": "formulas",
+      "start": 68.831,
+      "end": 69.293,
+      "p": 0.767,
+      "i": 227
+    },
+    {
+      "text": "way",
+      "start": 69.413,
+      "end": 69.593,
+      "p": 0.794,
+      "i": 228
+    },
+    {
+      "text": "quicker",
+      "start": 69.653,
+      "end": 69.894,
+      "p": 0.9,
+      "i": 229
+    },
+    {
+      "text": "than",
+      "start": 69.934,
+      "end": 70.034,
+      "p": 0.507,
+      "i": 230
+    },
+    {
+      "text": "normal.",
+      "start": 70.074,
+      "end": 70.355,
+      "p": 0.874,
+      "i": 231
+    },
+    {
+      "text": "Comment",
+      "start": 70.415,
+      "end": 70.736,
+      "p": 0.921,
+      "i": 232
+    },
+    {
+      "text": "formula",
+      "start": 70.816,
+      "end": 71.237,
+      "p": 0.836,
+      "i": 233
+    },
+    {
+      "text": "and",
+      "start": 71.277,
+      "end": 71.358,
+      "p": 0.859,
+      "i": 234
+    },
+    {
+      "text": "I",
+      "start": 71.378,
+      "end": 71.398,
+      "p": 0.986,
+      "i": 235
+    },
+    {
+      "text": "will",
+      "start": 71.418,
+      "end": 71.578,
+      "p": 0.792,
+      "i": 236
+    },
+    {
+      "text": "send",
+      "start": 71.598,
+      "end": 71.779,
+      "p": 0.817,
+      "i": 237
+    },
+    {
+      "text": "you",
+      "start": 71.799,
+      "end": 71.899,
+      "p": 0.863,
+      "i": 238
+    },
+    {
+      "text": "my",
+      "start": 71.939,
+      "end": 72.079,
+      "p": 0.826,
+      "i": 239
+    },
+    {
+      "text": "clawed",
+      "start": 72.139,
+      "end": 72.42,
+      "p": 0.745,
+      "i": 240
+    },
+    {
+      "text": "skill",
+      "start": 72.46,
+      "end": 72.741,
+      "p": 0.85,
+      "i": 241
+    },
+    {
+      "text": "that",
+      "start": 72.781,
+      "end": 72.881,
+      "p": 1,
+      "i": 242
+    },
+    {
+      "text": "can",
+      "start": 72.921,
+      "end": 73.062,
+      "p": 0.884,
+      "i": 243
+    },
+    {
+      "text": "scan",
+      "start": 73.162,
+      "end": 73.503,
+      "p": 0.831,
+      "i": 244
+    },
+    {
+      "text": "any",
+      "start": 73.723,
+      "end": 73.884,
+      "p": 0.707,
+      "i": 245
+    },
+    {
+      "text": "niche",
+      "start": 73.964,
+      "end": 74.204,
+      "p": 0.902,
+      "i": 246
+    },
+    {
+      "text": "and",
+      "start": 74.345,
+      "end": 74.425,
+      "p": 0.957,
+      "i": 247
+    },
+    {
+      "text": "automatically",
+      "start": 74.605,
+      "end": 75.127,
+      "p": 0.83,
+      "i": 248
+    },
+    {
+      "text": "detect",
+      "start": 75.167,
+      "end": 75.588,
+      "p": 0.932,
+      "i": 249
+    },
+    {
+      "text": "the",
+      "start": 75.688,
+      "end": 75.808,
+      "p": 0.851,
+      "i": 250
+    },
+    {
+      "text": "winning",
+      "start": 75.848,
+      "end": 76.129,
+      "p": 0.878,
+      "i": 251
+    },
+    {
+      "text": "content",
+      "start": 76.189,
+      "end": 76.57,
+      "p": 0.777,
+      "i": 252
+    },
+    {
+      "text": "formulas.",
+      "start": 76.61,
+      "end": 77.031,
+      "p": 0.84,
+      "i": 253
+    },
+    {
+      "text": "And",
+      "start": 77.192,
+      "end": 77.252,
+      "p": 0.672,
+      "i": 254
+    },
+    {
+      "text": "also,",
+      "start": 77.292,
+      "end": 77.572,
+      "p": 0.872,
+      "i": 255
+    },
+    {
+      "text": "if",
+      "start": 77.693,
+      "end": 77.733,
+      "p": 1,
+      "i": 256
+    },
+    {
+      "text": "you",
+      "start": 77.753,
+      "end": 77.833,
+      "p": 0.833,
+      "i": 257
+    },
+    {
+      "text": "want",
+      "start": 77.853,
+      "end": 77.953,
+      "p": 0.867,
+      "i": 258
+    },
+    {
+      "text": "to",
+      "start": 77.973,
+      "end": 78.014,
+      "p": 0.984,
+      "i": 259
+    },
+    {
+      "text": "work",
+      "start": 78.034,
+      "end": 78.154,
+      "p": 0.999,
+      "i": 260
+    },
+    {
+      "text": "with",
+      "start": 78.194,
+      "end": 78.274,
+      "p": 1,
+      "i": 261
+    },
+    {
+      "text": "me",
+      "start": 78.314,
+      "end": 78.394,
+      "p": 0.686,
+      "i": 262
+    },
+    {
+      "text": "directly",
+      "start": 78.415,
+      "end": 78.815,
+      "p": 0.794,
+      "i": 263
+    },
+    {
+      "text": "to",
+      "start": 78.876,
+      "end": 78.976,
+      "p": 0.806,
+      "i": 264
+    },
+    {
+      "text": "figure",
+      "start": 79.096,
+      "end": 79.357,
+      "p": 0.883,
+      "i": 265
+    },
+    {
+      "text": "out",
+      "start": 79.437,
+      "end": 79.557,
+      "p": 0.5,
+      "i": 266
+    },
+    {
+      "text": "your",
+      "start": 79.678,
+      "end": 79.938,
+      "p": 0.788,
+      "i": 267
+    },
+    {
+      "text": "best",
+      "start": 79.998,
+      "end": 80.199,
+      "p": 0.999,
+      "i": 268
+    },
+    {
+      "text": "content",
+      "start": 80.239,
+      "end": 80.58,
+      "p": 0.913,
+      "i": 269
+    },
+    {
+      "text": "formulas,",
+      "start": 80.6,
+      "end": 81.081,
+      "p": 0.776,
+      "i": 270
+    },
+    {
+      "text": "just",
+      "start": 81.382,
+      "end": 81.522,
+      "p": 0.972,
+      "i": 271
+    },
+    {
+      "text": "shoot",
+      "start": 81.542,
+      "end": 81.702,
+      "p": 0.724,
+      "i": 272
+    },
+    {
+      "text": "me",
+      "start": 81.743,
+      "end": 81.823,
+      "p": 0.986,
+      "i": 273
+    },
+    {
+      "text": "a",
+      "start": 81.863,
+      "end": 81.903,
+      "p": 0.85,
+      "i": 274
+    },
+    {
+      "text": "DM.",
+      "start": 81.943,
+      "end": 82.023,
+      "p": 0.659,
+      "i": 275
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.171,
+      "end": 4.895,
+      "text": "The reason your personal brand is not growing is because you haven't figured out your content formulas.",
+      "words": [
+        0,
+        16
+      ]
+    },
+    {
+      "start": 5.155,
+      "end": 9.299,
+      "text": "I grew this account from zero to 100,000 followers in just 140 days.",
+      "words": [
+        17,
+        29
+      ]
+    },
+    {
+      "start": 9.459,
+      "end": 14.964,
+      "text": "And the reason I was able to do it is because I was obsessively focused on my content formulas from day one.",
+      "words": [
+        30,
+        51
+      ]
+    },
+    {
+      "start": 15.104,
+      "end": 18.667,
+      "text": "A content formula is topic plus format plus visual layout.",
+      "words": [
+        52,
+        61
+      ]
+    },
+    {
+      "start": 18.827,
+      "end": 24.792,
+      "text": "Most prolific personal brands have three to four topics, two to three formats, and one to two visual layouts.",
+      "words": [
+        62,
+        80
+      ]
+    },
+    {
+      "start": 25.052,
+      "end": 28.356,
+      "text": "Each of those combinations makes up a proven content formula.",
+      "words": [
+        81,
+        90
+      ]
+    },
+    {
+      "start": 28.456,
+      "end": 29.577,
+      "text": "Now here's why this is so helpful.",
+      "words": [
+        91,
+        97
+      ]
+    },
+    {
+      "start": 29.658,
+      "end": 35.625,
+      "text": "Once you have a set of proven content formulas, you create guardrails that you can scale creative within.",
+      "words": [
+        98,
+        115
+      ]
+    },
+    {
+      "start": 35.765,
+      "end": 42.413,
+      "text": "If I know I only cover four topics across two different formats, then that's only eight possible buckets for me to come up with new ideas.",
+      "words": [
+        116,
+        141
+      ]
+    },
+    {
+      "start": 42.613,
+      "end": 57.019,
+      "text": "So if you're struggling to grow your personal brand, it's either because your topics aren't validated, your formats aren't validated, your visual layouts aren't working, or you don't have the base content skills to execute those three at a minimum quality level.",
+      "words": [
+        142,
+        183
+      ]
+    },
+    {
+      "start": 57.119,
+      "end": 64.722,
+      "text": "The most helpful strategy exercise you can run is scanning your niche to figure out what content formulas are working and where there might be white space.",
+      "words": [
+        184,
+        210
+      ]
+    },
+    {
+      "start": 64.962,
+      "end": 70.355,
+      "text": "I personally did this exercise in the beginning and so was able to find winning content formulas way quicker than normal.",
+      "words": [
+        211,
+        231
+      ]
+    },
+    {
+      "start": 70.415,
+      "end": 77.031,
+      "text": "Comment formula and I will send you my clawed skill that can scan any niche and automatically detect the winning content formulas.",
+      "words": [
+        232,
+        253
+      ]
+    },
+    {
+      "start": 77.192,
+      "end": 82.023,
+      "text": "And also, if you want to work with me directly to figure out your best content formulas, just shoot me a DM.",
+      "words": [
+        254,
+        275
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\kallaway\\reference\\ref-10.mp4",
+  "size": 8628089
+}

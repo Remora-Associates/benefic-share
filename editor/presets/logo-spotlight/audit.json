@@ -1,0 +1,10 @@
+{
+  "_about": "logo-spotlight gates: every visible join hidden (a framing change, a card on it or under it); every state holds 0.5 s; the first logo card on the first edit cut (by 5 s); the cards are all spotlights by design (the face blocks between them are the alternation, the variant changes each time), so up to 5 in a row.",
+  "gates": true,
+  "firstSwitch": 5,
+  "minHold": 0.5,
+  "sameKindMax": 5,
+  "joins": "must",
+  "textOffFace": true,
+  "coverage": true
+}

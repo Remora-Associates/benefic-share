@@ -1,0 +1,56 @@
+{
+  "title": "Hot Take",
+  "meta": "· series opener · 9:16 · 4 s @ 30 fps · preview stills v1",
+  "sub": "HOT / TAKE rises in, heats up, catches fire, burns away from the bottom up and leaves only smoke, which thins to an empty frame. Real fire and smoke simulation (low resolution for the preview), Cycles, transparent background.",
+  "beats": [
+    {
+      "img": "frames/f012.png",
+      "time": "f12 · 0.4 s",
+      "beat": "Rise in",
+      "desc": "HOT then TAKE rise into place (0.1 s apart), fast then slow, no overshoot."
+    },
+    {
+      "img": "frames/f028.png",
+      "time": "f28 · 0.9 s",
+      "beat": "Hero read",
+      "desc": "Clean read of the words. The bottom edges start to glow (subtle in this still)."
+    },
+    {
+      "img": "frames/f045.png",
+      "time": "f45 · 1.5 s",
+      "beat": "Ignite",
+      "desc": "Flames catch along every letter and climb; the words are still readable."
+    },
+    {
+      "img": "frames/f058.png",
+      "time": "f58 · 1.9 s",
+      "beat": "Full fire",
+      "desc": "Fire at its peak, smoke starts to build above the words."
+    },
+    {
+      "img": "frames/f070.png",
+      "time": "f70 · 2.3 s",
+      "beat": "Burn away",
+      "desc": "A glowing ember edge eats the letters from the bottom up: TAKE first, then HOT."
+    },
+    {
+      "img": "frames/f084.png",
+      "time": "f84 · 2.8 s",
+      "beat": "Last of HOT",
+      "desc": "Fire dies down as the last letters burn; smoke rises and curls."
+    },
+    {
+      "img": "frames/f100.png",
+      "time": "f100 · 3.3 s",
+      "beat": "Smoke",
+      "desc": "Already empty in this preview: the smoke clears by about 3.2 s. The plan is for it to drift and thin until about 3.7 s."
+    },
+    {
+      "img": "frames/f116.png",
+      "time": "f116 · 3.9 s",
+      "beat": "Clear",
+      "desc": "Smoke gone, frame empty, so the talking head takes over."
+    }
+  ],
+  "notes": "<b>Swappable per export:</b> the words (default HOT TAKE), font, flame tint. Changing the text means rerunning the sim (~3-5 min).<br><b>Still rough (preview quality):</b> the sim is low resolution, so the flames are soft and blocky. The final will use a higher-resolution sim with noise detail and floating embers (not in the stills yet). The pre-glow in beat 2 needs to be stronger. The smoke also clears too early (beat 7 should still show thin smoke)."
+}

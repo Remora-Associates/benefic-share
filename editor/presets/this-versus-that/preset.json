@@ -1,0 +1,81 @@
+{
+  "name": "this-versus-that",
+  "label": "This versus that",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "M31 (board family): a two-column T-chart on screen for the whole comparison; each item comes up centred with a focus pull and on its verdict word travels into its column. Rebuilt from the study notes on the pack's this-versus-that-format (no pack code).",
+  "notReproduced": [
+    "the chart above the head with the footage moved down into a faded 1080x1300 box (\"fade\" layout) or the wall darkened (\"full\"): Benefic never moves the footage for a board, so the layout tester places the chart off the head (above it only on a take with that much headroom)",
+    "green / red bucket colours for positive / negative verdicts: the columns use the style's accent2 / accent tokens"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "A T-chart comparison: two named columns from the first frame, each item focusing in at centre and sliding into its column on the verdict word.",
+    "say": "edit this as this-versus-that",
+    "tags": [
+      "proof",
+      "list",
+      "teaching",
+      "short"
+    ],
+    "cues": [
+      "this versus that",
+      "do / don't",
+      "feature or benefit"
+    ],
+    "lends": [
+      "tokens",
+      "pacing"
+    ],
+    "mixConflicts": [
+      "its camera alternates 100/107 % from the head top: a borrowed camera can push the head into the chart"
+    ],
+    "pace": "normal",
+    "paceNote": "one chart for the whole comparison; a framing change on every cut.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "board",
+          "variant": "tchart",
+          "layout": "top",
+          "items": [
+            [
+              "Own technology",
+              0.5
+            ],
+            [
+              "Cleaning is easy",
+              2
+            ],
+            [
+              "Ingredients",
+              3.5
+            ],
+            [
+              "Fast-drying",
+              5
+            ]
+          ],
+          "params": {
+            "columns": [
+              "Feature",
+              "Benefit"
+            ],
+            "slots": [
+              "Feature",
+              "Benefit",
+              "Feature",
+              "Benefit"
+            ]
+          },
+          "on": 0.2,
+          "off": 7.8
+        }
+      ],
+      "stillT": 7.2
+    }
+  }
+}

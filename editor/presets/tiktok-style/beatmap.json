@@ -1,0 +1,12 @@
+{
+  "_about": "tiktok-style: pictures one every 4-6 s, each its own short picture beat held 1.2-3 s, none in the first 0.8 s; everything else is the face + captions.",
+  "maxGraphicsPerMin": 15,
+  "maxGraphicShare": 0.55,
+  "maxSentenceShare": 0.9,
+  "minCleanGap": 1.5,
+  "maxBareStretch": 8,
+  "minGraphicDur": 1.2,
+  "maxGraphicDur": 3.6,
+  "minPictureHold": 1.0,
+  "maxPictureDur": 3.6
+}

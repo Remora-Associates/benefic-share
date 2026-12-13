@@ -1,0 +1,12 @@
+{
+  "_about": "below-head-explainer: picture beats back to back (a new picture on the first word of a phrase, ~1.2-1.4 s each, every item cropped to one 630x485 box under the chin captions); each beat ≤ 12 s with a short clean gap; most sentences carry a picture.",
+  "maxGraphicsPerMin": 10,
+  "maxGraphicShare": 0.95,
+  "maxSentenceShare": 1,
+  "minCleanGap": 0.4,
+  "tail": 0.15,
+  "maxBareStretch": 12,
+  "minGraphicDur": 1.2,
+  "minPictureHold": 0.8,
+  "maxPictureDur": 12
+}

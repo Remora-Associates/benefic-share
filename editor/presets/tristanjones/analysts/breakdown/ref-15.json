@@ -1,0 +1,130 @@
+{
+  "ref": "ref-15",
+  "igId": "Dcd1o1EiJle",
+  "file": "reference/ref-15.mp4",
+  "duration": 30.97,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "layout": "C selfie + list overlay: phone propped (not handheld) in a dim attic room; title over a close take, then a numbered 1-29 list that fills in one label per spoken item while a full-length email screenshot swaps beside it, then a CTA text over a close take",
+  "topic": "29 tested & proven non-discount emails (rapid-fire list of email types, swipe file offered via comment keyword 'ZYN')",
+  "method": "4 fps contact sheets of the whole reel (4 sheets, all read) + 15 fps strip 0-2.4 s + 30 fps strips at 0.1-0.3, 0.57-0.77, 2.2-3.0 (title out / list in), 3.0-3.8 (first labels), 25.4-26.2 (CTA) + one frame from every segment between frame-difference spikes (42 frames) + full-res frames at 1.0, 3.2, 12.5, 24.5, 27.0 s. Label appearance times measured per list row (bright-pixel count in each row band, first frame that stays lit for 10 frames). Geometry and colours measured with numpy on 1080p PNGs. Word times from ref-15.transcript.json (note: whisper writes 'FAQ. Zen' for the spoken keyword 'ZYN').",
+  "geometry": {
+    "face": "hook/CTA take: close, centred; cap top y~0.27, eyes y~0.44, chin y~0.60, face x ~0.32-0.72 (w ~0.40); both hands visible gesturing in the lower half. List take: he sits further back and looks DOWN (reading his list), head lower and smaller: cap top y~0.33, face w ~0.33, centred to slightly right; the list text runs over his cap/face from item ~10 down.",
+    "headroom": "hook: title block occupies y 0.11-0.21, head starts at 0.27 (gap 0.06). List: top 0.10 of frame empty above item 1.",
+    "title": {
+      "text": "'29 tested & proven' / 'non-discount emails'",
+      "bbox_1080": "x 148-916, y ~220-395 (line 1 glyphs 220-300 incl. 'p' descender, line 2 325-395)",
+      "bbox_frac": "x 0.137-0.848 (centre 0.49), y 0.115-0.206",
+      "box": "NONE - plain white text straight on the footage",
+      "text_style": "white #FFFFFF (median of glyph pixels #FAF7F5 incl. antialias), semibold/bold, tight negative tracking, lower/sentence case, numerals as digits, '&' used; cap height ~62 px -> font size ~85-88 px @1080; line pitch ~105 px (0.055 H); centred",
+      "shadow_stroke": "none (luminance ring 4-12 px around the glyphs = background, 96-101 vs 96 far bg)",
+      "emoji": "none",
+      "duration": "frame 0 to the cut at 2.333 s (2.33 s); leaves with the cut"
+    },
+    "list": {
+      "numbers_column": "'1.' to '29.' all present from 3.100 s (appears as one block on the word 'Review' 3.11), x 150-200 (0.139-0.185), first row top y 200 (0.104), last row bottom y 1505 (0.784); row pitch 45.5 px (0.0237 H)",
+      "labels": "one label per row added as its item is spoken; x start 203-230 (0.188-0.213, jitters row to row = each label is a separate hand-placed text layer), longest right edge ~590 (0.546); cap height ~31 px -> font ~42 px @1080; labels in Title-ish case as typed ('Review stack', 'Reddit style', 'Us vs. Them', 'Product name is calling', 'Why so expensive?')",
+      "numbers_vs_labels": "numbers sit slightly smaller and a few px higher than the labels (separate layer)",
+      "text_style": "white, same font as the title, no box, no stroke, no shadow (dark-ring test negative)",
+      "overlap": "rows 10-29 are drawn over the speaker's cap and face; no knock-out or dim behind them"
+    },
+    "email_thumbnail": {
+      "what": "one full-length email design screenshot at a time (top to footer), different brand per item (Terra e-moto, AG1, caffeine, 'Back in Stock', SureFire CPR, etc.)",
+      "position": "right column, x ~0.69-0.93, top edge y 0.04-0.09",
+      "size": "scaled to fit the email's length: long emails ~0.16-0.18 W x 0.50-0.82 H (e.g. 12.5 s: x 742-937, y 84-1047 = 195x963 px; 24.5 s: x 820-1000, y 138-1670 = 180x1532 px); short emails (AG1 call-screen, caffeine) ~0.22-0.25 W x 0.25-0.35 H",
+      "radius": "0 (square corners)",
+      "border_shadow": "none",
+      "note": "left edge and top vary item to item (hand placed); thumbnails overlap the speaker's head"
+    },
+    "cta_text": {
+      "text": "'Comment 'ZYN' and I'll send' / 'you all the examples'",
+      "bbox_1080": "line 1 x 86-978 (0.080-0.906), lines y ~225-390 (0.117-0.203)",
+      "style": "same white font as the title, no box/shadow, straight single quotes around the keyword (no colour/weight change on the keyword), cap height ~55 px -> ~78-80 px @1080 (a touch smaller than the title), centred, same y band as the title",
+      "duration": "25.600 s (hard cut) to the end 30.97 s (5.37 s)"
+    },
+    "captions": "none (measure.json 'captions found' = the list text)"
+  },
+  "palette": {
+    "text": "#FFFFFF",
+    "scene": "dim warm-grey attic (sloped plaster ceiling ~#5A5047-#8C8070 sampled behind text), black T-shirt, blue mesh trucker cap worn backwards, white EarPods; skin very red. Low-key, warm (warmth 24), no grade",
+    "accents": "all colour comes from the email screenshots; the prop ZYN tin is mint/teal"
+  },
+  "type": {
+    "font": "Looks like Instagram's in-app text tool default (Instagram Sans / SF Pro-like semibold with tight tracking), no background style. Rebuild with Inter Display SemiBold / SF Pro Display Semibold, tracking about -2%.",
+    "case": "lowercase/sentence case for title and CTA; list labels as typed",
+    "layering": "title, number column, each label and each thumbnail are separate stickers/text layers placed by hand (misaligned x, uneven gaps)"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 2.333, "notes": "hook take, close; title on; '29 non-discount emails to use for your brand.' (0.17-2.3). Frame-difference spikes at 0.17/0.67/1.2/1.5/1.77/1.93 are him leaning in and out and hand waves - checked at 30 fps, no cuts."},
+    {"t0": 2.333, "t1": 25.6, "notes": "list take: phone locked off (phase-correlation motion <=0.04% W per 0.1 s), he looks down reading; numbers column on at 3.1, 29 labels + 29 thumbnails swap on top. 0.77 s of plain footage (2.33-3.1) before the list block appears."},
+    {"t0": 25.6, "t1": 30.97, "notes": "CTA take, same close setup as the hook; CTA text on; he waves a ZYN tin (visual pun on the keyword)"}
+  ],
+  "graphics": [
+    {"t_in": 0.0, "t_out": 2.333, "landing_word": "on before '29' (0.17)", "what": "title '29 tested & proven / non-discount emails'", "size_pos": "x 0.137-0.848, y 0.115-0.206", "radius": "n/a", "shadow": "none", "entrance": "none (frame 0)", "exit": "hard cut with the footage at 2.333 (just after 'brand.')", "motion_while_on": "none"},
+    {"t_in": 3.1, "t_out": 25.6, "landing_word": "'Review' 3.11 (+-0.01 s)", "what": "numbers column '1.'-'29.' (empty list skeleton)", "size_pos": "x 0.139-0.185, y 0.104-0.784", "radius": "n/a", "shadow": "none", "entrance": "pops on whole, no animation", "exit": "hard cut 25.6", "motion_while_on": "none"},
+    {"t_in": "see list_items", "t_out": 25.6, "landing_word": "each item's first word", "what": "29 labels, one per row, each added and then kept (list builds down)", "size_pos": "rows at y = 0.104 + (n-1)*0.0237 (top of row)", "entrance": "hard pop on a single frame, no fade/slide/scale; the label and its email thumbnail change on the SAME frame", "exit": "all leave together on the 25.6 cut", "motion_while_on": "none"},
+    {"t_in": "see list_items", "t_out": "next item", "landing_word": "each item's first word", "what": "email thumbnail for the current item (one at a time, replaced by the next)", "size_pos": "right column x ~0.69-0.93, top y 0.04-0.09, size by email length", "radius": "0", "shadow": "none", "entrance": "hard swap on the label's frame", "exit": "replaced by the next one; last (Specific holiday) held 24.067-25.6 (1.53 s) then hard cut", "motion_while_on": "none (no scroll, no zoom)"},
+    {"t_in": 25.6, "t_out": 30.97, "landing_word": "on 0.14 s BEFORE 'If you want the swipe file' (25.74)", "what": "CTA text 'Comment 'ZYN' and I'll send you all the examples'", "size_pos": "x 0.080-0.906, y 0.117-0.203", "entrance": "hard cut on", "exit": "end of reel", "motion_while_on": "none"}
+  ],
+  "list_items": [
+    {"n": 1, "label": "Review stack", "t_on": 3.333, "word": "Review", "word_t": 3.11, "lag": 0.22},
+    {"n": 2, "label": "Reddit style", "t_on": 3.767, "word": "Reddit", "word_t": 3.63, "lag": 0.14},
+    {"n": 3, "label": "Us vs. Them", "t_on": 4.167, "word": "us", "word_t": 4.13, "lag": 0.04},
+    {"n": 4, "label": "Note style", "t_on": 4.767, "word": "note", "word_t": 4.71, "lag": 0.06},
+    {"n": 5, "label": "Monthly round-up", "t_on": 5.233, "word": "monthly", "word_t": 5.17, "lag": 0.06},
+    {"n": 6, "label": "Founders note", "t_on": 5.867, "word": "founder's", "word_t": 5.85, "lag": 0.02},
+    {"n": 7, "label": "Order milestone", "t_on": 6.467, "word": "order", "word_t": 6.43, "lag": 0.04},
+    {"n": 8, "label": "Flow chart", "t_on": 6.867, "word": "flow", "word_t": 7.07, "lag": -0.2},
+    {"n": 9, "label": "Airdrop teaser", "t_on": 7.433, "word": "airdrop", "word_t": 7.61, "lag": -0.18},
+    {"n": 10, "label": "Collection highlight", "t_on": 8.1, "word": "collection", "word_t": 8.21, "lag": -0.11},
+    {"n": 11, "label": "We went viral", "t_on": 8.833, "word": "we", "word_t": 8.91, "lag": -0.08},
+    {"n": 12, "label": "FAQ", "t_on": 9.4, "word": "FAQ", "word_t": 9.68, "lag": -0.28},
+    {"n": 13, "label": "Myth buster", "t_on": 10.167, "word": "myth", "word_t": 10.31, "lag": -0.14},
+    {"n": 14, "label": "Study highlight", "t_on": 10.733, "word": "study", "word_t": 10.89, "lag": -0.16},
+    {"n": 15, "label": "UGC highlight", "t_on": 11.333, "word": "UGC", "word_t": 11.6, "lag": -0.27},
+    {"n": 16, "label": "Customer story", "t_on": 12.167, "word": "single (long form customer story)", "word_t": 12.34, "lag": -0.17},
+    {"n": 17, "label": "Product name is calling", "t_on": 14.233, "word": "product", "word_t": 14.06, "lag": 0.17},
+    {"n": 18, "label": "Ingredient highlight", "t_on": 15.133, "word": "ingredient", "word_t": 15.02, "lag": 0.11},
+    {"n": 19, "label": "How's it made", "t_on": 16.033, "word": "how's", "word_t": 15.84, "lag": 0.19},
+    {"n": 20, "label": "Meet the team", "t_on": 16.533, "word": "meet", "word_t": 16.46, "lag": 0.07},
+    {"n": 21, "label": "Why so expensive?", "t_on": 17.267, "word": "why", "word_t": 17.0, "lag": 0.27},
+    {"n": 22, "label": "Back in stock", "t_on": 18.133, "word": "back", "word_t": 18.02, "lag": 0.11},
+    {"n": 23, "label": "Pure educational", "t_on": 18.8, "word": "pure", "word_t": 18.62, "lag": 0.18},
+    {"n": 24, "label": "Community highlight", "t_on": 19.6, "word": "community", "word_t": 19.46, "lag": 0.14},
+    {"n": 25, "label": "Internal brand update", "t_on": 20.367, "word": "internal", "word_t": 20.28, "lag": 0.09},
+    {"n": 26, "label": "Plain text FAQ", "t_on": 21.533, "word": "plain", "word_t": 21.42, "lag": 0.11},
+    {"n": 27, "label": "Why us", "t_on": 22.933, "word": "why", "word_t": 22.74, "lag": 0.19},
+    {"n": 28, "label": "As seen in", "t_on": 23.4, "word": "as", "word_t": 23.28, "lag": 0.12},
+    {"n": 29, "label": "Specific holiday", "t_on": 24.067, "word": "specific", "word_t": 23.82, "lag": 0.25}
+  ],
+  "list_timing": "29 items in 20.7 s (3.33-24.07); median gap between items 0.65 s (range 0.40-2.07; the 2.07 s one is the long 'single long form customer story'); lag label-vs-word median +0.07 s, range -0.28..+0.27 (hand-placed in the app: early in the first half, late in the second half - consistent with whisper drift too)",
+  "transitions": [
+    {"t": 2.333, "kind": "hard cut hook take -> list take; title off on the same frame"},
+    {"t": 25.6, "kind": "hard cut list take -> CTA take; list + thumbnail off, CTA text on, same frame"},
+    {"t": "3.1-24.07", "kind": "29 hard overlay swaps on locked footage (measure.json counted these as 29 'cuts' / 56 per min; the footage itself has only 2 cuts)"}
+  ],
+  "camera": {
+    "handheld": "no - phone propped: list take is locked off (<=0.4% W motion per 0.1 s); hook and CTA takes show 0.4-1.8% W per 0.1 s but that is mostly him and his hands moving (both hands are visible, so he is not holding the phone)",
+    "punch_ins": "none (no scaling; the hook/CTA vs list framing difference is a different seat position)",
+    "zoom": "none"
+  },
+  "sound": {
+    "music": "none (inter-word gaps fall to -41 to -50 dBFS)",
+    "sfx": "none - no pops on the 29 list swaps",
+    "voice": "phone mic, LUFS -14.3, 203 wpm, rapid list delivery"
+  },
+  "hook": {"0.0": "title '29 tested & proven non-discount emails' on from frame 0 over a close, centred shot; both hands gesturing", "0.17-2.3": "'29 non-discount emails to use for your brand.'", "first_3s": "title + number promise; at 3.1 s the empty 1-29 skeleton appears = visible progress bar the viewer wants to see filled", "device": "number in the title + list skeleton that fills on every word"},
+  "cta": {"25.6-30.97": "hard cut back to the close take; 'If you want the swipe file with all of those 29 examples, comment the word ZYN and I'll send over.' on-screen 'Comment 'ZYN' and I'll send you all the examples'; he shakes a ZYN tin (prop pun on the keyword)."},
+  "blender_notes": [
+    "Plate: two/three takes as image sequences on a 1080x1920 plane; no camera motion needed (propped phone).",
+    "Title + CTA: Text objects (Inter Display SemiBold, ~86 px / ~79 px, tracking -0.02, centred, white emission material, no shadow), baseline of line 1 ~290 px from top. Visibility: title frames 0-69, CTA frames 768-929.",
+    "List: one Text object for the '1.'-'29.' column (42 px, line spacing 45.5 px, left at x 150, top 200) visible from frame 93. 29 separate label Text objects at x ~205-230 (add 0-25 px random jitter to copy the hand placement), y = 200 + (n-1)*45.5 px, each with a single visibility keyframe at round(t_on*30): 100, 113, 125, 143, 157, 176, 194, 206, 223, 243, 265, 282, 305, 322, 340, 365, 427, 454, 481, 496, 518, 544, 564, 588, 611, 646, 688, 702, 722; all off at frame 768.",
+    "Thumbnails: 29 image planes (one per email screenshot), right column, width ~180-200 px for long emails, top ~80-170 px, square corners, no shadow; each visible from its label's frame to the next label's frame (the last to 768). Constant interpolation everywhere - no pop scale, no easing: the style is hard cuts on the word.",
+    "Optional upgrade (not in the reference): a 2-3 frame scale 0.9->1.0 pop would read smoother but would no longer match Tristan's native-app look."
+  ],
+  "open_questions": [
+    "Exact font: Instagram Sans vs SF Pro Display Semibold - the tight tracking and the '&' shape fit both.",
+    "Whether the label/thumbnail lag pattern (early in the first half, late in the second) is real or whisper drift; the burned-in timing is the ground truth (list_items.t_on).",
+    "Some thumbnail bboxes are visual estimates (only 2 measured to the pixel); sizes vary by email length."
+  ]
+}

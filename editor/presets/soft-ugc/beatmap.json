@@ -1,0 +1,16 @@
+{
+  "_locked": true,
+  "_about": "soft-ugc: the reference has NO graphics besides captions (layout analyst, 56 frames): no graphic beats at all; every beat is face.",
+  "maxGraphicsPerMin": 0,
+  "maxGraphicShare": 0,
+  "maxBareStretch": 600,
+  "_measured": {
+    "cuts": 36,
+    "cutsPerMin": 21.4,
+    "medianShot": 2.13,
+    "words": 306,
+    "wpm": 182,
+    "pausesPerMin": 0,
+    "speechShare": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_about": "glow-stack: the M30 glow-stack caption look: 4-12 words a block in staggered lines (left / right / centre, <= 940 px), the key word heaviest, uppercase, ~140 px, accent with a glow; fillers light 48-56 px white; words blur in as spoken, the block leaves together.",
+  "colors": {
+    "ink": "#FFFFFF",
+    "paper": "#0E0F12",
+    "accent": "#FFB23F",
+    "accent2": "#FF5A36",
+    "muted": "#C9CCD3"
+  },
+  "captions": {
+    "on": true,
+    "look": "glow-stack",
+    "position": "chin",
+    "enter": "blur",
+    "reveal": "word",
+    "stroke": 0,
+    "shadow": 16,
+    "color": "ink",
+    "emphColor": "accent",
+    "maxEmphasis": 1
+  }
+}

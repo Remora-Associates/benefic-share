@@ -1,0 +1,73 @@
+{
+ "ref": "ref-9",
+ "igId": "DfmQducCqJG",
+ "file": "reference/ref-9.mp4",
+ "duration": 33.44,
+ "fps": 60,
+ "resolution": "1440x2560 (px below also given scaled to 1080x1920)",
+ "layout": "B design split, design TOP (0-0.488), speaker BOTTOM (0.488-1.0), translucent label bar at the top of the speaker half; at 26.07 hard cut to a full-frame phone-mockup reveal on white (label gone).",
+ "topic": "re-designing an email for CAPHUNTERS: old email shown, then a Figma speed-build of a dark teal/lime Black Friday email, ending on the finished email scrolling inside an iPhone mockup.",
+ "method": "5 x 4 fps contact sheets (all read) + 10 fps strips 0-1.2 s (hook) and 25.8-28.2 s (reveal) + full-res frames at 0.05/1/15/26.5/28/31 s; seam and label from row-edge scans; label opacity solved from the box over a dark wall vs the lamp glow; per-half cut detection at 30 fps; scroll speed by row-profile cross-correlation. The transcript is song lyrics (music only, no voice).",
+ "geometry": {
+  "seam": {"y_frac": 0.4879, "y_px_1440x2560": 1249, "y_px_1080x1920": 937, "type": "hard edge, no divider"},
+  "design_half": "TOP 0-937 px (@1080x1920). Full-bleed crop of a Figma screen recording (dark UI #1E1E1E-#181818): email frame left/centre, a text 'copy doc' column of the brief beside it, Figma right Design panel (page colour '1E1E1E', 'MCP 1 connection') on the right, bottom tool bar at the very bottom of the half. Zoom level changes every cut.",
+  "speaker_half": "BOTTOM 937-1920. Locked-off desk shot, speaker centred behind a big monitor (face x~0.55, y~0.66 of frame), cap on, chin on hand, mostly still; lamp + mic arm upper left, rugby ball right; monitor back fills the lower ~40% of the half. One continuous shot 0-26.07 (no cuts in the bottom half).",
+  "label": {
+   "text": "re-designing an email for CAPHUNTERS",
+   "box_px_1440": {"x0": 39, "x1": 1400, "y0": 1269, "y1": 1424},
+   "box_px_1080x1920": {"x0": 29, "x1": 1050, "y0": 952, "y1": 1068, "w": 1021, "h": 116},
+   "box_frac": {"x0": 0.027, "x1": 0.972, "y0": 0.4957, "y1": 0.5563},
+   "position": "top edge 15 px (@1920) BELOW the seam: sits at the top of the speaker half, a thin strip of speaker footage shows between seam and box; centred x",
+   "radius_px": "0 (square corners)",
+   "fill": "black ~#090909 at ~74% opacity (box reads #1E1C1D over the grey wall and #494949 over the white lamp glow)",
+   "padding_px_1080": {"left": 28, "right": 27},
+   "text": {"colour": "#FFFFFF", "size": "glyph bbox incl. descender 72 px @2560 = 54 px @1920 -> cap ~40 px -> font ~56 px", "weight": "medium/semibold", "case": "lowercase sentence, brand name in caps", "tracking": "tight/negative", "font_guess": "Inter Medium / SF Pro Display Medium"}
+  },
+  "caption": "none",
+  "reveal_mockup": {"t": 26.07, "bg": "#FFFFFF full frame", "phone_bbox_frac": {"x0": 0.135, "x1": 0.872, "y0": 0.068, "y1": 0.922}, "phone_px_1080x1920": {"x0": 146, "x1": 942, "y0": 130, "y1": 1770}, "device": "black-bezel iPhone (Dynamic Island, 9:41 status bar, home indicator), soft grey drop shadow below"}
+ },
+ "palette": {"figma_ui": "#1E1E1E / #181818", "email_teal_dark": "#00323B (darkest bg ~#001E23)", "email_lime": "#D8DD63", "email_cream_cards": "~#F2F0E6", "old_email_orange": "~#F59A4A (old design)", "label_box": "#090909 @ ~74%", "label_text": "#FFFFFF", "reveal_bg": "#FFFFFF", "speaker_room": "dim warm grey #5A575B wall, near-black monitor"},
+ "type": {"label": "Inter-like medium, tight tracking (guess)", "design": "wide grotesque caps 'THE TONE SHIFT COLLECTION', condensed caps on buttons (part of the recording)"},
+ "shots": [
+  {"t0": 0.0, "t1": 1.63, "top": "OLD email (white bg, orange button, Spanish discount copy): frame 0 black/tiny, Figma zoom snap to fill 0.17-0.23, fast scroll down 0.6-1.1, zoom out 1.1", "bottom": "speaker at desk", "notes": "before state"},
+  {"t0": 1.63, "t1": 4.53, "top": "overview: old email small on the left, new blank frame, logo + colour swatches; zoom into the new frame header; CAPHUNTERS logo + teal '20% OFF ALL CAPS THIS NOVEMBER' bar placed", "bottom": "same shot", "notes": ""},
+  {"t0": 4.53, "t1": 9.0, "top": "hero photo (tattooed man in cap) placed; 'THE TONE SHIFT COLLECTION' typed, resized and recoloured; colour picker", "bottom": "same", "notes": ""},
+  {"t0": 9.0, "t1": 12.2, "top": "brief/copy doc beside the frame; body copy + lime 'SHOP TONE SHIFT' button", "bottom": "same", "notes": ""},
+  {"t0": 12.2, "t1": 18.0, "top": "three product cards (cap photos on cream) built: 'WOLF / SNAKE / IGUANA CIRCLE OF LIFE' + 'SHOP ...' buttons; overview zoom-outs", "bottom": "same", "notes": "run of exact 0.267 s cuts 16.57-17.9"},
+  {"t0": 18.0, "t1": 24.2, "top": "second hero (caps on a step-ladder), 'DON'T FORGET TO USE YOUR 20% OFF', 'BEFORE NOVEMBER ENDS', code box + two lime buttons", "bottom": "same", "notes": ""},
+  {"t0": 24.2, "t1": 26.07, "top": "trust-icon bar (24H SHIPPING / 100% SECURE PAYMENT / 30 DAYS RETURNS) + white footer with logo; quick compare with the old email", "bottom": "same", "notes": ""},
+  {"t0": 26.07, "t1": 33.44, "top": "FULL FRAME: white bg, iPhone mockup showing the finished email from the top; static 26.07-27.0, then three momentum scrolls (27.0-28.2, 29.2-30.1, 31.8-32.7) to the footer", "bottom": "(no split)", "notes": "label removed; ends on the footer"}
+ ],
+ "graphics": [
+  {"kind": "label bar 're-designing an email for CAPHUNTERS'", "t_in": 0.0, "t_out": 26.07, "landing": "present from frame 0", "anim": "none: no entrance; removed by the hard cut to the reveal"},
+  {"kind": "phone mockup", "t_in": 26.07, "t_out": 33.44, "landing": "hard cut", "anim": "device static; only the screen content scrolls"}
+ ],
+ "design_half": {
+  "mode": "sped-up Figma screen recording with jump cuts, before -> build (top to bottom) -> device reveal",
+  "cut_rate": "37 frame cuts in 33.4 s (66/min); intervals 0.27-3.2 s, typical 0.27-0.6 s; runs of exactly 0.267 s (8 frames @30) at 5.63-6.17 and 16.57-17.9; not locked to the beat (R 0.19)",
+  "zoom": "every few cuts a zoom-out to the whole canvas (old email + new frame side by side) as a progress/compare check",
+  "reveal_scroll": "inside the phone: smooth momentum scrolls, ~1.1-1.4 s each, ease-in ~0.4 s then long ease-out; peak 75-100 px/frame @30 fps (~2200-3000 px/s at 1920 scale), totals ~1500, ~1060, ~1110 px; vertical motion blur visible on the email content at peak speed; 1.0-1.6 s holds between scrolls",
+  "cursor": "Figma cursor, selection boxes, blue size badges, colour pickers visible in the build; no cursor in the reveal",
+  "swaps_per_second": "build ~1.1 cuts/s; reveal 3 scrolls in 7.4 s"
+ },
+ "transitions": [
+  {"t": 26.07, "kind": "hard cut from split to full-frame white phone reveal (both halves and label at once)"},
+  {"general": "all other changes are hard cuts in the top half only; bottom speaker shot is uncut"}
+ ],
+ "camera": "speaker: locked-off, no zoom, one take. Design: Figma viewport; reveal: static device, content scroll",
+ "sound": {"music": "music only (rap track; WhisperX transcribed the lyrics from 3.4 s). 0-2.4 s intro with hi-hats/filtered, full bass from ~2.4 s; vocals from 3.4 s", "sfx": "none seen", "loudness": "LUFS -14.1"},
+ "hook": {"0-3": "label from frame 0; the OLD email zooms to fill the top half and scrolls fast (0.2-1.1), zoom-out at 1.1, cut to the canvas overview at 1.63 - 'before' shown first", "audio_hook": "beat drops in at ~2.4 s"},
+ "cta": {"26.07-33.44": "payoff instead of CTA: finished email in an iPhone mockup on white, scrolled top to footer; no text CTA"},
+ "blender_notes": [
+  "Build section: same as ref-8 (video-texture plane or step-revealed section PNGs) with the label as a 74%-opacity black plane (1021x116 px, square) 15 px below the seam; white Inter-like text.",
+  "Reveal: white world (#FFFFFF background, Film > Filmic off / Standard view so white stays white). Phone = iPhone model or a 2D bezel PNG plane; screen = a long email texture plane masked by the screen shape (Boolean/mask or UV window).",
+  "Scroll = animate the email texture's UV offset (or the plane under a screen mask) by ~1000-1500 px over 33-42 frames @30 with ease-in 12 frames / ease-out 25 frames; add vector motion blur (shutter ~0.5) for the blur seen at peak speed; hold 30-48 frames between scrolls.",
+  "Soft contact shadow under the phone: shadow catcher plane or a blurred dark ellipse at ~15% opacity.",
+  "No 3D tilt was used - phone is flat-on and static; a slow tilt would be an addition, not the reference."
+ ],
+ "open_questions": [
+  "Whether the reveal is a real phone screen recording composited into a mockup (iOS momentum curve suggests yes) or an animated mockup tool (Rotato/Shots).",
+  "Speed-up factor of the build; the bottom speaker shot looks near real-time (very still).",
+  "Whether the label is native Instagram/TikTok text or burned in an editor."
+ ]
+}

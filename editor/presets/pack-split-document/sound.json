@@ -1,0 +1,10 @@
+{
+  "_about": "Pack: quiet SFX, no music.",
+  "sfx": {
+    "levelDb": -10,
+    "maxPerMin": 8
+  },
+  "music": {
+    "enabled": false
+  }
+}

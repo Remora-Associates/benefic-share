@@ -1,0 +1,1793 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 63.691,
+  "seconds": 30.7,
+  "words": [
+    {
+      "text": "entrepreneurship",
+      "start": 0.351,
+      "end": 0.932,
+      "p": 0.547,
+      "i": 0
+    },
+    {
+      "text": "and",
+      "start": 0.972,
+      "end": 1.052,
+      "p": 0.733,
+      "i": 1
+    },
+    {
+      "text": "business",
+      "start": 1.072,
+      "end": 1.372,
+      "p": 0.87,
+      "i": 2
+    },
+    {
+      "text": "is",
+      "start": 1.432,
+      "end": 1.512,
+      "p": 0.671,
+      "i": 3
+    },
+    {
+      "text": "full",
+      "start": 1.552,
+      "end": 1.752,
+      "p": 0.908,
+      "i": 4
+    },
+    {
+      "text": "of",
+      "start": 1.772,
+      "end": 1.852,
+      "p": 0.666,
+      "i": 5
+    },
+    {
+      "text": "loads",
+      "start": 1.952,
+      "end": 2.233,
+      "p": 0.904,
+      "i": 6
+    },
+    {
+      "text": "of",
+      "start": 2.293,
+      "end": 2.353,
+      "p": 0.754,
+      "i": 7
+    },
+    {
+      "text": "math",
+      "start": 2.373,
+      "end": 2.833,
+      "p": 0.608,
+      "i": 8
+    },
+    {
+      "text": "analogies",
+      "start": 3.313,
+      "end": 3.974,
+      "p": 0.758,
+      "i": 9
+    },
+    {
+      "text": "and",
+      "start": 4.014,
+      "end": 4.094,
+      "p": 0.896,
+      "i": 10
+    },
+    {
+      "text": "ways",
+      "start": 4.154,
+      "end": 4.354,
+      "p": 0.8,
+      "i": 11
+    },
+    {
+      "text": "of",
+      "start": 4.414,
+      "end": 4.474,
+      "p": 0.749,
+      "i": 12
+    },
+    {
+      "text": "putting",
+      "start": 4.514,
+      "end": 4.795,
+      "p": 0.904,
+      "i": 13
+    },
+    {
+      "text": "things",
+      "start": 4.835,
+      "end": 5.115,
+      "p": 0.862,
+      "i": 14
+    },
+    {
+      "text": "and",
+      "start": 5.175,
+      "end": 5.275,
+      "p": 0.827,
+      "i": 15
+    },
+    {
+      "text": "to",
+      "start": 5.295,
+      "end": 5.335,
+      "p": 0,
+      "i": 16
+    },
+    {
+      "text": "be",
+      "start": 5.615,
+      "end": 5.695,
+      "p": 0.295,
+      "i": 17
+    },
+    {
+      "text": "honest",
+      "start": 5.715,
+      "end": 5.915,
+      "p": 0.351,
+      "i": 18
+    },
+    {
+      "text": "a",
+      "start": 5.956,
+      "end": 5.996,
+      "p": 0.651,
+      "i": 19
+    },
+    {
+      "text": "load",
+      "start": 6.036,
+      "end": 6.156,
+      "p": 0.798,
+      "i": 20
+    },
+    {
+      "text": "of",
+      "start": 6.176,
+      "end": 6.216,
+      "p": 0.444,
+      "i": 21
+    },
+    {
+      "text": "them",
+      "start": 6.236,
+      "end": 6.376,
+      "p": 0.684,
+      "i": 22
+    },
+    {
+      "text": "are",
+      "start": 6.396,
+      "end": 6.876,
+      "p": 0.329,
+      "i": 23
+    },
+    {
+      "text": "just",
+      "start": 7.136,
+      "end": 7.297,
+      "p": 0.846,
+      "i": 24
+    },
+    {
+      "text": "rubbish",
+      "start": 7.377,
+      "end": 7.697,
+      "p": 0.909,
+      "i": 25
+    },
+    {
+      "text": "but",
+      "start": 7.797,
+      "end": 7.917,
+      "p": 0.841,
+      "i": 26
+    },
+    {
+      "text": "one",
+      "start": 8.037,
+      "end": 8.137,
+      "p": 0.795,
+      "i": 27
+    },
+    {
+      "text": "that's",
+      "start": 8.177,
+      "end": 8.377,
+      "p": 0.734,
+      "i": 28
+    },
+    {
+      "text": "really",
+      "start": 8.537,
+      "end": 8.858,
+      "p": 0.776,
+      "i": 29
+    },
+    {
+      "text": "stuck",
+      "start": 8.898,
+      "end": 9.138,
+      "p": 0.747,
+      "i": 30
+    },
+    {
+      "text": "with",
+      "start": 9.158,
+      "end": 9.278,
+      "p": 0.977,
+      "i": 31
+    },
+    {
+      "text": "me",
+      "start": 9.318,
+      "end": 9.478,
+      "p": 0.797,
+      "i": 32
+    },
+    {
+      "text": "and",
+      "start": 9.999,
+      "end": 10.079,
+      "p": 0.894,
+      "i": 33
+    },
+    {
+      "text": "i",
+      "start": 10.099,
+      "end": 10.179,
+      "p": 0.742,
+      "i": 34
+    },
+    {
+      "text": "read",
+      "start": 10.199,
+      "end": 10.319,
+      "p": 0.863,
+      "i": 35
+    },
+    {
+      "text": "about",
+      "start": 10.359,
+      "end": 10.539,
+      "p": 0.706,
+      "i": 36
+    },
+    {
+      "text": "it",
+      "start": 10.559,
+      "end": 10.619,
+      "p": 0.518,
+      "i": 37
+    },
+    {
+      "text": "right",
+      "start": 10.699,
+      "end": 10.859,
+      "p": 0.824,
+      "i": 38
+    },
+    {
+      "text": "at",
+      "start": 10.879,
+      "end": 10.919,
+      "p": 0.002,
+      "i": 39
+    },
+    {
+      "text": "the",
+      "start": 10.939,
+      "end": 11.019,
+      "p": 0.873,
+      "i": 40
+    },
+    {
+      "text": "start",
+      "start": 11.039,
+      "end": 11.24,
+      "p": 0.852,
+      "i": 41
+    },
+    {
+      "text": "of",
+      "start": 11.26,
+      "end": 11.3,
+      "p": 0.008,
+      "i": 42
+    },
+    {
+      "text": "my",
+      "start": 11.32,
+      "end": 11.4,
+      "p": 0.996,
+      "i": 43
+    },
+    {
+      "text": "journey",
+      "start": 11.44,
+      "end": 11.74,
+      "p": 0.835,
+      "i": 44
+    },
+    {
+      "text": "was",
+      "start": 12.14,
+      "end": 12.44,
+      "p": 0.873,
+      "i": 45
+    },
+    {
+      "text": "uh",
+      "start": 12.641,
+      "end": 12.781,
+      "p": 0.501,
+      "i": 46
+    },
+    {
+      "text": "the",
+      "start": 12.841,
+      "end": 12.921,
+      "p": 0.993,
+      "i": 47
+    },
+    {
+      "text": "platter",
+      "start": 13.061,
+      "end": 13.481,
+      "p": 0.737,
+      "i": 48
+    },
+    {
+      "text": "of",
+      "start": 13.501,
+      "end": 13.581,
+      "p": 0.665,
+      "i": 49
+    },
+    {
+      "text": "latent",
+      "start": 13.661,
+      "end": 14.002,
+      "p": 0.922,
+      "i": 50
+    },
+    {
+      "text": "potential",
+      "start": 14.022,
+      "end": 14.542,
+      "p": 0.915,
+      "i": 51
+    },
+    {
+      "text": "by",
+      "start": 14.622,
+      "end": 14.782,
+      "p": 0.884,
+      "i": 52
+    },
+    {
+      "text": "james",
+      "start": 14.862,
+      "end": 15.163,
+      "p": 0.722,
+      "i": 53
+    },
+    {
+      "text": "clear",
+      "start": 15.203,
+      "end": 15.483,
+      "p": 0.597,
+      "i": 54
+    },
+    {
+      "text": "i",
+      "start": 15.523,
+      "end": 15.563,
+      "p": 0.938,
+      "i": 55
+    },
+    {
+      "text": "don't",
+      "start": 15.603,
+      "end": 15.703,
+      "p": 0.996,
+      "i": 56
+    },
+    {
+      "text": "know",
+      "start": 15.743,
+      "end": 15.843,
+      "p": 0.973,
+      "i": 57
+    },
+    {
+      "text": "if",
+      "start": 15.863,
+      "end": 15.903,
+      "p": 0.01,
+      "i": 58
+    },
+    {
+      "text": "he",
+      "start": 15.923,
+      "end": 16.143,
+      "p": 0.855,
+      "i": 59
+    },
+    {
+      "text": "came",
+      "start": 16.504,
+      "end": 16.664,
+      "p": 0.892,
+      "i": 60
+    },
+    {
+      "text": "up",
+      "start": 16.704,
+      "end": 16.764,
+      "p": 0.782,
+      "i": 61
+    },
+    {
+      "text": "with",
+      "start": 16.784,
+      "end": 16.904,
+      "p": 0.852,
+      "i": 62
+    },
+    {
+      "text": "it",
+      "start": 16.944,
+      "end": 17.044,
+      "p": 0.692,
+      "i": 63
+    },
+    {
+      "text": "but",
+      "start": 17.064,
+      "end": 17.184,
+      "p": 0.483,
+      "i": 64
+    },
+    {
+      "text": "at",
+      "start": 17.204,
+      "end": 17.264,
+      "p": 0.898,
+      "i": 65
+    },
+    {
+      "text": "least",
+      "start": 17.284,
+      "end": 17.444,
+      "p": 0.796,
+      "i": 66
+    },
+    {
+      "text": "put",
+      "start": 17.464,
+      "end": 17.584,
+      "p": 0.74,
+      "i": 67
+    },
+    {
+      "text": "it",
+      "start": 17.604,
+      "end": 17.644,
+      "p": 0.414,
+      "i": 68
+    },
+    {
+      "text": "in",
+      "start": 17.664,
+      "end": 17.724,
+      "p": 0.742,
+      "i": 69
+    },
+    {
+      "text": "the",
+      "start": 17.744,
+      "end": 17.805,
+      "p": 0.988,
+      "i": 70
+    },
+    {
+      "text": "spotlight",
+      "start": 17.845,
+      "end": 18.225,
+      "p": 0.898,
+      "i": 71
+    },
+    {
+      "text": "And",
+      "start": 18.505,
+      "end": 18.605,
+      "p": 0.764,
+      "i": 72
+    },
+    {
+      "text": "this",
+      "start": 18.625,
+      "end": 18.765,
+      "p": 0.914,
+      "i": 73
+    },
+    {
+      "text": "is",
+      "start": 18.825,
+      "end": 18.925,
+      "p": 0.62,
+      "i": 74
+    },
+    {
+      "text": "the",
+      "start": 18.985,
+      "end": 19.086,
+      "p": 0.743,
+      "i": 75
+    },
+    {
+      "text": "idea",
+      "start": 19.146,
+      "end": 19.346,
+      "p": 0.935,
+      "i": 76
+    },
+    {
+      "text": "of",
+      "start": 19.386,
+      "end": 19.426,
+      "p": 0.996,
+      "i": 77
+    },
+    {
+      "text": "when",
+      "start": 19.466,
+      "end": 19.586,
+      "p": 0.844,
+      "i": 78
+    },
+    {
+      "text": "you",
+      "start": 19.606,
+      "end": 19.746,
+      "p": 0.93,
+      "i": 79
+    },
+    {
+      "text": "start",
+      "start": 19.786,
+      "end": 20.066,
+      "p": 0.898,
+      "i": 80
+    },
+    {
+      "text": "something,",
+      "start": 20.086,
+      "end": 20.467,
+      "p": 0.647,
+      "i": 81
+    },
+    {
+      "text": "you",
+      "start": 20.487,
+      "end": 20.607,
+      "p": 0.978,
+      "i": 82
+    },
+    {
+      "text": "think",
+      "start": 20.647,
+      "end": 20.807,
+      "p": 0.435,
+      "i": 83
+    },
+    {
+      "text": "you're",
+      "start": 20.847,
+      "end": 21.007,
+      "p": 0.223,
+      "i": 84
+    },
+    {
+      "text": "going",
+      "start": 21.027,
+      "end": 21.127,
+      "p": 0.033,
+      "i": 85
+    },
+    {
+      "text": "to",
+      "start": 21.147,
+      "end": 21.187,
+      "p": 0.091,
+      "i": 86
+    },
+    {
+      "text": "see",
+      "start": 21.227,
+      "end": 21.307,
+      "p": 0.285,
+      "i": 87
+    },
+    {
+      "text": "success",
+      "start": 21.347,
+      "end": 21.708,
+      "p": 0.888,
+      "i": 88
+    },
+    {
+      "text": "really",
+      "start": 21.748,
+      "end": 21.928,
+      "p": 0.894,
+      "i": 89
+    },
+    {
+      "text": "quickly.",
+      "start": 21.968,
+      "end": 22.348,
+      "p": 0.875,
+      "i": 90
+    },
+    {
+      "text": "And",
+      "start": 23.049,
+      "end": 23.249,
+      "p": 0.722,
+      "i": 91
+    },
+    {
+      "text": "it's",
+      "start": 24.01,
+      "end": 24.11,
+      "p": 0.904,
+      "i": 92
+    },
+    {
+      "text": "like",
+      "start": 24.13,
+      "end": 24.25,
+      "p": 0.893,
+      "i": 93
+    },
+    {
+      "text": "an",
+      "start": 24.27,
+      "end": 24.33,
+      "p": 0.754,
+      "i": 94
+    },
+    {
+      "text": "exponential",
+      "start": 24.49,
+      "end": 25.151,
+      "p": 0.904,
+      "i": 95
+    },
+    {
+      "text": "curve",
+      "start": 25.211,
+      "end": 25.611,
+      "p": 0.823,
+      "i": 96
+    },
+    {
+      "text": "where",
+      "start": 26.031,
+      "end": 26.171,
+      "p": 0.961,
+      "i": 97
+    },
+    {
+      "text": "you",
+      "start": 26.211,
+      "end": 26.352,
+      "p": 0.869,
+      "i": 98
+    },
+    {
+      "text": "sit",
+      "start": 26.432,
+      "end": 26.652,
+      "p": 0.811,
+      "i": 99
+    },
+    {
+      "text": "in",
+      "start": 26.732,
+      "end": 26.792,
+      "p": 0.97,
+      "i": 100
+    },
+    {
+      "text": "the",
+      "start": 26.832,
+      "end": 26.912,
+      "p": 0.804,
+      "i": 101
+    },
+    {
+      "text": "valley",
+      "start": 26.992,
+      "end": 27.252,
+      "p": 0.962,
+      "i": 102
+    },
+    {
+      "text": "of",
+      "start": 27.272,
+      "end": 27.332,
+      "p": 0.749,
+      "i": 103
+    },
+    {
+      "text": "disappointment",
+      "start": 27.392,
+      "end": 27.993,
+      "p": 0.875,
+      "i": 104
+    },
+    {
+      "text": "before",
+      "start": 28.333,
+      "end": 28.653,
+      "p": 0.907,
+      "i": 105
+    },
+    {
+      "text": "you",
+      "start": 28.693,
+      "end": 28.794,
+      "p": 0.932,
+      "i": 106
+    },
+    {
+      "text": "see",
+      "start": 28.814,
+      "end": 28.974,
+      "p": 0.849,
+      "i": 107
+    },
+    {
+      "text": "success.",
+      "start": 29.014,
+      "end": 29.474,
+      "p": 0.834,
+      "i": 108
+    },
+    {
+      "text": "And",
+      "start": 29.774,
+      "end": 29.854,
+      "p": 0.856,
+      "i": 109
+    },
+    {
+      "text": "then",
+      "start": 29.874,
+      "end": 29.954,
+      "p": 0.94,
+      "i": 110
+    },
+    {
+      "text": "when",
+      "start": 29.995,
+      "end": 30.095,
+      "p": 0.876,
+      "i": 111
+    },
+    {
+      "text": "you",
+      "start": 30.115,
+      "end": 30.235,
+      "p": 0.94,
+      "i": 112
+    },
+    {
+      "text": "come",
+      "start": 30.275,
+      "end": 30.435,
+      "p": 0.982,
+      "i": 113
+    },
+    {
+      "text": "to",
+      "start": 30.475,
+      "end": 30.555,
+      "p": 0.742,
+      "i": 114
+    },
+    {
+      "text": "the",
+      "start": 30.575,
+      "end": 30.655,
+      "p": 0.833,
+      "i": 115
+    },
+    {
+      "text": "end",
+      "start": 30.715,
+      "end": 30.835,
+      "p": 0.929,
+      "i": 116
+    },
+    {
+      "text": "of",
+      "start": 30.875,
+      "end": 30.915,
+      "p": 0.998,
+      "i": 117
+    },
+    {
+      "text": "that,",
+      "start": 30.955,
+      "end": 31.155,
+      "p": 0.793,
+      "i": 118
+    },
+    {
+      "text": "that's",
+      "start": 31.536,
+      "end": 31.716,
+      "p": 0.895,
+      "i": 119
+    },
+    {
+      "text": "when",
+      "start": 31.736,
+      "end": 31.836,
+      "p": 0.894,
+      "i": 120
+    },
+    {
+      "text": "your",
+      "start": 31.856,
+      "end": 31.976,
+      "p": 0.756,
+      "i": 121
+    },
+    {
+      "text": "success",
+      "start": 31.996,
+      "end": 32.356,
+      "p": 0.813,
+      "i": 122
+    },
+    {
+      "text": "really",
+      "start": 32.417,
+      "end": 32.617,
+      "p": 0.79,
+      "i": 123
+    },
+    {
+      "text": "starts",
+      "start": 32.637,
+      "end": 32.837,
+      "p": 0.673,
+      "i": 124
+    },
+    {
+      "text": "to",
+      "start": 32.857,
+      "end": 32.937,
+      "p": 0.758,
+      "i": 125
+    },
+    {
+      "text": "compound",
+      "start": 32.977,
+      "end": 33.357,
+      "p": 0.902,
+      "i": 126
+    },
+    {
+      "text": "and",
+      "start": 33.397,
+      "end": 33.477,
+      "p": 0.883,
+      "i": 127
+    },
+    {
+      "text": "grow.",
+      "start": 33.517,
+      "end": 33.818,
+      "p": 0.907,
+      "i": 128
+    },
+    {
+      "text": "And",
+      "start": 34.118,
+      "end": 34.198,
+      "p": 0.858,
+      "i": 129
+    },
+    {
+      "text": "the",
+      "start": 34.238,
+      "end": 34.318,
+      "p": 0.835,
+      "i": 130
+    },
+    {
+      "text": "sad",
+      "start": 34.338,
+      "end": 34.498,
+      "p": 0.856,
+      "i": 131
+    },
+    {
+      "text": "thing",
+      "start": 34.518,
+      "end": 34.658,
+      "p": 0.586,
+      "i": 132
+    },
+    {
+      "text": "is",
+      "start": 34.698,
+      "end": 34.839,
+      "p": 0.615,
+      "i": 133
+    },
+    {
+      "text": "most",
+      "start": 34.919,
+      "end": 35.079,
+      "p": 0.863,
+      "i": 134
+    },
+    {
+      "text": "people",
+      "start": 35.119,
+      "end": 35.379,
+      "p": 0.782,
+      "i": 135
+    },
+    {
+      "text": "don't",
+      "start": 35.499,
+      "end": 35.699,
+      "p": 0.753,
+      "i": 136
+    },
+    {
+      "text": "get",
+      "start": 35.739,
+      "end": 35.879,
+      "p": 0.809,
+      "i": 137
+    },
+    {
+      "text": "to",
+      "start": 35.899,
+      "end": 35.939,
+      "p": 0.016,
+      "i": 138
+    },
+    {
+      "text": "the",
+      "start": 35.979,
+      "end": 36.08,
+      "p": 0.667,
+      "i": 139
+    },
+    {
+      "text": "end",
+      "start": 36.18,
+      "end": 36.34,
+      "p": 0.877,
+      "i": 140
+    },
+    {
+      "text": "of",
+      "start": 36.38,
+      "end": 36.44,
+      "p": 0.733,
+      "i": 141
+    },
+    {
+      "text": "the",
+      "start": 36.46,
+      "end": 36.52,
+      "p": 0.947,
+      "i": 142
+    },
+    {
+      "text": "valley",
+      "start": 36.54,
+      "end": 36.88,
+      "p": 0.736,
+      "i": 143
+    },
+    {
+      "text": "of",
+      "start": 37,
+      "end": 37.1,
+      "p": 0.786,
+      "i": 144
+    },
+    {
+      "text": "disappointment.",
+      "start": 37.14,
+      "end": 37.641,
+      "p": 0.949,
+      "i": 145
+    },
+    {
+      "text": "They",
+      "start": 37.681,
+      "end": 37.821,
+      "p": 0.827,
+      "i": 146
+    },
+    {
+      "text": "give",
+      "start": 37.841,
+      "end": 37.981,
+      "p": 0.833,
+      "i": 147
+    },
+    {
+      "text": "up",
+      "start": 38.081,
+      "end": 38.181,
+      "p": 0.841,
+      "i": 148
+    },
+    {
+      "text": "because",
+      "start": 38.261,
+      "end": 38.602,
+      "p": 0.816,
+      "i": 149
+    },
+    {
+      "text": "it's",
+      "start": 39.022,
+      "end": 39.142,
+      "p": 0.814,
+      "i": 150
+    },
+    {
+      "text": "gotten",
+      "start": 39.162,
+      "end": 39.442,
+      "p": 0.716,
+      "i": 151
+    },
+    {
+      "text": "like",
+      "start": 39.462,
+      "end": 39.582,
+      "p": 0.295,
+      "i": 152
+    },
+    {
+      "text": "you",
+      "start": 39.602,
+      "end": 39.703,
+      "p": 0.913,
+      "i": 153
+    },
+    {
+      "text": "start",
+      "start": 39.863,
+      "end": 40.063,
+      "p": 0.816,
+      "i": 154
+    },
+    {
+      "text": "a",
+      "start": 40.083,
+      "end": 40.103,
+      "p": 0.575,
+      "i": 155
+    },
+    {
+      "text": "new",
+      "start": 40.123,
+      "end": 40.223,
+      "p": 0.309,
+      "i": 156
+    },
+    {
+      "text": "business,",
+      "start": 40.243,
+      "end": 40.523,
+      "p": 0.783,
+      "i": 157
+    },
+    {
+      "text": "you're",
+      "start": 40.543,
+      "end": 40.663,
+      "p": 0.499,
+      "i": 158
+    },
+    {
+      "text": "really",
+      "start": 40.683,
+      "end": 40.803,
+      "p": 0.172,
+      "i": 159
+    },
+    {
+      "text": "excited",
+      "start": 40.823,
+      "end": 41.144,
+      "p": 0.803,
+      "i": 160
+    },
+    {
+      "text": "and",
+      "start": 41.184,
+      "end": 41.244,
+      "p": 0.963,
+      "i": 161
+    },
+    {
+      "text": "you",
+      "start": 41.264,
+      "end": 41.324,
+      "p": 0.985,
+      "i": 162
+    },
+    {
+      "text": "think",
+      "start": 41.344,
+      "end": 41.444,
+      "p": 0.988,
+      "i": 163
+    },
+    {
+      "text": "it's",
+      "start": 41.464,
+      "end": 41.544,
+      "p": 0.05,
+      "i": 164
+    },
+    {
+      "text": "going",
+      "start": 41.564,
+      "end": 41.664,
+      "p": 0.2,
+      "i": 165
+    },
+    {
+      "text": "to",
+      "start": 41.684,
+      "end": 41.724,
+      "p": 0,
+      "i": 166
+    },
+    {
+      "text": "be",
+      "start": 41.744,
+      "end": 41.784,
+      "p": 0,
+      "i": 167
+    },
+    {
+      "text": "amazing.",
+      "start": 41.804,
+      "end": 42.125,
+      "p": 0.843,
+      "i": 168
+    },
+    {
+      "text": "But",
+      "start": 43.045,
+      "end": 43.106,
+      "p": 0.371,
+      "i": 169
+    },
+    {
+      "text": "then",
+      "start": 43.126,
+      "end": 43.226,
+      "p": 0.654,
+      "i": 170
+    },
+    {
+      "text": "it's",
+      "start": 43.266,
+      "end": 43.406,
+      "p": 0.715,
+      "i": 171
+    },
+    {
+      "text": "not",
+      "start": 43.486,
+      "end": 43.686,
+      "p": 0.911,
+      "i": 172
+    },
+    {
+      "text": "and",
+      "start": 43.827,
+      "end": 43.907,
+      "p": 0.932,
+      "i": 173
+    },
+    {
+      "text": "you've",
+      "start": 43.927,
+      "end": 44.047,
+      "p": 0.511,
+      "i": 174
+    },
+    {
+      "text": "got",
+      "start": 44.067,
+      "end": 44.127,
+      "p": 0.407,
+      "i": 175
+    },
+    {
+      "text": "to",
+      "start": 44.147,
+      "end": 44.187,
+      "p": 0.002,
+      "i": 176
+    },
+    {
+      "text": "work",
+      "start": 44.207,
+      "end": 44.347,
+      "p": 0.867,
+      "i": 177
+    },
+    {
+      "text": "really",
+      "start": 44.388,
+      "end": 44.568,
+      "p": 0.734,
+      "i": 178
+    },
+    {
+      "text": "hard.",
+      "start": 44.588,
+      "end": 44.788,
+      "p": 0.895,
+      "i": 179
+    },
+    {
+      "text": "And",
+      "start": 45.008,
+      "end": 45.089,
+      "p": 0.959,
+      "i": 180
+    },
+    {
+      "text": "whenever",
+      "start": 45.129,
+      "end": 45.409,
+      "p": 0.932,
+      "i": 181
+    },
+    {
+      "text": "I'm",
+      "start": 45.449,
+      "end": 45.549,
+      "p": 0.839,
+      "i": 182
+    },
+    {
+      "text": "not",
+      "start": 45.589,
+      "end": 45.71,
+      "p": 0.869,
+      "i": 183
+    },
+    {
+      "text": "seeing",
+      "start": 45.75,
+      "end": 46.01,
+      "p": 0.872,
+      "i": 184
+    },
+    {
+      "text": "progress",
+      "start": 46.05,
+      "end": 46.431,
+      "p": 0.92,
+      "i": 185
+    },
+    {
+      "text": "in",
+      "start": 46.471,
+      "end": 46.551,
+      "p": 0.724,
+      "i": 186
+    },
+    {
+      "text": "something,",
+      "start": 46.571,
+      "end": 46.911,
+      "p": 0.921,
+      "i": 187
+    },
+    {
+      "text": "this",
+      "start": 47.512,
+      "end": 47.693,
+      "p": 0.922,
+      "i": 188
+    },
+    {
+      "text": "just",
+      "start": 47.753,
+      "end": 47.973,
+      "p": 0.835,
+      "i": 189
+    },
+    {
+      "text": "keeps",
+      "start": 48.173,
+      "end": 48.474,
+      "p": 0.803,
+      "i": 190
+    },
+    {
+      "text": "me",
+      "start": 48.554,
+      "end": 48.774,
+      "p": 0.96,
+      "i": 191
+    },
+    {
+      "text": "accountable",
+      "start": 48.954,
+      "end": 49.475,
+      "p": 0.923,
+      "i": 192
+    },
+    {
+      "text": "to",
+      "start": 49.535,
+      "end": 49.636,
+      "p": 0.988,
+      "i": 193
+    },
+    {
+      "text": "sticking",
+      "start": 49.696,
+      "end": 50.016,
+      "p": 0.766,
+      "i": 194
+    },
+    {
+      "text": "with",
+      "start": 50.056,
+      "end": 50.176,
+      "p": 0.942,
+      "i": 195
+    },
+    {
+      "text": "it",
+      "start": 50.256,
+      "end": 50.337,
+      "p": 0.726,
+      "i": 196
+    },
+    {
+      "text": "and",
+      "start": 50.837,
+      "end": 50.978,
+      "p": 0.622,
+      "i": 197
+    },
+    {
+      "text": "putting",
+      "start": 51.118,
+      "end": 51.338,
+      "p": 0.537,
+      "i": 198
+    },
+    {
+      "text": "in",
+      "start": 51.358,
+      "end": 51.438,
+      "p": 0.82,
+      "i": 199
+    },
+    {
+      "text": "the",
+      "start": 51.458,
+      "end": 51.538,
+      "p": 0.858,
+      "i": 200
+    },
+    {
+      "text": "inputs.",
+      "start": 51.578,
+      "end": 51.999,
+      "p": 0.781,
+      "i": 201
+    },
+    {
+      "text": "And",
+      "start": 52.86,
+      "end": 53.021,
+      "p": 0.619,
+      "i": 202
+    },
+    {
+      "text": "I",
+      "start": 53.161,
+      "end": 53.221,
+      "p": 0.997,
+      "i": 203
+    },
+    {
+      "text": "know",
+      "start": 53.281,
+      "end": 53.521,
+      "p": 0.821,
+      "i": 204
+    },
+    {
+      "text": "that",
+      "start": 53.562,
+      "end": 53.782,
+      "p": 0.76,
+      "i": 205
+    },
+    {
+      "text": "if",
+      "start": 54.483,
+      "end": 54.563,
+      "p": 0.837,
+      "i": 206
+    },
+    {
+      "text": "I",
+      "start": 54.603,
+      "end": 54.663,
+      "p": 0.944,
+      "i": 207
+    },
+    {
+      "text": "keep",
+      "start": 54.703,
+      "end": 54.884,
+      "p": 0.962,
+      "i": 208
+    },
+    {
+      "text": "trying,",
+      "start": 54.944,
+      "end": 55.284,
+      "p": 0.809,
+      "i": 209
+    },
+    {
+      "text": "keep",
+      "start": 55.344,
+      "end": 55.484,
+      "p": 0.968,
+      "i": 210
+    },
+    {
+      "text": "testing",
+      "start": 55.525,
+      "end": 55.845,
+      "p": 0.749,
+      "i": 211
+    },
+    {
+      "text": "new",
+      "start": 55.865,
+      "end": 55.965,
+      "p": 0.347,
+      "i": 212
+    },
+    {
+      "text": "stuff,",
+      "start": 55.985,
+      "end": 56.266,
+      "p": 0.883,
+      "i": 213
+    },
+    {
+      "text": "something",
+      "start": 57.027,
+      "end": 57.327,
+      "p": 0.81,
+      "i": 214
+    },
+    {
+      "text": "good",
+      "start": 57.367,
+      "end": 57.488,
+      "p": 0.999,
+      "i": 215
+    },
+    {
+      "text": "will",
+      "start": 57.528,
+      "end": 57.668,
+      "p": 0.94,
+      "i": 216
+    },
+    {
+      "text": "come",
+      "start": 57.708,
+      "end": 57.828,
+      "p": 0.85,
+      "i": 217
+    },
+    {
+      "text": "of",
+      "start": 57.868,
+      "end": 57.928,
+      "p": 0.768,
+      "i": 218
+    },
+    {
+      "text": "it.",
+      "start": 57.988,
+      "end": 58.068,
+      "p": 0.828,
+      "i": 219
+    },
+    {
+      "text": "Definitely",
+      "start": 58.189,
+      "end": 58.529,
+      "p": 0.788,
+      "i": 220
+    },
+    {
+      "text": "a",
+      "start": 58.549,
+      "end": 58.589,
+      "p": 0.5,
+      "i": 221
+    },
+    {
+      "text": "very",
+      "start": 58.629,
+      "end": 58.87,
+      "p": 0.883,
+      "i": 222
+    },
+    {
+      "text": "useful",
+      "start": 59.05,
+      "end": 59.35,
+      "p": 0.825,
+      "i": 223
+    },
+    {
+      "text": "nugget",
+      "start": 59.41,
+      "end": 59.671,
+      "p": 0.939,
+      "i": 224
+    },
+    {
+      "text": "to",
+      "start": 59.711,
+      "end": 59.791,
+      "p": 0.828,
+      "i": 225
+    },
+    {
+      "text": "have",
+      "start": 59.831,
+      "end": 60.011,
+      "p": 0.646,
+      "i": 226
+    },
+    {
+      "text": "in",
+      "start": 60.031,
+      "end": 60.091,
+      "p": 0.728,
+      "i": 227
+    },
+    {
+      "text": "the",
+      "start": 60.112,
+      "end": 60.172,
+      "p": 0.915,
+      "i": 228
+    },
+    {
+      "text": "back",
+      "start": 60.192,
+      "end": 60.332,
+      "p": 0.907,
+      "i": 229
+    },
+    {
+      "text": "of",
+      "start": 60.352,
+      "end": 60.392,
+      "p": 0.836,
+      "i": 230
+    },
+    {
+      "text": "the",
+      "start": 60.412,
+      "end": 60.472,
+      "p": 0.939,
+      "i": 231
+    },
+    {
+      "text": "mind",
+      "start": 60.512,
+      "end": 60.813,
+      "p": 0.838,
+      "i": 232
+    },
+    {
+      "text": "when",
+      "start": 61.594,
+      "end": 61.834,
+      "p": 0.893,
+      "i": 233
+    },
+    {
+      "text": "maybe",
+      "start": 62.275,
+      "end": 62.495,
+      "p": 0.915,
+      "i": 234
+    },
+    {
+      "text": "things",
+      "start": 62.515,
+      "end": 62.695,
+      "p": 0.857,
+      "i": 235
+    },
+    {
+      "text": "aren't",
+      "start": 62.756,
+      "end": 62.876,
+      "p": 0.168,
+      "i": 236
+    },
+    {
+      "text": "quite",
+      "start": 62.916,
+      "end": 63.096,
+      "p": 0.894,
+      "i": 237
+    },
+    {
+      "text": "going",
+      "start": 63.136,
+      "end": 63.336,
+      "p": 0.776,
+      "i": 238
+    },
+    {
+      "text": "your",
+      "start": 63.356,
+      "end": 63.497,
+      "p": 0.844,
+      "i": 239
+    },
+    {
+      "text": "way.",
+      "start": 63.537,
+      "end": 63.677,
+      "p": 0.942,
+      "i": 240
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.351,
+      "end": 18.225,
+      "text": "entrepreneurship and business is full of loads of math analogies and ways of putting things and to be honest a load of them are just rubbish but one that's really stuck with me and i read about it right at the start of my journey was uh the platter of latent potential by james clear i don't know if he came up with it but at least put it in the spotlight",
+      "words": [
+        0,
+        71
+      ]
+    },
+    {
+      "start": 18.505,
+      "end": 22.348,
+      "text": "And this is the idea of when you start something, you think you're going to see success really quickly.",
+      "words": [
+        72,
+        90
+      ]
+    },
+    {
+      "start": 23.049,
+      "end": 29.474,
+      "text": "And it's like an exponential curve where you sit in the valley of disappointment before you see success.",
+      "words": [
+        91,
+        108
+      ]
+    },
+    {
+      "start": 29.774,
+      "end": 33.818,
+      "text": "And then when you come to the end of that, that's when your success really starts to compound and grow.",
+      "words": [
+        109,
+        128
+      ]
+    },
+    {
+      "start": 34.118,
+      "end": 37.641,
+      "text": "And the sad thing is most people don't get to the end of the valley of disappointment.",
+      "words": [
+        129,
+        145
+      ]
+    },
+    {
+      "start": 37.681,
+      "end": 42.125,
+      "text": "They give up because it's gotten like you start a new business, you're really excited and you think it's going to be amazing.",
+      "words": [
+        146,
+        168
+      ]
+    },
+    {
+      "start": 43.045,
+      "end": 44.788,
+      "text": "But then it's not and you've got to work really hard.",
+      "words": [
+        169,
+        179
+      ]
+    },
+    {
+      "start": 45.008,
+      "end": 51.999,
+      "text": "And whenever I'm not seeing progress in something, this just keeps me accountable to sticking with it and putting in the inputs.",
+      "words": [
+        180,
+        201
+      ]
+    },
+    {
+      "start": 52.86,
+      "end": 58.068,
+      "text": "And I know that if I keep trying, keep testing new stuff, something good will come of it.",
+      "words": [
+        202,
+        219
+      ]
+    },
+    {
+      "start": 58.189,
+      "end": 63.677,
+      "text": "Definitely a very useful nugget to have in the back of the mind when maybe things aren't quite going your way.",
+      "words": [
+        220,
+        240
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-11.mp4",
+  "size": 24575853
+}

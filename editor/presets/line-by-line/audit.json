@@ -1,0 +1,10 @@
+{
+  "_about": "line-by-line gates (the builder refuses otherwise): EVERY visible join hidden (a framing change, a card edge on it, or under a card / B-roll); off the face by 1.5 s; never the same treatment 3 times in a row; every state holds 0.5 s.",
+  "gates": true,
+  "firstSwitch": 1.5,
+  "minHold": 0.5,
+  "sameKindMax": 2,
+  "joins": "must",
+  "textOffFace": true,
+  "coverage": true
+}

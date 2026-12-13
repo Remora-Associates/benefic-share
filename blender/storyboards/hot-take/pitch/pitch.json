@@ -1,0 +1,162 @@
+{
+ "id": "hot-take-opener",
+ "title": "Hot Take opener (Blender preview stills)",
+ "aspect": "9:16",
+ "captionLines": 3,
+ "request": "v2 follows the paper-burn reference: HOT / TAKE in cream paper burns IN from a few spots, holds, then a scorch mark starts on one letter and holes spread across the words from several points (organic edges, thin orange ember line, brown scorch halo), sparks float up, and it ends on an empty frame.\nNotes: From the reference: burn-in reveal, holes from several seeds instead of a bottom-up wipe, a thin ember line with a scorch halo, sparks, cream paper on dark.Your call: the reference has almost no flames or smoke, and v2 follows that (the fire sim is still in, but faint). If you want visible flames and a smoke trail at the end as first described, I'll turn them back up.Still rough: font is a placeholder (Arial Black); the sparks are small at preview size.",
+ "briefBullets": [],
+ "shots": [
+  {
+   "id": "burn-in",
+   "title": "Burn in",
+   "image": "frames/01.jpg",
+   "caption": "The words burn into existence from four spots at once; each hole grows outward with a glowing ember edge until the words are whole.",
+   "animate": "The words burn into existence from four spots at once; each hole grows outward with a glowing ember edge until the words are whole.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "The words burn into existence from four spots at once; each hole grows outward with a glowing ember edge until the words are whole."
+    },
+    {
+     "label": "Timing",
+     "text": "f1-22 / 0-0.7 s"
+    }
+   ],
+   "length": 0.5,
+   "t": 0.25
+  },
+  {
+   "id": "hero-read",
+   "title": "Hero read",
+   "image": "frames/02.jpg",
+   "caption": "Clean cream paper, fully readable. Very slow push in.",
+   "animate": "Clean cream paper, fully readable. Very slow push in.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "Clean cream paper, fully readable. Very slow push in."
+    },
+    {
+     "label": "Timing",
+     "text": "f22-40 / 0.7-1.3 s"
+    }
+   ],
+   "length": 0.5,
+   "t": 0.75
+  },
+  {
+   "id": "scorch",
+   "title": "Scorch",
+   "image": "frames/03.jpg",
+   "caption": "A brown scorch mark spreads on the A of TAKE, then a hole opens with a glowing edge.",
+   "animate": "A brown scorch mark spreads on the A of TAKE, then a hole opens with a glowing edge.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "A brown scorch mark spreads on the A of TAKE, then a hole opens with a glowing edge."
+    },
+    {
+     "label": "Timing",
+     "text": "f40-50 / 1.3-1.7 s"
+    }
+   ],
+   "length": 0.5,
+   "t": 1.25
+  },
+  {
+   "id": "catch",
+   "title": "Catch",
+   "image": "frames/04.jpg",
+   "caption": "New burn spots start on HOT and the outer letters. Sparks lift off the edges.",
+   "animate": "New burn spots start on HOT and the outer letters. Sparks lift off the edges.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "New burn spots start on HOT and the outer letters. Sparks lift off the edges."
+    },
+    {
+     "label": "Timing",
+     "text": "f50-62 / 1.7-2.1 s"
+    }
+   ],
+   "length": 0.5,
+   "t": 1.75
+  },
+  {
+   "id": "spread",
+   "title": "Spread",
+   "image": "frames/05.jpg",
+   "caption": "The holes race outward (slow start, then faster), scorched brown just inside the ember line.",
+   "animate": "The holes race outward (slow start, then faster), scorched brown just inside the ember line.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "The holes race outward (slow start, then faster), scorched brown just inside the ember line."
+    },
+    {
+     "label": "Timing",
+     "text": "f62-74 / 2.1-2.5 s"
+    }
+   ],
+   "length": 0.5,
+   "t": 2.25
+  },
+  {
+   "id": "last-scraps",
+   "title": "Last scraps",
+   "image": "frames/06.jpg",
+   "caption": "Only scraps of letters are left, edges glowing, sparks thick in the air.",
+   "animate": "Only scraps of letters are left, edges glowing, sparks thick in the air.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "Only scraps of letters are left, edges glowing, sparks thick in the air."
+    },
+    {
+     "label": "Timing",
+     "text": "f74-86 / 2.5-2.9 s"
+    }
+   ],
+   "length": 0.5,
+   "t": 2.75
+  },
+  {
+   "id": "ash",
+   "title": "Ash",
+   "image": "frames/07.jpg",
+   "caption": "The paper is gone; the last sparks drift up and wink out, with a faint wisp of smoke.",
+   "animate": "The paper is gone; the last sparks drift up and wink out, with a faint wisp of smoke.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "The paper is gone; the last sparks drift up and wink out, with a faint wisp of smoke."
+    },
+    {
+     "label": "Timing",
+     "text": "f86-98 / 2.9-3.3 s"
+    }
+   ],
+   "length": 0.5,
+   "t": 3.25
+  },
+  {
+   "id": "clear",
+   "title": "Clear",
+   "image": "frames/08.jpg",
+   "caption": "Empty frame, so the talking head takes over.",
+   "animate": "Empty frame, so the talking head takes over.",
+   "bullets": [
+    {
+     "label": "See",
+     "text": "Empty frame, so the talking head takes over."
+    },
+    {
+     "label": "Timing",
+     "text": "f98-120 / 3.3-4.0 s"
+    }
+   ],
+   "length": 0.5,
+   "t": 3.75
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+  "ref": "ref-3",
+  "file": "kallaway-Dd6KLqMRXjQ.mp4",
+  "duration": 99.97,
+  "fps": 29.97,
+  "topic": "The 6 best video formats for boring businesses (list video)",
+  "method": "4 fps contact sheets (all 7 read) + 10 fps strips 0-0.8 s (hook) and 7.7-8.5 s (list collapses into a section chip). Word times from ref-3.transcript.json; they agree with burned-in captions within ~0.2 s.",
+  "geometry": {
+    "panel": "same as ref-1/2: x 0.065-0.935, top y~0.734, bleeds off bottom, rounded top corners, head and hands break out (big hand raises at 0.5-1.75, 59.5-60.0, 85.25-85.5)",
+    "caption_y": "~0.67 both layouts",
+    "title_y": "list header ~0.07-0.09; section chip top-left-ish at y~0.12-0.16, x 0.22-0.55",
+    "graphics_zone": "y 0.13-0.64; black with faint dot grid"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 2.85, "layout": "panel", "notes": "hand breakout (shows 'six' with fingers)"},
+    {"t0": 2.85, "t1": 5.7, "layout": "fullface", "notes": "'And if you execute any of these well, it'll drive a ton of leads.' - promise line"},
+    {"t0": 5.7, "t1": 25.9, "layout": "panel", "notes": "formats 1 and 2 (20 s of panel)"},
+    {"t0": 25.9, "t1": 30.4, "layout": "fullface", "notes": "'As you complete the work, they'll realize... so they'll reach out.' - why it works"},
+    {"t0": 30.4, "t1": 35.6, "layout": "panel", "notes": "format 3"},
+    {"t0": 35.6, "t1": 38.1, "layout": "fullface", "notes": "'you would do in the future. These could be things like' - cut mid-sentence (not on a sentence boundary)"},
+    {"t0": 38.1, "t1": 41.6, "layout": "panel", "notes": "the examples list"},
+    {"t0": 41.6, "t1": 46.1, "layout": "fullface", "notes": "'Anything that you've already done for prospective clients that fell through would be great to use here.'"},
+    {"t0": 46.1, "t1": 54.9, "layout": "panel", "notes": "format 4"},
+    {"t0": 54.9, "t1": 59.1, "layout": "fullface", "notes": "'And these visuals will feel super unique... people don't normally see.'"},
+    {"t0": 59.1, "t1": 73.6, "layout": "panel", "notes": "format 5"},
+    {"t0": 73.6, "t1": 77.1, "layout": "fullface", "notes": "'so you can often get 20 or 30x the views with the same type video.'"},
+    {"t0": 77.1, "t1": 88.9, "layout": "panel", "notes": "format 6"},
+    {"t0": 88.9, "t1": 92.6, "layout": "fullface", "notes": "'so that when someone sees it and hears it, immediately they know you know what you're talking about.'"},
+    {"t0": 92.6, "t1": 99.97, "layout": "panel", "notes": "CTA"}
+  ],
+  "fullfaceShare": 0.24,
+  "fullfacePattern": "one fullface per list item, placed on the item's 'why it works / so what' sentence after its examples",
+  "titles": [
+    {"t0": 0.0, "t1": 2.85, "lines": ["6 Best Formats For", "Boring Businesses"], "styling": "line 1 white bold; line 2 'Boring Businesses' serif italic on red bar (bar starts as the red cursor and grows with the text)", "entrance": "type-on: '6' first with red cursor at 0.0, 'Best' 0.1, 'Formats' 0.2, line 2 serif italic types 0.1-0.7, the not-yet-typed letters show as faint grey ghosts that turn white", "exit": "cut to fullface", "relation": "paraphrase of the hook sentence"},
+    {"t0": 5.75, "t1": 8.1, "lines": ["Top-Tier Formats For", "Boring Businesses"], "styling": "line 1 white bold small; line 2 'Boring' heavy sans + 'Businesses' serif italic, NO bar; acts as the header of a numbered list", "entrance": "type-on 5.75-6.0", "exit": "fades as the list collapses (7.9-8.2)", "relation": "re-titles the hook as a list header (synonym 'Top-Tier' for 'Best')"},
+    {"t0": 8.2, "t1": 99.97, "lines": ["<list item chip> e.g. '1 Case Study Projects'"], "styling": "the title area is taken by the current list item as a dark rounded chip with a red left edge, red/white number + white bold label", "entrance": "the chosen row glides up from the list into the header slot while the other rows and the header fade (0.3 s)", "exit": "chip fades when the full list returns for the next item", "relation": "section header = the list item being explained; the full list (with header) returns between items: 19.25-21.4 (#2), 30.5-32.8 (#3), 46.25-49.0 (#4), 59.25-61.9 (#5), 77.25-80.1 (#6)"},
+    {"t0": 92.75, "t1": 99.97, "lines": ["Comment \"Formats\"", "To Get This Doc"], "styling": "white bold, \"Formats\" serif italic; no red bar", "entrance": "type-on 92.75-93.25", "exit": "end", "relation": "CTA"}
+  ],
+  "listMechanics": {
+    "list": "6 dark rounded rows with red left accent bar and white number; un-revealed items are blurred grey placeholder text (withhold)",
+    "reveal": "on 'Format number N is (called) X' the list returns, row N un-blurs to its label exactly on the name word, and the caption for the name is serif italic ('Case Study Projects.' 6.84, 'Live Work Execution.' 20.41, 'Scenario Build.' 31.7, 'Show The Factory' 47.55, 'Extremes.' 60.79, 'S-Tier Ranking,' 78.8)",
+    "collapse": "after the name, the other rows + header fade, row N slides up to the header slot and becomes the section chip; content for that item builds below"
+  },
+  "graphics": [
+    {"t0": 0.0, "t1": 1.7, "kind": "thumbnail-ring", "what": "tight cluster of project video thumbnails (lawns, decks, builds) bursts outward into a slowly rotating ring on a thin circle", "triggers": [{"word": "These", "t": 0.03, "el": "cluster visible"}, {"word": "six best formats", "t": 0.45, "el": "burst to ring 0.2-0.6"}], "motion": "radial expand + rotate", "colours": "full-colour thumbs, white borders"},
+    {"t0": 1.7, "t1": 2.85, "kind": "node-graph", "what": "hub-and-spoke: red centre label 'Boring Business' with white spokes to 6 green numbered format cards replacing the thumbnails", "triggers": [{"word": "boring businesses", "t": 1.81, "el": "centre label pops, thumbs flip to green numbered cards (1.75-2.0)"}], "motion": "scale-pop + swap", "colours": "neon green cards, red centre"},
+    {"t0": 5.75, "t1": 8.1, "kind": "list", "what": "numbered list 1-6, all blurred; row 1 un-blurs to 'Case Study Projects'", "triggers": [{"word": "Number one", "t": 5.82, "el": "list fades in"}, {"word": "case study", "t": 6.84, "el": "row 1 un-blur (6.75)"}], "motion": "fade, blur->sharp reveal", "colours": "dark rows, red accents"},
+    {"t0": 8.2, "t1": 10.8, "kind": "video clip", "what": "3x2 grid of example reels under the chip; green flash highlight wipes across tiles", "triggers": [{"word": "In these videos", "t": 8.24, "el": "grid fades in staggered"}, {"word": "retroactively", "t": 9.14, "el": "green flashes 9.25-10.5"}], "motion": "stagger fade, highlight flash", "colours": "green"},
+    {"t0": 10.8, "t1": 12.4, "kind": "image", "what": "one case-study carousel card scales up centre (mint green -> cream page)", "triggers": [{"word": "successful project", "t": 10.84, "el": "card scales up"}], "motion": "scale-up", "colours": ""},
+    {"t0": 12.4, "t1": 16.5, "kind": "video clip", "what": "video card left + stacking label boxes right; video swaps with each label: 'Backyard Pool Build', 'Landscaping', 'Home Design', 'Website Design'", "triggers": [{"word": "Backyard", "t": 12.46, "el": "label 1 + pool clip"}, {"word": "landscaping", "t": 13.69, "el": "label 2 + lawn clip"}, {"word": "home design", "t": 14.53, "el": "label 3 + interior"}, {"word": "website design", "t": 15.27, "el": "label 4 + laptop"}], "motion": "label pop per noun, clip hard-swap", "colours": "white outlined labels"},
+    {"t0": 16.5, "t1": 19.1, "kind": "video clip", "what": "labels + clips re-arrange into a 2x2 labelled grid", "triggers": [{"word": "anything you can show visually", "t": 16.17, "el": "re-layout 16.25-17.0"}], "motion": "animated re-layout", "colours": ""},
+    {"t0": 21.5, "t1": 23.6, "kind": "video clip", "what": "chip '2 Live Work Execution' + 3x2 grid of work clips", "triggers": [{"word": "In these videos", "t": 21.91, "el": "grid"}], "motion": "stagger fade", "colours": ""},
+    {"t0": 23.6, "t1": 25.9, "kind": "video clip", "what": "single clip enlarged (cleaning a haunted-house sign) playing", "triggers": [{"word": "voiceover work", "t": 22.98, "el": "tile grows to single card (23.75)"}], "motion": "zoom/scale one tile", "colours": ""},
+    {"t0": 32.9, "t1": 35.6, "kind": "video clip", "what": "chip '3 Scenario Build' + 3x2 grid of architecture/render clips", "triggers": [{"word": "In these videos", "t": 32.78, "el": "grid"}], "motion": "stagger fade", "colours": ""},
+    {"t0": 38.1, "t1": 41.6, "kind": "video clip", "what": "labelled clips build into 2x2: 'Architectural Drawings', 'Renders', 'Schematics', 'Blueprints'", "triggers": [{"word": "architectural", "t": 38.33, "el": "1"}, {"word": "renders", "t": 39.67, "el": "2"}, {"word": "schematics", "t": 40.23, "el": "3"}, {"word": "blueprints", "t": 40.99, "el": "4"}], "motion": "pop per noun", "colours": ""},
+    {"t0": 49.3, "t1": 51.3, "kind": "video clip", "what": "chip '4 Show The Factory /Manufacturing' + 3x2 factory clip grid", "triggers": [{"word": "In these videos", "t": 49.47, "el": "grid"}], "motion": "stagger fade", "colours": ""},
+    {"t0": 51.3, "t1": 54.9, "kind": "video clip", "what": "one factory clip enlarges, swaps to a second factory clip", "triggers": [{"word": "the viewer behind the scenes", "t": 51.41, "el": "enlarge"}, {"word": "scenes", "t": 52.37, "el": "clip swap"}], "motion": "scale-up, hard swap", "colours": ""},
+    {"t0": 62.0, "t1": 66.7, "kind": "video clip", "what": "chip '5 Extremes'; a case-study interview clip with big serif-italic 'Case Study' overlay; then a horizontal filmstrip of creator clips scrolls left fast", "triggers": [{"word": "an example project", "t": 62.01, "el": "clip"}, {"word": "case study", "t": 63.17, "el": "'Case Study' serif italic overlay"}, {"word": "most extreme one", "t": 64.55, "el": "filmstrip scroll 64.0-66.5"}], "motion": "overlay fade, horizontal carousel scroll", "colours": ""},
+    {"t0": 66.75, "t1": 71.2, "kind": "video clip", "what": "dirty deck clip with label 'The Dirtiest Deck For Powerwashing' typed onto it; second clip slides in 'The Most Overgrown Lawn For Mowing'", "triggers": [{"word": "The dirtiest deck", "t": 67.02, "el": "label types 67.0-68.0"}, {"word": "most overgrown lawn", "t": 69.62, "el": "clip 2 + label (69.75-70.5)"}], "motion": "type-on label, slide-in", "colours": "dark label plate"},
+    {"t0": 71.2, "t1": 73.6, "kind": "stat/number", "what": "views card: red eye icon + counter 1.0M -> 10.0M + line chart drawing up", "triggers": [{"word": "These extremes", "t": 71.48, "el": "card rises from below"}, {"word": "way more viral", "t": 72.9, "el": "counter reaches 10.0M"}], "motion": "rise, counter, line draw-on", "colours": "red icon"},
+    {"t0": 80.1, "t1": 88.9, "kind": "chart", "what": "S/A/B/C tier list (red letter column, dark rows) under chip '6 S-Tier Ranking'; tabs 'Deals', 'Methods', 'Other Brands'; thumbnails drop into B/C; 'Mainstream Videos' serif italic label in B; one thumbnail lifted into S with 'Nuanced Take' serif italic", "triggers": [{"word": "specifically", "t": 79.86, "el": "tier list slides up"}, {"word": "deals", "t": 81.04, "el": "tab 1"}, {"word": "methods", "t": 81.56, "el": "tab 2"}, {"word": "other brands", "t": 82.27, "el": "tab 3"}, {"word": "The key here", "t": 83.89, "el": "thumbs drop into B/C (83.5-84.5)"}, {"word": "mainstream video", "t": 85.35, "el": "label types"}, {"word": "power rank", "t": 87.05, "el": "thumb flies to S (86.75)"}, {"word": "nuanced take", "t": 88.09, "el": "label types (87.75-88.0)"}], "motion": "slide-up, tab pops, drop-in, fly-to, type-on", "colours": "red tier letters"},
+    {"t0": 92.75, "t1": 99.97, "kind": "list", "what": "CTA: dark rounded tray; 6 white document pages drop in one by one to fill 3x2; green highlight flashes on single pages", "triggers": [{"word": "Comment formats", "t": 92.79, "el": "tray + first page"}, {"word": "a list", "t": 94.42, "el": "pages 4-6 (94.25-94.75)"}, {"word": "examples", "t": 95.67, "el": "green flash"}, {"word": "six categories", "t": 97.08, "el": "green flashes"}], "motion": "stagger drop-in, flash", "colours": ""}
+  ],
+  "captions": {
+    "panel": {"position": "centred y~0.67", "wordsPerCaption": "1-2 ('In these', 'you walk', 'through a')", "case": "as spoken; numbers as digits ('Number 1', '6 best', '30x')", "weight": "bold", "colour": "white", "emphasis": "each list item name and the topic phrase in serif italic ('Boring Businesses.' 1.75-2.75, 'Case Study Projects.' 6.75-8.0, 'Live Work Execution.', 'Scenario Build.', 'Extremes.', 'S-Tier Ranking.')", "animation": "hard swap", "hidden": "never"},
+    "fullface": {"position": "y~0.67", "emphasis": "none in this reel", "cta": "no fullface CTA here - CTA is panel only"}
+  },
+  "transitions": [
+    {"t": 2.85, "kind": "hard cut panel->fullface"},
+    {"t": 8.1, "kind": "list collapse: rows fade, chosen row glides up to become the header chip (0.3 s)"},
+    {"t": 19.25, "kind": "hard cut back to the full list with header (re-entry each item)"},
+    {"t": 64.0, "kind": "horizontal filmstrip scroll"},
+    {"general": "every list item repeats the cycle: full list -> reveal row -> collapse to chip -> examples -> fullface 'why' -> full list"}
+  ],
+  "hook": {"0.0-0.7": "'6' types first on a red cursor, title '6 Best Formats For / Boring Businesses' completes; thumbnail cluster bursts into a ring", "1.75": "hub-and-spoke with red 'Boring Business' centre and 6 green numbered cards on 'boring businesses'; caption switches to serif italic", "2.85": "hard cut to fullface promise", "words": "These are the six best formats for boring businesses."},
+  "sfxCues": [
+    {"t": 0.0, "cue": "typing - title (visual guess)"},
+    {"t": 0.3, "cue": "whoosh - ring burst"},
+    {"t": 1.75, "cue": "pop - hub reveal"},
+    {"t": 6.75, "cue": "pop/shimmer - row un-blur (repeats at 20.4, 31.7, 47.5, 60.8, 78.8)"},
+    {"t": 8.1, "cue": "whoosh - collapse to chip"},
+    {"t": 9.25, "cue": "ding - green flash"},
+    {"t": 12.46, "cue": "pop per label 12.5/13.7/14.5/15.3"},
+    {"t": 38.33, "cue": "pop per label 38.3/39.7/40.2/41.0"},
+    {"t": 64.0, "cue": "whoosh - filmstrip"},
+    {"t": 71.5, "cue": "ticking - views counter"},
+    {"t": 86.75, "cue": "whoosh - thumb flies to S tier"},
+    {"t": 93.0, "cue": "paper/thud per page drop"}
+  ],
+  "rules": [
+    {"rule": "List videos: the title becomes a numbered list with blurred future items; each item is revealed on its name word, then collapses into a chip that is the section header", "evidence": [5.82, 6.75, 8.1, 19.25, 30.5, 46.25, 59.25, 77.25]},
+    {"rule": "Item names and the topic phrase get serif-italic captions", "evidence": [1.75, 6.75, 20.41, 31.7, 60.79, 78.8]},
+    {"rule": "'In these videos' always triggers a 3x2 grid of real example clips, then one clip enlarges", "evidence": [8.24, 21.91, 32.78, 49.47]},
+    {"rule": "Enumerations of nouns become labelled clip cards, one per noun, landing on each noun", "evidence": [12.46, 13.69, 14.53, 15.27, 38.33, 39.67, 40.23, 40.99]},
+    {"rule": "One fullface per list item on the 'why it works' line; the panel holds the definition and examples", "evidence": [25.9, 41.6, 54.9, 73.6, 88.9]},
+    {"rule": "Spoken multipliers/claims of reach become a counter card", "evidence": [71.48]},
+    {"rule": "Hook graphic shows the whole set at once (ring/hub of all 6) before drilling into item 1", "evidence": [0.0, 1.75]}
+  ]
+}

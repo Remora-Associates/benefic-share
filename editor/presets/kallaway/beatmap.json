@@ -1,0 +1,34 @@
+{
+  "_about": "kallaway (K1, 2026-12-03): set from 12 reels studied frame by frame. In this style a 'graphic' beat is a PANEL beat (kw-scene over the whole frame + the speaker panel); everything else is FULL FACE. Panel 62-80 % of runtime (median ~70 %), full face 20-38 %. Layout changes are hard cuts on sentence starts, one every ~4-5 s (9-15 cuts/min). Inside a panel beat the scene changes every 1-2.5 s (that is elements + camera inside kw-scene, not separate beats).",
+  "_locked": true,
+  "maxGraphicsPerMin": 9,
+  "maxGraphicShare": 0.82,
+  "minGraphicShare": 0.6,
+  "maxSentenceShare": 1,
+  "minCleanGap": 0.7,
+  "maxBareStretch": 9.5,
+  "minGraphicDur": 1.5,
+  "maxGraphicDur": 16,
+  "minItemGap": 0.25,
+  "maxItems": 12,
+  "lead": 0.1,
+  "tail": 0,
+  "snapToBeat": 0.15,
+  "layouts": {
+    "panel": { "share": [0.62, 0.8], "template": "kw-scene", "presenter": { "variant": "kallaway" } },
+    "face": { "share": [0.2, 0.38], "minDur": 0.5, "maxDur": 9.5, "push": [1.0, 1.15] }
+  },
+  "_measured": {
+    "cuts": 12,
+    "cutsPerMin": 12.1,
+    "medianShot": 4.72,
+    "words": 241,
+    "wpm": 217,
+    "pausesPerMin": 0.9,
+    "speechShare": 1,
+    "scdet": { "cuts": 10, "agree": 0.83 },
+    "panelShare": "0.62-0.80 (12 reels, breakdown)",
+    "titlesPerMinOfPanel": "~8",
+    "sceneEventsPerMin": "25-35"
+  }
+}

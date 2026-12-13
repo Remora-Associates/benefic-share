@@ -1,0 +1,23 @@
+{
+  "_locked": true,
+  "_about": "soft-ugc: no music (gaps fall to -70 dB, no tonal lines: audio analyst ~85% sure, agrees with the spectrogram); SFX sparse at most (unsure, ~60%) and the reference has no graphics to land them on.",
+  "music": {
+    "enabled": false
+  },
+  "sfx": {
+    "enabled": true,
+    "maxPerMin": 6,
+    "riser": false
+  },
+  "_measured": {
+    "lufs": -24.3,
+    "truePeak": -4.9,
+    "speechDb": -27.1,
+    "gapDb": null,
+    "bedUnderDb": null,
+    "music": null,
+    "sfxPerMin": null,
+    "gapSeconds": 0.7,
+    "measurable": false
+  }
+}

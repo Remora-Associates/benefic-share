@@ -1,0 +1,21 @@
+{
+  "name": "motus",
+  "displayName": "Motus",
+  "version": "0.5.1",
+  "description": "Edit talking-head 9:16 video in a chosen editing style: transcribe, understand, plan section by section, review options in a local Studio, render the final cut.",
+  "author": {
+    "name": "kyleherbel"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/kyleherbel/motus",
+  "repository": "https://github.com/kyleherbel/motus",
+  "keywords": [
+    "video",
+    "editing",
+    "reels",
+    "shorts",
+    "tiktok",
+    "captions",
+    "motion-graphics"
+  ]
+}

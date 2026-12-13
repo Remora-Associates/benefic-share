@@ -1,0 +1,38 @@
+{
+  "name": "motus",
+  "version": "0.5.1",
+  "description": "Edit talking-head 9:16 video in a chosen editing style: transcribe, understand, plan scene by scene, review options in a local Studio, render the final cut.",
+  "author": {
+    "name": "kyleherbel"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/kyleherbel/motus",
+  "repository": "https://github.com/kyleherbel/motus",
+  "keywords": [
+    "video",
+    "editing",
+    "reels",
+    "shorts",
+    "tiktok",
+    "captions",
+    "motion-graphics"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Motus",
+    "shortDescription": "Edit talking-head video in a measured style",
+    "longDescription": "Motus edits talking-head 9:16 video (Reels, TikTok, Shorts) in a chosen editing style. A local engine transcribes and samples the video, the agent plans the edit scene by scene with 2 to 4 options per scene, a local Studio page lets you pick, annotate and lock, and the engine renders the final MP4 through headless Chrome. Needs ffmpeg, Node 22 or newer, a Chromium-based browser and Python with faster-whisper on this machine.",
+    "developerName": "kyleherbel",
+    "category": "Creativity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Make a flexible ribbon reel from this video in Ribbon Depth",
+      "Edit this talking-head video in the Editorial Proof style",
+      "Check that this machine can run Motus",
+      "Which Motus editing styles are installed?"
+    ]
+  }
+}

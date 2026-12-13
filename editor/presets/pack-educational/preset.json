@@ -1,0 +1,49 @@
+{
+  "name": "pack-educational",
+  "label": "Educational YouTube (pack)",
+  "extends": "default",
+  "format": "16:9",
+  "status": "imported",
+  "about": "From the Creator Skill Pack skill \"educational-youtube-editor\" (its engine numbers, read from 3 files).",
+  "source": {
+    "kind": "pack",
+    "skill": "educational-youtube-editor",
+    "sources": [
+      "C:/Users/User/.claude/skills/educational-youtube-editor/SKILL.md",
+      "C:/Users/User/.claude/skills/educational-youtube-editor/references/motion-sound-design.md",
+      "C:/Users/User/.claude/skills/educational-youtube-editor/references/decision-engine.md"
+    ]
+  },
+  "notReproduced": [
+    "punch-ins (112%) and slow drift 103-106%",
+    "accent glow + grain behind full-screen graphics"
+  ],
+  "card": {
+    "kind": "long",
+    "aspect": "16:9",
+    "blurb": "A long-form YouTube teaching edit: no burnt-in captions, something new every 2-5 s in the first 30 s, overlays and splits beside you.",
+    "say": "edit this YouTube video with the educational editor",
+    "tags": [
+      "teaching",
+      "tutorial",
+      "long",
+      "list",
+      "data"
+    ],
+    "cues": [
+      "a long YouTube lesson",
+      "a 16:9 talking head"
+    ],
+    "lends": [
+      "tokens",
+      "pacing",
+      "sound"
+    ],
+    "mixConflicts": [
+      "its captions are off (SRT only): nothing to lend"
+    ],
+    "pace": "normal",
+    "paceNote": "dense intro, then a visual every 20-40 s.",
+    "settings": []
+  }
+}

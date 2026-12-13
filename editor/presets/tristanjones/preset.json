@@ -1,0 +1,110 @@
+{
+  "name": "tristanjones",
+  "label": "Tristan Jones",
+  "extends": "default",
+  "format": "9:16",
+  "status": "building",
+  "about": "Tristan Jones (@tristanjonesemail) reels. Main layout A = line-art split: speaker in y 0-768, white hand-drawn line art drawing itself on #080808 below, green = the good outcome, title box for the first sentence, one caption line under the seam; secondary B (design split) and C (selfie + title box). 18 reels studied frame by frame 2026-12-04; plan BUILD-PLAN.md (T1-T7); Blender spec BLENDER/storyboards/tristanjones-lineart/style.md.",
+  "source": {
+    "kind": "reference",
+    "refs": [
+      {
+        "title": "Df0vb2_CFY0.mp4",
+        "section": null,
+        "local": "ref-1.mp4"
+      },
+      {
+        "title": "Df2G2rni8jK.mp4",
+        "section": null,
+        "local": "ref-2.mp4"
+      },
+      {
+        "title": "DfkLVkkCC1q.mp4",
+        "section": null,
+        "local": "ref-3.mp4"
+      },
+      {
+        "title": "Dfmn-xoiXzu.mp4",
+        "section": null,
+        "local": "ref-4.mp4"
+      },
+      {
+        "title": "DfzUYwwiLaP.mp4",
+        "section": null,
+        "local": "ref-5.mp4"
+      },
+      {
+        "title": "DcgPMRfCRee.mp4",
+        "section": null,
+        "local": "ref-6.mp4"
+      },
+      {
+        "title": "DdpT03Niy-B.mp4",
+        "section": null,
+        "local": "ref-7.mp4"
+      },
+      {
+        "title": "DesSFlECBXA.mp4",
+        "section": null,
+        "local": "ref-8.mp4"
+      },
+      {
+        "title": "DfmQducCqJG.mp4",
+        "section": null,
+        "local": "ref-9.mp4"
+      },
+      {
+        "title": "Db3w9qqCY0l.mp4",
+        "section": null,
+        "local": "ref-10.mp4"
+      },
+      {
+        "title": "Db8sVOeCQTk.mp4",
+        "section": null,
+        "local": "ref-11.mp4"
+      },
+      {
+        "title": "DbTm68hiYZG.mp4",
+        "section": null,
+        "local": "ref-12.mp4"
+      },
+      {
+        "title": "Dc8xRVVifPQ.mp4",
+        "section": null,
+        "local": "ref-13.mp4"
+      },
+      {
+        "title": "DcCQVa7idWV.mp4",
+        "section": null,
+        "local": "ref-14.mp4"
+      },
+      {
+        "title": "Dcd1o1EiJle.mp4",
+        "section": null,
+        "local": "ref-15.mp4"
+      },
+      {
+        "title": "DdxKBOYCHLI.mp4",
+        "section": null,
+        "local": "ref-16.mp4"
+      },
+      {
+        "title": "Df6suvcig-E.mp4",
+        "section": null,
+        "local": "ref-17.mp4"
+      },
+      {
+        "title": "DgiPd8joVFn.mp4",
+        "section": null,
+        "local": "ref-18.mp4"
+      }
+    ]
+  },
+  "notReproduced": [
+    "layout A split frame (T2)",
+    "line-art draw-on kit tj-scene (T3)",
+    "screenshot slide-in + green ellipse (T3)",
+    "layout B design split + phone-mockup scroll (T5)",
+    "layout C phone-app title box + single-frame proof cards (T5)"
+  ]
+}

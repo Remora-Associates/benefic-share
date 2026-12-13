@@ -1,0 +1,3 @@
+Playfair Display Italic. Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display".
+Licensed under the SIL Open Font License, Version 1.1 (embedded in the font file; full text: https://openfontlicense.org).
+Copied from the Creator Skill Pack (business-short-form-reels/assets/fonts) for the pack-* presets.

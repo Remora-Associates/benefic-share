@@ -1,0 +1,8 @@
+{
+  "_about": "flip-cards camera: the camera rules on, a blurred opener, punch cycle on 2-6 s clips with A/B alternation (every join changes the framing).",
+  "rules": true,
+  "cycle": [0.1, 0.1, 0.15],
+  "alternate": true,
+  "anchor": "eyes",
+  "opener": { "on": true, "dur": 0.7, "scale": 1.3, "blur": true }
+}

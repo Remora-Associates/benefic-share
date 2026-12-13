@@ -1,0 +1,718 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 33.435,
+  "seconds": 25.4,
+  "words": [
+    {
+      "text": "She",
+      "start": 3.415,
+      "end": 3.535,
+      "p": 0.516,
+      "i": 0
+    },
+    {
+      "text": "love",
+      "start": 3.555,
+      "end": 3.635,
+      "p": 0.077,
+      "i": 1
+    },
+    {
+      "text": "my",
+      "start": 3.655,
+      "end": 3.755,
+      "p": 0.266,
+      "i": 2
+    },
+    {
+      "text": "backseat,",
+      "start": 3.775,
+      "end": 4.136,
+      "p": 0.598,
+      "i": 3
+    },
+    {
+      "text": "back",
+      "start": 4.156,
+      "end": 4.296,
+      "p": 0.398,
+      "i": 4
+    },
+    {
+      "text": "shots",
+      "start": 4.356,
+      "end": 4.516,
+      "p": 0.241,
+      "i": 5
+    },
+    {
+      "text": "in",
+      "start": 4.576,
+      "end": 4.616,
+      "p": 0.2,
+      "i": 6
+    },
+    {
+      "text": "the",
+      "start": 4.636,
+      "end": 4.736,
+      "p": 0.343,
+      "i": 7
+    },
+    {
+      "text": "night",
+      "start": 4.756,
+      "end": 4.937,
+      "p": 0.272,
+      "i": 8
+    },
+    {
+      "text": "one",
+      "start": 5.017,
+      "end": 5.137,
+      "p": 0.688,
+      "i": 9
+    },
+    {
+      "text": "If",
+      "start": 5.577,
+      "end": 5.778,
+      "p": 0.292,
+      "i": 10
+    },
+    {
+      "text": "you",
+      "start": 5.818,
+      "end": 5.918,
+      "p": 0.471,
+      "i": 11
+    },
+    {
+      "text": "planted",
+      "start": 5.938,
+      "end": 6.218,
+      "p": 0.246,
+      "i": 12
+    },
+    {
+      "text": "the",
+      "start": 6.238,
+      "end": 6.318,
+      "p": 0.423,
+      "i": 13
+    },
+    {
+      "text": "right",
+      "start": 6.358,
+      "end": 6.538,
+      "p": 0.446,
+      "i": 14
+    },
+    {
+      "text": "seed,",
+      "start": 6.578,
+      "end": 6.739,
+      "p": 0.274,
+      "i": 15
+    },
+    {
+      "text": "you",
+      "start": 6.759,
+      "end": 6.839,
+      "p": 0.137,
+      "i": 16
+    },
+    {
+      "text": "ain't",
+      "start": 6.859,
+      "end": 7.119,
+      "p": 0.215,
+      "i": 17
+    },
+    {
+      "text": "gotta",
+      "start": 7.139,
+      "end": 7.339,
+      "p": 0.221,
+      "i": 18
+    },
+    {
+      "text": "worry",
+      "start": 7.359,
+      "end": 7.679,
+      "p": 0.521,
+      "i": 19
+    },
+    {
+      "text": "about",
+      "start": 7.699,
+      "end": 7.8,
+      "p": 0.161,
+      "i": 20
+    },
+    {
+      "text": "the",
+      "start": 7.82,
+      "end": 7.9,
+      "p": 0.212,
+      "i": 21
+    },
+    {
+      "text": "outcome",
+      "start": 7.98,
+      "end": 8.48,
+      "p": 0.531,
+      "i": 22
+    },
+    {
+      "text": "Took",
+      "start": 8.5,
+      "end": 8.6,
+      "p": 0.338,
+      "i": 23
+    },
+    {
+      "text": "a",
+      "start": 8.64,
+      "end": 8.701,
+      "p": 0.473,
+      "i": 24
+    },
+    {
+      "text": "long",
+      "start": 8.741,
+      "end": 8.881,
+      "p": 0.372,
+      "i": 25
+    },
+    {
+      "text": "time",
+      "start": 8.901,
+      "end": 9.081,
+      "p": 0.326,
+      "i": 26
+    },
+    {
+      "text": "to",
+      "start": 9.101,
+      "end": 9.221,
+      "p": 0.562,
+      "i": 27
+    },
+    {
+      "text": "really",
+      "start": 9.241,
+      "end": 9.561,
+      "p": 0.293,
+      "i": 28
+    },
+    {
+      "text": "feel",
+      "start": 9.601,
+      "end": 9.702,
+      "p": 0.164,
+      "i": 29
+    },
+    {
+      "text": "myself,",
+      "start": 9.722,
+      "end": 10.122,
+      "p": 0.353,
+      "i": 30
+    },
+    {
+      "text": "make",
+      "start": 10.142,
+      "end": 10.242,
+      "p": 0.202,
+      "i": 31
+    },
+    {
+      "text": "sure",
+      "start": 10.262,
+      "end": 10.442,
+      "p": 0.344,
+      "i": 32
+    },
+    {
+      "text": "your",
+      "start": 10.462,
+      "end": 10.542,
+      "p": 0.114,
+      "i": 33
+    },
+    {
+      "text": "investment's",
+      "start": 10.582,
+      "end": 10.963,
+      "p": 0.218,
+      "i": 34
+    },
+    {
+      "text": "the",
+      "start": 10.983,
+      "end": 11.083,
+      "p": 0.375,
+      "i": 35
+    },
+    {
+      "text": "right",
+      "start": 11.123,
+      "end": 11.283,
+      "p": 0.301,
+      "i": 36
+    },
+    {
+      "text": "one",
+      "start": 11.343,
+      "end": 11.463,
+      "p": 0.685,
+      "i": 37
+    },
+    {
+      "text": "Anyone",
+      "start": 11.724,
+      "end": 12.044,
+      "p": 0.454,
+      "i": 38
+    },
+    {
+      "text": "who",
+      "start": 12.064,
+      "end": 12.164,
+      "p": 0.598,
+      "i": 39
+    },
+    {
+      "text": "sends",
+      "start": 12.224,
+      "end": 12.444,
+      "p": 0.27,
+      "i": 40
+    },
+    {
+      "text": "me",
+      "start": 12.484,
+      "end": 12.645,
+      "p": 0.538,
+      "i": 41
+    },
+    {
+      "text": "threats",
+      "start": 12.685,
+      "end": 12.845,
+      "p": 0.158,
+      "i": 42
+    },
+    {
+      "text": "just",
+      "start": 12.865,
+      "end": 13.025,
+      "p": 0.217,
+      "i": 43
+    },
+    {
+      "text": "know",
+      "start": 13.045,
+      "end": 13.205,
+      "p": 0.432,
+      "i": 44
+    },
+    {
+      "text": "when",
+      "start": 13.225,
+      "end": 13.325,
+      "p": 0.222,
+      "i": 45
+    },
+    {
+      "text": "I",
+      "start": 13.345,
+      "end": 13.405,
+      "p": 0.576,
+      "i": 46
+    },
+    {
+      "text": "see",
+      "start": 13.425,
+      "end": 13.586,
+      "p": 0.434,
+      "i": 47
+    },
+    {
+      "text": "you,",
+      "start": 13.626,
+      "end": 13.746,
+      "p": 0.669,
+      "i": 48
+    },
+    {
+      "text": "it's",
+      "start": 13.766,
+      "end": 13.886,
+      "p": 0.233,
+      "i": 49
+    },
+    {
+      "text": "not",
+      "start": 13.906,
+      "end": 14.046,
+      "p": 0.538,
+      "i": 50
+    },
+    {
+      "text": "on",
+      "start": 14.106,
+      "end": 14.186,
+      "p": 0.546,
+      "i": 51
+    },
+    {
+      "text": "site",
+      "start": 14.226,
+      "end": 14.426,
+      "p": 0.419,
+      "i": 52
+    },
+    {
+      "text": "one",
+      "start": 14.487,
+      "end": 14.807,
+      "p": 0.701,
+      "i": 53
+    },
+    {
+      "text": "Can't",
+      "start": 14.827,
+      "end": 14.987,
+      "p": 0.229,
+      "i": 54
+    },
+    {
+      "text": "tell",
+      "start": 15.007,
+      "end": 15.107,
+      "p": 0.175,
+      "i": 55
+    },
+    {
+      "text": "you",
+      "start": 15.127,
+      "end": 15.207,
+      "p": 0.51,
+      "i": 56
+    },
+    {
+      "text": "about",
+      "start": 15.227,
+      "end": 15.407,
+      "p": 0.304,
+      "i": 57
+    },
+    {
+      "text": "no",
+      "start": 15.468,
+      "end": 15.608,
+      "p": 0.56,
+      "i": 58
+    },
+    {
+      "text": "consignment,",
+      "start": 15.628,
+      "end": 16.108,
+      "p": 0.303,
+      "i": 59
+    },
+    {
+      "text": "but",
+      "start": 16.128,
+      "end": 16.208,
+      "p": 0.163,
+      "i": 60
+    },
+    {
+      "text": "made",
+      "start": 16.228,
+      "end": 16.388,
+      "p": 0.424,
+      "i": 61
+    },
+    {
+      "text": "some",
+      "start": 16.409,
+      "end": 16.549,
+      "p": 0.369,
+      "i": 62
+    },
+    {
+      "text": "racks",
+      "start": 16.609,
+      "end": 16.769,
+      "p": 0.396,
+      "i": 63
+    },
+    {
+      "text": "since",
+      "start": 16.789,
+      "end": 16.889,
+      "p": 0.065,
+      "i": 64
+    },
+    {
+      "text": "I",
+      "start": 16.929,
+      "end": 17.009,
+      "p": 0.419,
+      "i": 65
+    },
+    {
+      "text": "hit",
+      "start": 17.029,
+      "end": 17.149,
+      "p": 0.529,
+      "i": 66
+    },
+    {
+      "text": "the",
+      "start": 17.189,
+      "end": 17.329,
+      "p": 0.49,
+      "i": 67
+    },
+    {
+      "text": "booth",
+      "start": 17.369,
+      "end": 17.57,
+      "p": 0.32,
+      "i": 68
+    },
+    {
+      "text": "Didn't",
+      "start": 17.59,
+      "end": 17.91,
+      "p": 0.321,
+      "i": 69
+    },
+    {
+      "text": "have",
+      "start": 17.93,
+      "end": 18.07,
+      "p": 0.328,
+      "i": 70
+    },
+    {
+      "text": "patience",
+      "start": 18.11,
+      "end": 18.451,
+      "p": 0.33,
+      "i": 71
+    },
+    {
+      "text": "for",
+      "start": 18.471,
+      "end": 18.591,
+      "p": 0.333,
+      "i": 72
+    },
+    {
+      "text": "all",
+      "start": 18.631,
+      "end": 18.751,
+      "p": 0.25,
+      "i": 73
+    },
+    {
+      "text": "that",
+      "start": 18.771,
+      "end": 18.931,
+      "p": 0.246,
+      "i": 74
+    },
+    {
+      "text": "trap",
+      "start": 18.971,
+      "end": 19.111,
+      "p": 0.334,
+      "i": 75
+    },
+    {
+      "text": "shit,",
+      "start": 19.131,
+      "end": 19.231,
+      "p": 0.049,
+      "i": 76
+    },
+    {
+      "text": "but",
+      "start": 19.251,
+      "end": 19.352,
+      "p": 0.325,
+      "i": 77
+    },
+    {
+      "text": "had",
+      "start": 19.392,
+      "end": 19.552,
+      "p": 0.566,
+      "i": 78
+    },
+    {
+      "text": "a",
+      "start": 19.592,
+      "end": 19.692,
+      "p": 0.625,
+      "i": 79
+    },
+    {
+      "text": "plan",
+      "start": 19.752,
+      "end": 19.952,
+      "p": 0.44,
+      "i": 80
+    },
+    {
+      "text": "and",
+      "start": 20.012,
+      "end": 20.092,
+      "p": 0.296,
+      "i": 81
+    },
+    {
+      "text": "that's",
+      "start": 20.132,
+      "end": 20.313,
+      "p": 0.254,
+      "i": 82
+    },
+    {
+      "text": "the",
+      "start": 20.333,
+      "end": 20.473,
+      "p": 0.339,
+      "i": 83
+    },
+    {
+      "text": "truth",
+      "start": 20.513,
+      "end": 20.753,
+      "p": 0.477,
+      "i": 84
+    },
+    {
+      "text": "Still",
+      "start": 20.933,
+      "end": 21.173,
+      "p": 0.411,
+      "i": 85
+    },
+    {
+      "text": "got",
+      "start": 21.213,
+      "end": 21.334,
+      "p": 0.307,
+      "i": 86
+    },
+    {
+      "text": "G's",
+      "start": 21.354,
+      "end": 21.514,
+      "p": 0.436,
+      "i": 87
+    },
+    {
+      "text": "in",
+      "start": 21.554,
+      "end": 21.614,
+      "p": 0.279,
+      "i": 88
+    },
+    {
+      "text": "the",
+      "start": 21.634,
+      "end": 21.714,
+      "p": 0.366,
+      "i": 89
+    },
+    {
+      "text": "trenches,",
+      "start": 21.734,
+      "end": 22.194,
+      "p": 0.401,
+      "i": 90
+    },
+    {
+      "text": "in",
+      "start": 22.235,
+      "end": 22.315,
+      "p": 0.57,
+      "i": 91
+    },
+    {
+      "text": "their",
+      "start": 22.335,
+      "end": 22.495,
+      "p": 0.392,
+      "i": 92
+    },
+    {
+      "text": "final",
+      "start": 22.535,
+      "end": 22.875,
+      "p": 0.397,
+      "i": 93
+    },
+    {
+      "text": "lap,",
+      "start": 22.915,
+      "end": 23.095,
+      "p": 0.565,
+      "i": 94
+    },
+    {
+      "text": "ready",
+      "start": 23.115,
+      "end": 23.236,
+      "p": 0.144,
+      "i": 95
+    },
+    {
+      "text": "to",
+      "start": 23.276,
+      "end": 23.336,
+      "p": 0.216,
+      "i": 96
+    },
+    {
+      "text": "make",
+      "start": 23.356,
+      "end": 23.476,
+      "p": 0.277,
+      "i": 97
+    },
+    {
+      "text": "it",
+      "start": 23.496,
+      "end": 23.536,
+      "p": 0.202,
+      "i": 98
+    }
+  ],
+  "segments": [
+    {
+      "start": 3.415,
+      "end": 23.536,
+      "text": "She love my backseat, back shots in the night one If you planted the right seed, you ain't gotta worry about the outcome Took a long time to really feel myself, make sure your investment's the right one Anyone who sends me threats just know when I see you, it's not on site one Can't tell you about no consignment, but made some racks since I hit the booth Didn't have patience for all that trap shit, but had a plan and that's the truth Still got G's in the trenches, in their final lap, ready to make it",
+      "words": [
+        0,
+        98
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-9.mp4",
+  "size": 8828477
+}

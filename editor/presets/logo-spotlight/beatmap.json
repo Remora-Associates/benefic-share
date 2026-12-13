@@ -1,0 +1,10 @@
+{
+  "_about": "logo-spotlight ceilings: 2-5 logo cards a minute, each 2-6 s (planned from 1.6 s: the graphics stage snaps each card onto its cuts, up to 0.3 s a side, so a built card is >= 1.8 s), face blocks between them (never two cards back to back), a face block can run up to ~45 s while he explains and names nothing (the face blocks are the style). A card ends 0.3 s after its last word, so it snaps onto the next cut.",
+  "maxGraphicsPerMin": 5,
+  "maxGraphicShare": 0.35,
+  "minCleanGap": 3,
+  "maxBareStretch": 45,
+  "minGraphicDur": 1.6,
+  "maxGraphicDur": 6.2,
+  "tail": 0.3
+}

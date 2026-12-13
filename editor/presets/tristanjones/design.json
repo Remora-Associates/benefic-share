@@ -1,0 +1,77 @@
+{
+  "_about": "tristanjones (2026-12-04): Tristan Jones (@tristanjonesemail) measured on full-res frames of ref-1..5 (layout A line-art split) + the frame-by-frame breakdowns in analysts/breakdown/. His own look (not yet in the Remora brand). Layout geometry is at 1080x1920.",
+  "_locked": true,
+  "colors": {
+    "ink": "#FFFFFF",
+    "paper": "#080808",
+    "accent": "#00B951",
+    "accent2": "#00B852",
+    "muted": "#505252",
+    "stroke": "#000000",
+    "warnText": "#CC3742",
+    "bad": "#CC3742",
+    "dim": "#484848",
+    "label": "#6E6E6E",
+    "ground": "#595959",
+    "boardPaper": "#EEEEEE",
+    "markerRed": "#A20A16",
+    "markerGreen": "#0A6024"
+  },
+  "_colorRoles": "ink = line art + text; paper = the lower field; accent (#00B951) = the ONLY accent: good / converted / winner (fills, ticks, recoloured people, ellipses on proof); accent2 = filled pills / buttons (dark text on it); muted / dim = inactive or secondary strokes; label = micro labels; bad = red X strike-outs ONLY (never text); boardPaper + marker* = layout B whiteboard canvas.",
+  "css": {
+    "titleBox": "rgba(0,0,0,0.80)",
+    "captionBar": "#020202",
+    "shadow": "rgba(0,0,0,0)"
+  },
+  "fonts": {
+    "display": { "family": "Inter", "weight": 600, "tracking": "-0.02em", "fallback": "Arial, sans-serif" },
+    "text": { "family": "Inter", "weight": 600, "tracking": "-0.01em", "fallback": "Arial, sans-serif" },
+    "caption": { "family": "Inter", "weight": 600, "tracking": "-0.02em", "fallback": "Arial, sans-serif" }
+  },
+  "fontFiles": [
+    { "family": "Inter", "file": "Inter-Variable.ttf", "weight": "100 900" }
+  ],
+  "split": {
+    "_about": "Layout A: speaker footage fills y 0-768 full width (a landscape shot cropped ~1.41:1, head top at 0.04-0.06 H, never zoomed); below = flat paper; the seam is a hard edge (no line / gradient / radius).",
+    "seam": 768,
+    "graphics": { "top": 940, "bottom": 1650 },
+    "stroke": 3.5,
+    "detailStroke": 2,
+    "wobble": 0.75,
+    "fps": 25
+  },
+  "titleBox": {
+    "_about": "First sentence only (on at frame 0, hard off at the first sentence break / first jump cut, 4.5-12 s, never returns). Square corners, hugs the text, bottom edge fixed at y 735 (over the speaker's chest, 33 px above the seam), grows upward. Measured alpha 0.75-0.85 on ref-1/2/5.",
+    "bottom": 735,
+    "padX": 32,
+    "padY": 22,
+    "radius": 0,
+    "size": 60,
+    "lineHeight": 1.07,
+    "enter": "none",
+    "exit": "cut"
+  },
+  "captions": {
+    "on": true,
+    "look": "plain-3-5",
+    "enter": "none",
+    "reveal": "phrase",
+    "size": { "9:16": 60 },
+    "maxWords": 5,
+    "position": "auto",
+    "y": 0.455,
+    "case": "asis",
+    "stroke": 0,
+    "shadow": 0,
+    "box": "none",
+    "color": "ink",
+    "nowColor": "ink",
+    "emphColor": "ink",
+    "maxLines": 2,
+    "_measured": "ref-1..5 full-res: ascender top y 849-850, baseline 902-903 (ascender-baseline ~45-53 px → ~60 px Inter-class), centred y ~0.455, 2-5 words (usually 3-4), cased + punctuated as spoken, numbers as digits, hard swap per phrase 0-0.2 s before the first word, blank in pauses. No stroke, shadow, box, pop or highlight.",
+    "_byLayout": {
+      "B": "inside a solid black bar #020202 at y 0.453-0.567 (ref-6) or a black label box on the seam; 3-6 words, lowercase, no punctuation, ~63 px",
+      "C": "none in most selfie reels; newest (ref-16..18) = phone-app auto captions, one line 2-4 words, y ~0.75-0.78, 40-71 px, hard swap at the word start"
+    }
+  }
+}

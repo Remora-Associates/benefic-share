@@ -1,0 +1,32 @@
+{
+  "findings": [
+    "Format 9:16, 720x1280, 101.0 s, 30 fps. The whole frame is always full-bleed footage; there are no split screens, no cards, no panels, no lower thirds, no logos, no UI mockups, no stickers, no progress bar in any of the 26 sheet frames (every 4 s) or the 30 hook frames (0-5.8 s at 5 fps). The only graphic on screen is the caption text.",
+    "Footage mix is vertical handheld phone UGC. Talking head to camera (woman in grey sweater, bright hallway, head+shoulders, face roughly centred, eyes about 25-30% down): sheet frames 16, 20, 24 s, 88, 96 s; leopard top in bathroom 12 s (applying makeup, not to camera), 64-72 s (mask pulled over face, to camera), 84 s (mirror). By frame count about 8 of 26 samples (roughly 30%) are the head talking straight to camera; the rest (about 70%) is B-roll shot by the same person: kitchen washing a jar with a mask on (0-3 s), bed with red LED mask (3-5 s, 52 s), box unboxing (5-8 s), laundry basket (8 s), product close-ups held in hand (28, 48, 56, 60, 76 s), mirror/standing full-body (36, 40 s), reading in bed (44 s), counter flat-lay (92 s). Exact talking-head share is unsure (sampled every 4 s only).",
+    "Hook 0-3 s: no hook card. Opens on B-roll (kitchen, woman with LED mask washing a jar) with caption 'As a busy mom' (0.2 s) then 'I don't have time to go to the spa' building word by word; hard cut at 3.0 s to a bed shot, 'So I bought the spa to me'; hard cut at 4.97 s to the unboxing shot, 'this is the Evedia'. Hook has a caption from 0.2 s; first words are spoken in the first second (unsure, audio not checked).",
+    "Cuts: 36 detected cuts, 21.4 per min, median shot 2.13 s, from measure.json cutTimes: shots run 1.0-9.1 s (longest 62.4 -> 71.3 s = 8.9 s, 26.4 -> 28.4 s and 20.9 -> 26.4 = 5.5 s). Frames agree with the measurement: the sheet shows a new scene almost every 4-s sample. Cuts land on phrase boundaries and are hard cuts.",
+    "Transitions: hard cuts everywhere checked (hook frames 3.0, 4.97 s show no blend). One exception: sheet frame 8 s shows a pale cream wash with the kitchen/laundry footage ghosted through, i.e. a dissolve or fade-through-white around 7.8-8.5 s (cut at 7.83 s). Only one such frame seen, so it is a single dissolve, or a flash; unsure which.",
+    "Zooms/camera moves: no punch-in or digital zoom visible in the talking-head frames (16, 20, 24 s identical scale) or hook frames; motion is the creator's own handheld movement and the product being moved in hand. A slow push is not excluded between 4-s samples (unsure).",
+    "Captions animate word-by-word: each word fades/slides up into place and keeps its position (e.g. 'I don't have time to go to the spa' builds over 1.0-3.0 s). Mixed style inside one line: heavy white bold sans (Inter/Helvetica-like) for key words ('time to go', 'the spa', 'completely') with a thin italic serif for connective/soft words ('have', 'busy mom', 'routine', 'telling myself', 'system', 'that I have'). Text is white with a soft shadow, no outline, no yellow, no box. Size varies: large (about 58 px measured) on emphasised words, small on the others; later sheet frames show 1-3 word fragments in one line. A ghost second line fades in beneath ('to the spa', 'to me') at smaller size. Position moves with the content: upper third in hook (y about 0.2-0.3) and in several B-roll shots (0.2-0.3), centre-low (0.55-0.69) over talking head and product shots. measure.json y 0.658 (10-90 percent range 0.226-0.69) agrees with this big spread, so a single fixed y is a compromise.",
+    "Caption density: 97 percent coverage, 77.2 changes/min, 27.3 phrases/min, about 6.7 words per phrase, width about 0.43 of frame.",
+    "Colour/grade is natural phone footage (luma 137, saturation 32), each B-roll keeps its own look; the pink/red LED glow in the bed shots is the product, not a grade.",
+    "Disagreement with the draft: design.json captions y 0.658 and one look 'pop' is a single compromise; frames show a mix of upper-third and lower-mid placement and a mixed bold/italic-serif type that the engine's caption look may not reproduce. beatmap.json in the draft has no ceilings set (graphics density not measurable), so the default ceilings (6/min, 35 percent share, maxBareStretch 15 s, minCleanGap 3 s) would currently push the planner to add graphics the reference does not have."
+  ],
+  "set": {
+    "beatmap.json": {
+      "maxGraphicsPerMin": 0,
+      "maxGraphicShare": 0,
+      "maxBareStretch": 120,
+      "minCleanGap": 3,
+      "_why": "Reference has zero graphics besides captions in all 56 frames viewed (26 at 4 s + 30 at 0.2 s). maxBareStretch 120 s is above the 101 s reference length so a bare reel passes. If the engine rejects 0, use the smallest allowed value (1 per min, share 0.05) and treat any graphic as an exception. minCleanGap left at the engine default (3), not measurable here."
+    }
+  },
+  "cannot": [
+    "Add B-roll cuts: the reference is about 70 percent B-roll (kitchen, bed, unboxing, products, mirror) cut in every 2 s on average; the engine's cut follows only the speaker's footage, so the 21.4 cuts/min B-roll rhythm cannot be reproduced. The user must supply B-roll and place it or the cut will be about 30 percent talking head only.",
+    "Cutaway insert on the same audio (video switches away from the speaker while her voice continues) has no engine support yet.",
+    "Dissolve / fade-through-white transition (seen once near 8 s) is not available as a cut transition; hard cuts only.",
+    "Mixed-weight word typography (heavy bold sans plus thin italic serif inside one caption line, with size changes between words) and the word-by-word fade-up build plus smaller ghost second line ('to the spa') are probably beyond the caption 'pop' look; unsure, needs checking against the caption renderer.",
+    "Per-shot caption repositioning (upper third on B-roll, lower-mid on talking head) is not covered by a single y value; 'auto' face-safe placement may approximate it.",
+    "Handheld phone motion and per-clip native colour are footage properties, not something the engine adds."
+  ],
+  "confidence": "medium: high that there are no graphics beyond captions and that cuts are hard cuts mostly; medium on the talking-head share (sampled every 4 s); low on zooms and on the 8 s dissolve (single frame, no frames between samples)."
+}

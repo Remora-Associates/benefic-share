@@ -1,0 +1,83 @@
+{
+  "ref": "ref-5",
+  "file": "kallaway-DdjPoBjuPBD.mp4",
+  "duration": 91.21,
+  "topic": "Top 6 storytelling formats to grow your personal brand (listicle, 6 items + CTA)",
+  "method": "4 fps contact sheets (7 sheets) + 15 fps strip of the whip-pan at 2.0-2.8 s; transcript ref-5.transcript.json",
+  "captionHeightNote": "Measured 0.566 is pulled up by the white list/title text in the graphics field. Real caption y: ~0.67 in panel layout, ~0.65 in fullface - same as ref-4/ref-6.",
+  "layoutTemplate": {
+    "panel": "Identical to ref-4: black dot-grid canvas, speaker panel x 0.065-0.935, top y~0.73, off the bottom edge, top corners rounded, cap breaks out above the edge, raised hands break out. Graphics y 0.0-0.62.",
+    "fullface": "Same 9:16 punch-in of the studio camera, no zoom animation."
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 4.58, "layout": "panel", "notes": "Title + thumbnail ring -> whip-pan to own IG profile phone."},
+    {"t0": 4.58, "t1": 9.25, "layout": "fullface", "notes": "'And the data shows this whole category is completely wide open for almost every niche.'"},
+    {"t0": 9.25, "t1": 15.625, "layout": "panel", "notes": "List -> item 01 Challenge Videos section."},
+    {"t0": 15.625, "t1": 20.417, "layout": "fullface", "notes": "Why it works; ends on serif-italic 'Trust And Expertise.'"},
+    {"t0": 20.417, "t1": 28.25, "layout": "panel", "notes": "Item 02 Scenarios And Hypotheticals; camera push-in on the clip 25.75-28.0."},
+    {"t0": 28.25, "t1": 32.708, "layout": "fullface", "notes": "'This is like a case study ... Credibility And Authority.'"},
+    {"t0": 32.708, "t1": 41.083, "layout": "panel", "notes": "Item 03 Hero's Journey tree diagram."},
+    {"t0": 41.083, "t1": 46.25, "layout": "fullface", "notes": "'...these will drive Insane Leads.'"},
+    {"t0": 46.25, "t1": 57.458, "layout": "panel", "notes": "Item 04 Live Breakdown: YouTube thumbnails -> short-form card."},
+    {"t0": 57.458, "t1": 65.5, "layout": "panel", "notes": "Item 05 Personal Learning Or Epiphany (list cut inside panel)."},
+    {"t0": 65.5, "t1": 69.708, "layout": "fullface", "notes": "'This problem solution frame works extremely well at building trust really fast.'"},
+    {"t0": 69.708, "t1": 76.917, "layout": "panel", "notes": "Item 06 Social Show."},
+    {"t0": 76.917, "t1": 80.167, "layout": "panel", "notes": "Graphic recompose (Alex Garcia / House Of Distribution)."},
+    {"t0": 80.167, "t1": 85.708, "layout": "fullface", "notes": "Opinion + CTA start, stacked 'Comment / \"Formats\" / and' caption 84.2-85.6."},
+    {"t0": 85.708, "t1": 91.21, "layout": "panel", "notes": "CTA headline + doc pages + example collection. Ends on panel (no fullface outro)."}
+  ],
+  "titles": [
+    {"t0": 0.0, "t1": 4.58, "lines": ["Top 6 Storytelling Formats", "To Grow Your Personal Brand Faster"], "styling": "Line 1 white bold sans. Line 2: 'To Grow' white bold + 'Your Personal Brand Faster' serif italic; a thin red underline rule under line 2 (no filled bar).", "entrance": "Word-by-word fade-in synced to speech (0.0 'Top 6 St', 0.25 'To G'), red rule draws left->right.", "exit": "Hard cut to fullface.", "relation": "Paraphrase of sentence 1 in Title Case ('six' -> '6'). Becomes the master title: replays with the list at 9.25, 20.4, 32.7, 46.25, 57.5, 69.7."},
+    {"t0": 85.708, "t1": 91.21, "lines": ["Comment \"Formats\" To Get", "The Perfect Scriptwriting Structure"], "styling": "'\"Formats\"' serif italic in quotes; line 2 red underline rule.", "entrance": "Word-by-word (85.75 'Comment \"For', 86.0 'The Perfec').", "exit": "End of video.", "relation": "CTA restated as headline."},
+    {"t0": 11.25, "t1": 85.0, "lines": ["01 Challenge Videos ... 06 Social Show (section chip)"], "styling": "Glossy dark chip with red left stripe, small white bold label; item 04 is two-line ('Live Breakdown Around / A Client Build Or Mentor Session').", "entrance": "Flies up out of the list (11.25, 23.0, 34.5, 50.5, 60.0-60.25 with card emerging under it, 72.0).", "exit": "List returns.", "relation": "Running section header."}
+  ],
+  "graphics": [
+    {"t0": 0.0, "t1": 2.3, "kind": "thumbnail-ring", "what": "Ring of 7 vertical creator video cards orbiting a centre; red disc pops into the centre and becomes a red serif-italic tag 'Storytelling Format'", "trigger": "ring from 0.0 ('These are the top six'); red disc on 'six storytelling' 0.87-1.19", "motion": "Ring scales up from ~50% and rotates clockwise (0.0-0.75); red disc scale-pop then shrinks into the label (1.0-1.5); one card slides out to the right as a link (2.0).", "colours": "red tag, white thin dotted orbit"},
+    {"t0": 2.3, "t1": 4.58, "kind": "phone-mockup", "what": "iPhone with @kallawaymarketing IG profile and grid", "trigger": "'if you want to grow' 2.35-2.73", "motion": "Light-streak whip-pan right (2.25-2.75; 15 fps strip shows the ring sliding off left with a white glowing horizontal line leading into the phone, ~0.4 s); phone scales up; red ripple on follower stat at 3.5 ('brand' 3.57).", "colours": "red ripple"},
+    {"t0": 9.25, "t1": 11.25, "kind": "list", "what": "6 numbered rows, labels blurred; row 01 becomes a glossy chip 'Challenge Videos'", "trigger": "'Number one' 9.32; de-blur on 'challenge videos' 10.22-10.62", "motion": "Rows fade in staggered with the title; active row gets chip background + red stripe and sharpens.", "colours": "white/grey text, dark chip"},
+    {"t0": 11.25, "t1": 15.625, "kind": "video clip card + node-graph", "what": "Vertical clip of a creator's challenge video (walking at night), red pill 'Challenge' under it, tree branches to 'Walking 100,000 Steps' (left, red-tag box) and 'In Just 16 Hours' (right) joined by a dashed line; card then switches to a Google Earth route clip", "trigger": "card on 'This is where the creator' 11.2-11.7; 'Challenge' on 'a challenge' 12.56; left node 'accomplish a large result' 13.18-14.1; right node 'in a short amount of time' 14.58-15.06; ripple on 'short' 14.75", "motion": "Card scales in with soft white glow border; connector lines draw on from the pill outward; box text types; red ripple on the Challenge pill 14.75-15.0.", "colours": "red pills, white boxes, glow"},
+    {"t0": 23.0, "t1": 28.25, "kind": "video clip card + label", "what": "Woman creator clip -> 3D cartoon 'dig a hole through the earth' clip; red pill 'Hypothetical Scenario' + white outlined box 'What If You Dig A Hole Through The Earth?'; red ripple pill 'Solve It'", "trigger": "card on 'where the creator frames' 23.48-24.04; box types on 'a hypothetical scenario' 24.64-25.26; 'Solve It' on 'solve it' 27.82", "motion": "Box text types word by word; 25.75-28.0 camera push-in on the clip (card grows past the top of the field, ~1.6x) while the box stays; ripple 27.75.", "colours": "red pill, white box"},
+    {"t0": 34.5, "t1": 41.083, "kind": "node-graph (story tree)", "what": "Clip card of a student creator; tree: 'Frames' -> 'Desired Outcome / Get Into An Ivy League'; 'Blocked' -> 'Common Problem / SAT Scores Aren't Improving'; 'Solves' -> 'Learn The Test's Patterns'", "trigger": "'Frames' 35.45; 'Get Into An Ivy League' on 'desired outcome' 35.97-36.39; 'Blocked' 37.25; 'SAT Scores...' on 'common pain' 38.05-38.45; 'Solves' 39.27; 'Learn The Test's Patterns' on 'novel scenario' 40.15-40.51", "motion": "Horizontal connector line draws to each new pill; the whole tree shrinks/re-centres as branches are added (39.25); clip inside the card changes to the matching moment (36.0 'NEVER get into an Ivy League' text clip, 37.5 another clip).", "colours": "red pills with tiny red sub-tags, dark boxes with white bold text"},
+    {"t0": 50.5, "t1": 57.458, "kind": "thumbnail row + counter -> video clip card", "what": "Two YouTube long-form thumbnails with view counters (33K->798K, 4K->110K), YouTube logo + 'Youtube Long-Form' label; circular avatars Hormozi (green ring) and Jeremy Haynes; whip to vertical card 'Short-Form' with counter 339K->2.5M", "trigger": "thumbnails on 'We're seeing a lot of these' 50.5-51.06; logo on 'YouTube' 51.73; Hormozi avatar 52.92; Haynes avatar 53.97; short-form card on 'short form native version' 54.71-55.59; counter peaks green on 'dominate' 56.95", "motion": "Counters tick up continuously; avatars scale-pop; light-streak whip-pan (54.5-54.75); card scales up as counter rises; counter text turns green at the top value.", "colours": "YouTube red, green counter"},
+    {"t0": 60.0, "t1": 65.5, "kind": "node-graph (problem/solution)", "what": "Clip card of a man with glasses; 'Frames' -> 'Common Problem / Feeling Lost And Skeptical About Faith'; 'Solves' -> 'New Method Or Breakthrough / Exploring Faith And Applying Its Teachings To His Life'", "trigger": "'Frames' 61.13; problem box 'common problem' 61.75-62.09; 'Solves' 62.89; solution box 'new method or breakthrough' 63.59-64.41; red ripple on card 'discovered' 65.07", "motion": "Chip flies up while card rises under it (60.0); lines draw, text types; red ripple 65.0.", "colours": "as above"},
+    {"t0": 72.0, "t1": 80.167, "kind": "icon/logo + thumbnail grid + avatar", "what": "Green 'Brooklyn Coffee Shop' logo tile, arc line to card 'Episodic IP' (grid of episode thumbnails with 'Upcoming Episode' tiles); then avatar 'Alex Garcia', logo pill 'House Of Distribution', connector to card 'Why Your Brand Needs To Launch A Social Show'", "trigger": "logo on 'brands' 72.48; arc + card 'episodic IP' 73.28-73.98; grid scrolls 'standalone episodes' 74.82-75.58; red ripple 'series' 76.4; avatar 'Alex Garcia' 77.27; logo 'agency' 78.13; card 'helping brands produce' 79.05", "motion": "Logo glows and scales in; curved arc draws to the card (73.25); grid inside card scrolls up; avatar/logo pop; connector line draws.", "colours": "brand green glow"},
+    {"t0": 85.708, "t1": 91.21, "kind": "screenshot / image grid", "what": "Dark rounded panel with 5 white doc pages ('script structure'), green highlight on pages; whip to 'Collection Of Examples' grid of purple/green gradient cards", "trigger": "pages on 'perfect script writing structure' 85.8-86.9; green highlights on 'each of these types' 87.64-88.08; collection on 'a collection of examples' 89.46-90.0", "motion": "Pages fly in to a 3+2 layout; green flash per page; streak pan right (89.0-89.5); collection card scales up.", "colours": "green highlight, purple/green cards"}
+  ],
+  "captions": {
+    "panel": {"position": "y~0.67", "wordsPerCaption": "1-2", "case": "as spoken", "weight": "bold", "font": "Inter Display Bold-like", "colour": "white", "emphasis": "'Storytelling Formats' as serif italic Title Case (1.25-2.0) while the ring's centre label shows 'Storytelling Format'. Numerals: 'top 6', 'Number 1', 'number 5'.", "animation": "Hard swap."},
+    "fullface": {"position": "y~0.65", "wordsPerCaption": "1-2, but the closing payoff phrase is shown whole", "case": "as spoken; payoff phrases in Title Case", "weight": "bold", "font": "same", "colour": "white", "emphasis": "Each fullface section ends on its payoff phrase in serif italic Title Case, held ~1-1.5 s: 'Trust And Expertise.' (19.25-20.4), 'Credibility And Authority.' (31.5-32.7), 'Insane Leads.' (45.25-46.2). CTA stacked build 'Comment / \"Formats\" / and' -> 'send you' -> 'the' (84.2-85.6).", "animation": "Hard swap; stacked CTA lines appear one by one under each other."},
+    "hidden": "Never."
+  },
+  "transitions": [
+    {"t": "panel<->fullface", "how": "Hard cuts on sentence boundaries (14 cuts, median 5.5 s)."},
+    {"t": "2.25, 54.5, 89.0", "how": "Light-streak whip-pan sideways across the canvas."},
+    {"t": "25.75", "how": "Camera push-in on the clip card."},
+    {"t": "11.25, 23.0, 34.5, 50.5, 60.0, 72.0", "how": "List dissolves, chip flies to top."},
+    {"t": "73.25", "how": "Arc connector draws from one element to the next element, which then slides in."}
+  ],
+  "hook": {"visual": "Panel from frame 0: title types word-by-word; ring of 7 creator thumbnails orbits and scales up; red disc pops into the ring centre as 'Storytelling Format' on 'six storytelling'; whip-pan to his own IG profile phone on 'grow' with a red ripple on the follower count.", "words": "These are the top six storytelling formats if you want to grow your personal brand faster.", "first3s": "0-3 s covers 'These are the top six storytelling formats if you want to grow your'; cut to fullface at 4.58 after 'faster.'"},
+  "sfxCues": [
+    {"t": 1.0, "what": "pop on red disc into ring centre - visual guess"},
+    {"t": 2.3, "what": "whoosh (streak pan) - visual guess"},
+    {"t": 3.5, "what": "ripple pop on followers - visual guess"},
+    {"t": 9.25, "what": "list in / tick - visual guess"},
+    {"t": 14.75, "what": "ripple pop 'short' - visual guess"},
+    {"t": 25.75, "what": "push-in riser/whoosh - visual guess"},
+    {"t": 27.75, "what": "ripple pop 'solve it' - visual guess"},
+    {"t": 51.0, "what": "counter ticks 51-57 s - visual guess"},
+    {"t": 54.6, "what": "whoosh (streak pan) - visual guess"},
+    {"t": 56.95, "what": "ding as counter turns green - visual guess"},
+    {"t": 65.0, "what": "ripple pop 'discovered' - visual guess"},
+    {"t": 76.4, "what": "ripple pop 'series' - visual guess"},
+    {"t": 89.0, "what": "whoosh to collection - visual guess"}
+  ],
+  "rules": [
+    {"rule": "Master title + list return at every 'Number N'; item de-blurs on its spoken name; chip becomes the section header.", "evidence": "9.25/10.22, 20.4/21.32, 32.7/33.69, 46.25/47.08, 57.5/58.57, 69.7/71.06"},
+    {"rule": "Each item's section ends with a fullface 'why it works' sentence whose payoff phrase is shown whole in serif italic Title Case.", "evidence": "19.25 'Trust And Expertise.', 31.5 'Credibility And Authority.', 45.25 'Insane Leads.'"},
+    {"rule": "Not every item gets a fullface: items 04 and 05 run panel->panel (list cut) when the section has no payoff line.", "evidence": "57.458 panel->panel, 76.9 panel->panel"},
+    {"rule": "Definitions ('This is where the creator frames X, gets blocked by Y, solves it through Z') become a left-to-right node tree, one node per clause on the clause's key noun.", "evidence": "34.5-41.0, 60.0-65.5, 11.25-15.6"},
+    {"rule": "Proof uses real example videos playing inside cards and real view counters that count up and turn green.", "evidence": "51-57 s"},
+    {"rule": "Named people/brands appear as circular avatar or logo pops on their name.", "evidence": "Hormozi 52.92, Jeremy Haynes 53.97, Alex Garcia 77.27, House Of Distribution 78.13"},
+    {"rule": "Red tap-ripple on the last stressed word of a beat.", "evidence": "1.0, 3.5, 14.75, 27.75, 65.0, 76.4"}
+  ]
+}

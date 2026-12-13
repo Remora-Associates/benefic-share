@@ -1,0 +1,7 @@
+{
+  "_about": "Benefic export defaults (M11): which MP4 preset each format gets. A style preset can change it; --preset wins.",
+  "mp4": {
+    "9:16": "shorts",
+    "16:9": "youtube"
+  }
+}

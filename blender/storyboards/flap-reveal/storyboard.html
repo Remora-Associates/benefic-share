@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Flap reveal - storyboard v3</title>
+<style>
+  * { box-sizing: border-box; } html, body { margin: 0; background: #0B0B10; color: #f2f2f4; font-family: "Segoe UI", system-ui, sans-serif; }
+  .board { width: 1780px; padding: 36px 40px; }
+  h1 { margin: 0 0 6px; font-size: 40px; font-weight: 600; letter-spacing: -1.2px; } h1 span { color: #8a8a94; font-weight: 400; }
+  .sub { font-size: 17px; color: #b9b9c1; margin-bottom: 22px; line-height: 1.5; }
+  .sub b { color: #f2f2f4; }
+  .beats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-bottom: 22px; }
+  .beat { border-top: 4px solid var(--c); padding-top: 8px; }
+  .beat .t { font-size: 12.5px; color: #7d7d87; } .beat .b { font-size: 16px; font-weight: 600; margin: 2px 0 4px; color: var(--c); }
+  .beat .d { font-size: 13px; color: #b9b9c1; line-height: 1.42; }
+  img { display: block; width: 1686px; }
+  .fix { margin-top: 20px; font-size: 15px; color: #b9b9c1; line-height: 1.6; }
+  .fix b { color: #f2f2f4; }
+</style></head><body>
+<div class="board"><h1>Flap reveal <span>· storyboard v9 (slow descent, glint from f45, no landing pause) · 9:16 · 4.0 s @ 30 fps</span></h1>
+  <div class="sub">Every 3rd frame of the actual motion (a quick low-res render, placeholder cover), so you can see how each move changes from frame to frame.
+  <b>Watch it move:</b> <b>animatic_half_speed.mp4</b> (easiest to judge) and <b>animatic.mp4</b> (real speed), both in <b>storyboards\flap-reveal\animatic\</b>, with the frame number in the corner.</div>
+  <div class="beats" style="grid-template-columns: repeat(7, 1fr)">
+    <div class="beat" style="--c:#F5D04E"><div class="t">0.0–1.15 s · f1–35</div><div class="b">1 Fly up + flap</div><div class="d">One steady climb that keeps rising, with a lift on each wingbeat.</div></div>
+    <div class="beat" style="--c:#FF6B9A"><div class="t">1.17–1.37 s · f36–42</div><div class="b">2 Snap shut at the top</div><div class="d"><b>Your note.</b> Still rising, it swings round and the covers slap shut exactly at the <b>highest point, f42</b>.</div></div>
+    <div class="beat" style="--c:#FFE08A"><div class="t">1.4–1.43 s · f43–44</div><div class="b">3 Hang</div><div class="d">A split-second pause at the top after the slap.</div></div>
+    <div class="beat" style="--c:#FF9F43"><div class="t">1.47–2.0 s · f45–61</div><div class="b">4 Slow descent + glint</div><div class="d"><b>Your note.</b> One slow glide down with a slight tilt, easing straight into the hero spot (no pause, no bounce). The glint starts at f45 and sweeps across on the way down.</div></div>
+    <div class="beat" style="--c:#1FE39A"><div class="t">2.03–3.0 s · f62–90</div><div class="b">5 Hero</div><div class="d">Front cover, slow drift. 4 stars twinkle from about f56 to 2.8 s.</div></div>
+    <div class="beat" style="--c:#4EA8F5"><div class="t">3.0–3.35 s · f91–100</div><div class="b">6 Last clap</div><div class="d">Unchanged. Covers puff open and clap shut, tipping it into the roll.</div></div>
+    <div class="beat" style="--c:#B58CFF"><div class="t">3.35–4.0 s · f101–120</div><div class="b">7 Spine-first fall</div><div class="d">Unchanged. Rolls spine-down and out of the bottom; empty last frames, so it loops.</div></div>
+  </div>
+  <div class="sub" style="margin:0 0 8px"><b>Every frame from f34 to f65 (the snap at the top, the hang and the slow descent with the glint):</b></div>
+  <img src="filmstrip_f34-65.png" style="width:1686px;margin-bottom:22px">
+  <div class="sub" style="margin:0 0 8px"><b>The whole animation, every 3rd frame:</b></div>
+  <img src="filmstrip.png">
+  <div class="fix"><b>v8 → v9.</b> The descent is slower: one smooth glide from the top (f45) into the hero spot (about f61), easing in, so the little dip and settle around f50 are gone.
+  The glint now starts at f45 and sweeps the cover during the descent instead of on the slap. Everything before f45 (the climb, the slap at f42, the short hang) is unchanged.</div>
+</div></body></html>

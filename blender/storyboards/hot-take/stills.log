@@ -1,0 +1,29 @@
+Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\stills.py:136: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\stills.py:335: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mem.use_nodes = True
+Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\stills.py:370: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  vm.use_nodes = True
+Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\stills.py:433: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+00:00.781  cycles           | WARNING OptiX initialization failed because the installed NVIDIA driver is too old. Please update to the latest driver first!
+00:00.781  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:06.375  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\frames\f007.png'
+00:16.422  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\frames\f030.png'
+00:24.563  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\frames\f047.png'
+00:33.719  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\frames\f058.png'
+00:45.719  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\frames\f068.png'
+00:59.766  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\frames\f078.png'
+01:16.406  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\frames\f090.png'
+01:32.047  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\hot-take\frames\f104.png'
+[ht] rendered 7
+[ht] rendered 30
+[ht] rendered 47
+[ht] rendered 58
+[ht] rendered 68
+[ht] rendered 78
+[ht] rendered 90
+[ht] rendered 104
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

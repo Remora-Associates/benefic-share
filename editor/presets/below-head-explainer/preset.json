@@ -1,0 +1,79 @@
+{
+  "name": "below-head-explainer",
+  "label": "Below-head explainer",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "M31 (phrase-picture family): a fast news-style explainer with the pictures UNDER the head. One-line captions on the chin line, a 630x485 picture box right under them with every item cropped to the same box, a new picture on the first word of every phrase; 1-2 punch-ins and 2-3 word steps, the box hidden during every zoom. Rebuilt from the study notes on the pack's below-head-explainer (no pack code).",
+  "notReproduced": [
+    "phrase splitting by hand (the pack's hand-fixed phrases): Benefic's caption grouper picks the phrases and pictures snap to their starts",
+    "Apple Vision head measuring: YuNet + head.json stand in (chin line = the 99th-percentile chin + a gap)",
+    "the platform floor at y 1620: the slot keeps to Benefic's own 9:16 safe area (y 1690)"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "A news-style explainer: one-line captions on the chin, and right under them a picture box that changes on every phrase.",
+    "say": "edit this as below-head-explainer",
+    "tags": [
+      "teaching",
+      "broll",
+      "news",
+      "energetic",
+      "short"
+    ],
+    "cues": [
+      "you name lots of real things (brands, products, places)",
+      "framed with room under the chin"
+    ],
+    "lends": [
+      "captions",
+      "pacing"
+    ],
+    "mixConflicts": [
+      "its pictures sit where most styles put captions: borrow its captions only with chin-line captions"
+    ],
+    "pace": "fast",
+    "paceNote": "a new picture every ~1.3 s; needs ~300 px under the chin captions, else use overhead-explainer.",
+    "settings": [],
+    "sample": {
+      "graphics": [],
+      "slot": {
+        "anchor": "card-below",
+        "aspect": "630:485",
+        "w": 630
+      },
+      "pictures": [
+        {
+          "file": "assets/samples/bunny.png",
+          "on": 0.3,
+          "off": 1.7
+        },
+        {
+          "file": "assets/samples/traffic.jpg",
+          "on": 1.7,
+          "off": 3,
+          "fy": 0.55
+        },
+        {
+          "file": "assets/samples/bee.jpg",
+          "on": 3,
+          "off": 4.3,
+          "fy": 0.4
+        },
+        {
+          "file": "assets/samples/insect.jpg",
+          "on": 4.3,
+          "off": 5.7
+        },
+        {
+          "file": "assets/samples/bunny.png",
+          "on": 5.7,
+          "off": 7.8,
+          "fx": 0.2
+        }
+      ],
+      "stillT": 3.5
+    }
+  }
+}

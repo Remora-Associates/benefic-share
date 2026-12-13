@@ -1,0 +1,44 @@
+{
+  "name": "book-turntable",
+  "fps": 30,
+  "frames": 180,
+  "book": {
+    "height_m": 0.24,
+    "default_thickness_m": 0.028,
+    "board_m": 0.0025,
+    "overhang_m": 0.003
+  },
+  "motion": {
+    "comment": "rotation_z keys in degrees; [frame, value]. Bezier auto-clamped = smooth ease. Front cover faces camera at 0/360.",
+    "rotation_z": [[1, -75], [45, 0], [75, 22], [140, 335], [165, 360], [180, 360]],
+    "rotation_y_lean": [[1, -4], [60, 2], [120, -2], [180, 0]],
+    "location_y_in": [[1, 0.35], [45, 0]],
+    "location_z": [[1, -0.05], [45, 0], [100, 0.006], [150, -0.003], [180, 0]],
+    "hero_frame": 50
+  },
+  "camera": {
+    "lens_mm": 85,
+    "sensor_height_mm": 24,
+    "elevation_deg": 6,
+    "fstop": 4.0,
+    "frame_height_m": { "16x9": 0.36, "9x16": 0.5, "1x1": 0.36 }
+  },
+  "aspects": {
+    "16x9": [1920, 1080],
+    "9x16": [1080, 1920],
+    "1x1": [1080, 1080]
+  },
+  "render": {
+    "engine": "eevee",
+    "eevee_samples": 64,
+    "cycles_samples": 128,
+    "motion_blur_shutter": 0.5,
+    "view_transform_preference": ["Khronos PBR Neutral", "Standard"]
+  },
+  "lights": { "key_w": 40, "fill_w": 14, "rim_w": 70, "top_w": 14 },
+  "materials": {
+    "cover_roughness": 0.42,
+    "cover_coat": 0.25,
+    "page_color": [0.92, 0.89, 0.80]
+  }
+}

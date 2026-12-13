@@ -1,0 +1,10 @@
+{
+  "_about": "M31 style gates (benefic audit --style-gates).",
+  "gates": true,
+  "firstSwitch": 1.5,
+  "minHold": 0.5,
+  "sameKindMax": 1,
+  "joins": "must",
+  "textOffFace": true,
+  "coverage": false
+}

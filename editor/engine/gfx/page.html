@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Benefic graphics</title>
+<link rel="stylesheet" href="gfx.css">
+<script src="vendor/gsap.min.js"></script>
+<script src="runtime.js"></script>
+<script src="templates.js"></script>
+<link rel="stylesheet" href="kit.css">
+<script src="board-core.js"></script>
+<script src="cards.js"></script>
+<script src="boards.js"></script>
+<script src="youtube.js"></script>
+</head>
+<body><div id="stage"></div>
+<script>
+// Studio mode: /gfx/page.html?job=<job> loads the job's graphics bundle and is driven by the parent with MG.seek(t).
+// Render mode: the renderer calls MG.load(bundle, { mode }) itself.
+(async () => {
+  const q = new URLSearchParams(location.search);
+  const job = q.get('job');
+  if (!job) return;
+  const r = await fetch(`/api/job/${encodeURIComponent(job)}/gfx`);
+  if (!r.ok) { document.body.dataset.error = `no graphics (${r.status})`; return; }
+  const B = await r.json();
+  if (!B || !B.graphics) { document.body.dataset.error = 'no graphics'; return; }
+  const pad = +q.get('pad') || 0;
+  if (pad) { const st = document.getElementById('stage'); Object.assign(st.style, { left: `${pad}px`, top: `${pad}px`, overflow: 'visible' }); st.style.setProperty('--bleed', `${pad}px`); }
+  try { await MG.load(B, { mode: 'all' }); } catch (e) { document.body.dataset.error = e.message; console.error(e); }
+  parent.postMessage({ benefic: 'gfx-ready', job, error: document.body.dataset.error || null }, location.origin);
+})();
+</script>
+</body></html>

@@ -1,0 +1,19 @@
+Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\guess-less\stills.py:47: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\guess-less\stills.py:193: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+00:04.656  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\guess-less\frames\01_enter.png'
+00:05.422  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\guess-less\frames\02_spin.png'
+00:06.031  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\guess-less\frames\03_stop.png'
+00:06.781  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\guess-less\frames\04_lift.png'
+00:07.547  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\guess-less\frames\05_hero.png'
+00:08.109  render           | Saved: 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\BLENDER\storyboards\guess-less\frames\06_exit.png'
+[gl] 01_enter
+[gl] 02_spin
+[gl] 03_stop
+[gl] 04_lift
+[gl] 05_hero
+[gl] 06_exit
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

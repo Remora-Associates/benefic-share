@@ -1,0 +1,19 @@
+{
+  "_about": "tristanjones (2026-12-04, from the breakdowns): layout A and C = the voice alone; no whooshes, pops or dings on graphics or cuts in any of the 18 reels. Music only in some layout-B design builds (ref-8, ref-9: a beat under the silent sped-up Figma build; low-pass intro opening ~6 s). -14 LUFS.",
+  "_locked": true,
+  "sfx": {
+    "enabled": false,
+    "maxPerMin": 0
+  },
+  "music": {
+    "enabled": false,
+    "_byLayout": { "B": "on for a silent design build (no voice): a beat-driven track, entering on the first build cut" }
+  },
+  "_measured": {
+    "lufs": -14.1,
+    "truePeak": -0.9,
+    "music": false,
+    "sfxPerMin": 4.9,
+    "_note": "the auto 4.9 SFX/min was onsets inside speech (fast talker, 1.9 s of pauses); the analysts found no SFX on any graphic or cut"
+  }
+}

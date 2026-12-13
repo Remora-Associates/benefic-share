@@ -1,0 +1,117 @@
+{
+  "ref": "ref-5",
+  "igId": "DfzUYwwiLaP",
+  "file": "reference/ref-5.mp4",
+  "duration": 56.70,
+  "fps": 60,
+  "resolution": "1440x2560 (9:16). All px below converted to 1080x1920 unless marked @1440.",
+  "layout": "A line-art split",
+  "topic": "Black Friday tip 1: Unsuppress your list - re-engage suppressed subscribers with a plain-text offer email, resuppress if they don't bite",
+  "method": "4 fps contact sheets (8, all read) + 10-20 fps strips at 0-1.2 (hook), 7.9-9.9 (recolour + envelopes), 11.8-13.4 (title exit + timeline), 19.9-22.3 (tag + Live pill), 38.9-39.5 (typing -> screenshot), 44.3-46.1 (envelope/click/walk) + full-res frames at 1.0/2.0/8.5/11.7/12.0/23.0/34.5/40/46/56 measured with numpy (seam, title-box edges and alpha, stroke run-lengths, modal greens). Sheet timings cross-checked against strips.",
+  "geometry": {
+    "seam": {"y_frac": 0.400, "y_px": 768, "note": "identical to ref-4: hard edge, #080808 below"},
+    "speaker_frame": {
+      "bounds": "x 0-1.0, y 0-0.400",
+      "crop": "landscape camera cropped to 1.41:1; medium-wide: cap + head + white T-shirt + laptop lid at the bottom edge; kitchen cupboards right, a painting of lemons along the top edge",
+      "headroom": "cap top at ~0.04 H (~0.10 of the panel); subject centred x~0.48",
+      "motion": "none; locked-off. Jump cuts at 39.25 and 44.32 only (framing identical). The laptop at the panel bottom is hidden by the title box until 12.0 - this is NOT a punch-in"
+    },
+    "title_box": {
+      "text": ["Black Friday tip 1:", "Unsuppress Your List"],
+      "position": "centred x; box x 0.208-0.792 (225-855 px), y 0.306-0.385 (588-740 px); bottom edge at the SAME y as ref-4 (0.385) - box is bottom-anchored ~28 px above the seam and grows upward with line count",
+      "padding": "left/right ~34 px, top ~22 px, bottom ~14 px under the descender-free line 2 (@1080)",
+      "corner_radius": "0",
+      "fill": "black ~69% opacity (wall 128-131 -> 40 under the box)",
+      "text": "white, same size as ref-4 (cap ~43 px, font ~59 px @1920), line pitch ~64 px (line-height ~1.08); line 1 'Black Friday tip 1:' sentence case, line 2 'Unsuppress Your List' Title Case; semibold/bold",
+      "timing": "on from frame 0, hard OFF at 12.0 (with 'Throughout' 11.86, the start of sentence 2, right as the first graphic group fades). Never returns"
+    },
+    "caption": {
+      "y": "y 0.442-0.466, centre 0.454 (same as ref-4)",
+      "size": "~59 px font (same as title)",
+      "weight": "semibold/bold",
+      "case": "as spoken with punctuation ('My first tip,', 'little bit obvious,', 'as possible.', 'If not, no worries,'); hyphenates 're-engage'",
+      "colour": "white, no stroke/shadow/box",
+      "words_per_caption": "2-5 ('your email list', 'and re-engage', 'as many subscribers', 'at re-engaging these emails,', 'sending them your offers'); single line up to ~0.75 W",
+      "change": "hard swap per chunk; blank in pauses (11.8-11.95, 30.75, 44.0-44.3)"
+    },
+    "graphics_zone": "y 0.52-0.87, x 0.12-0.84 (measured bboxes 0.518-0.869); groups centred on x 0.5",
+    "stroke": "person icons and outlines 5-6 px @1440 = 3.75-4.5 px @1080, white; dim/inactive state #484848 same width; hand-drawn wobble"
+  },
+  "palette": [
+    {"hex": "#080808", "where": "lower background"},
+    {"hex": "#FFFFFF", "where": "active line-art, caption, title text"},
+    {"hex": "#484848", "where": "inactive/suppressed persons, month strip, 'Suppressed' label + bracket (modal 72,72,72)"},
+    {"hex": "#00B852", "where": "filled green: 'Live' pill, 'Unsuppressed' status pills, big check, 'Nothing lost' text (modal 0,184,80)"},
+    {"hex": "#14894F-#00A050", "where": "green strokes: recoloured persons, bracket, broom, 'Engaged' box (anti-aliased thin lines read darker, 20,137,80)"},
+    {"hex": "#232323-#2A2A2A", "where": "title box as rendered over the wall"}
+  ],
+  "type": {
+    "caption_and_title": "same neo-grotesk semibold/bold as ref-4 (Instagram Sans / Inter SemiBold-like)",
+    "graphic_text": "bold white ('Black / Friday' on the tag, 'Hey, / By the way, we' typed in the compose window); micro labels ~16 px ('Suppressed', 'Unsuppressed', 'Re-engaged', 'Engaged', 'Nothing lost') under brackets",
+    "screenshot": "real email (Helvetica/Arial-like body, bold title 'Been a while - here's something for you')"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 39.25, "layout": "A", "notes": "one continuous take on top; title until 12.0"},
+    {"t0": 39.25, "t1": 44.32, "layout": "A", "notes": "jump cut lands with the email screenshot hard-cut"},
+    {"t0": 44.32, "t1": 56.70, "layout": "A", "notes": "jump cut just before the envelope scene"}
+  ],
+  "graphics": [
+    {"id": 1, "t_in": 0.0, "t_out": 11.8, "land": "video start / 'My first tip,' 0.35", "what": "row of 5 white outline person icons (circle head, rounded torso, two leg blocks)", "drawn": "white ~4 px, each ~0.10 W wide, row centred y~0.585", "entrance": "already drawing at frame 0 (4 done, 5th mid-draw) - starts with the video", "while_on": "static", "exit": "fade 11.6-11.8 (~0.2 s)", "relation": "the list"},
+    {"id": 2, "t_in": 0.20, "t_out": 11.8, "land": "'first tip' 0.49-0.75 (0)", "what": "second row of 5 persons in dim grey + bracket line under it + micro label 'Suppressed'", "drawn": "#484848 strokes; bracket = thin line with turned-up ends spanning the row; label ~16 px grey", "entrance": "persons draw on staggered L->R ~0.1 s apart 0.2-0.6, bracket + label at 0.7", "while_on": "static until #3", "exit": "fade with #1", "relation": "suppressed part of the list"},
+    {"id": 3, "t_in": 6.75, "t_out": 11.8, "land": "'unsuppress' 7.00 (lead 0.25 -> last figure 7.25)", "what": "grey row recolours to green outline one figure at a time; bracket turns green; label changes to green 'Unsuppressed'", "drawn": "green strokes ~#00A050", "entrance": "colour wipe L->R, ~0.1 s per figure (6.75-7.25)", "while_on": "static", "exit": "fade", "relation": "state change of #2 (no new object)"},
+    {"id": 4, "t_in": 9.20, "t_out": 11.8, "land": "'reengage' 9.28 (0)", "what": "small envelope icons appear inside each green figure's torso; label becomes 'Re-engaged'", "drawn": "green outline envelopes ~0.03 W", "entrance": "pop/draw staggered L->R 9.2-9.7", "while_on": "static", "exit": "fade 11.6-11.8", "relation": "adds to #3"},
+    {"id": 5, "t_in": 11.95, "t_out": 20.05, "land": "'Throughout the year' 11.86-12.62 (lead ~0.1)", "what": "month strip: 12 small square boxes lettered J F M A M J J A S O N D at the top of the zone + a long baseline", "drawn": "dim grey #484848 boxes ~0.04 W each across ~0.75 W, y~0.56; baseline grey, y~0.77", "entrance": "boxes draw on L->R 11.95-12.5", "while_on": "static", "exit": "fade 19.9-20.05", "relation": "time axis"},
+    {"id": 6, "t_in": 12.15, "t_out": 20.05, "land": "'year' 12.62 / 'important' 13.24", "what": "7 white persons standing on the baseline, shoulder to shoulder", "drawn": "white ~4 px", "entrance": "pop in one by one L->R ~0.1 s apart 12.15-12.9", "while_on": "#8 makes some dim, #9 removes them", "exit": "fade", "relation": "the list over the year"},
+    {"id": 7, "t_in": 14.60, "t_out": 18.0, "land": "'clean' 14.68 (lead 0.08)", "what": "green outline push broom, tilted, enters from the left edge", "drawn": "green ~4 px", "entrance": "slides in from the left 14.6-14.9", "while_on": "sweeps L->R along the baseline 16.5-17.7, pushing out each dim person; exits right ~18.0", "exit": "slides off right", "relation": "acts on #6"},
+    {"id": 8, "t_in": 15.60, "t_out": 17.7, "land": "'subscribers' 15.70 (lead 0.1)", "what": "3 of the 7 persons go dim grey", "drawn": "recolour white -> #484848", "entrance": "~0.2 s colour change", "while_on": "dim", "exit": "pushed off/erased by the broom 16.5-17.7 ('who aren't engaged' 16.6-17.14)", "relation": "state change of #6"},
+    {"id": 9, "t_in": 20.05, "t_out": 24.15, "land": "'Black Friday' 20.15-20.37 (lead 0.1)", "what": "luggage tag outline (pointed left end with a hole + string) rotated ~-8 deg, bold white 'Black / Friday' inside", "drawn": "white ~4 px, tag ~0.40 W x 0.10 H, centred y~0.64", "entrance": "outline draw-on 20.05-20.4 (top edge first, then right, bottom, point); 'Black' fades in 20.4, 'Friday' 20.55", "while_on": "static", "exit": "fade 23.9-24.15", "relation": "new section"},
+    {"id": 10, "t_in": 21.55, "t_out": 24.15, "land": "'live' 21.73 (lead 0.18)", "what": "'Live' status pill: filled green rounded pill with a small dark dot + dark text, under the tag's right corner", "drawn": "#00B852 fill, ~0.12 W", "entrance": "scale pop from ~40% to 100% in ~0.15 s with slight overshoot", "while_on": "static", "exit": "fade with #9", "relation": "badge on #9"},
+    {"id": 11, "t_in": 24.20, "t_out": 32.6, "land": "'reengaging' 24.39 (lead 0.2)", "what": "cycle: big circle made of two arcs with arrowheads (left arc down, right arc up), 3 white persons inside", "drawn": "white ~4 px, circle ~0.45 W, centred x~0.35 y~0.68", "entrance": "arcs draw 24.2-24.4, persons pop 24.5-24.75", "while_on": "static", "exit": "fade 32.4-32.6", "relation": "the 'ecosystem'"},
+    {"id": 12, "t_in": 24.75, "t_out": 30.3, "land": "'these emails' 25.19-25.43", "what": "column of 3 dim persons to the right of the circle", "drawn": "#484848", "entrance": "pop one by one top->bottom 24.75-25.25", "while_on": "get envelopes (#13), then walk into the circle", "exit": "walk into the circle 29.0-29.75 ('back into' 29.07-29.59) and turn green inside 30.0-30.3 ('ecosystem' 30.28)", "relation": "outsiders of #11"},
+    {"id": 13, "t_in": 25.75, "t_out": 32.6, "land": "'sending them your offers' 26.19-27.65 (lead 0.45)", "what": "small white envelope icons fly out of the circle to each outside person, landing on their torsos", "drawn": "white outline envelopes ~0.04 W", "entrance": "fly along a short arc ~0.3 s each, staggered 25.75-26.5", "while_on": "carried by the persons", "exit": "with #11", "relation": "connects #11 and #12"},
+    {"id": 14, "t_in": 32.95, "t_out": 35.6, "land": "'unsuppressing' 33.28 (lead 0.33)", "what": "3 stacked profile rows: rounded rect with avatar circle, two grey text lines, outlined grey 'Suppressed' status pill at right", "drawn": "white ~4 px rows ~0.62 W x 0.045 H, stacked with ~0.01 H gaps", "entrance": "draw-on staggered top->bottom 32.95-33.5 (~0.2 s each)", "while_on": "pills flip (#15)", "exit": "fade ~35.6", "relation": "list UI"},
+    {"id": 15, "t_in": 34.0, "t_out": 35.6, "land": "'profiles' 34.14 (lead 0.14)", "what": "status pills flip to filled green 'Unsuppressed' top->bottom", "drawn": "#00B852 fill, dark text", "entrance": "fill in ~0.1 s each, 0.1 s stagger", "while_on": "static", "exit": "with #14", "relation": "state change of #14"},
+    {"id": 16, "t_in": 35.95, "t_out": 39.25, "land": "'plain text email' 36.06-36.86 (lead 0.1)", "what": "email compose window: rounded rect, two short header lines + a divider at the top", "drawn": "white ~4 px, ~0.66 W x 0.27 H, centred y~0.68", "entrance": "outline draw-on 35.95-36.2 (left side first), header lines 36.2-36.3", "while_on": "text cursor blinks from 37.0; typing (#17)", "exit": "hard cut 39.25 (speaker jump cut)", "relation": "container for typed copy"},
+    {"id": 17, "t_in": 38.0, "t_out": 39.25, "land": "'hey' 38.23, 'by the way' 38.63-38.91 (typed with the speech, ~0.1 s lead per word)", "what": "typed white text 'Hey,' / 'By the way, we|' with a white bar cursor", "drawn": "bold white ~22 px, left-aligned inside #16", "entrance": "character-by-character typing synced to the words", "while_on": "cursor follows", "exit": "hard cut", "relation": "speech typed on screen"},
+    {"id": 18, "t_in": 39.25, "t_out": 44.30, "land": "'no, we haven't spoken' 39.39 (lead 0.14)", "what": "real plain-text email screenshot (BRUNT: 'Been a while - here's something for you', discount code blurred)", "drawn": "white card ~0.76 W x 0.28 H, square corners, no shadow", "entrance": "hard cut on the speaker jump cut", "while_on": "#19 drawn on it", "exit": "fade 44.15-44.30", "relation": "proof/example after the drawn version"},
+    {"id": 19, "t_in": 39.70, "t_out": 44.30, "land": "'haven't spoken in a while' 39.59-40.29 (0)", "what": "green hand-drawn underline under 'You signed up for our emails a few months back'", "drawn": "#00A050 ~3 px", "entrance": "draw-on L->R ~0.3 s", "while_on": "static", "exit": "with #18", "relation": "annotation"},
+    {"id": 20, "t_in": 44.40, "t_out": 50.6, "land": "'If they open it' 44.53 (lead 0.13); flap on 'open' 44.84", "what": "envelope outline (left) + grey person under it; flap opens upward, a letter with a green CTA button rises out", "drawn": "white ~4 px envelope ~0.18 W; letter white outline; button #00B852", "entrance": "envelope draw 44.4-44.5, flap rotates open 44.7-44.8, letter slides up 44.85-45.0", "while_on": "cursor arrow (#21)", "exit": "fade 50.5-50.6 (envelope goes dim before)", "relation": "email open"},
+    {"id": 21, "t_in": 45.3, "t_out": 46.2, "land": "'click' 45.44 (lead 0.14)", "what": "white arrow cursor moves onto the button and clicks; button brightens", "drawn": "standard arrow cursor outline", "entrance": "slides in ~0.15 s", "while_on": "click = button flashes brighter", "exit": "fades", "relation": "acts on #20"},
+    {"id": 22, "t_in": 44.6, "t_out": 50.6, "land": "'If they open it' / 'engaged segments' 47.12-47.5", "what": "'Engaged' box: rounded square with green persons inside (3, then 4) and micro label 'Engaged' under it", "drawn": "white outline -> turns green at 47.0; persons green", "entrance": "outline draw-on 44.6-44.9, persons pop 44.9-45.0", "while_on": "grey person walks in (walk cycle, legs alternate) 45.9-46.6 ('go back' 46.34) and turns green; box + label recolour green 47.0", "exit": "fade 50.5-50.6", "relation": "destination of the person"},
+    {"id": 23, "t_in": 49.3, "t_out": 50.6, "land": "'flows and emails' 49.42-50.22 (lead 0.1)", "what": "3 envelopes drop one at a time onto the top of the Engaged box", "drawn": "white outline envelopes", "entrance": "drop/pop ~0.3 s apart (49.3, 49.7, 50.0)", "while_on": "static", "exit": "fade", "relation": "enumerates 'flows and emails'"},
+    {"id": 24, "t_in": 50.75, "t_out": 56.7, "land": "'If not' 50.92 (lead 0.17)", "what": "two dim envelopes top-left, one grey person, and a 'Suppressed' group of 2-3 grey persons with bracket + label", "drawn": "#484848 dim strokes throughout", "entrance": "draw-on 50.75-51.3", "while_on": "person walks into the group 52.0-53.0 ('resuppress them' 52.28-52.85); numbers '1' and '2' appear under the envelopes 53.25/53.5 ('couple of attempts' 53.43-53.77)", "exit": "held to the end", "relation": "the 'no worries' branch"},
+    {"id": 25, "t_in": 55.0, "t_out": 56.7, "land": "'lost' 55.13 (lead 0.13)", "what": "big green check mark + green micro label 'Nothing lost'", "drawn": "#00B852 ~5 px stroke, ~0.12 W", "entrance": "check draw-on ~0.15 s, label fade 55.25", "while_on": "static", "exit": "end of video", "relation": "payoff"}
+  ],
+  "transitions": [
+    {"t": 11.6, "type": "graphic group fade-out ~0.2 s + caption blank + title hard off at 12.0 -> new group draws"},
+    {"t": 19.9, "type": "fade-out ~0.15 s -> tag draws"},
+    {"t": 23.9, "type": "fade-out ~0.25 s -> cycle draws"},
+    {"t": 32.4, "type": "fade-out -> profile rows draw"},
+    {"t": 35.6, "type": "fade-out -> compose window draws"},
+    {"t": 39.25, "type": "speaker jump cut + hard cut from drawn email to real screenshot"},
+    {"t": 44.15, "type": "screenshot fade -> envelope scene draws"},
+    {"t": 44.32, "type": "speaker jump cut"},
+    {"t": 50.5, "type": "fade-out -> resuppress scene draws"},
+    {"general": "same grammar as ref-4: each idea = a group that draws on piece by piece, mutates (recolour, envelopes, walk, sweep) while the sentence continues, then fades ~0.2 s before the next sentence's group"}
+  ],
+  "camera": "No punch-ins, zooms or shake on the speaker. The graphics are flat with no camera moves either; motion comes from the icons themselves (walk cycles, broom sweep, flying envelopes).",
+  "sound": {"music": "no clear bed (gaps darken on the spectrum, no tonal lines)", "sfx": "none visible; voice only, -14.1 LUFS"},
+  "hook": {"0.0": "speaker on top with 2-line title box 'Black Friday tip 1: / Unsuppress Your List'; a row of 5 white persons already drawing", "0.2-0.7": "caption 'My first tip,'; grey second row draws in and gets a 'Suppressed' bracket", "1.13-2.65": "captions 'which feels a' / 'little bit obvious,' - graphic holds", "words": "My first tip, which feels a little bit obvious, but you'd be surprised..."},
+  "cta": {"t": "54.5-56.7", "what": "no CTA - payoff check 'Nothing lost' on 'you haven't really lost out on anything at all.'; video ends on it"},
+  "blender_notes": {
+    "scene": "same rig as ref-4: video plane top 40%, #080808 below, ortho camera, 60 fps.",
+    "person_icon": "build ONE person as a Grease Pencil object (circle head + torso + 2 leg blocks, ~4 px white) and instance it; inactive = material colour #484848, active = white, converted = green #00A050. Recolour with a keyframed material colour per instance, staggered 6 f (0.1 s).",
+    "walk": "walk = swap 2-3 leg poses every 4-5 f while translating along x (~0.7 s to cross 0.2 W). Keep it stepped, not smooth.",
+    "draw_on": "GP Build modifier, 12-21 f per shape; stagger groups 6 f. Start 6-12 f before the word.",
+    "tag": "tag rotated -8 deg on Z, still flat (no 3D).",
+    "pills": "filled #00B852 rounded rect (curve with fill or GP fill), pop = scale 0.4 -> 1.08 -> 1.0 over 9 f.",
+    "typing": "text object with a Build-like reveal: drive character count with a driver from frame, cursor = small white rectangle following the last char, blink 0.5 s.",
+    "screenshot": "image plane cut in on one frame; green underline as a GP stroke with Build over 18 f.",
+    "exits": "fade group opacity over 12 f."
+  },
+  "open_questions": [
+    "Whether the person icons, broom and envelope are drawn by hand per reel or come from a fixed icon kit (they look like the same hand-drawn style as ref-4's boxes, suggesting a kit).",
+    "Exact easing of the walk and broom moves (looks linear at 4-10 fps sampling).",
+    "Last frame's lower area reads slightly lighter (#0A0A0A) - possibly a fade on export; not confirmed."
+  ]
+}

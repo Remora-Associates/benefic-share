@@ -1,0 +1,66 @@
+{
+  "name": "logo-spotlight",
+  "label": "Logo spotlight",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "M31 (card family): face blocks broken by full-screen logo spotlight cards (the M30 spotlight template, 8 variants), one-word captions at the chin line, a blurred opener. Written from the study notes on the seven-phase kit (docs/planning/edit-studio-study/C-reel-styles.md §2 D).",
+  "notReproduced": [
+    "the logo's own colour for the circle (the circle takes the style's accent token; set accent to the brand colour)",
+    "a static 9:16 crop 20 % tighter than full height (Benefic keeps its reframe and adds the camera rules)"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "Talking head in face blocks, cut by full-screen logo cards: the logo swings in over a pale circle, a thin set-up line and a bold payoff land on their words. One word of caption at a time under the chin.",
+    "say": "edit this as logo-spotlight",
+    "tags": [
+      "product",
+      "tool",
+      "premium",
+      "captions",
+      "energetic",
+      "short"
+    ],
+    "cues": [
+      "you name brands, tools or products",
+      "a brand or business update",
+      "your own brand needs to be seen"
+    ],
+    "lends": [
+      "captions"
+    ],
+    "mixConflicts": [
+      "the spotlight cards are full screen: they do not mix with another style's full-screen graphics"
+    ],
+    "pace": "normal",
+    "paceNote": "2-5 logo cards a minute, 2-6 s each, every one on an edit cut.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "spotlight",
+          "panel": true,
+          "layout": "full",
+          "variant": "classic",
+          "items": [
+            [
+              "This is",
+              0.9
+            ],
+            [
+              "Guess Less",
+              1.3
+            ]
+          ],
+          "params": {
+            "logo": "assets/brand/turtle.svg"
+          },
+          "on": 0.3,
+          "off": 3.6
+        }
+      ],
+      "stillT": 2.2
+    }
+  }
+}

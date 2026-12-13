@@ -1,0 +1,23 @@
+﻿# never commit
+env.local
+.env
+.env.*
+*.key
+*.pem
+# heavy / generated
+node_modules/
+__pycache__/
+.venv/
+venv/
+*.mp4
+!editor/assets/library/previews/*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.blend1

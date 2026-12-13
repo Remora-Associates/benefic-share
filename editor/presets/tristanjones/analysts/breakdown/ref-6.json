@@ -1,0 +1,110 @@
+{
+  "ref": "ref-6",
+  "igId": "DcgPMRfCRee",
+  "file": "reference/ref-6.mp4",
+  "duration": 64.43,
+  "fps": 30,
+  "resolution": "720x1280 (9:16, low-res upload). px below converted to 1080x1920 (x1.5) unless marked @720.",
+  "layout": "B design split",
+  "topic": "Patagonia cracked the code on lifetime customers: Patagonia Provisions (low-ticket consumables) as a retention engine; suggestion: a subscription",
+  "method": "4 fps contact sheets (9, all read; tile = canvas / caption bar / speaker) + strips at 0-1.2 (hook, top area 10 fps), 7.6-8.2 (scroll, 30 fps), 31-37 (zoom-out/cut/green circle, 4 fps) + full-res frames at 0.03/1/5/13/22/30/35/41/46/53/58/62.5/63.8/64.35 measured with numpy (bar rows, text bbox, canvas grid minima, modal marker colours).",
+  "geometry": {
+    "seam": {"note": "no direct seam: a full-width solid black caption bar separates canvas and speaker", "bar_y_frac": "0.453-0.567", "bar_y_px": "870-1088 (218 px tall)", "bar_fill": "#020202 opaque"},
+    "canvas": {
+      "bounds": "x 0-1.0, y 0-0.453 (1080x870)",
+      "look": "light-grey whiteboard canvas #EEEEEE with a faint square grid (lines ~#E5E5E5, pitch ~29 px @720 = ~43 px @1080, 0.04 W) - reads as a screen recording of a whiteboard app (FigJam/Freeform-style) with images pasted in and annotated live with a marker; a small pen-nib cursor is visible wandering around (e.g. 0-1.2 left edge, 13.0 near the cartoon, 62.5)",
+      "motion": "the canvas camera moves: slow drift/zoom during holds, horizontal pans between topics, vertical scroll within a column, zoom-out-then-cut, zoom-in reveals (details in transitions)"
+    },
+    "speaker_frame": {
+      "bounds": "x 0-1.0, y 0.567-1.0 (1080x832, ~1.30:1)",
+      "crop": "phone selfie at a desk, close-up: head + shoulders, face right of centre (x~0.55-0.6), turned 3/4 toward frame right; gaming chair left, corkboard right; lav mic on the T-shirt",
+      "headroom": "almost none - hair touches or is cut by the bar bottom edge",
+      "motion": "no punch-ins or zooms (bulletin board fixed at 0.03, 1, 5, 30, 53, 64 s); natural head movement only; no visible jump cuts in the speaker (scdet cuts are all canvas changes)"
+    },
+    "title_box": "none. The hook headline is TEXT ON THE CANVAS: 'Patagonia cracked the code to getting lifetime customers' black bold sans (Helvetica/Arial Bold-like, ~12 px cap @720 = ~18 px @1080, small) at y~0.116 H, left-aligned, above the Patagonia logo image - it scrolls away with the canvas at 4.75",
+    "caption": {
+      "y": "centred in the bar: text y 0.498-0.530 (956-1017 px), centre y~0.514",
+      "size": "ascender-to-descender 40 px @720 = 60 px @1080 -> font ~63 px @1920 (slightly bigger than layout A's 59)",
+      "weight": "bold, tight negative tracking (letters nearly touching: 'chasing new customers')",
+      "case": "lowercase as spoken, proper nouns capitalised ('Patagonia', 'LTV', 'Patagonia Provisions'), NO punctuation at all",
+      "colour": "white #FFFFFF on the black bar, no stroke/shadow",
+      "words_per_caption": "3-6, filling one line up to ~0.93 W ('back in 2012 Patagonia cracked the', 'Patagonia could try is a subscription'); never 2 lines",
+      "change": "hard swap per chunk, chunk boundaries ignore sentence ends (e.g. 'cracked the' / 'code on getting lifetime customers'); bar stays when caption is blank (pauses at 18.98-19.6, 55.4-55.6)"
+    },
+    "graphics_zone": "the whole canvas 0-0.453; items sized 0.4-0.9 W; cards centred x 0.5 (e.g. cartoon card x 0.285-0.685 y 0.031-0.209, Meta card x 0.243-0.697 y 0.243-0.363 at 13.0 s)",
+    "marker": "hand-drawn marker strokes ~4 px @720 (~6 px @1080), slightly textured, drawn live (visible growth frame to frame) with the pen cursor at the tip"
+  },
+  "palette": [
+    {"hex": "#EEEEEE", "where": "canvas background (238,238,238)"},
+    {"hex": "#E5E5E5", "where": "canvas grid lines (minima ~229-234)"},
+    {"hex": "#020202", "where": "caption bar"},
+    {"hex": "#FFFFFF", "where": "caption text"},
+    {"hex": "#A20A16", "where": "red marker: underlines, X crosses, circles, ticks, arrow (modal 162-168, 6-18, 18-42); thicker/denser loops read #7E0C14"},
+    {"hex": "#0A6024", "where": "green marker: circles around positives (hands photo, magnet, fans, prices), check mark, arc (modal 6-12, 96, 36-42)"},
+    {"hex": "#000000", "where": "canvas headline text"}
+  ],
+  "type": {
+    "caption": "tight bold neo-grotesk - Instagram Sans Bold / Inter Display Bold / SF Pro Display Bold class, negative tracking",
+    "canvas_headline": "Helvetica/Arial Bold-like, black, sentence case - looks like a pasted news headline",
+    "other": "all other text is inside real screenshots/images"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 64.43, "layout": "B", "notes": "one continuous speaker take; all change happens on the canvas"}
+  ],
+  "graphics": [
+    {"id": 1, "t_in": 0.0, "t_out": 4.75, "land": "video start ('Back in 2012' 0.03)", "what": "canvas headline 'Patagonia cracked the code to getting lifetime customers' + Patagonia logo image (fitz-roy skyline, black block)", "drawn": "pasted text + image; logo ~0.38 W at y 0.156-0.258", "entrance": "on from frame 0 (no build)", "while_on": "slow canvas drift/re-centre over the first second", "exit": "pans off left 4.75-5.25", "relation": "hook / title substitute"},
+    {"id": 2, "t_in": 1.45, "t_out": 4.75, "land": "'Patagonia' 1.29 (lag 0.16)", "what": "red marker underline under 'Patagonia' in the headline", "drawn": "#A20A16 ~6 px, slightly wavy", "entrance": "live draw L->R ~0.3 s", "while_on": "static", "exit": "with #1", "relation": "annotation"},
+    {"id": 3, "t_in": 3.0, "t_out": 4.75, "land": "'lifetime' 3.21 (lead 0.2)", "what": "red underline under 'lifetime customers'", "drawn": "same", "entrance": "draw L->R 3.0-3.5", "while_on": "static", "exit": "with #1", "relation": "second annotation, same sentence"},
+    {"id": 4, "t_in": 5.0, "t_out": 11.25, "land": "'Patagonia understood' 4.41-5.01 / 'expensive' 5.69", "what": "two Patagonia product-page cards: 'Brodeo Beanie £45' and 'Men's PowSlayer Jacket £720' (real PDP screenshots with red Add to Bag button)", "drawn": "white screenshot cards ~0.85 W stacked", "entrance": "arrives with a horizontal canvas pan from the right (4.75-5.25, ~0.5 s ease-in-out)", "while_on": "vertical scroll up 7.6-8.2 (~0.4 s) to centre the jacket", "exit": "hard cut 11.25", "relation": "examples of 'expensive and well made outdoor gear'"},
+    {"id": 5, "t_in": 6.9, "t_out": 11.25, "land": "'outdoor gear' 6.83-7.20 (0)", "what": "red marker X across the beanie card", "drawn": "#A20A16 two crossing strokes", "entrance": "stroke 1 then stroke 2, ~0.25 s each", "while_on": "static", "exit": "scrolls/cuts away", "relation": "annotation"},
+    {"id": 6, "t_in": 8.2, "t_out": 11.25, "land": "'infrequent' 7.88 / 'purchases' 8.52 (lag 0.3 / lead 0.3)", "what": "red X across the jacket card", "drawn": "same", "entrance": "draw 8.2-8.7 right after the scroll", "while_on": "static", "exit": "hard cut", "relation": "second item, same mark"},
+    {"id": 7, "t_in": 11.25, "t_out": 18.0, "land": "'But' 11.32 (lead 0.07)", "what": "stacked: cartoon of a man diving after a money bag ('chasing') + Meta logo card", "drawn": "pasted images, cartoon ~0.40 W, Meta ~0.42 W", "entrance": "hard cut", "while_on": "slight drift", "exit": "replaced by #10 zooming in at 18.0", "relation": "the thing they did NOT do"},
+    {"id": 8, "t_in": 12.3, "t_out": 18.0, "land": "'chasing' 12.22 / 'new' 12.70 (0..lead 0.4)", "what": "red X across the cartoon", "drawn": "#A20A16", "entrance": "live draw ~0.4 s", "while_on": "static", "exit": "with #7", "relation": "negation"},
+    {"id": 9, "t_in": 13.4, "t_out": 18.0, "land": "'customers' 12.88 (lag 0.5) / 'they developed' 13.5", "what": "red X across 'Meta' (paid ads)", "drawn": "same", "entrance": "live draw ~0.4 s", "while_on": "static", "exit": "with #7", "relation": "negation, second item"},
+    {"id": 10, "t_in": 18.0, "t_out": 33.75, "land": "'between those big purchases' 17.78-18.98 -> 'Patagonia Provisions' 20.12", "what": "Patagonia PROVISIONS logo (black wordmark) over a row of product photos: tinned fish, jerky, IPA can", "drawn": "pasted images across the full canvas width", "entrance": "zoom-in reveal 18.0-18.6: group scales from ~40% to 100% (ease-out)", "while_on": "slow drift; annotations #11 #12", "exit": "zoom-out to ~40% 33.25-33.5, then hard cut 33.75", "relation": "the answer"},
+    {"id": 11, "t_in": 19.75, "t_out": 33.75, "land": "'Patagonia Provisions' 20.12-20.76 (lead 0.37)", "what": "red loose ellipse around the Provisions wordmark", "drawn": "#A20A16 ~6 px, open loop with overlap", "entrance": "live draw ~1.0 s (19.75-20.75)", "while_on": "static", "exit": "with #10", "relation": "annotation"},
+    {"id": 12, "t_in": 23.25, "t_out": 33.75, "land": "'loyal customers' 23.32-23.59 (0)", "what": "big red loop sweeping under/around all the products", "drawn": "#7E0C14-#A20A16", "entrance": "live draw ~0.6 s", "while_on": "static", "exit": "with #10", "relation": "groups the range"},
+    {"id": 13, "t_in": 33.75, "t_out": 35.5, "land": "'This is a retention' 33.87-34.45 (lead 0.12)", "what": "stock photo: hands cupping small wooden people figures (retention metaphor), fills canvas width", "drawn": "full-bleed photo", "entrance": "hard cut", "while_on": "static", "exit": "hard cut 35.5", "relation": "metaphor image"},
+    {"id": 14, "t_in": 34.25, "t_out": 35.5, "land": "'retention' 34.45 / 'powerhouse' 35.03 (lead 0.2)", "what": "green marker double loop around the hands", "drawn": "#0A6024 ~6 px", "entrance": "live draw 34.25-35.0", "while_on": "static", "exit": "with #13", "relation": "green = positive"},
+    {"id": 15, "t_in": 35.5, "t_out": 41.5, "land": "'for Patagonia' 35.97 / 'Firstly' 37.22", "what": "small product strip on top + 'REVENUE' stock illustration (money bag, green bar chart)", "drawn": "pasted images, ~0.55 W", "entrance": "hard cut 35.5, then zoom-in 37.0-37.6", "while_on": "red ticks + arrow (#16 #17)", "exit": "pans off left 41.4-41.6", "relation": "reason 1"},
+    {"id": 16, "t_in": 38.4, "t_out": 41.5, "land": "'consumables themselves' 37.96-38.92 (lag ~0.4)", "what": "short red tick/underline marks under each product in the strip", "drawn": "#A20A16 short strokes", "entrance": "one at a time ~0.25 s apart 38.4-39.2", "while_on": "static", "exit": "with #15", "relation": "enumerates the products"},
+    {"id": 17, "t_in": 40.75, "t_out": 41.5, "land": "'revenue' 40.88 (lead 0.13)", "what": "red arrow drawn up along the chart's rising line", "drawn": "#A20A16 line + small arrowhead", "entrance": "live draw ~0.4 s", "while_on": "static", "exit": "pan", "relation": "growth emphasis"},
+    {"id": 18, "t_in": 41.5, "t_out": 48.9, "land": "'But secondly' 41.48-41.66 (0)", "what": "collage: blue photo of figures joined by a network pulled by a red magnet (top), sunset climbers helping each other (bottom-left), screaming football fans (bottom-right)", "drawn": "pasted photos ~0.45 W each", "entrance": "horizontal pan from the right 41.4-41.7, then zoom out/in re-framing 42.0-43.4", "while_on": "green annotations #19-#21", "exit": "pans off left 48.75-49.25", "relation": "reason 2: engagement / trust / fans"},
+    {"id": 19, "t_in": 44.6, "t_out": 48.9, "land": "'engaged' 44.75 (lead 0.15)", "what": "green loop around the magnet photo", "drawn": "#0A6024", "entrance": "live draw ~0.6 s", "while_on": "static", "exit": "with #18", "relation": "green = positive"},
+    {"id": 20, "t_in": 46.45, "t_out": 48.9, "land": "'trust' 46.47 (0)", "what": "small green check next to the climbers photo", "drawn": "#0A6024", "entrance": "draw ~0.15 s", "while_on": "static", "exit": "with #18", "relation": "one mark per noun"},
+    {"id": 21, "t_in": 47.5, "t_out": 48.9, "land": "'loyal lifetime fans' 48.43-49.29 (lead 0.9)", "what": "green loop around the fans photo", "drawn": "#0A6024", "entrance": "live draw ~0.5 s", "while_on": "static", "exit": "with #18", "relation": "third noun, third mark"},
+    {"id": 22, "t_in": 49.25, "t_out": 55.75, "land": "'Meaning when they do need another' 49.8-50.72", "what": "two PDP cards: PowSlayer Jacket £720 and Ascensionist Pack 55L £250", "drawn": "screenshot cards ~0.85 W stacked", "entrance": "pan in from the right 49.0-49.5, zoom-in 50.25-50.5", "while_on": "green circles", "exit": "pan/cut 55.75", "relation": "callback to #4 (same PDP style) - now the big purchase goes to Patagonia"},
+    {"id": 23, "t_in": 50.9, "t_out": 55.75, "land": "'expensive' 51.00 (lead 0.1)", "what": "green circle round '£720'", "drawn": "#0A6024 small ellipse", "entrance": "draw ~0.3 s", "while_on": "static", "exit": "with #22", "relation": "annotation"},
+    {"id": 24, "t_in": 52.0, "t_out": 55.75, "land": "'bag' 52.38 (lead 0.38)", "what": "green circle round '£250'", "drawn": "same", "entrance": "draw ~0.3 s", "while_on": "static", "exit": "with #22", "relation": "second price"},
+    {"id": 25, "t_in": 55.75, "t_out": 64.43, "land": "'One thing I'd suggest' 55.58 (lag 0.17) / 'subscription' 57.93", "what": "real subscribe-and-save UI cards (one-time vs '1 x SUBSCRIPTION SAVE 15%' with red badge, 'SAVE 10% FOREVER' green header, Add to cart)", "drawn": "screenshot cards, two side by side ~0.48 W each", "entrance": "hard cut 55.75, then zoom-in 57.0-57.5", "while_on": "slow drift; a dark element edges into the bottom of the canvas from ~61 s (unidentified)", "exit": "end of video", "relation": "the suggestion"}
+  ],
+  "transitions": [
+    {"t": 4.75, "type": "canvas pan left ~0.5 s (ease-in-out, no blur) headline/logo -> product cards"},
+    {"t": 7.6, "type": "canvas scroll up ~0.4 s to the next card in the column"},
+    {"t": 11.25, "type": "hard cut on the canvas (new images)"},
+    {"t": 18.0, "type": "zoom-in reveal ~0.6 s"},
+    {"t": 33.25, "type": "zoom-out ~0.25 s then hard cut 33.75 to a full-bleed photo"},
+    {"t": 35.5, "type": "hard cut, then zoom-in 37.0"},
+    {"t": 41.4, "type": "pan left ~0.3 s to the collage"},
+    {"t": 48.75, "type": "pan left ~0.5 s to the PDP cards"},
+    {"t": 55.75, "type": "hard cut to subscription UI, then zoom-in 57.0"},
+    {"general": "only the canvas changes; speaker and bar never change. Moves look like the whiteboard app's own scroll/zoom (screen recording), not keyframed motion graphics"}
+  ],
+  "camera": "Speaker: none (handheld-phone stillness, no punch-ins). Canvas: pans, scrolls and zooms as listed.",
+  "sound": {"music": "probably a quiet bed: the spectrum never falls silent between phrases and shows faint horizontal tonal lines (~350 Hz, ~1.6 kHz and ~3.5 kHz bands, strongest after 55 s) - unconfirmed", "sfx": "none visible at graphic changes"},
+  "hook": {"0.0": "canvas: black bold headline 'Patagonia cracked the code to getting lifetime customers' over the Patagonia logo; bar caption 'back in 2012 Patagonia cracked the'; speaker below", "1.45": "red underline draws under 'Patagonia'", "2.25": "caption 'code on getting lifetime customers'", "3.0-3.5": "red underline under 'lifetime customers'", "words": "Back in 2012 Patagonia cracked the code on getting lifetime customers."},
+  "cta": {"t": "55.6-64.43", "what": "no CTA - ends on his suggestion (subscription UI cards) and the last word 'retention'"},
+  "relation_to_A": "B is A flipped and lightened: graphic ON TOP (0-0.453) instead of below, speaker on the BOTTOM (0.567-1.0) instead of the top; the caption moves from loose text on black just below the seam into a full-width solid black bar AT the seam; the black void becomes a light grid whiteboard; drawn white line-art becomes real images/screenshots annotated with live red/green marker; no title box (a pasted headline on the canvas does that job); the same caption font and the same one-annotation-per-noun timing.",
+  "blender_notes": {
+    "scene": "1080x1920 at 30 fps. Canvas = large image plane #EEEEEE with a grid texture (43 px pitch, #E5E5E5 1 px lines) seen by an ortho camera cropped to y 0-0.453 (render region or a mask). Bar = black plane y 0.453-0.567 with the caption text object. Speaker = video plane y 0.567-1.0.",
+    "cards": "every screenshot/photo = image plane on the canvas, laid out like a whiteboard (columns of cards). Move the CAMERA, not the cards: pan = camera X over 15 f (ease in-out), scroll = camera Y over 12 f, zoom-in reveal = ortho scale 2.5x -> 1x over 18 f ease-out, zoom-out = 1x -> 2.5x over 8 f then cut.",
+    "marker": "Grease Pencil on a layer above the cards, red #A20A16 / green #0A6024, ~6 px, slight pressure variation; Build modifier sequential; X = 2 strokes x 8 f; underline 9 f; ellipse 15-30 f; big loop 18 f. Start at the noun +-0.2 s. Optional pen cursor = small nib sprite parented to the stroke tip.",
+    "no_3d": "flat, no tilt, no perspective, no shadows."
+  },
+  "open_questions": [
+    "Which app the canvas is recorded from (FigJam vs Freeform vs Miro) - grid pitch and pen cursor suggest a whiteboard app, not an editor template.",
+    "Whether there is a music bed (spectrum suggests a very quiet one).",
+    "What the dark element entering the bottom of the canvas from ~61 s is (probably the next card on the board).",
+    "Source is 720p; exact stroke widths are +-1 px."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "findings": [
+    "Font: the same bold neo-grotesk as the titles (SF Pro Display Bold, or Inter ExtraBold as the stand-in), white #FFFFFF (measured text pixels min >215), lower case as spoken with punctuation kept ('new,', 'known.', 'storyteller.'). No outline, no box. A very soft drop shadow over the footage is possible but unsure; nothing shows on the black ground.",
+    "Size (measured, ref-1 18.0 s, 'to something'): ascender top y=1267, x-height 1277-1305 (29 px), baseline 1306, descender to 1315. Ascender-to-baseline is about 39 px, so the CSS font-size is about 52 px at 1080 wide. The study's estimator gives 40-49 px for these refs (median 44); it measures a different band, so set the knob, then tune by `--compare` until the measured px match about 44.",
+    "Emphasis: on full-face shots a key term becomes the whole caption in Instrument Serif Italic, white, no colour change: 'Anchor Terms.' (ref-1 4.6-5.0 s, cap height 55 px, so about 78 px font, about 1.5x the sans) and 'Insane Leads.' (ref-5 at 45 s). The baseline stays the same (about 1302-1305). On the split/panel layout the captions stay sans.",
+    "Position (measured): the caption baseline is at y about 1305 (x-height centre 0.672 of the height) on both the panel layout and full-face shots. That matches the study's yHigh of 0.672. The study median of 0.637 is pulled down by refs with other layouts (ref-6 0.349, ref-4/9 0.49). The lower video panel's top edge is at y about 1408, so the caption sits about 100 px (baseline to panel top) above the panel, centred horizontally.",
+    "Words per caption: 1-3, typically 2 ('new,' / 'to something' / 'known.'; 'if I was'; 'a better'). The study's 95 changes/min at 210 wpm works out to about 2.2 words a caption. The study's 3.5-4.6 words a caption is too high for what is on screen.",
+    "Animation (30 fps, ref-1 17.6-18.8 s and 4.2-5.2 s): hard swaps with no pop, scale, fade or per-word build. 'new,' holds to 17.93 s, 'to something' appears whole on the next frame and holds to 18.53 s, then 'known.' appears whole. 'using' changes to 'Anchor Terms.' on one frame. Captions are drawn over the presenter: hands from the panel footage pass behind the caption (ref-1 at 18.1 s)."
+  ],
+  "set": {
+    "design.json": {
+      "captions": {
+        "look": "clean",
+        "size": { "9:16": 52 },
+        "maxWords": 3,
+        "maxLines": 1,
+        "case": "none",
+        "weight": 800,
+        "tracking": -0.03,
+        "stroke": 0,
+        "shadow": 0,
+        "box": "none",
+        "position": "lower",
+        "y": 0.672,
+        "color": "ink",
+        "nowColor": "ink",
+        "emphColor": "ink",
+        "emphStyle": "serif",
+        "emphScale": 1.5,
+        "maxEmphasis": 1,
+        "_measured": "ref-1 18.0s: baseline y1306, x-height 29px, CSS ~52px (study estimator reads ~44 - tune by --compare); hard cuts between phrases at 30 fps; serif-italic whole-caption emphasis on full-face only"
+      }
+    }
+  },
+  "cannot": [
+    "Serif emphasis only on full-face shots, with the whole caption swapped to serif instead of one word: the engine applies emphStyle by word, not by layout.",
+    "Caption anchored to the panel top when the panel layout is on (it lines up with y 0.672 anyway)."
+  ],
+  "confidence": "high"
+}

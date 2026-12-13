@@ -1,0 +1,93 @@
+{
+  "ref": "ref-11",
+  "igId": "Db8sVOeCQTk",
+  "file": "reference/ref-11.mp4",
+  "duration": 63.7,
+  "fps": 30,
+  "resolution": "720x1280 (px given @720 and scaled x1.5 to 1080x1920)",
+  "layout": "C selfie + title box (outdoor, walking) + one graph card",
+  "topic": "Mental unlock for seeing progress in your business: James Clear's Plateau of Latent Potential / valley of disappointment",
+  "method": "4 fps contact sheets (8 sheets, all read) + 30 fps strips at 18.0-18.4 (title->graph swap), 33.7-34.1, 57.8-58.2 (cuts), and checks at 8.0, 12.7, 26.6, 43.0, 44.6 (scene-score hits that turned out to be motion, not cuts); full-res frames at 2.0 and 25.0 s measured with numpy; graph colours sampled from the card region.",
+  "geometry": {
+    "face": "close low-angle walking selfie. Hair top y~0.38 (just under the graph card) / ~0.25 in the title section, eyes y~0.51, mouth ~0.64, chin ~0.72; head ~0.55-0.6 of frame width, x centre wanders 0.35-0.6.",
+    "headroom": "sky/trees above the head, 0.25-0.38 of frame; title box then the graph card sit in it and overlap the hair.",
+    "titleBox": {
+      "y": "0.148-0.245 (190-313 px @720; 285-470 @1080)",
+      "shape": "one rounded black rect (both lines almost the same width, so the per-line boxes merged into a single rectangle)",
+      "width": "x 0.101-0.899 (574 px @720 = 861 @1080, 0.80 W), centred",
+      "padding": "top ~22 px @720 (33 @1080); bottom ~12 px @720 under descenders; sides ~15-20 px @720",
+      "cornerRadius": "~10 px @720 (~15 @1080)",
+      "fill": "#000000-#010101, opaque",
+      "text": "'Mental unlock for seeing / progress in your business' - white, semibold, sentence case, 2 lines, centred",
+      "textSize": "ascender-to-descender 41 px @720 => em ~43 px @720 (~64 @1080); line pitch 48 px @720 (72 @1080)",
+      "emoji": "none",
+      "stays": "0.00 -> 18.20 s; NOT on a camera cut: at 18.20 the title + subtitle vanish and the graph card appears in the same frame on continuous footage (overlay swap). No animation."
+    },
+    "subtitle": {
+      "text": "(Plateau of latent potential)",
+      "y": "0.266-0.291 (340-373 px @720; 510-560 @1080), 27 px @720 under the box",
+      "x": "0.178-0.821, centred",
+      "style": "white, bold, thin black outline ~1.5-2 px @720, no box, in round brackets, Title-ish case (only first word capitalised)",
+      "size": "em ~28-30 px @720 (~42-45 @1080), ~0.65x the title",
+      "role": "names the concept the title promises (the 'what is it' tag); it is the spoken term ('platter of latent potential' 13.06-14.02)"
+    },
+    "captions": "none"
+  },
+  "palette": {
+    "titleFill": "#000000",
+    "titleText": "#FFFFFF",
+    "graphCard": "#FAF8F2 cream (sampled 250,248,242)",
+    "graphOrange": "#D2572A (median of curve pixels 210,87,42)",
+    "graphGreyFill": "#E0DED8 (valley shading)",
+    "graphInk": "near-black axis/arrows + serif labels",
+    "scene": "blue sky ~#6B92CE, green trees, black hoodie"
+  },
+  "type": {
+    "title": "native app text tool look (TikTok/IG 'Classic' with background), Proxima-Nova/TikTok-Sans-like semibold",
+    "subtitle": "same family, outline style",
+    "graphCard": "the card is a downloaded image (credit 'thelifestrategist.substack.com' on it): serif labels 'Results', 'Time', 'What we think should happen', 'What actually happens', '{ The valley of disappointment }' - not typeset by him"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 33.9, "notes": "one continuous walking take: title section 0-18.2, graph section 18.2-33.9 (overlay swap at 18.2 without a cut)"},
+    {"t0": 33.9, "t1": 57.97, "notes": "jump cut after 'compound and grow.' (33.52) before 'And the sad thing is' (34.12); graph card stays on across the cut, unchanged"},
+    {"t0": 57.97, "t1": 63.7, "notes": "jump cut after 'something good will come of it.' (57.99 is the last syllable; cut ~0.02 s before word end per whisper) before 'Definitely a very useful nugget' (58.19); graph card removed on the same frame; new location (birches, lens flare)"}
+  ],
+  "graphics": [
+    {"t_in": 18.2, "t_out": 57.97, "landingWord": "right after 'spotlight' (17.84) / before 'And this is the idea' (18.50) -> enters 0.3 s before the explanation starts; replaces the title", "exitWord": "end of 'something good will come of it.' (57.99), on the cut into the outro line", "what": "square chart card: black axes Results/Time, straight black arrow 'What we think should happen', orange exponential curve 'What actually happens', grey lens between them 'The valley of disappointment'", "position": "x 0.225-0.771, y 0.061-0.373 (162-555 / 78-477 px @720; 243-833 / 117-716 @1080), centred-left, over the top of the head", "size": "0.546 W x 0.312 H (590x599 @1080) - near-square", "cornerRadius": "~12 px @720 (~18 @1080)", "shadow": "none visible", "entrance": "hard cut-in (1 frame), same frame as the title disappears", "exit": "hard cut-out on a camera jump cut", "motionWhileOn": "none for 39.8 s; static, screen-locked, across one jump cut (33.9)", "notes": "he never says 'graph' or 'chart'; the card is a persistent visual aid for the whole explanation (curve, valley of disappointment, compounding), like a slide"}
+  ],
+  "transitions": [
+    {"t": 18.2, "kind": "overlay swap only (title+subtitle off, graph card on), no camera cut"},
+    {"t": 33.9, "kind": "hard jump cut at sentence boundary, overlay persists"},
+    {"t": 57.97, "kind": "hard jump cut at sentence boundary + overlay off"},
+    {"general": "only hard cuts; ~0.6-0.9 s pauses left inside takes (22.4, 23.3, 42.1, 52.0, 56.3, 60.8 s)"}
+  ],
+  "camera": {
+    "handheld": "walking selfie, low angle; median 3.2% of width per 0.1 s (~35 px @1080), p90 6.0%; big swings when he turns his head/body. Lens flare in the last shot.",
+    "punchIns": "none",
+    "lens": "phone front camera, daylight"
+  },
+  "sound": {
+    "music": "none detected",
+    "sfx": "none",
+    "voice": "wired EarPods mic; 228 wpm; outdoor floor ~-40 dBFS in pauses"
+  },
+  "hook": {
+    "0.0-3.0": "title 'Mental unlock for seeing progress in your business' + '(Plateau of latent potential)' already on at frame 0; walking talking head; first word clipped in ('entrepreneurship' starts at 0.35 s - looks cut into mid-sentence)",
+    "words": "[...] entrepreneurship and business is full of loads of math analogies and ways of putting things, and to be honest a load of them are just rubbish, but one that's really stuck with me...",
+    "device": "contrarian dismissal ('most are rubbish') + 'one stuck with me' + named concept in the subtitle"
+  },
+  "cta": {
+    "last5s": "58.0-63.7 new shot without card: 'Definitely a very useful nugget to have in the back of the mind when maybe things aren't quite going your way.' Ends ~0.02-0.15 s after the last word. No text, no ask.",
+    "cta": "none"
+  },
+  "blender_notes": [
+    "Same title rig as ref-10 but 2 lines that merge into ONE rounded rect (radius 15 px @1080, x 110-971, y 285-470). Subtitle in round brackets ~42 px with 2-3 px black outline at y~510-560.",
+    "Swap at frame 546 (18.2 s): title + subtitle hide_render ON, graph plane hide_render OFF - same frame, CONSTANT interpolation, no camera cut needed.",
+    "Graph card: image plane 590x599 px at x 243-833 / y 117-716 @1080, emission so it reads as flat screen graphics, rounded-corner alpha mask r=18 px, no shadow. Visible frames 546-1738 (18.2-57.93 s), off on frame 1739 together with the footage cut.",
+    "If rebuilding the chart natively in Blender (not needed for fidelity): cream plane #FAF8F2, black axis curves, straight black arrow, orange #D2572A curve bevelled ~3 px, grey #E0DED8 fill between them, serif labels - but keep it STATIC; the reference never animates it."
+  ],
+  "open_questions": [
+    "Is the first word deliberately cut in (hook starts mid-flow) or is it a WhisperX miss of 'In'? Audio starts at ~0.35 s.",
+    "Source of the card image is a third-party substack graphic; for our version we need our own chart."
+  ]
+}

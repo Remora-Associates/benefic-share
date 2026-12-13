@@ -1,0 +1,99 @@
+{
+  "ref": "ref-2",
+  "file": "kallaway-Dd33dEXugXQ.mp4",
+  "duration": 68.99,
+  "fps": 29.97,
+  "topic": "Grow a personal brand without going viral: the high conversion strategy",
+  "method": "4 fps contact sheets (all 5 read) + 10 fps strip 2.8-3.6 s (red pulse, cut). Times are video seconds.",
+  "transcriptWarning": "ref-2.transcript.json drifts badly between ~6 s and ~15 s: whisper compresses 'I posted 121 videos ... attributable revenue' into 6.4-10.2 s, but the burned-in captions show it spoken 7.5-14.8 s (e.g. '44,000 emails' transcript 8.18 vs caption 11.0; 'attributable' 9.78 vs 14.0). Times below for that stretch use the on-screen captions. Outside 6-15 s transcript and captions agree within ~0.2 s.",
+  "geometry": {
+    "panel": "same as ref-1: x 0.065-0.935, top y~0.734, bleeds off bottom, rounded top corners, head/cap and raised hands break out above/beside the panel (hand waves 0.25-1.0, 4.25, 32.25-32.75, 60.25-60.5)",
+    "caption_y": "~0.67 in both layouts",
+    "title_y": "~0.08 (single-line titles dominate in this reel)",
+    "graphics_zone": "y 0.13-0.64 on black with faint dot grid"
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 3.4, "layout": "panel", "notes": "breakout of right hand pointing up 0.25-1.0"},
+    {"t0": 3.4, "t1": 4.25, "layout": "fullface", "notes": "0.85 s cut-away on 'Over the last five months' - just a rhythm break"},
+    {"t0": 4.25, "t1": 15.0, "layout": "panel", "notes": "stats run: profile -> posts -> inbox -> revenue on one canvas"},
+    {"t0": 15.0, "t1": 15.7, "layout": "fullface", "notes": "'But here's the secret.' - 0.7 s, the re-hook beat"},
+    {"t0": 15.7, "t1": 22.6, "layout": "panel", "notes": ""},
+    {"t0": 22.6, "t1": 27.2, "layout": "fullface", "notes": "'So it was base hit after base hit after base hit. And that was completely by design.' - metaphor line, nothing drawn"},
+    {"t0": 27.2, "t1": 35.4, "layout": "panel", "notes": ""},
+    {"t0": 35.4, "t1": 38.2, "layout": "fullface", "notes": "'But the problem is, views do not equal dollars.' - turn of the argument"},
+    {"t0": 38.2, "t1": 44.7, "layout": "panel", "notes": ""},
+    {"t0": 44.7, "t1": 53.95, "layout": "fullface", "notes": "9.2 s - the longest fullface of the 3 reels: names the method ('I call this the High Conversion Strategy') and states the thesis"},
+    {"t0": 53.95, "t1": 63.7, "layout": "panel", "notes": ""},
+    {"t0": 63.7, "t1": 65.45, "layout": "fullface", "notes": "CTA 'Comment growth and I'll send you more information' with stacked caption"},
+    {"t0": 65.45, "t1": 68.99, "layout": "panel", "notes": "CTA doc grid"}
+  ],
+  "fullfaceShare": 0.28,
+  "titles": [
+    {"t0": 0.0, "t1": 15.0, "lines": ["Grow Your Personal Brand", "Without Going Viral"], "styling": "line 1 white bold ON red bar (bar on line 1 here, not line 2); line 2 serif italic, white/light grey, no bar, smaller", "entrance": "type-on with red cursor: 'Grow' 0.0, line 1 done 0.5, line 2 types 0.75-1.25", "exit": "absent in fullface 3.4-4.25, returns; removed at the 15.0 cut", "relation": "paraphrase of the hook line"},
+    {"t0": 15.75, "t1": 22.6, "lines": ["The Secret Wasn't Going Viral"], "styling": "single line, white bold on red bar", "entrance": "red cursor + type-on, bar grows with the text 15.75-16.25", "exit": "cut to fullface", "relation": "paraphrase of 'here's the secret... without any videos over a million views' (states the secret)"},
+    {"t0": 27.25, "t1": 35.4, "lines": ["I've Done This Before"], "styling": "single line white bold on red bar", "entrance": "type-on 27.25-27.75", "exit": "graphic (profile grid) scales up OVER it at 33.75-35.25, then cut", "relation": "paraphrase of the credibility section ('on my other channels I have over a million followers')"},
+    {"t0": 38.25, "t1": 44.7, "lines": ["The Strategy Had To Change"], "styling": "single line white bold on red bar", "entrance": "type-on 38.25-38.75", "exit": "cut to fullface", "relation": "paraphrase ('I had to come up with a completely different content strategy')"},
+    {"t0": 54.0, "t1": 63.7, "lines": ["Strategy That Converts"], "styling": "single line white bold on red bar", "entrance": "type-on 54.0-54.5", "exit": "cut to fullface CTA", "relation": "summary of the method section"},
+    {"t0": 65.75, "t1": 68.99, "lines": ["Comment \"Growth\"", "To Get This Doc"], "styling": "line 1 on red bar: 'Comment' bold sans + '\"Growth\"' serif italic; line 2 white bold no bar", "entrance": "type-on 65.75-66.5", "exit": "end", "relation": "CTA"}
+  ],
+  "graphics": [
+    {"t0": 0.0, "t1": 3.4, "kind": "phone-mockup", "what": "dark profile card @kallawaymarketing with avatar, red pill follower counter, and a 3x2 grid of carousel posts", "triggers": [{"word": "Here's how to grow", "t": 0.03, "el": "card fades up from dim"}, {"word": "personal brand faster", "t": 0.59, "el": "counter 8K->30K->132K (finishes ~1.5 on 'faster' 1.23)"}, {"word": "go viral", "t": 2.85, "el": "red tap-pulse 2.75-3.0, leaves a translucent red tint on the card"}], "motion": "fade/scale up, counter, pulse", "colours": "dark UI, red badge"},
+    {"t0": 4.25, "t1": 7.4, "kind": "screenshot", "what": "horizontal Instagram profile header (kallawaymarketing, posts/followers/following, blue Follow button), followers number ticks 0 -> 100K in green", "triggers": [{"word": "grew", "t": 4.48, "el": "header slides up in"}, {"word": "zero to 100,000", "t": 5.5, "el": "counter (caption 5.75-6.25)"}], "motion": "slide-up, counter", "colours": "green number"},
+    {"t0": 7.5, "t1": 10.3, "kind": "screenshot", "what": "header expands downward into the full profile grid; green flash highlights on carousel posts", "triggers": [{"word": "posted 121 videos", "t": 7.6, "el": "grid expands (caption 7.75)"}, {"word": "41 carousels", "t": 9.25, "el": "green highlight flash on two posts"}], "motion": "expand, highlight flash", "colours": "neon green"},
+    {"t0": 10.3, "t1": 12.4, "kind": "stat/number", "what": "'Inbox' card: envelope icon + counter 20,391+ -> 44,000+ 'Emails Received'", "triggers": [{"word": "collected 44,000 emails", "t": 10.5, "el": "pan left to card + counter (caption timing)"}], "motion": "camera pan left with blur, counter", "colours": "white on dark glass card"},
+    {"t0": 12.4, "t1": 15.0, "kind": "chart", "what": "'Revenue' card: counter $81,459 -> $250,000 and green line chart drawing up; red label 'Attributable Revenue' pops above", "triggers": [{"word": "$250,000", "t": 12.5, "el": "pan left + counter + line draw"}, {"word": "attributable", "t": 14.0, "el": "red label scale-pop"}, {"word": "revenue", "t": 14.5, "el": "red pulse"}], "motion": "pan, counter, line draw-on, pop, pulse", "colours": "green line, red label"},
+    {"t0": 15.75, "t1": 17.4, "kind": "diagram", "what": "re-assembly: profile, inbox and revenue cards together as a collage; then pans to a tall profile grid", "triggers": [{"word": "All of that growth", "t": 15.91, "el": "collage fades in"}, {"word": "without", "t": 16.93, "el": "pan right to tall grid"}], "motion": "fade, pan", "colours": ""},
+    {"t0": 17.4, "t1": 22.6, "kind": "screenshot", "what": "tall profile grid with two arc brackets; label boxes 'Not A Single Video Is Over 1M Views' and 'Less Than 10% Of Videos Hit 100k+ Views' (white outlined, red fill)", "triggers": [{"word": "over a million", "t": 18.43, "el": "arc brackets draw + label 1 pop (18.5)"}, {"word": "less than 10%", "t": 19.7, "el": "label 2 pop (20.0)"}, {"word": "over 100,000", "t": 21.38, "el": "red pulse (21.75)"}], "motion": "arc draw-on, label pop, pulse", "colours": "red labels"},
+    {"t0": 27.25, "t1": 31.4, "kind": "screenshot", "what": "two profile cards (another platform + IG), red pill '1M+ Followers' and 'Billions Of Views' labels joined by a curved line", "triggers": [{"word": "social channels", "t": 28.0, "el": "cards fade in"}, {"word": "a million followers", "t": 29.33, "el": "'1M+ Followers' label (29.25), curved line draws"}, {"word": "billions", "t": 30.51, "el": "'Billions Of Views' label (30.25)"}], "motion": "fade, curve draw-on, pop", "colours": "red/white"},
+    {"t0": 31.4, "t1": 35.4, "kind": "screenshot", "what": "profile grid with view counts on each tile; camera zooms in until the grid overlaps the title", "triggers": [{"word": "I've made more than a hundred", "t": 31.41, "el": "pan to grid"}, {"word": "each have a million views", "t": 33.88, "el": "zoom-in (33.75-34.25) revealing 1.2M / 1.7M counts"}, {"word": "views", "t": 34.76, "el": "red pulse"}], "motion": "pan, camera zoom-in past the title, pulse", "colours": ""},
+    {"t0": 38.25, "t1": 40.4, "kind": "screenshot", "what": "the profile header card from 4.25 returns (callback)", "triggers": [{"word": "So to build", "t": 38.4, "el": "fade/slide in"}, {"word": "personal brand", "t": 39.78, "el": "red pulse (39.75)"}], "motion": "slide-up, pulse", "colours": ""},
+    {"t0": 40.4, "t1": 41.1, "kind": "icon", "what": "header card morphs into a pill then a circular avatar", "triggers": [{"word": "that's great", "t": 40.44, "el": "morph"}], "motion": "shape morph (rounded-rect -> pill -> circle) 0.5 s", "colours": ""},
+    {"t0": 41.1, "t1": 44.7, "kind": "diagram", "what": "avatar at centre of 4 concentric orbit rings of green and red dots (audience); a curved line draws down to a progress-bar label whose text is BLURRED (it is 'High Conversion Strategy'); bar fills red->green", "triggers": [{"word": "driving conversion", "t": 41.10, "el": "orbit rings burst out (41.25)"}, {"word": "come up with", "t": 42.36, "el": "curve draws to label (42.5)"}, {"word": "completely different content strategy", "t": 42.9, "el": "bar fills 43.0-44.25"}], "motion": "radial burst, rotation, draw-on curve, progress fill", "colours": "green/red dots"},
+    {"t0": 54.0, "t1": 56.4, "kind": "quote card", "what": "tall document 'High Conversion Strategy' (serif italic heading, ruled lines); green scan highlight sweeps top to bottom", "triggers": [{"word": "This is by far", "t": 53.99, "el": "doc fades in (54.0-54.5)"}, {"word": "ideal content strategy", "t": 55.13, "el": "green sweep 55.0-55.75"}], "motion": "fade, scan sweep", "colours": "neon green"},
+    {"t0": 56.4, "t1": 60.0, "kind": "node-graph", "what": "curved lines from the doc to a 'Business Owner' building icon (left) and a red 'Personal Brand' serif-italic box (right)", "triggers": [{"word": "business owners", "t": 56.68, "el": "left curve + icon (56.5-57.0)"}, {"word": "want a high authority", "t": 58.42, "el": "'Personal Brand' box (58.25)"}, {"word": "personal brand", "t": 59.36, "el": "red pulse on doc (59.0-59.25)"}], "motion": "draw-on curves, pop, pulse", "colours": "red box"},
+    {"t0": 60.0, "t1": 62.2, "kind": "phone-mockup", "what": "CALLBACK of the opening profile card with follower counter 8K -> 132K", "triggers": [{"word": "still grows followers", "t": 60.19, "el": "card + counter"}], "motion": "fade, counter", "colours": ""},
+    {"t0": 62.2, "t1": 63.7, "kind": "list", "what": "card shifts left; red-tab labels 'Leads' then 'Conversions' appear to the right", "triggers": [{"word": "lead", "t": 62.63, "el": "'Leads' (62.25)"}, {"word": "conversion", "t": 63.39, "el": "'Conversions' fills (63.25-63.5)"}], "motion": "slide + fill", "colours": "red tab accents"},
+    {"t0": 65.5, "t1": 68.99, "kind": "list", "what": "CTA: 6 white document pages fly in and settle in a 3x2 grid (no tray this time); green highlight flashes on some pages", "triggers": [{"word": "how to implement", "t": 65.96, "el": "pages fly in staggered 65.5-66.25"}, {"word": "this", "t": 66.78, "el": "green flash 66.75-67.0"}], "motion": "staggered fly-in, highlight flash", "colours": ""}
+  ],
+  "captions": {
+    "panel": {"position": "centred y~0.67, above panel", "wordsPerCaption": "1-2 (numbers kept with their noun: '121 videos,' '44,000 emails,' '$250,000')", "case": "as spoken, numerals as digits", "weight": "bold", "font": "same grotesk as ref-1", "colour": "white", "emphasis": "none in panel", "animation": "hard swap", "hidden": "never"},
+    "fullface": {"position": "y~0.67 mid-chest", "emphasis": "'High Conversion Strategy.' serif italic, held 1.5 s (45.5-47.0) as the method is named", "cta": "stacked: 'Comment' / '\"Growth\"' serif italic / 3rd line swaps per word ('I'll', 'send', 'more', 'information') 63.75-65.5, and the stack carries over the cut into the panel for one frame group (65.5)"}
+  },
+  "transitions": [
+    {"t": 3.4, "kind": "hard cut panel->fullface"},
+    {"t": 10.3, "kind": "camera pan left between stat cards (whip with motion blur, ~0.3 s)"},
+    {"t": 12.4, "kind": "pan left again"},
+    {"t": 15.75, "kind": "hard cut from fullface into panel with a NEW title and collage"},
+    {"t": 33.75, "kind": "camera zoom-in on the grid, graphic rises over the title (title not protected)"},
+    {"t": 40.4, "kind": "shape morph card->avatar->orbit"},
+    {"general": "layouts always hard-cut; graphics move on a shared canvas (pans/zooms/morphs)"}
+  ],
+  "hook": {"0.0-0.5": "title 'Grow Your Personal Brand' types on a red bar; profile card rises", "0.6-1.5": "follower counter 8K->132K as he says 'grow your personal brand faster'; line 2 'Without Going Viral' types in serif italic 0.75-1.25", "2.75": "red tap-pulse on 'go viral'", "3.4": "hard cut to fullface 'Over the last five months'", "words": "Here's how to grow your personal brand faster without needing to go viral."},
+  "sfxCues": [
+    {"t": 0.0, "cue": "typing - title (visual guess)"},
+    {"t": 0.6, "cue": "ticking/riser - follower counter"},
+    {"t": 2.75, "cue": "pop - pulse"},
+    {"t": 5.75, "cue": "ticking - counter"},
+    {"t": 10.3, "cue": "whoosh - pan"},
+    {"t": 12.4, "cue": "whoosh - pan; ticking - revenue counter"},
+    {"t": 14.0, "cue": "pop - label"},
+    {"t": 15.75, "cue": "typing - title"},
+    {"t": 18.5, "cue": "pop - label"},
+    {"t": 21.75, "cue": "pop - pulse"},
+    {"t": 34.75, "cue": "pop - pulse"},
+    {"t": 41.25, "cue": "whoosh/burst - orbit rings"},
+    {"t": 55.0, "cue": "scan/shimmer - green sweep"},
+    {"t": 59.0, "cue": "pop - pulse"},
+    {"t": 66.75, "cue": "ding - highlight"}
+  ],
+  "rules": [
+    {"rule": "Each section gets a new short Title-Case headline that states the beat's conclusion (often the 'secret' itself) - single line on a red bar in this reel", "evidence": [15.75, 27.25, 38.25, 54.0]},
+    {"rule": "Stats sequence: each spoken number = its own card with a running counter, camera pans card to card on one canvas", "evidence": [4.48, 7.6, 10.5, 12.5]},
+    {"rule": "Labels that restate a claim pop in on the claim's key noun/number", "evidence": [14.0, 18.5, 20.0, 29.25, 30.25]},
+    {"rule": "Very short fullface cuts (0.7-0.9 s) are used as rhythm breaks / re-hooks ('But here's the secret')", "evidence": [3.4, 15.0]},
+    {"rule": "The named method is revealed in fullface with a serif-italic caption, after being teased blurred in the panel", "evidence": [42.5, 45.5]},
+    {"rule": "Opening graphic returns as a callback when the speaker restates the result", "evidence": [38.25, 60.0]},
+    {"rule": "Red tap-pulse on the sentence-final punch word", "evidence": [2.75, 14.5, 21.75, 34.75, 39.75, 59.0]},
+    {"rule": "CTA keyword appears in serif italic quotes both in the stacked fullface caption and in the closing title", "evidence": [63.75, 65.75]}
+  ]
+}

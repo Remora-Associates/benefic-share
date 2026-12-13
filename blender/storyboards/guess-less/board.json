@@ -1,0 +1,14 @@
+{
+  "title": "Guess Less",
+  "meta": "· series opener · 9:16 · 4 s @ 30 fps · preview stills v1",
+  "sub": "A rotary card file holds every campaign type. Cards marked '?' flip past (guessing), the wheel stops, and one card is pulled out to camera with that reel's campaign on it (guess less). Same motion every reel; only the card changes. Sample card: Refer a Friend, Other evergreen, No. 01. Stills are key poses, not the final motion.",
+  "beats": [
+    {"img": "frames/01_enter.png", "time": "0.0-0.5 s · f1-15", "beat": "Arrive", "desc": "The card file swings in from below-left, already spinning, coloured tabs for all 7 categories."},
+    {"img": "frames/02_spin.png", "time": "0.5-1.5 s · f15-45", "beat": "Flip past", "desc": "Cards flip with motion blur, each face a big '?'. The spin slows on one long curve; the camera pushes in."},
+    {"img": "frames/03_stop.png", "time": "1.5-1.8 s · f45-55", "beat": "Stop", "desc": "The wheel stops on one card: its tab is the category colour (green = Other evergreen)."},
+    {"img": "frames/04_lift.png", "time": "1.8-2.3 s · f55-70", "beat": "Pull out", "desc": "That card lifts out and turns to face camera; the '?' wipes to the campaign title. Glint on arrival."},
+    {"img": "frames/05_hero.png", "time": "2.3-3.3 s · f70-100", "beat": "Hero", "desc": "Card front-on and readable: category, No., title, GUESS LESS. The file blurs and sinks behind."},
+    {"img": "frames/06_exit.png", "time": "3.3-4.0 s · f100-120", "beat": "Exit", "desc": "The card tilts back and slides down out of frame. Last frame empty."}
+  ],
+  "notes": "<b>Swappable per export:</b> title, category, number, tab colour, all read from campaign-master.csv (157 campaigns, 7 colours). Titles up to 32 characters wrap to 2 lines.<br><b>Still rough:</b> the fonts are placeholders (Georgia Bold, Arial Bold, Consolas), the '?' wipe and glint aren't in the stills yet, and the hero card sits slightly above centre."
+}

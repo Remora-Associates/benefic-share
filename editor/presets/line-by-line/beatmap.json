@@ -1,0 +1,11 @@
+{
+  "_about": "line-by-line ceilings: a treatment per line; a card or B-roll shot holds 1.4-7 s, up to 8 a minute, a face line between them (>= 3 s), never more than 15 s on the face without a change of treatment. A card ends 0.3 s after its last word so it snaps onto the next cut.",
+  "maxGraphicsPerMin": 8,
+  "maxGraphicShare": 0.36,
+  "maxSentenceShare": 0.7,
+  "minCleanGap": 3,
+  "maxBareStretch": 15,
+  "minGraphicDur": 1.4,
+  "maxGraphicDur": 7,
+  "tail": 0.3
+}

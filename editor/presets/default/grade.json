@@ -1,0 +1,13 @@
+{
+  "_about": "Benefic grade defaults (M8). Looks: clean, warm-film, teal-orange, autumn, moody, mono, none, or \"file:<name>.cube\" from assets/luts. profile.json \"grade\" overrides; a job's grade/grade.json wins.",
+  "look": "clean",
+  "intensity": 0.8,
+  "saturation": 1.1,
+  "contrast": 1,
+  "exposure": 0,
+  "temperature": 0,
+  "tint": 0,
+  "balance": "auto",
+  "vignette": 0.12,
+  "size": 33
+}

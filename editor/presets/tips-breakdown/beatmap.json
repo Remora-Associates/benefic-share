@@ -1,0 +1,8 @@
+{
+  "_about": "tips-breakdown ceilings: a trailer-dense intro (a graphic every 4-6 s, ~75 % on screen) then one every 12-20 s: more graphics and less clean face between them than the default; plain stretches stay short.",
+  "maxGraphicsPerMin": 8,
+  "maxGraphicShare": 0.45,
+  "maxSentenceShare": 0.65,
+  "minCleanGap": 1.2,
+  "maxBareStretch": 20
+}

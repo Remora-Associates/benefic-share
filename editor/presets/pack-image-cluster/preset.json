@@ -1,0 +1,44 @@
+{
+  "name": "pack-image-cluster",
+  "label": "Image cluster (pack)",
+  "extends": "default",
+  "format": "9:16",
+  "status": "imported",
+  "about": "From the Creator Skill Pack skill \"image-cluster-reel\" (its engine numbers, read from 3 files).",
+  "source": {
+    "kind": "pack",
+    "skill": "image-cluster-reel",
+    "sources": [
+      "C:/Users/User/.claude/skills/image-cluster-reel/SKILL.md",
+      "C:/Users/User/.claude/skills/image-cluster-reel/setup/questions.json",
+      "C:/Users/User/.claude/skills/image-cluster-reel/scripts/cluster_reel.py"
+    ]
+  },
+  "notReproduced": [
+    "image clusters above the head (needs an image source per phrase)",
+    "captions beside the chin on the free side (Benefic centres the block; text is left-aligned inside it)"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "Small lower-case blocks beside your chin, with clusters of metaphor images popping above your head.",
+    "say": "edit this in the image cluster style",
+    "tags": [
+      "story",
+      "personal",
+      "calm",
+      "short"
+    ],
+    "cues": [
+      "ideas told with pictures",
+      "a reflective story"
+    ],
+    "lends": [
+      "captions",
+      "tokens"
+    ],
+    "pace": "calm",
+    "paceNote": "1-3 images per idea.",
+    "settings": []
+  }
+}

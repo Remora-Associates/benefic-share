@@ -1,0 +1,120 @@
+{
+  "ref": "ref-1",
+  "igId": "Df0vb2_CFY0",
+  "file": "presets/tristanjones/reference/ref-1.mp4",
+  "duration": 38.47,
+  "fps": "60 container; content changes every 2-3 frames = 25 fps edit timeline",
+  "resolution": "1440x2560 (9:16). All px below are given at 1080x1920 (= source px x 0.75) unless marked @1440.",
+  "layout": "A line-art split",
+  "topic": "Black Friday tip 2: The Postman Email (send a plain-text 'don't buy today, sale tomorrow' email the day before the offer goes live; exclude recent buyers)",
+  "method": "4 fps contact sheets of the whole reel (6 sheets, all read) + reference hook sheet (0.2 s steps) + 15 fps strips at 0-2, 5-7, 8-10, 16.4-18.4, 18.6-20.6 s + 30 fps strip 9.8-10.8 s (cut + title exit) + full-res frames at 1.5/6.6/8.9/12.0/17.2/21.5/30.5/37.9 s measured with numpy (row/column scans, pixel histograms). Speaker framing compared at 9.9/10.3/13.2/13.6 s. Word times from ref-1.transcript.json; the burned captions match them to ~0.05 s in this reel. Times are video seconds; at 4 fps a sheet time is +-0.125 s, at 15 fps +-0.035 s.",
+  "geometry": {
+    "split_seam": {"y_frac": 0.400, "y_px": 768, "notes": "hard horizontal edge, no line, no gradient, no rounded corners. Measured row 1024 @1440 in every frame of all three reels. Speaker above, flat near-black below."},
+    "speaker_frame": {
+      "bounds": "x 0-1 W, y 0-0.400 H (1080x768 px): full width, aspect 1.41:1, so a 16:9 landscape shot cropped at the sides (~79% of its width kept) or a centre crop of a vertical take",
+      "framing": "medium shot, seated at a desk, head + torso, head centred x~0.45-0.55. Shot 1: cap top at ~0.10 of panel height, eyes ~0.29 of panel, chest-mic at ~0.70; laptop edge hidden behind the title box. Shots 2-3: laptop lid visible across the bottom ~20% of the panel",
+      "headroom": "cap top 0.04 H of frame (~0.10 of panel) in shot 1",
+      "motion": "none inside a shot (static locked-off camera, no slow zoom, no shake). Only jump cuts at 10.10 and 13.38 s with a small reframe (subject shifts right then re-centres; scale change looks <=10%, visual estimate, not measured)"
+    },
+    "title_box": {
+      "text": ["Black Friday tip 2:", "The Postman Email"],
+      "bounds_frac": "x 0.236-0.765, y 0.306-0.385",
+      "bounds_px": "x 255-826, y 588-740 (571 x 152)",
+      "anchor": "bottom edge fixed at y 0.385 H (28 px above the seam), horizontally centred; box hugs the text width (width varies per title)",
+      "padding": "~22 px top (box top to cap top), ~23 px below baseline, ~30 px left/right",
+      "corner_radius": "0 (square corners)",
+      "fill": "near-black ~#1B1B1B at ~88% opacity (solved from two backgrounds: renders #2B2A27 over the white shirt, #1A1A1A over the dark laptop); no stroke, no shadow",
+      "text_size": "cap height 42 px (56 @1440), est. font-size ~57 px; line pitch 64 px (line-height ~1.1)",
+      "weight": "medium/semibold (500-600), white #FFFFFF",
+      "case": "as written, NOT strict title case: 'Black Friday tip 2:' (lower-case 'tip', colon) / 'The Postman Email' (title case)",
+      "lines": 2,
+      "timing": "on from frame 0 (no entrance animation), removed on the camera jump cut at 10.10 s (hard cut, 0 frames of fade) and never returns"
+    },
+    "caption": {
+      "y_frac": "centre 0.456 (text block 0.442-0.470)",
+      "y_px": "centre 876; ascender top 849, descender bottom 903",
+      "size": "cap height ~44 px (59 @1440, measured on '5' in ref-3 and 't' here); x-height ~34 px (x/cap ~0.77, very large x-height); est. font-size ~60 px",
+      "weight": "semibold (600)",
+      "case": "as spoken, sentence case, keeps punctuation (commas, full stops, apostrophes), spoken forms ('wanna', 'gonna'), numbers as digits",
+      "colour": "#FFFFFF (sampled 253,253,253)",
+      "stroke_shadow_box": "none / none / none (sits on the black area)",
+      "width": "centred; widest seen x 0.085-0.914 ('any immediate past purchases')",
+      "words_per_caption": "2-5, typically 3-4 ('it's something called', 'the postman email.', 'another plain text email.', 'Definitely want to exclude')",
+      "how_it_changes": "hard swap per phrase, no pop/scale/fade, no word highlight; one line only; caption goes blank in pauses between sentences (e.g. 18.55-18.7 s)"
+    },
+    "graphics_zone": {"bounds_frac": "y 0.49-0.86, x 0.06-0.94 (elements can touch x 0.0)", "bounds_px": "y 940-1650, x 65-1015", "centre": "visual centre ~y 0.66", "notes": "below the caption, on flat #080808. Nothing ever overlaps the speaker or the caption."}
+  },
+  "palette": [
+    {"hex": "#080808", "where": "whole lower black area (sampled 8,8,8 everywhere, incl. bottom 5%)"},
+    {"hex": "#FFFFFF", "where": "caption, title text, main line-art strokes (stroke cores 250-255)"},
+    {"hex": "#1B1B1B @ ~88%", "where": "title box fill"},
+    {"hex": "#00B951", "where": "solid green fills: price tags, 'Sale' calendar day, heart, shop door, 'Tomorrow' label (sampled 0,185,81 on 62k px)"},
+    {"hex": "#00A350-#00B751", "where": "green outline strokes (envelope, letter slot, lines to 'Everyone else', blinking cursor) - same green, anti-aliased thinner strokes read 0,163-183,78-89"},
+    {"hex": "#CC3742 (core ~#D0374A)", "where": "red X 'strike' strokes (sampled 204,55,66 / 208,54,66 most common; max 238,89,104)"},
+    {"hex": "#505252 / #434343", "where": "secondary detail strokes (door inner panels 80,82,82; text-line placeholders inside the email window) - dimmer grey, same width"},
+    {"hex": "#595959 (soft)", "where": "ground line under scenes: peak 89,89,89, ~6 px soft/blurred line"},
+    {"hex": "~#6E6E6E", "where": "small grey labels ('Today', 'Mon..Sun', 'Day before', 'Just bought', 'Refunds')"}
+  ],
+  "type": {
+    "caption": "neo-grotesk sans with very large x-height and single-storey-looking compact forms: closest guesses Inter Display / Inter SemiBold, 'Neue Haas Unica', or SF Pro Display Semibold. Tracking ~0 (normal).",
+    "title": "same family, medium-semibold, tracking slightly tight (~-1%)",
+    "graphic_labels": "same sans; tiny labels (~14-18 px) grey or green; tag text black bold on green ('Biggest / sale / of the year')",
+    "no_serif_no_italic": true
+  },
+  "shots": [
+    {"t0": 0.0, "t1": 10.10, "layout": "A split + title box", "notes": "speaker static; title box on; starts mid-sentence (caption 'launching sales,' for the first 2 frames = tail of the previous tip, this is a cut-down of a longer Black Friday video)"},
+    {"t0": 10.10, "t1": 13.38, "layout": "A split, no title", "notes": "jump cut on 'hey,' (10.12); framing shifts, laptop visible; graphics swap to a real email screenshot on the same frame"},
+    {"t0": 13.38, "t1": 38.47, "layout": "A split, no title", "notes": "jump cut on 'Leave' (13.44), subject re-centred; graphics swap to card/house scene on the same beat. 25 s with no further cut: the graphics carry the pacing"}
+  ],
+  "graphics": [
+    {"id": "g1", "t_in": 0.0, "t_out": 1.0, "landing": "already on at frame 0 (carry-over from the longer video: 'launching sales')", "what": "12-month calendar: 2 rows of 6 rounded squares with month initials J F M A M J / J A S O N D; 4 green price tags with '%' hanging off M, J, S, N", "drawn": "white 3 px outlines, rounded corners ~8 px; tags solid #00B951 with black '%' and a hole dot, tilted ~30deg", "entrance": "n/a (on at start)", "motion_on": "static", "exit": "crossfade out 1.0-1.1 s while g2 draws over it (old scene dims to ~40% for 2-3 frames)", "relation": "context for 'Black Friday / launching sales'"},
+    {"id": "g2", "t_in": 1.0, "t_out": 5.13, "landing": "'postman' 1.05 (lead 0.05 s)", "what": "postman scene: stick figure with peaked cap and satchel, arm out holding a green envelope, next to a tall panelled front door with a letter slot and knob, on a grey ground line", "drawn": "hand-drawn wobbly strokes 3 px (4 @1440) white; door panels in dim grey #505252; ground #595959 soft; envelope green outline", "entrance": "sequential draw-on, stroke by stroke: figure head+body 1.00, door frame traced 1.07-1.25, slot/knob 1.27, cap 1.47, satchel 1.6, envelope 1.6-1.67 ('email.' 1.63). Each stroke grows from one end (trim-path), ~0.07-0.2 s per stroke, ease-out (fast start, slow tail - measured frame deltas); whole build ~0.7 s. No overshoot.", "motion_on": "4.2-4.4 s the envelope travels from the hand into the letter slot ('send' 4.23), slot outline turns green 4.4-4.6 ('your list' 4.51-4.69) = delivered", "exit": "fades out 5.07-5.13 under g3", "relation": "metaphor for the tip name"},
+    {"id": "g3", "t_in": 5.13, "t_out": 8.1, "landing": "'another' 5.07 / 'plain text email' 5.53-6.25", "what": "plain-text email window: big rounded rectangle with a top bar (3 tiny traffic-light dots), a thick white subject line, then grey text lines and a short signature line", "drawn": "outline 3 px white, corner radius ~16 px; text lines 2 px grey of varied length; subject line 4 px white", "entrance": "window outline traced as one stroke from bottom-left round the frame 5.13-5.33 (0.2 s), then the text lines write in left->right one after another 5.33-6.6 like typing (~0.1 s per line)", "motion_on": "green text cursor (2 px, #00A350) blinks at the end of the last line 6.33-8.0, ~2 Hz", "exit": "crossfade 8.0-8.13 into g4", "relation": "'plain text' made literal"},
+    {"id": "g4", "t_in": 8.13, "t_out": 10.10, "landing": "'the day before' 8.05-8.39", "what": "one-week calendar: 7 tall rounded boxes Mon-Sun with grey day labels; Thu box has a white border + envelope icon and grey 'Day before' label under it; Fri box fills green with black 'Sale'", "drawn": "boxes 2 px grey, Thu 3 px white; envelope white line icon; fill #00B951", "entrance": "boxes draw on left->right 8.13-8.33 (~1 frame @15fps each), envelope draws into Thu 8.33-8.47 ('before' 8.39)", "motion_on": "Fri fills green 8.80-8.93 on 'offer's' 8.81 (lead 0) - a dark-green fade-up to full #00B951 over ~0.13 s", "exit": "cut away on the camera jump cut 10.10 (2-frame crossfade to g5)", "relation": "timeline: email the day before the sale"},
+    {"id": "g5", "t_in": 10.10, "t_out": 13.38, "landing": "'hey,' 10.12 (lead 0.02)", "what": "REAL screenshot of the plain-text email ('Don't Shop Today - Seriously', 'Hi there, Quick heads-up before you add anything to your cart: don't...') on white", "drawn": "full-colour screenshot, white card x 0.065-0.934 W (~940 px wide), y 0.556-0.792, square/near-square corners, no border, no shadow", "entrance": "2-frame crossfade (10.10-10.13) on the camera cut", "motion_on": "green hand-drawn underline draws under the word 'don't.' in the email 11.5 s on 'don't' 11.68 (lead ~0.15)", "exit": "dims to ~60% grey 13.25 then replaced at 13.38 cut", "relation": "shows the real thing after the doodles explained it"},
+    {"id": "g6", "t_in": 13.4, "t_out": 18.7, "landing": "'Leave your card' 13.44-13.82", "what": "Today -> Tomorrow: credit card outline with grey 'Today' label; a house drawn around the card ('at home' 14.06-14.16); arrow right + green 'Tomorrow' label ('tomorrow' 14.74); price-tag outline with hole ('launching' 15.84); tag fills green with black 'Biggest sale / of the year' ('biggest' 16.82)", "drawn": "white 3 px wobbly strokes; labels small sans; tag fill #00B951", "entrance": "each part draws on as its word is said: card 13.4, house 14.0, arrow+label 14.5, tag outline traced 15.75-15.95, tag fill 16.73 (hard swap in 1 frame @15fps, lead 0.09 before 'biggest')", "motion_on": "static; elements accumulate left->right", "exit": "crossfade 18.73 into g7 (caption blank 18.55-18.7)", "relation": "build-up of one sentence across 5 s"},
+    {"id": "g7", "t_in": 18.73, "t_out": 24.25, "landing": "'Definitely' 18.82 / 'exclude' 19.58", "what": "send-tree: green envelope icon top-centre, thin grey lines fanning down to 7 person icons (rounded head + square torso + legs); last 2 people dimmed with shopping bags get a red X; grey 'Just bought' label under them; then the lines to the other 5 turn green with green 'Everyone else' label", "drawn": "people 3 px white outline pictograms (~45 px tall); fan lines 1.5 px grey; envelope green outline 3 px; X 2 strokes red #CC3742 ~4 px", "entrance": "envelope + 1 person at 18.73, people pop in left->right with their line drawn from the envelope, 1 per ~0.067 s (18.8-19.3); red X drawn as 2 strokes 19.47-19.6 on 'exclude' 19.58 (lead 0.1); 'Just bought' fades in 20.4 on 'immediate' 20.46; lines recolour green + 'Everyone else' 22.6-23.25 ('from this email' 23.04-23.76)", "motion_on": "static", "exit": "cut/crossfade 24.25", "relation": "segment exclusion as a picture"},
+    {"id": "g8", "t_in": 24.25, "t_out": 27.2, "landing": "'because' 24.24 / 'refunds' 25.64", "what": "3 shopping bags; a curved arrow carrying a '£' coin loops out of each bag and back down (money leaving); grey 'Refunds' label", "drawn": "white 3 px bags, coin = small circle with £", "entrance": "bags draw on 24.25-24.75 (one by one), arrows+coins 25.25-25.5 staggered left->right ('loads of refunds' 25.38-25.64)", "motion_on": "static after build", "exit": "swap 27.2", "relation": ""},
+    {"id": "g9", "t_in": 27.2, "t_out": 33.6, "landing": "'people' 27.39 / 'favor' 29.25 / 'squeeze' 31.59 / 'possible' 33.05", "what": "stick figure holding a document; face gets a smile, solid green heart pops above head; a wallet appears right; arrows from doc -> wallet and from right into wallet ('trying to squeeze'); coins drop out of the wallet ('money' 32.19); red X over wallet+coins", "drawn": "white 3 px; heart solid #00B951 (~55 px); X red", "entrance": "figure draws 27.2-27.5; smile 29.0; heart pops 29.25 on 'favor' 29.25 (lead 0, scale-pop ~0.1 s); wallet traced 29.9-30.2; arrows 31.3-31.5; coins drop 32.2-32.8 with gravity; X 33.0 on 'possible' 33.05", "motion_on": "coins fall", "exit": "clear 33.5", "relation": "customer feels it is a favour, not a squeeze"},
+    {"id": "g10", "t_in": 33.6, "t_out": 38.47, "landing": "'But in doing so' 33.89 / 'prep them' 35.67 / 'launch' 37.57", "what": "storefront (scalloped awning, window with a slash glint, door) on a ground line; a queue of person icons forms to its left; door fills green and green 'Sale' appears on the awning; people walk in through the green door", "drawn": "white 3 px; door fill #00B951; 'Sale' green text", "entrance": "ground line draws left->right 33.6, then store outline, awning scallops, window, door 33.75-34.5 (~0.75 s total); people pop in one by one 35.5-36.0; door fill + 'Sale' 37.25 (lead ~0.3 before 'launch')", "motion_on": "37.5-38.47 people walk right into the door one after another (they shift step by step, small walk cycle)", "exit": "end of reel", "relation": "payoff: the list is primed and walks in on launch"}
+  ],
+  "transitions": [
+    {"t": 1.0, "type": "scene swap: old scene dims/crossfades out (~0.1 s) while the new scene draws on over it", "duration": 0.1},
+    {"t": 5.13, "type": "crossfade + draw-on", "duration": 0.07},
+    {"t": 8.1, "type": "crossfade + draw-on", "duration": 0.13},
+    {"t": 10.10, "type": "camera jump cut + title removed + graphic crossfade to screenshot, all on the same frame", "duration": 0.03},
+    {"t": 13.38, "type": "camera jump cut + screenshot (dimmed first at 13.25) replaced by line art", "duration": 0.1},
+    {"t": 18.73, "type": "crossfade during a caption gap", "duration": 0.07},
+    {"t": 24.25, "type": "swap", "duration": 0.1},
+    {"t": 27.2, "type": "swap", "duration": 0.1},
+    {"t": 33.6, "type": "clear then draw-on", "duration": 0.1},
+    {"general": "speaker panel and split never move; there are no whips, zooms or wipes. Scenes swap with a 2-8 frame crossfade and the new scene builds by draw-on. Inside a scene, elements only get added (accumulate) until the next swap."}
+  ],
+  "camera": {"zooms_punch_ins": "none", "shake": "none", "cuts": [10.10, 13.38], "notes": "jump cuts with a small reframe only; they coincide with a graphic scene change, and the first cut removes the title box"},
+  "sound": {"music": "no (spectrum: speech only; gaps between sentences drop to the noise floor, nothing above 4 kHz in the gaps)", "sfx": "none visible in the spectrum at draw-ons, fills or the X strokes; measure.json flags ~5 transients/min but they line up with plosives, not graphics", "loudness": "-14.1 LUFS, true peak -0.9 dBTP"},
+  "hook": {
+    "0.0-1.0": "split already set: speaker top with title box 'Black Friday tip 2: / The Postman Email'; caption 'launching sales,' (2 frames) then 'it's something called'; 12-month calendar with green % tags in the graphics zone (series context)",
+    "1.0-1.7": "calendar dims away, postman stick figure + front door draw on stroke by stroke, green envelope appears on 'email.' 1.63",
+    "1.7-3.0": "postman scene holds; caption 'the postman email.' then 'This is pretty much'",
+    "words": "It's something called the postman email. This is pretty much just something you want to send to your list..."
+  },
+  "cta": {"last_5s": "no CTA. 33.6-38.47: storefront + queue build, door turns green with 'Sale', people walk in; last words 'for when you do launch your offer.' (ends 38.09+), video ends ~0.3 s after the last word with the graphic still moving", "end_card": "none"},
+  "blender_notes": [
+    "Scene: orthographic camera framing the lower 60% of a 1080x1920 frame (graphics zone y 940-1650 px); world colour #080808, no lighting needed (emission/flat).",
+    "Line art = Grease Pencil strokes (or curves with bevel depth 0 and a 3 px screen-space thickness). Keep strokes hand-wobbly: hand-draw them or add a Noise modifier with tiny amplitude (~0.5-1 px) and NO animation of the noise (Tristan's lines do not boil).",
+    "Stroke widths at 1080 wide: main 3 px white #FFFFFF; detail 2-3 px grey #505252; ground line ~4 px soft #595959 (add a 1 px blur or use a soft brush); red X ~4 px #CC3742; green outline 3 px #00B951.",
+    "Draw-on: Grease Pencil Build modifier (mode Sequential, transition Grow) or curve Bevel end factor 0->1. Render at 25 fps (the source edit is 25 fps). At 25 fps: one short stroke 2-4 frames, one big outline (door, window, phone) 5-7 frames, a whole scene 15-20 frames; strokes run one after another (sequential) with ease-out (fast start, slow finish), no overshoot.",
+    "Fills (tag, Sale day, heart, door): separate filled shape #00B951, switched on in 1 frame (opacity 0->1) or 3 frames dark-to-bright; heart gets a quick scale pop 0.8->1.0 over ~3 frames (25 fps).",
+    "People/pop-ins: duplicate a pictogram and stagger visibility by ~2 frames each at 25 fps.",
+    "Scene swap: animate the previous collection's opacity 1->0 over 2-3 frames while the next one's build starts on the same frame.",
+    "Moving parts: envelope into slot = location keyframes over ~5 frames, ease-in-out; coins falling = location with ease-in (gravity) ~10-15 frames; people walking in = step keys every ~3 frames.",
+    "No 3D, no tilt, no perspective, no camera moves: everything is flat 2D facing camera.",
+    "Labels: text objects in the same grotesk, 14-18 px, grey ~#6E6E6E or green; tag text black."
+  ],
+  "open_questions": [
+    "Exact font family (Inter Display vs Neue Haas Unica vs SF Pro) - could not be confirmed from pixels alone.",
+    "Whether the speaker panel is a cropped 16:9 or 4:3 source and the exact scale change at the jump cuts (not measured, visual estimate <=10%).",
+    "Title box opacity solved from only two background samples (~88%); could be a solid #1B1B1B with slight transparency or a blur.",
+    "Measured at 60 fps frame level (frame-difference scan at 1.0-1.5 s): picture changes only every 2-3 frames (pattern 2,3,2,2,3) = the edit was made on a 25 fps timeline and delivered as 60 fps. Draw-on deltas shrink frame after frame (e.g. 8206 -> 314 -> 246 -> 192 -> 143 px changed) = strokes grow fast then slow (ease-out), not linear. Whether the strokes are hand-animated or trim-path vectors is not known."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "fps": 30,
+  "frames": 90,
+  "assemble_end": 8,
+  "breakup_start": 81,
+  "boil_step": 3,
+  "line": 0.022,
+  "wobble": 0.006,
+  "boil": 0.0035,
+  "overshoot": 0.02,
+  "retrace_prob": 0.45,
+  "retrace_gap": 0.008,
+  "scatter": 0.16,
+  "drift": 0.12,
+  "ink": [0.95, 0.95, 0.95],
+  "fill_16x9": 0.52,
+  "fill_9x16": 0.86,
+  "aspects": {"16x9": [1920, 1080], "9x16": [1080, 1920]}
+}

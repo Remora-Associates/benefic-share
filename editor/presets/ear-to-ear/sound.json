@@ -1,0 +1,5 @@
+{
+  "_about": "ear-to-ear: calm: no SFX; music only if the setup asks (25 dB under).",
+  "sfx": { "enabled": false },
+  "music": { "enabled": false, "underLu": 25 }
+}

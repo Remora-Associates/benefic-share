@@ -1,0 +1,48 @@
+{
+  "name": "pack-broll-stacked",
+  "label": "B-roll + stacked text (pack)",
+  "extends": "default",
+  "format": "9:16",
+  "status": "imported",
+  "about": "From the Creator Skill Pack skill \"broll-stacked-text-edit\" (its engine numbers, read from 3 files).",
+  "source": {
+    "kind": "pack",
+    "skill": "broll-stacked-text-edit",
+    "sources": [
+      "C:/Users/User/.claude/skills/broll-stacked-text-edit/SKILL.md",
+      "C:/Users/User/.claude/skills/broll-stacked-text-edit/references/text-reference.md",
+      "C:/Users/User/.claude/skills/broll-stacked-text-edit/setup/questions.json"
+    ]
+  },
+  "notReproduced": [
+    "B-roll from your library (needs the B-roll track)",
+    "stack lines revealed one by one with a small move"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "Whole phrases on the upper chest, your own B-roll over the cuts, a few stacked moments a minute with one big italic key word.",
+    "say": "edit this with my B-roll and stacked text",
+    "tags": [
+      "personal",
+      "story",
+      "broll",
+      "captions",
+      "short"
+    ],
+    "cues": [
+      "you have B-roll of your own",
+      "a personal story"
+    ],
+    "needs": {
+      "broll": true
+    },
+    "lends": [
+      "captions",
+      "tokens"
+    ],
+    "pace": "normal",
+    "paceNote": "2-4 stacked moments a minute.",
+    "settings": []
+  }
+}

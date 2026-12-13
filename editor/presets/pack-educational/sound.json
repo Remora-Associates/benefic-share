@@ -1,0 +1,6 @@
+{
+  "_about": "Pack: 8-15 SFX per minute.",
+  "sfx": {
+    "maxPerMin": 15
+  }
+}

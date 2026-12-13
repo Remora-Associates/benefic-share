@@ -1,0 +1,1040 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 37.94,
+  "seconds": 37.7,
+  "words": [
+    {
+      "text": "And",
+      "start": 0.171,
+      "end": 0.251,
+      "p": 0.85,
+      "i": 0
+    },
+    {
+      "text": "the",
+      "start": 0.271,
+      "end": 0.351,
+      "p": 0.974,
+      "i": 1
+    },
+    {
+      "text": "size",
+      "start": 0.391,
+      "end": 0.631,
+      "p": 0.752,
+      "i": 2
+    },
+    {
+      "text": "matters",
+      "start": 0.651,
+      "end": 0.931,
+      "p": 0.703,
+      "i": 3
+    },
+    {
+      "text": "a",
+      "start": 0.971,
+      "end": 1.071,
+      "p": 0.272,
+      "i": 4
+    },
+    {
+      "text": "lot",
+      "start": 1.131,
+      "end": 1.331,
+      "p": 0.915,
+      "i": 5
+    },
+    {
+      "text": "less",
+      "start": 1.391,
+      "end": 1.631,
+      "p": 0.809,
+      "i": 6
+    },
+    {
+      "text": "than",
+      "start": 1.671,
+      "end": 1.811,
+      "p": 0.919,
+      "i": 7
+    },
+    {
+      "text": "you",
+      "start": 1.851,
+      "end": 1.972,
+      "p": 0.954,
+      "i": 8
+    },
+    {
+      "text": "think.",
+      "start": 2.032,
+      "end": 2.272,
+      "p": 0.868,
+      "i": 9
+    },
+    {
+      "text": "We",
+      "start": 2.312,
+      "end": 2.452,
+      "p": 0.653,
+      "i": 10
+    },
+    {
+      "text": "recently",
+      "start": 2.492,
+      "end": 2.832,
+      "p": 0.881,
+      "i": 11
+    },
+    {
+      "text": "had",
+      "start": 2.872,
+      "end": 2.992,
+      "p": 0.759,
+      "i": 12
+    },
+    {
+      "text": "a",
+      "start": 3.012,
+      "end": 3.032,
+      "p": 0.98,
+      "i": 13
+    },
+    {
+      "text": "client",
+      "start": 3.072,
+      "end": 3.372,
+      "p": 0.676,
+      "i": 14
+    },
+    {
+      "text": "that",
+      "start": 3.392,
+      "end": 3.492,
+      "p": 0.941,
+      "i": 15
+    },
+    {
+      "text": "we",
+      "start": 3.512,
+      "end": 3.592,
+      "p": 0.682,
+      "i": 16
+    },
+    {
+      "text": "were",
+      "start": 3.612,
+      "end": 3.712,
+      "p": 0.981,
+      "i": 17
+    },
+    {
+      "text": "working",
+      "start": 3.752,
+      "end": 4.052,
+      "p": 0.971,
+      "i": 18
+    },
+    {
+      "text": "with",
+      "start": 4.072,
+      "end": 4.332,
+      "p": 0.725,
+      "i": 19
+    },
+    {
+      "text": "and",
+      "start": 4.912,
+      "end": 4.992,
+      "p": 0.914,
+      "i": 20
+    },
+    {
+      "text": "we",
+      "start": 5.012,
+      "end": 5.112,
+      "p": 0.824,
+      "i": 21
+    },
+    {
+      "text": "were",
+      "start": 5.132,
+      "end": 5.252,
+      "p": 0.878,
+      "i": 22
+    },
+    {
+      "text": "building",
+      "start": 5.272,
+      "end": 5.533,
+      "p": 0.773,
+      "i": 23
+    },
+    {
+      "text": "out",
+      "start": 5.573,
+      "end": 5.673,
+      "p": 0.822,
+      "i": 24
+    },
+    {
+      "text": "that",
+      "start": 5.713,
+      "end": 5.833,
+      "p": 0.765,
+      "i": 25
+    },
+    {
+      "text": "offer",
+      "start": 5.873,
+      "end": 6.113,
+      "p": 0.885,
+      "i": 26
+    },
+    {
+      "text": "on",
+      "start": 6.173,
+      "end": 6.213,
+      "p": 0.992,
+      "i": 27
+    },
+    {
+      "text": "their",
+      "start": 6.253,
+      "end": 6.393,
+      "p": 0.865,
+      "i": 28
+    },
+    {
+      "text": "signup",
+      "start": 6.413,
+      "end": 6.733,
+      "p": 0.597,
+      "i": 29
+    },
+    {
+      "text": "form",
+      "start": 6.773,
+      "end": 7.073,
+      "p": 0.906,
+      "i": 30
+    },
+    {
+      "text": "and",
+      "start": 7.373,
+      "end": 7.453,
+      "p": 0.863,
+      "i": 31
+    },
+    {
+      "text": "we",
+      "start": 7.473,
+      "end": 7.513,
+      "p": 0.611,
+      "i": 32
+    },
+    {
+      "text": "were",
+      "start": 7.533,
+      "end": 7.613,
+      "p": 0.103,
+      "i": 33
+    },
+    {
+      "text": "doing",
+      "start": 7.633,
+      "end": 7.813,
+      "p": 0.929,
+      "i": 34
+    },
+    {
+      "text": "5%",
+      "start": 7.853,
+      "end": 8.033,
+      "p": 0.749,
+      "i": 35
+    },
+    {
+      "text": "versus",
+      "start": 8.333,
+      "end": 8.613,
+      "p": 0.53,
+      "i": 36
+    },
+    {
+      "text": "10%",
+      "start": 8.653,
+      "end": 9.053,
+      "p": 0.656,
+      "i": 37
+    },
+    {
+      "text": "off.",
+      "start": 9.153,
+      "end": 9.314,
+      "p": 0.883,
+      "i": 38
+    },
+    {
+      "text": "Most",
+      "start": 9.614,
+      "end": 9.814,
+      "p": 0.871,
+      "i": 39
+    },
+    {
+      "text": "people",
+      "start": 9.834,
+      "end": 10.014,
+      "p": 0.639,
+      "i": 40
+    },
+    {
+      "text": "would",
+      "start": 10.034,
+      "end": 10.194,
+      "p": 0.661,
+      "i": 41
+    },
+    {
+      "text": "think",
+      "start": 10.234,
+      "end": 10.494,
+      "p": 0.796,
+      "i": 42
+    },
+    {
+      "text": "obviously",
+      "start": 10.674,
+      "end": 11.014,
+      "p": 0.862,
+      "i": 43
+    },
+    {
+      "text": "10%",
+      "start": 11.074,
+      "end": 11.494,
+      "p": 0.651,
+      "i": 44
+    },
+    {
+      "text": "off",
+      "start": 11.574,
+      "end": 11.714,
+      "p": 0.975,
+      "i": 45
+    },
+    {
+      "text": "is",
+      "start": 11.794,
+      "end": 11.874,
+      "p": 0.74,
+      "i": 46
+    },
+    {
+      "text": "going",
+      "start": 11.894,
+      "end": 12.034,
+      "p": 0.848,
+      "i": 47
+    },
+    {
+      "text": "to",
+      "start": 12.054,
+      "end": 12.134,
+      "p": 0.738,
+      "i": 48
+    },
+    {
+      "text": "get",
+      "start": 12.374,
+      "end": 12.574,
+      "p": 0.729,
+      "i": 49
+    },
+    {
+      "text": "you",
+      "start": 12.614,
+      "end": 12.734,
+      "p": 0.895,
+      "i": 50
+    },
+    {
+      "text": "a",
+      "start": 12.774,
+      "end": 12.834,
+      "p": 0.47,
+      "i": 51
+    },
+    {
+      "text": "much",
+      "start": 12.995,
+      "end": 13.175,
+      "p": 0.84,
+      "i": 52
+    },
+    {
+      "text": "better",
+      "start": 13.215,
+      "end": 13.395,
+      "p": 0.911,
+      "i": 53
+    },
+    {
+      "text": "result",
+      "start": 13.435,
+      "end": 13.775,
+      "p": 0.808,
+      "i": 54
+    },
+    {
+      "text": "form.",
+      "start": 13.815,
+      "end": 14.095,
+      "p": 0.923,
+      "i": 55
+    },
+    {
+      "text": "So",
+      "start": 14.135,
+      "end": 14.175,
+      "p": 0.494,
+      "i": 56
+    },
+    {
+      "text": "it",
+      "start": 14.195,
+      "end": 14.255,
+      "p": 0.248,
+      "i": 57
+    },
+    {
+      "text": "was",
+      "start": 14.275,
+      "end": 14.355,
+      "p": 0.315,
+      "i": 58
+    },
+    {
+      "text": "framed",
+      "start": 14.395,
+      "end": 14.615,
+      "p": 0.42,
+      "i": 59
+    },
+    {
+      "text": "as",
+      "start": 14.655,
+      "end": 14.755,
+      "p": 0.568,
+      "i": 60
+    },
+    {
+      "text": "a",
+      "start": 14.795,
+      "end": 14.835,
+      "p": 0.468,
+      "i": 61
+    },
+    {
+      "text": "mystery",
+      "start": 14.875,
+      "end": 15.135,
+      "p": 0.82,
+      "i": 62
+    },
+    {
+      "text": "discount.",
+      "start": 15.175,
+      "end": 15.575,
+      "p": 0.64,
+      "i": 63
+    },
+    {
+      "text": "And",
+      "start": 15.855,
+      "end": 15.915,
+      "p": 0.97,
+      "i": 64
+    },
+    {
+      "text": "then",
+      "start": 15.955,
+      "end": 16.035,
+      "p": 0.905,
+      "i": 65
+    },
+    {
+      "text": "we",
+      "start": 16.055,
+      "end": 16.135,
+      "p": 0.764,
+      "i": 66
+    },
+    {
+      "text": "were",
+      "start": 16.155,
+      "end": 16.275,
+      "p": 0.801,
+      "i": 67
+    },
+    {
+      "text": "testing",
+      "start": 16.315,
+      "end": 16.736,
+      "p": 0.849,
+      "i": 68
+    },
+    {
+      "text": "the",
+      "start": 16.776,
+      "end": 16.836,
+      "p": 0.961,
+      "i": 69
+    },
+    {
+      "text": "conversion",
+      "start": 16.896,
+      "end": 17.416,
+      "p": 0.946,
+      "i": 70
+    },
+    {
+      "text": "rate",
+      "start": 17.476,
+      "end": 17.676,
+      "p": 0.508,
+      "i": 71
+    },
+    {
+      "text": "on",
+      "start": 17.716,
+      "end": 17.776,
+      "p": 0.86,
+      "i": 72
+    },
+    {
+      "text": "the",
+      "start": 17.796,
+      "end": 17.896,
+      "p": 0.667,
+      "i": 73
+    },
+    {
+      "text": "backend.",
+      "start": 17.916,
+      "end": 18.476,
+      "p": 0.859,
+      "i": 74
+    },
+    {
+      "text": "So",
+      "start": 18.756,
+      "end": 18.916,
+      "p": 0.874,
+      "i": 75
+    },
+    {
+      "text": "5%",
+      "start": 18.956,
+      "end": 19.156,
+      "p": 0.752,
+      "i": 76
+    },
+    {
+      "text": "versus",
+      "start": 19.456,
+      "end": 19.736,
+      "p": 0.503,
+      "i": 77
+    },
+    {
+      "text": "10%",
+      "start": 19.776,
+      "end": 20.237,
+      "p": 0.708,
+      "i": 78
+    },
+    {
+      "text": "on",
+      "start": 20.297,
+      "end": 20.377,
+      "p": 0.682,
+      "i": 79
+    },
+    {
+      "text": "what",
+      "start": 20.397,
+      "end": 20.557,
+      "p": 0.881,
+      "i": 80
+    },
+    {
+      "text": "people",
+      "start": 20.597,
+      "end": 20.777,
+      "p": 0.914,
+      "i": 81
+    },
+    {
+      "text": "that",
+      "start": 20.797,
+      "end": 20.897,
+      "p": 0.469,
+      "i": 82
+    },
+    {
+      "text": "opted",
+      "start": 20.957,
+      "end": 21.217,
+      "p": 0.744,
+      "i": 83
+    },
+    {
+      "text": "into",
+      "start": 21.257,
+      "end": 21.417,
+      "p": 0.847,
+      "i": 84
+    },
+    {
+      "text": "the",
+      "start": 21.437,
+      "end": 21.517,
+      "p": 0.799,
+      "i": 85
+    },
+    {
+      "text": "mystery",
+      "start": 21.537,
+      "end": 21.797,
+      "p": 0.831,
+      "i": 86
+    },
+    {
+      "text": "discount",
+      "start": 21.817,
+      "end": 22.197,
+      "p": 0.665,
+      "i": 87
+    },
+    {
+      "text": "and",
+      "start": 22.517,
+      "end": 22.617,
+      "p": 0.956,
+      "i": 88
+    },
+    {
+      "text": "5%",
+      "start": 22.677,
+      "end": 23.317,
+      "p": 0.632,
+      "i": 89
+    },
+    {
+      "text": "had",
+      "start": 23.637,
+      "end": 23.898,
+      "p": 0.826,
+      "i": 90
+    },
+    {
+      "text": "negligible",
+      "start": 24.218,
+      "end": 24.978,
+      "p": 0.9,
+      "i": 91
+    },
+    {
+      "text": "difference",
+      "start": 25.018,
+      "end": 25.418,
+      "p": 0.919,
+      "i": 92
+    },
+    {
+      "text": "from",
+      "start": 25.558,
+      "end": 25.678,
+      "p": 0.908,
+      "i": 93
+    },
+    {
+      "text": "of",
+      "start": 25.698,
+      "end": 25.738,
+      "p": 0.021,
+      "i": 94
+    },
+    {
+      "text": "10%",
+      "start": 25.758,
+      "end": 25.818,
+      "p": 0.681,
+      "i": 95
+    },
+    {
+      "text": "and",
+      "start": 26.22,
+      "end": 26.662,
+      "p": 0.858,
+      "i": 96
+    },
+    {
+      "text": "I",
+      "start": 26.722,
+      "end": 26.762,
+      "p": 0.514,
+      "i": 97
+    },
+    {
+      "text": "was",
+      "start": 26.782,
+      "end": 26.863,
+      "p": 0.95,
+      "i": 98
+    },
+    {
+      "text": "after",
+      "start": 26.903,
+      "end": 27.083,
+      "p": 0.85,
+      "i": 99
+    },
+    {
+      "text": "running",
+      "start": 27.103,
+      "end": 27.284,
+      "p": 0.971,
+      "i": 100
+    },
+    {
+      "text": "it",
+      "start": 27.324,
+      "end": 27.385,
+      "p": 0.736,
+      "i": 101
+    },
+    {
+      "text": "for",
+      "start": 27.405,
+      "end": 27.485,
+      "p": 0.337,
+      "i": 102
+    },
+    {
+      "text": "over",
+      "start": 27.545,
+      "end": 27.706,
+      "p": 0.94,
+      "i": 103
+    },
+    {
+      "text": "a",
+      "start": 27.746,
+      "end": 27.786,
+      "p": 0.516,
+      "i": 104
+    },
+    {
+      "text": "month.",
+      "start": 27.826,
+      "end": 28.288,
+      "p": 0.808,
+      "i": 105
+    },
+    {
+      "text": "So",
+      "start": 28.589,
+      "end": 28.67,
+      "p": 0.685,
+      "i": 106
+    },
+    {
+      "text": "that's",
+      "start": 28.69,
+      "end": 28.85,
+      "p": 0.926,
+      "i": 107
+    },
+    {
+      "text": "why",
+      "start": 28.89,
+      "end": 29.011,
+      "p": 0.889,
+      "i": 108
+    },
+    {
+      "text": "it's",
+      "start": 29.031,
+      "end": 29.152,
+      "p": 0.754,
+      "i": 109
+    },
+    {
+      "text": "important",
+      "start": 29.192,
+      "end": 29.814,
+      "p": 0.945,
+      "i": 110
+    },
+    {
+      "text": "to",
+      "start": 29.995,
+      "end": 30.256,
+      "p": 0.824,
+      "i": 111
+    },
+    {
+      "text": "make",
+      "start": 30.497,
+      "end": 30.657,
+      "p": 0.758,
+      "i": 112
+    },
+    {
+      "text": "these",
+      "start": 30.698,
+      "end": 30.858,
+      "p": 0.77,
+      "i": 113
+    },
+    {
+      "text": "tests",
+      "start": 30.918,
+      "end": 31.32,
+      "p": 0.851,
+      "i": 114
+    },
+    {
+      "text": "and",
+      "start": 31.681,
+      "end": 31.822,
+      "p": 0.758,
+      "i": 115
+    },
+    {
+      "text": "actually",
+      "start": 31.902,
+      "end": 32.183,
+      "p": 0.87,
+      "i": 116
+    },
+    {
+      "text": "see",
+      "start": 32.224,
+      "end": 32.384,
+      "p": 0.747,
+      "i": 117
+    },
+    {
+      "text": "what",
+      "start": 32.404,
+      "end": 32.565,
+      "p": 0.872,
+      "i": 118
+    },
+    {
+      "text": "works",
+      "start": 32.605,
+      "end": 32.846,
+      "p": 0.776,
+      "i": 119
+    },
+    {
+      "text": "for",
+      "start": 32.866,
+      "end": 32.926,
+      "p": 0.364,
+      "i": 120
+    },
+    {
+      "text": "your",
+      "start": 32.966,
+      "end": 33.147,
+      "p": 0.912,
+      "i": 121
+    },
+    {
+      "text": "traffic",
+      "start": 33.187,
+      "end": 33.609,
+      "p": 0.903,
+      "i": 122
+    },
+    {
+      "text": "because",
+      "start": 33.669,
+      "end": 34.031,
+      "p": 0.827,
+      "i": 123
+    },
+    {
+      "text": "what",
+      "start": 34.332,
+      "end": 34.472,
+      "p": 0.953,
+      "i": 124
+    },
+    {
+      "text": "works",
+      "start": 34.512,
+      "end": 34.693,
+      "p": 0.977,
+      "i": 125
+    },
+    {
+      "text": "for",
+      "start": 34.713,
+      "end": 34.774,
+      "p": 0.063,
+      "i": 126
+    },
+    {
+      "text": "one",
+      "start": 35.496,
+      "end": 35.597,
+      "p": 0.571,
+      "i": 127
+    },
+    {
+      "text": "brand",
+      "start": 35.617,
+      "end": 35.878,
+      "p": 0.844,
+      "i": 128
+    },
+    {
+      "text": "might",
+      "start": 35.938,
+      "end": 36.099,
+      "p": 0.877,
+      "i": 129
+    },
+    {
+      "text": "work",
+      "start": 36.139,
+      "end": 36.34,
+      "p": 0.93,
+      "i": 130
+    },
+    {
+      "text": "completely",
+      "start": 36.36,
+      "end": 36.741,
+      "p": 0.867,
+      "i": 131
+    },
+    {
+      "text": "differently",
+      "start": 36.781,
+      "end": 37.143,
+      "p": 0.922,
+      "i": 132
+    },
+    {
+      "text": "for",
+      "start": 37.183,
+      "end": 37.303,
+      "p": 0.914,
+      "i": 133
+    },
+    {
+      "text": "another",
+      "start": 37.344,
+      "end": 37.564,
+      "p": 0.862,
+      "i": 134
+    },
+    {
+      "text": "brand.",
+      "start": 37.585,
+      "end": 37.866,
+      "p": 0.82,
+      "i": 135
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.171,
+      "end": 2.272,
+      "text": "And the size matters a lot less than you think.",
+      "words": [
+        0,
+        9
+      ]
+    },
+    {
+      "start": 2.312,
+      "end": 9.314,
+      "text": "We recently had a client that we were working with and we were building out that offer on their signup form and we were doing 5% versus 10% off.",
+      "words": [
+        10,
+        38
+      ]
+    },
+    {
+      "start": 9.614,
+      "end": 14.095,
+      "text": "Most people would think obviously 10% off is going to get you a much better result form.",
+      "words": [
+        39,
+        55
+      ]
+    },
+    {
+      "start": 14.135,
+      "end": 15.575,
+      "text": "So it was framed as a mystery discount.",
+      "words": [
+        56,
+        63
+      ]
+    },
+    {
+      "start": 15.855,
+      "end": 18.476,
+      "text": "And then we were testing the conversion rate on the backend.",
+      "words": [
+        64,
+        74
+      ]
+    },
+    {
+      "start": 18.756,
+      "end": 25.678,
+      "text": "So 5% versus 10% on what people that opted into the mystery discount and 5% had negligible difference from",
+      "words": [
+        75,
+        93
+      ]
+    },
+    {
+      "start": 25.698,
+      "end": 28.288,
+      "text": "of 10% and I was after running it for over a month.",
+      "words": [
+        94,
+        105
+      ]
+    },
+    {
+      "start": 28.589,
+      "end": 37.866,
+      "text": "So that's why it's important to make these tests and actually see what works for your traffic because what works for one brand might work completely differently for another brand.",
+      "words": [
+        106,
+        135
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-4.mp4",
+  "size": 2968328
+}

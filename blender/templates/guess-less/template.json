@@ -1,0 +1,82 @@
+{
+  "name": "guess-less",
+  "version_note": "v1 2026-12-11: split out of storyboards/guess-less/stills.py --anim (the 2026-12-03 render). Same motion; card text, colours, fonts and timings moved here. Frame numbers are on the 120-frame base timeline and are rescaled when 'frames' changes.",
+  "fps": 30,
+  "frames": 120,
+  "base_frames": 120,
+  "aspect": [1080, 1920],
+
+  "card": {
+    "comment": "per-export inputs, normally one row of ROBONUGGET/knowledge-base/campaign-types/campaign-master.csv. category picks the tab + category-text colour from 'categories' unless tab_colour is set. Title wraps to 2 lines (longest catalogue title is 32 chars).",
+    "title": "Refer a Friend",
+    "category": "Other evergreen",
+    "category_label": null,
+    "category_label_comment": "printed text; null = category in capitals",
+    "num": "No. 01",
+    "series": "GUESS LESS",
+    "face": "?",
+    "tab_colour": null
+  },
+
+  "categories": {
+    "comment": "sRGB 0-1 tab colours, one per category in campaign-master.csv",
+    "Seasonal & Calendar": [0.89, 0.34, 0.18],
+    "Educational": [0.18, 0.52, 0.67],
+    "Other evergreen": [0.23, 0.70, 0.45],
+    "Social Proof": [0.95, 0.76, 0.31],
+    "Product & Collection": [0.48, 0.37, 0.65],
+    "Sales & Promotional": [0.91, 0.29, 0.54],
+    "Community & Brand": [0.95, 0.55, 0.16]
+  },
+
+  "fonts": {
+    "comment": "PLACEHOLDER fonts (Georgia Bold / Consolas Bold / Arial Bold) until the user picks the series fonts. Absolute path, path relative to this folder, or a bare file name in C:/Windows/Fonts.",
+    "title": "C:/Windows/Fonts/georgiab.ttf",
+    "face": "C:/Windows/Fonts/georgiab.ttf",
+    "number": "C:/Windows/Fonts/consolab.ttf",
+    "label": "C:/Windows/Fonts/arialbd.ttf"
+  },
+
+  "text_sizes": {"title": 0.0125, "face_wheel": 0.040, "face_hero": 0.030, "category": 0.0055, "number": 0.0052, "series": 0.0042},
+
+  "colours": {
+    "comment": "sRGB 0-1 (world is linear: only seen in reflections, the render background is transparent)",
+    "card": [0.95, 0.92, 0.84],
+    "ink": [0.05, 0.05, 0.06],
+    "ink_soft": [0.55, 0.53, 0.50],
+    "rule": [0.78, 0.55, 0.55],
+    "metal": [0.16, 0.16, 0.18],
+    "base": [0.08, 0.08, 0.09],
+    "world": [0.05, 0.05, 0.06]
+  },
+
+  "wheel": {"cards": 30, "card_w": 0.100, "card_h": 0.062, "card_t": 0.0006, "inner_r": 0.030, "hero_slot": 7, "spin_deg": 381},
+
+  "timing": {
+    "comment": "base-timeline frames",
+    "arrive": [1, 18],
+    "stop": 52,
+    "lift": [55, 72],
+    "face_to_title": 62,
+    "sink": [62, 92],
+    "file_drop": [98, 118],
+    "hero_exit": [100, 117],
+    "cam_push": [1, 55],
+    "defocus": [70, 88]
+  },
+
+  "face_to_title": {
+    "mode": "cut",
+    "TODO": "OPEN CREATIVE DECISION: the '?' -> title change is a hard cut at timing.face_to_title; the planned wipe with a glint was never built. Only 'cut' is implemented; add 'wipe' here when the user decides."
+  },
+
+  "camera": {"lens_mm": 85, "sensor_mm": 36, "az_deg": 38, "elev_deg": 24, "far": 0.95, "near": 0.74, "end_push": 0.04, "hero_dist": 0.50, "fstop": 4.0, "fstop_open": 2.8},
+
+  "render": {"engine": "BLENDER_EEVEE", "samples": 48, "motion_blur_shutter": 0.5},
+
+  "todo": [
+    "fonts: placeholders (Georgia/Consolas/Arial) until the user picks the series fonts",
+    "face_to_title.mode: only 'cut' exists; the wipe + glint is an open creative decision",
+    "batch from campaign-master.csv (one export per row with a reel) not built yet"
+  ]
+}

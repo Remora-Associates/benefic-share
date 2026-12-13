@@ -1,0 +1,16 @@
+# Pins that matter on this PC (AMD Ryzen 7 5800H / Zen3, RTX 3070, NVIDIA driver 546).
+# Install whisperx first, then apply these with:  pip install --no-deps -r requirements-pins.txt
+# (torch lines need: --index-url https://download.pytorch.org/whl/cu126)
+
+# ctranslate2 4.9.1 (pulled by whisperx 3.8.6) hard-crashes (access violation) on Zen3 at model load,
+# on both CPU and GPU. 4.6.0 works and uses cuDNN 9 (shipped inside torch cu126). Verified 2026-11-27.
+ctranslate2==4.6.0
+
+# onnxruntime (imported by pyannote, WhisperX's voice-activity detector): 1.32.0 access-violates on import,
+# 1.21/1.22 fail DLL init on this machine. 1.20.1 works with numpy 2.x. Verified 2026-11-27.
+onnxruntime==1.20.1
+
+# CUDA build of torch (pip installs the CPU build by default).
+torch==2.8.0
+torchaudio==2.8.0
+torchvision==0.23.0

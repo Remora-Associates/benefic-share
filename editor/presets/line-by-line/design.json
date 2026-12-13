@@ -1,0 +1,26 @@
+{
+  "_about": "line-by-line: black statement cards (paper) with white words and the key word in the accent; caps stacks with line 2 in the accent; the payoff word on an accent block. Captions are 1-2 words at the chin line, big (~96 px).",
+  "colors": {
+    "ink": "#FFFFFF",
+    "paper": "#0A0A0B",
+    "accent": "#FFD23F",
+    "accent2": "#FF5A36",
+    "muted": "#A7AAB2"
+  },
+  "captions": {
+    "on": true,
+    "look": "phrase-1-3",
+    "position": "chin",
+    "maxWords": 2,
+    "size": { "9:16": 96 },
+    "enter": "rise",
+    "reveal": "word",
+    "weight": 800,
+    "stroke": 0,
+    "shadow": 18,
+    "color": "ink",
+    "emphColor": "accent",
+    "emphStyle": "color",
+    "maxEmphasis": 1
+  }
+}

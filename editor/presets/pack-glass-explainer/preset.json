@@ -1,0 +1,45 @@
+{
+  "name": "pack-glass-explainer",
+  "label": "Glass explainer (pack)",
+  "extends": "pack-explainer",
+  "format": "9:16",
+  "status": "imported",
+  "about": "From the Creator Skill Pack skill \"glass-explainer-reel\" (its engine numbers, read from 2 files).",
+  "source": {
+    "kind": "pack",
+    "skill": "glass-explainer-reel",
+    "sources": [
+      "C:/Users/User/.claude/skills/glass-explainer-reel/SKILL.md",
+      "C:/Users/User/.claude/skills/glass-explainer-reel/references/merge-rules.md"
+    ]
+  },
+  "notReproduced": [
+    "backdrop blur behind the glass cards (the graphics are rendered on transparency, so there is nothing behind them to blur)",
+    "light orbs"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "The explainer panel edit with soft liquid-glass cards, two faint light orbs per scene and a whoosh on each.",
+    "say": "edit this in the glass explainer style",
+    "tags": [
+      "teaching",
+      "tool",
+      "premium",
+      "business",
+      "short"
+    ],
+    "cues": [
+      "a polished explainer",
+      "tools and frameworks"
+    ],
+    "lends": [
+      "captions",
+      "tokens",
+      "sound"
+    ],
+    "pace": "normal",
+    "paceNote": "a glass card per idea.",
+    "settings": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "_about": "rapid-list: one list board holds the whole list and the ending (two columns at 20+ items, 50 max, up to 60 s).",
+  "maxGraphicsPerMin": 8,
+  "maxGraphicShare": 0.9,
+  "maxSentenceShare": 1,
+  "minCleanGap": 0.5,
+  "maxBareStretch": 30,
+  "maxBoardDur": 60,
+  "maxBoardItems": 51
+}

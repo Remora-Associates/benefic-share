@@ -1,0 +1,58 @@
+{
+  "_about": "From the Creator Skill Pack (fonts: the pack's main/caption font is yours to set; Inter stands in, Playfair Display Italic is the pack's emphasis font).",
+  "colors": {
+    "ink": "#F2F0EC",
+    "paper": "#050505",
+    "muted": "#9A928A",
+    "stroke": "#000000"
+  },
+  "fonts": {
+    "serif": {
+      "family": "Playfair Display",
+      "fallback": "Georgia, serif"
+    }
+  },
+  "fontFiles": [
+    {
+      "family": "Inter",
+      "file": "Inter-Variable.ttf",
+      "weight": "100 900"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "InstrumentSerif-Regular.ttf",
+      "weight": "400"
+    },
+    {
+      "family": "Instrument Serif",
+      "file": "InstrumentSerif-Italic.ttf",
+      "weight": "400",
+      "style": "italic"
+    },
+    {
+      "family": "Playfair Display",
+      "file": "PlayfairDisplay-Italic.ttf",
+      "weight": "400 900",
+      "style": "italic"
+    }
+  ],
+  "captions": {
+    "on": true,
+    "stroke": 0,
+    "tracking": -0.05,
+    "lineHeight": 1,
+    "weight": 700,
+    "look": "pop",
+    "maxWords": 5,
+    "maxLines": 3,
+    "size": {
+      "9:16": 52
+    },
+    "shadow": 16,
+    "y": 0.586,
+    "emphStyle": "serif-big",
+    "emphScale": 2.2,
+    "emphColor": "accent",
+    "maxEmphasis": 1
+  }
+}

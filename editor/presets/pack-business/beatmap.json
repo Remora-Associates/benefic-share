@@ -1,0 +1,5 @@
+{
+  "_about": "Pack: full-screen animation ~3 s (max 5), creator on screen 7 s max between visuals.",
+  "maxGraphicDur": 5,
+  "maxBareStretch": 7
+}

@@ -1,0 +1,88 @@
+{
+  "name": "rapid-list",
+  "label": "Rapid list",
+  "extends": "default",
+  "format": "9:16",
+  "status": "built",
+  "about": "M31 (board family): \"N things\" read fast. Every number on screen from the start with blank names, each name hard-popping on its first word (~0.9 s an item), a 9:16 example card swapping on each item, no captions, ending on the blurred \"full list\" and a comment-box pill typing the keyword. Rebuilt from the study notes on the pack's rapid-list (no pack code).",
+  "notReproduced": [
+    "scripting the list from a topic before recording (Benefic edits what was said)",
+    "the face check on the union of face boxes over the worst frames vs the column boxes: the M30 layout tester checks the whole board box against the worst frame instead",
+    "the creator's avatar in the comment pill (a plain accent disc stands in)"
+  ],
+  "card": {
+    "kind": "reel",
+    "aspect": "9:16",
+    "blurb": "A fast numbered list: every number from the start, each name snapping in on its word with an example card beside it, no captions, ending on a \"comment KEYWORD\" pill.",
+    "say": "edit this as rapid-list",
+    "tags": [
+      "list",
+      "energetic",
+      "short"
+    ],
+    "cues": [
+      "\"50 things for your...\"",
+      "a list read fast",
+      "comment a keyword for the full list"
+    ],
+    "lends": [
+      "tokens",
+      "pacing"
+    ],
+    "mixConflicts": [
+      "no captions: the list is the captions (borrowing captions puts words on the board)"
+    ],
+    "pace": "fast",
+    "paceNote": "~0.9 s an item; ticks only, never a whoosh per item.",
+    "settings": [],
+    "sample": {
+      "graphics": [
+        {
+          "template": "board",
+          "variant": "rapid",
+          "layout": "top",
+          "title": "the pattern",
+          "items": [
+            [
+              "Soft",
+              0.4
+            ],
+            [
+              "Fast-drying",
+              1.3
+            ],
+            [
+              "One feature",
+              2.2
+            ],
+            [
+              "What it does",
+              3.1
+            ],
+            [
+              "Proof",
+              4
+            ],
+            [
+              "swipe",
+              5
+            ]
+          ],
+          "params": {
+            "slots": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              "cta"
+            ]
+          },
+          "on": 0.2,
+          "off": 7.8
+        }
+      ],
+      "stillT": 7
+    }
+  }
+}

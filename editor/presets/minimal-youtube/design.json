@@ -1,0 +1,5 @@
+{
+  "_about": "minimal-youtube: no burned captions (the SRT still comes out); text on black uses the display font white on pure black, the attribution in the serif italic.",
+  "colors": { "ink": "#F4F2EE", "paper": "#0B0B0C", "muted": "#A7A29A", "stroke": "#000000" },
+  "captions": { "on": false }
+}

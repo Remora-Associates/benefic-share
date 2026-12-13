@@ -1,0 +1,8 @@
+{
+  "_about": "logo-spotlight camera: the camera rules on; a blurred opener (130 % → 100 %, soft → sharp) on frame 1; punch cycle on 2-6 s clips, A/B alternation so every join changes the framing; eye anchor.",
+  "rules": true,
+  "cycle": [0.1, 0.1, 0.15],
+  "alternate": true,
+  "anchor": "eyes",
+  "opener": { "on": true, "dur": 0.7, "scale": 1.3, "blur": true }
+}

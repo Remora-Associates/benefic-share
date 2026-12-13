@@ -1,0 +1,1153 @@
+{
+  "at": "2026-12-03T21:34:31.287Z",
+  "refs": [
+    {
+      "title": "kallaway-Dd1k8esReOo.mp4",
+      "section": null,
+      "local": "ref-1.mp4"
+    },
+    {
+      "title": "kallaway-Dd33dEXugXQ.mp4",
+      "section": null,
+      "local": "ref-2.mp4"
+    },
+    {
+      "title": "kallaway-Dd6KLqMRXjQ.mp4",
+      "section": null,
+      "local": "ref-3.mp4"
+    },
+    {
+      "title": "kallaway-Dd8vo8IxamX.mp4",
+      "section": null,
+      "local": "ref-4.mp4"
+    },
+    {
+      "title": "kallaway-DdjPoBjuPBD.mp4",
+      "section": null,
+      "local": "ref-5.mp4"
+    },
+    {
+      "title": "kallaway-Ddl0CE0uflm.mp4",
+      "section": null,
+      "local": "ref-6.mp4"
+    },
+    {
+      "title": "kallaway-DdoQB6gujLO.mp4",
+      "section": null,
+      "local": "ref-7.mp4"
+    },
+    {
+      "title": "kallaway-Ddq61jfO8O9.mp4",
+      "section": null,
+      "local": "ref-8.mp4"
+    },
+    {
+      "title": "kallaway-DeFA_f1uwLt.mp4",
+      "section": null,
+      "local": "ref-9.mp4"
+    },
+    {
+      "title": "kallaway-DeJtbeIxxDV.mp4",
+      "section": null,
+      "local": "ref-10.mp4"
+    },
+    {
+      "title": "kallaway-DePIvvKub8b.mp4",
+      "section": null,
+      "local": "ref-11.mp4"
+    },
+    {
+      "title": "kallaway-base.mp4",
+      "section": null,
+      "local": "ref-12.mp4"
+    }
+  ],
+  "combined": {
+    "file": "ref-1.mp4",
+    "format": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 25,
+    "duration": 69.16,
+    "pacing": {
+      "cuts": 12,
+      "cutsPerMin": 12.1,
+      "medianShot": 4.72,
+      "words": 241,
+      "wpm": 217,
+      "pausesPerMin": 0.9,
+      "speechShare": 1,
+      "scdet": {
+        "cuts": 10,
+        "agree": 0.83
+      }
+    },
+    "captions": {
+      "found": true,
+      "coverage": 0.99,
+      "y": 0.637,
+      "yLow": 0.091,
+      "yHigh": 0.672,
+      "sizePx": 44,
+      "width": 0.32,
+      "outline": 0.48,
+      "yellow": 0,
+      "changesPerMin": 94.7,
+      "phrasesPerMin": 59.9,
+      "wordsPerCaption": 4.6,
+      "builds": true
+    },
+    "colour": {
+      "luma": 34,
+      "saturation": 11.7,
+      "warmth": 7.4,
+      "satRatio": 0.4,
+      "neutralWarmth": 4.4,
+      "clipped": 0.8,
+      "crushed": 34.9,
+      "contrast": 138.2
+    },
+    "sound": {
+      "lufs": -14.1,
+      "truePeak": -0.5,
+      "speechDb": -16.5,
+      "gapDb": null,
+      "bedUnderDb": 4.2,
+      "music": false,
+      "sfxPerMin": 6.1,
+      "gapSeconds": 0.4,
+      "measurable": false
+    },
+    "cutTimes": [
+      3.28,
+      5.28,
+      19.16,
+      26.84,
+      29.48,
+      33.52,
+      41.92,
+      43.88,
+      51.28,
+      57.52,
+      62.24,
+      63.72
+    ],
+    "sheets": {
+      "sheet": "reference/ref-1-sheet.jpg",
+      "hook": "reference/ref-1-hook.jpg",
+      "spectrum": "reference/ref-1-spectrum.png",
+      "every": 3
+    }
+  },
+  "each": [
+    {
+      "file": "ref-1.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 25,
+      "duration": 69.16,
+      "pacing": {
+        "cuts": 12,
+        "cutsPerMin": 10.4,
+        "medianShot": 4.72,
+        "words": 241,
+        "wpm": 210,
+        "pausesPerMin": 0.9,
+        "speechShare": 1,
+        "scdet": {
+          "cuts": 10,
+          "agree": 0.83
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 0.99,
+        "y": 0.658,
+        "yLow": 0.091,
+        "yHigh": 0.672,
+        "sizePx": 40,
+        "width": 0.32,
+        "outline": null,
+        "yellow": 0,
+        "changesPerMin": 96.3,
+        "phrasesPerMin": 59.9,
+        "wordsPerCaption": 3.5,
+        "builds": true
+      },
+      "colour": {
+        "luma": 31.2,
+        "saturation": 11.5,
+        "warmth": 7.3,
+        "satRatio": 0.369,
+        "neutralWarmth": 4.57,
+        "clipped": 1.37,
+        "crushed": 45.81,
+        "contrast": 142.5
+      },
+      "sound": {
+        "lufs": -14.1,
+        "truePeak": -0.5,
+        "speechDb": -16.5,
+        "gapDb": null,
+        "bedUnderDb": null,
+        "music": null,
+        "sfxPerMin": null,
+        "gapSeconds": 0.4,
+        "measurable": false
+      },
+      "cutTimes": [
+        3.28,
+        5.28,
+        19.16,
+        26.84,
+        29.48,
+        33.52,
+        41.92,
+        43.88,
+        51.28,
+        57.52,
+        62.24,
+        63.72
+      ],
+      "sheets": {
+        "sheet": "reference/ref-1-sheet.jpg",
+        "hook": "reference/ref-1-hook.jpg",
+        "spectrum": "reference/ref-1-spectrum.png",
+        "every": 3
+      }
+    },
+    {
+      "file": "ref-2.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 23.976,
+      "duration": 68.99,
+      "pacing": {
+        "cuts": 12,
+        "cutsPerMin": 10.4,
+        "medianShot": 4.55,
+        "words": 239,
+        "wpm": 208,
+        "pausesPerMin": 1.7,
+        "speechShare": 1,
+        "scdet": {
+          "cuts": 12,
+          "agree": 1
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 0.93,
+        "y": 0.6,
+        "yLow": 0.097,
+        "yHigh": 0.672,
+        "sizePx": 40,
+        "width": 0.28,
+        "outline": null,
+        "yellow": 0,
+        "changesPerMin": 98.3,
+        "phrasesPerMin": 54.8,
+        "wordsPerCaption": 3.8,
+        "builds": true
+      },
+      "colour": {
+        "luma": 30.9,
+        "saturation": 13.9,
+        "warmth": 9.3,
+        "satRatio": 0.451,
+        "neutralWarmth": 3.92,
+        "clipped": 0.78,
+        "crushed": 37.88,
+        "contrast": 124.1
+      },
+      "sound": {
+        "lufs": -14.2,
+        "truePeak": -0.7,
+        "speechDb": -16.5,
+        "gapDb": -19.5,
+        "bedUnderDb": 4.2,
+        "music": true,
+        "sfxPerMin": 6.1,
+        "gapSeconds": 4.8,
+        "measurable": true
+      },
+      "cutTimes": [
+        3.378,
+        4.296,
+        15.057,
+        15.766,
+        22.648,
+        27.194,
+        35.41,
+        38.288,
+        44.67,
+        54.012,
+        63.856,
+        65.607
+      ],
+      "sheets": {
+        "sheet": "reference/ref-2-sheet.jpg",
+        "hook": "reference/ref-2-hook.jpg",
+        "spectrum": "reference/ref-2-spectrum.png",
+        "every": 3
+      }
+    },
+    {
+      "file": "ref-3.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 23.976,
+      "duration": 99.97,
+      "pacing": {
+        "cuts": 18,
+        "cutsPerMin": 10.8,
+        "medianShot": 4.63,
+        "words": 349,
+        "wpm": 210,
+        "pausesPerMin": 0,
+        "speechShare": 1,
+        "scdet": {
+          "cuts": 14,
+          "agree": 0.78
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 0.99,
+        "y": 0.666,
+        "yLow": 0.119,
+        "yHigh": 0.668,
+        "sizePx": 44,
+        "width": 0.32,
+        "outline": null,
+        "yellow": 0,
+        "changesPerMin": 85.8,
+        "phrasesPerMin": 46.8,
+        "wordsPerCaption": 4.5,
+        "builds": true
+      },
+      "colour": {
+        "luma": 34,
+        "saturation": 11.3,
+        "warmth": 7.3,
+        "satRatio": 0.332,
+        "neutralWarmth": 4.7,
+        "clipped": 0.81,
+        "crushed": 28.11,
+        "contrast": 138.2
+      },
+      "sound": {
+        "lufs": -14.1,
+        "truePeak": -1.4,
+        "speechDb": -16.7,
+        "gapDb": null,
+        "bedUnderDb": null,
+        "music": null,
+        "sfxPerMin": null,
+        "gapSeconds": 0.1,
+        "measurable": false
+      },
+      "cutTimes": [
+        2.878,
+        5.797,
+        12.429,
+        14.431,
+        19.144,
+        25.901,
+        30.531,
+        35.786,
+        38.205,
+        41.75,
+        46.213,
+        54.972,
+        59.142,
+        66.567,
+        73.74,
+        77.327,
+        88.964,
+        92.759
+      ],
+      "sheets": {
+        "sheet": "reference/ref-3-sheet.jpg",
+        "hook": "reference/ref-3-hook.jpg",
+        "spectrum": "reference/ref-3-spectrum.png",
+        "every": 4
+      }
+    },
+    {
+      "file": "ref-4.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 25,
+      "duration": 120.32,
+      "pacing": {
+        "cuts": 24,
+        "cutsPerMin": 12,
+        "medianShot": 3.72,
+        "words": 424,
+        "wpm": 212,
+        "pausesPerMin": 1.5,
+        "speechShare": 1,
+        "scdet": {
+          "cuts": 23,
+          "agree": 0.96
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 0.97,
+        "y": 0.493,
+        "yLow": 0.116,
+        "yHigh": 0.672,
+        "sizePx": 44,
+        "width": 0.3,
+        "outline": null,
+        "yellow": 0,
+        "changesPerMin": 101.7,
+        "phrasesPerMin": 49.9,
+        "wordsPerCaption": 4.2,
+        "builds": true
+      },
+      "colour": {
+        "luma": 34,
+        "saturation": 13.4,
+        "warmth": 8.9,
+        "satRatio": 0.393,
+        "neutralWarmth": 4.48,
+        "clipped": 0.71,
+        "crushed": 37.71,
+        "contrast": 136
+      },
+      "sound": {
+        "lufs": -14.1,
+        "truePeak": 0.7,
+        "speechDb": -16.5,
+        "gapDb": null,
+        "bedUnderDb": null,
+        "music": null,
+        "sfxPerMin": null,
+        "gapSeconds": 0.6,
+        "measurable": false
+      },
+      "cutTimes": [
+        3.64,
+        5,
+        7.2,
+        9.08,
+        19.6,
+        22.28,
+        27.24,
+        31.72,
+        34.92,
+        36.28,
+        47.44,
+        52.88,
+        65.16,
+        67.08,
+        69.84,
+        71.24,
+        78.48,
+        82.6,
+        90.44,
+        100.84,
+        107.24,
+        113,
+        114,
+        117.72
+      ],
+      "sheets": {
+        "sheet": "reference/ref-4-sheet.jpg",
+        "hook": "reference/ref-4-hook.jpg",
+        "spectrum": "reference/ref-4-spectrum.png",
+        "every": 5
+      }
+    },
+    {
+      "file": "ref-5.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "duration": 91.21,
+      "pacing": {
+        "cuts": 14,
+        "cutsPerMin": 9.2,
+        "medianShot": 5.5,
+        "words": 310,
+        "wpm": 204,
+        "pausesPerMin": 0,
+        "speechShare": 1,
+        "scdet": {
+          "cuts": 12,
+          "agree": 0.86
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 0.98,
+        "y": 0.566,
+        "yLow": 0.085,
+        "yHigh": 0.672,
+        "sizePx": 40,
+        "width": 0.3,
+        "outline": null,
+        "yellow": 0,
+        "changesPerMin": 94.7,
+        "phrasesPerMin": 38.8,
+        "wordsPerCaption": 5.3,
+        "builds": true
+      },
+      "colour": {
+        "luma": 33,
+        "saturation": 12.4,
+        "warmth": 7.5,
+        "satRatio": 0.376,
+        "neutralWarmth": 4.84,
+        "clipped": 0.8,
+        "crushed": 36.7,
+        "contrast": 133.6
+      },
+      "sound": {
+        "lufs": -14.1,
+        "truePeak": 1.1,
+        "speechDb": -16.8,
+        "gapDb": null,
+        "bedUnderDb": null,
+        "music": null,
+        "sfxPerMin": null,
+        "gapSeconds": 0,
+        "measurable": false
+      },
+      "cutTimes": [
+        4.583,
+        9.25,
+        15.625,
+        20.417,
+        28.25,
+        32.708,
+        41.083,
+        46.25,
+        57.458,
+        65.5,
+        69.708,
+        76.917,
+        80.167,
+        85.708
+      ],
+      "sheets": {
+        "sheet": "reference/ref-5-sheet.jpg",
+        "hook": "reference/ref-5-hook.jpg",
+        "spectrum": "reference/ref-5-spectrum.png",
+        "every": 4
+      }
+    },
+    {
+      "file": "ref-6.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration": 102.37,
+      "pacing": {
+        "cuts": 26,
+        "cutsPerMin": 15.2,
+        "medianShot": 3.27,
+        "words": 388,
+        "wpm": 228,
+        "pausesPerMin": 0.6,
+        "speechShare": 1,
+        "scdet": {
+          "cuts": 21,
+          "agree": 0.81
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 0.98,
+        "y": 0.349,
+        "yLow": 0.147,
+        "yHigh": 0.679,
+        "sizePx": 49,
+        "width": 0.52,
+        "outline": null,
+        "yellow": 0,
+        "changesPerMin": 73.3,
+        "phrasesPerMin": 38.1,
+        "wordsPerCaption": 6,
+        "builds": true
+      },
+      "colour": {
+        "luma": 27.6,
+        "saturation": 10.6,
+        "warmth": 6.6,
+        "satRatio": 0.384,
+        "neutralWarmth": 4.13,
+        "clipped": 0.78,
+        "crushed": 39.04,
+        "contrast": 129.7
+      },
+      "sound": {
+        "lufs": -14.1,
+        "truePeak": -0.5,
+        "speechDb": -16.4,
+        "gapDb": null,
+        "bedUnderDb": null,
+        "music": null,
+        "sfxPerMin": null,
+        "gapSeconds": 0.1,
+        "measurable": false
+      },
+      "cutTimes": [
+        3.9,
+        6.333,
+        20.833,
+        22.733,
+        25.9,
+        28.7,
+        32.567,
+        35.167,
+        40.2,
+        45.467,
+        47.8,
+        48.7,
+        52.833,
+        58.167,
+        61.233,
+        65.8,
+        67.633,
+        72.767,
+        77.367,
+        81.2,
+        83.9,
+        85.133,
+        89.867,
+        91.533,
+        94.8,
+        101.133
+      ],
+      "sheets": {
+        "sheet": "reference/ref-6-sheet.jpg",
+        "hook": "reference/ref-6-hook.jpg",
+        "spectrum": "reference/ref-6-spectrum.png",
+        "every": 4
+      }
+    },
+    {
+      "file": "ref-7.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 23.976,
+      "duration": 87.75,
+      "pacing": {
+        "cuts": 16,
+        "cutsPerMin": 10.9,
+        "medianShot": 3.63,
+        "words": 326,
+        "wpm": 223,
+        "pausesPerMin": 0,
+        "speechShare": 1,
+        "scdet": {
+          "cuts": 14,
+          "agree": 0.88
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 1,
+        "y": 0.642,
+        "yLow": 0.136,
+        "yHigh": 0.661,
+        "sizePx": 49,
+        "width": 0.36,
+        "outline": null,
+        "yellow": 0,
+        "changesPerMin": 93.7,
+        "phrasesPerMin": 47.9,
+        "wordsPerCaption": 4.7,
+        "builds": true
+      },
+      "colour": {
+        "luma": 46.1,
+        "saturation": 9.7,
+        "warmth": 6.1,
+        "satRatio": 0.212,
+        "neutralWarmth": 2.36,
+        "clipped": 1.15,
+        "crushed": 30.45,
+        "contrast": 154.4
+      },
+      "sound": {
+        "lufs": -14.2,
+        "truePeak": -0.9,
+        "speechDb": -16.4,
+        "gapDb": null,
+        "bedUnderDb": null,
+        "music": null,
+        "sfxPerMin": null,
+        "gapSeconds": 0.3,
+        "measurable": false
+      },
+      "cutTimes": [
+        1.251,
+        4.129,
+        6.59,
+        9.009,
+        27.319,
+        30.948,
+        36.662,
+        40.457,
+        57.683,
+        60.102,
+        61.979,
+        68.11,
+        72.489,
+        75.075,
+        76.618,
+        81.039
+      ],
+      "sheets": {
+        "sheet": "reference/ref-7-sheet.jpg",
+        "hook": "reference/ref-7-hook.jpg",
+        "spectrum": "reference/ref-7-spectrum.png",
+        "every": 3
+      }
+    },
+    {
+      "file": "ref-8.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 23.976,
+      "duration": 89.13,
+      "pacing": {
+        "cuts": 18,
+        "cutsPerMin": 12.1,
+        "medianShot": 4.05,
+        "words": 325,
+        "wpm": 219,
+        "pausesPerMin": 0,
+        "speechShare": 1,
+        "scdet": {
+          "cuts": 12,
+          "agree": 0.67
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 0.99,
+        "y": 0.662,
+        "yLow": 0.134,
+        "yHigh": 0.667,
+        "sizePx": 49,
+        "width": 0.31,
+        "outline": null,
+        "yellow": 0,
+        "changesPerMin": 88.9,
+        "phrasesPerMin": 47.1,
+        "wordsPerCaption": 4.6,
+        "builds": true
+      },
+      "colour": {
+        "luma": 33.7,
+        "saturation": 11.7,
+        "warmth": 7.3,
+        "satRatio": 0.348,
+        "neutralWarmth": 4.41,
+        "clipped": 1.33,
+        "crushed": 29.57,
+        "contrast": 139.1
+      },
+      "sound": {
+        "lufs": -14.3,
+        "truePeak": -0.6,
+        "speechDb": -16.5,
+        "gapDb": null,
+        "bedUnderDb": null,
+        "music": null,
+        "sfxPerMin": null,
+        "gapSeconds": 0.2,
+        "measurable": false
+      },
+      "cutTimes": [
+        5.964,
+        9.551,
+        14.932,
+        17.893,
+        20.854,
+        24.9,
+        27.236,
+        30.614,
+        32.157,
+        39.206,
+        47.714,
+        51.635,
+        58.183,
+        61.103,
+        65.566,
+        67.109,
+        74.992,
+        82.332
+      ],
+      "sheets": {
+        "sheet": "reference/ref-8-sheet.jpg",
+        "hook": "reference/ref-8-hook.jpg",
+        "spectrum": "reference/ref-8-spectrum.png",
+        "every": 3
+      }
+    },
+    {
+      "file": "ref-9.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "duration": 122,
+      "pacing": {
+        "cuts": 27,
+        "cutsPerMin": 13.3,
+        "medianShot": 3.96,
+        "words": 463,
+        "wpm": 228,
+        "pausesPerMin": 0,
+        "speechShare": 1,
+        "scdet": {
+          "cuts": 26,
+          "agree": 0.96
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 0.98,
+        "y": 0.496,
+        "yLow": 0.128,
+        "yHigh": 0.679,
+        "sizePx": 49,
+        "width": 0.29,
+        "outline": null,
+        "yellow": 0,
+        "changesPerMin": 92,
+        "phrasesPerMin": 48.2,
+        "wordsPerCaption": 4.7,
+        "builds": true
+      },
+      "colour": {
+        "luma": 27.9,
+        "saturation": 11.5,
+        "warmth": 7.4,
+        "satRatio": 0.411,
+        "neutralWarmth": 5.61,
+        "clipped": 0.5,
+        "crushed": 34.86,
+        "contrast": 117.6
+      },
+      "sound": {
+        "lufs": -14.2,
+        "truePeak": -0.2,
+        "speechDb": -15.9,
+        "gapDb": null,
+        "bedUnderDb": null,
+        "music": null,
+        "sfxPerMin": null,
+        "gapSeconds": 0,
+        "measurable": false
+      },
+      "cutTimes": [
+        3.417,
+        8.917,
+        18.542,
+        20.083,
+        22.625,
+        24.792,
+        30.833,
+        32.75,
+        38.833,
+        44.125,
+        54.292,
+        59.458,
+        63.333,
+        66.875,
+        72,
+        76.792,
+        85.125,
+        88.708,
+        93.417,
+        94.375,
+        98.333,
+        105.833,
+        107.708,
+        110.042,
+        112.708,
+        115.958,
+        117.708
+      ],
+      "sheets": {
+        "sheet": "reference/ref-9-sheet.jpg",
+        "hook": "reference/ref-9-hook.jpg",
+        "spectrum": "reference/ref-9-spectrum.png",
+        "every": 5
+      }
+    },
+    {
+      "file": "ref-10.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "duration": 82.34,
+      "pacing": {
+        "cuts": 17,
+        "cutsPerMin": 12.4,
+        "medianShot": 3.71,
+        "words": 276,
+        "wpm": 202,
+        "pausesPerMin": 2.9,
+        "speechShare": 0.99,
+        "scdet": {
+          "cuts": 16,
+          "agree": 0.94
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 0.96,
+        "y": 0.637,
+        "yLow": 0.103,
+        "yHigh": 0.676,
+        "sizePx": 44,
+        "width": 0.27,
+        "outline": null,
+        "yellow": 0,
+        "changesPerMin": 99.8,
+        "phrasesPerMin": 52.5,
+        "wordsPerCaption": 3.8,
+        "builds": true
+      },
+      "colour": {
+        "luma": 47.9,
+        "saturation": 13.5,
+        "warmth": 9.7,
+        "satRatio": 0.282,
+        "neutralWarmth": 2.83,
+        "clipped": 2.18,
+        "crushed": 28.98,
+        "contrast": 141
+      },
+      "sound": {
+        "lufs": -14.3,
+        "truePeak": -0.5,
+        "speechDb": -16.4,
+        "gapDb": null,
+        "bedUnderDb": null,
+        "music": null,
+        "sfxPerMin": null,
+        "gapSeconds": 1.2,
+        "measurable": false
+      },
+      "cutTimes": [
+        2.042,
+        5,
+        9.417,
+        15,
+        18.708,
+        20.5,
+        28.375,
+        32.083,
+        35.667,
+        42.542,
+        57.042,
+        59.25,
+        61.292,
+        63.042,
+        64.875,
+        70.333,
+        77.167
+      ],
+      "sheets": {
+        "sheet": "reference/ref-10-sheet.jpg",
+        "hook": "reference/ref-10-hook.jpg",
+        "spectrum": "reference/ref-10-spectrum.png",
+        "every": 3
+      }
+    },
+    {
+      "file": "ref-11.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 23.976,
+      "duration": 119.33,
+      "pacing": {
+        "cuts": 28,
+        "cutsPerMin": 14.1,
+        "medianShot": 3.46,
+        "words": 431,
+        "wpm": 217,
+        "pausesPerMin": 1.5,
+        "speechShare": 1,
+        "scdet": {
+          "cuts": 24,
+          "agree": 0.86
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 0.98,
+        "y": 0.658,
+        "yLow": 0.109,
+        "yHigh": 0.68,
+        "sizePx": 44,
+        "width": 0.26,
+        "outline": null,
+        "yellow": 0,
+        "changesPerMin": 96.5,
+        "phrasesPerMin": 44.8,
+        "wordsPerCaption": 4.8,
+        "builds": true
+      },
+      "colour": {
+        "luma": 34.8,
+        "saturation": 11.4,
+        "warmth": 7.4,
+        "satRatio": 0.328,
+        "neutralWarmth": 3.59,
+        "clipped": 0.49,
+        "crushed": 27.67,
+        "contrast": 125.3
+      },
+      "sound": {
+        "lufs": -14.2,
+        "truePeak": 0.9,
+        "speechDb": -16.4,
+        "gapDb": null,
+        "bedUnderDb": null,
+        "music": null,
+        "sfxPerMin": null,
+        "gapSeconds": 1,
+        "measurable": false
+      },
+      "cutTimes": [
+        2.753,
+        4.63,
+        5.589,
+        9.426,
+        12.554,
+        23.732,
+        27.819,
+        28.654,
+        33.075,
+        33.575,
+        43.168,
+        44.67,
+        46.63,
+        54.346,
+        58.851,
+        62.312,
+        63.605,
+        73.782,
+        76.702,
+        88.672,
+        93.385,
+        97.931,
+        99.474,
+        102.144,
+        106.565,
+        108.567,
+        110.777,
+        115.115
+      ],
+      "sheets": {
+        "sheet": "reference/ref-11-sheet.jpg",
+        "hook": "reference/ref-11-hook.jpg",
+        "spectrum": "reference/ref-11-spectrum.png",
+        "every": 4
+      }
+    },
+    {
+      "file": "ref-12.mp4",
+      "format": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "duration": 62.55,
+      "pacing": {
+        "cuts": 17,
+        "cutsPerMin": 16.3,
+        "medianShot": 3.67,
+        "words": 237,
+        "wpm": 228,
+        "pausesPerMin": 1.9,
+        "speechShare": 1,
+        "scdet": {
+          "cuts": 16,
+          "agree": 0.94
+        }
+      },
+      "captions": {
+        "found": true,
+        "coverage": 0.93,
+        "y": 0.417,
+        "yLow": 0.16,
+        "yHigh": 0.657,
+        "sizePx": 80,
+        "width": 0.41,
+        "outline": 0.48,
+        "yellow": 0,
+        "changesPerMin": 93,
+        "phrasesPerMin": 57.6,
+        "wordsPerCaption": 4,
+        "builds": true
+      },
+      "colour": {
+        "luma": 134.3,
+        "saturation": 13.4,
+        "warmth": 9.2,
+        "satRatio": 0.1,
+        "neutralWarmth": 1.12,
+        "clipped": 1.94,
+        "crushed": 0.55,
+        "contrast": 189.9
+      },
+      "sound": {
+        "lufs": -14.3,
+        "truePeak": 1.2,
+        "speechDb": -17.1,
+        "gapDb": null,
+        "bedUnderDb": null,
+        "music": null,
+        "sfxPerMin": null,
+        "gapSeconds": 0.4,
+        "measurable": false
+      },
+      "cutTimes": [
+        2.958,
+        3.792,
+        8.292,
+        9.917,
+        15.083,
+        18.75,
+        25.542,
+        28.958,
+        33.417,
+        38,
+        39.25,
+        42.542,
+        44.083,
+        48.292,
+        51.458,
+        56.667,
+        60.667
+      ],
+      "sheets": {
+        "sheet": "reference/ref-12-sheet.jpg",
+        "hook": "reference/ref-12-hook.jpg",
+        "spectrum": "reference/ref-12-spectrum.png",
+        "every": 3
+      }
+    }
+  ]
+}

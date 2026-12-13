@@ -1,0 +1,799 @@
+{
+  "at": "2026-12-04T21:38:48.510Z",
+  "names": [
+    "ref-1 Df0vb2_CFY0.mp4",
+    "ref-2 Df2G2rni8jK.mp4",
+    "ref-3 DfkLVkkCC1q.mp4",
+    "ref-4 Dfmn-xoiXzu.mp4",
+    "ref-5 DfzUYwwiLaP.mp4",
+    "ref-6 DcgPMRfCRee.mp4",
+    "ref-7 DdpT03Niy-B.mp4",
+    "ref-8 DesSFlECBXA.mp4",
+    "ref-9 DfmQducCqJG.mp4",
+    "ref-10 Db3w9qqCY0l.mp4",
+    "ref-11 Db8sVOeCQTk.mp4",
+    "ref-12 DbTm68hiYZG.mp4",
+    "ref-13 Dc8xRVVifPQ.mp4",
+    "ref-14 DcCQVa7idWV.mp4",
+    "ref-15 Dcd1o1EiJle.mp4",
+    "ref-16 DdxKBOYCHLI.mp4",
+    "ref-17 Df6suvcig-E.mp4",
+    "ref-18 DgiPd8joVFn.mp4"
+  ],
+  "opens": [
+    {
+      "cuts": 0,
+      "firstWord": 0.11,
+      "words": 9,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 50.8
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.52,
+      "words": 6,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 48.7
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.25,
+      "words": 10,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 46.1
+    },
+    {
+      "cuts": 1,
+      "firstWord": 0.17,
+      "words": 13,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 50.4
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.35,
+      "words": 12,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 49
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.03,
+      "words": 9,
+      "captionShare": 0.5,
+      "captionsAtOnce": true,
+      "luma": 150.1
+    },
+    {
+      "cuts": 1,
+      "firstWord": 0.13,
+      "words": 9,
+      "captionShare": 0.83,
+      "captionsAtOnce": true,
+      "luma": 140.4
+    },
+    {
+      "cuts": 2,
+      "firstWord": null,
+      "words": 0,
+      "captionShare": 0.83,
+      "captionsAtOnce": true,
+      "luma": 52.6
+    },
+    {
+      "cuts": 5,
+      "firstWord": 3.42,
+      "words": 0,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 87.2
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.05,
+      "words": 11,
+      "captionShare": 0,
+      "captionsAtOnce": false,
+      "luma": 115.9
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.35,
+      "words": 9,
+      "captionShare": 0.83,
+      "captionsAtOnce": true,
+      "luma": 99.4
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.27,
+      "words": 12,
+      "captionShare": 0,
+      "captionsAtOnce": false,
+      "luma": 123.3
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.39,
+      "words": 5,
+      "captionShare": 0,
+      "captionsAtOnce": false,
+      "luma": 125.9
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.05,
+      "words": 12,
+      "captionShare": 0,
+      "captionsAtOnce": false,
+      "luma": 116.8
+    },
+    {
+      "cuts": 2,
+      "firstWord": 0.17,
+      "words": 8,
+      "captionShare": 0,
+      "captionsAtOnce": false,
+      "luma": 89
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.39,
+      "words": 11,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 120.1
+    },
+    {
+      "cuts": 1,
+      "firstWord": 0.11,
+      "words": 10,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 52.6
+    },
+    {
+      "cuts": 0,
+      "firstWord": 0.13,
+      "words": 14,
+      "captionShare": 1,
+      "captionsAtOnce": true,
+      "luma": 81.8
+    }
+  ],
+  "reels": 18,
+  "majority": {
+    "duration": {
+      "what": "length (s)",
+      "value": 56.31,
+      "of": 18
+    },
+    "cutsPerMin": {
+      "what": "cuts per minute",
+      "value": 5.1,
+      "of": 18
+    },
+    "medianShot": {
+      "what": "median shot (s)",
+      "value": 10.1,
+      "of": 18
+    },
+    "wpm": {
+      "what": "words per minute",
+      "value": 210,
+      "of": 17
+    },
+    "captionY": {
+      "what": "caption centre (share of height)",
+      "value": 0.456,
+      "of": 13
+    },
+    "captionSize": {
+      "what": "caption size (px at 1080)",
+      "value": 44,
+      "of": 13
+    },
+    "wordsPerCaption": {
+      "what": "words per caption",
+      "value": 10.9,
+      "of": 12
+    },
+    "satRatio": {
+      "what": "colourfulness (satRatio)",
+      "value": 0.302,
+      "of": 18
+    },
+    "warmth": {
+      "what": "white balance (% warm)",
+      "value": 3.55,
+      "of": 18
+    },
+    "sfxPerMin": {
+      "what": "SFX per minute",
+      "value": 4.9,
+      "of": 7
+    },
+    "captions": {
+      "what": "burnt-in captions",
+      "value": true,
+      "of": 18,
+      "yes": 13
+    },
+    "builds": {
+      "what": "caption words appear as spoken",
+      "value": true,
+      "of": 13,
+      "yes": 9
+    },
+    "music": {
+      "what": "a music bed",
+      "value": true,
+      "of": 7,
+      "yes": 6
+    }
+  },
+  "opening": {
+    "open.cuts": {
+      "what": "cuts in the first 3 s",
+      "value": 0
+    },
+    "open.firstWord": {
+      "what": "first word at (s)",
+      "value": 0.17
+    },
+    "open.words": {
+      "what": "words in the first 3 s",
+      "value": 10
+    },
+    "open.captions": {
+      "what": "captions on screen from the first second",
+      "value": true,
+      "yes": 13,
+      "of": 18
+    }
+  },
+  "exceptions": [
+    {
+      "reel": "ref-16 DdxKBOYCHLI.mp4",
+      "key": "duration",
+      "what": "length (s)",
+      "value": 103.75,
+      "majority": 56.31,
+      "say": "length (s) 103.75 (most: 56.31)"
+    },
+    {
+      "reel": "ref-7 DdpT03Niy-B.mp4",
+      "key": "cutsPerMin",
+      "what": "cuts per minute",
+      "value": 54.9,
+      "majority": 5.1,
+      "say": "cuts per minute 54.9 (most: 5.1)"
+    },
+    {
+      "reel": "ref-8 DesSFlECBXA.mp4",
+      "key": "cutsPerMin",
+      "what": "cuts per minute",
+      "value": 87.2,
+      "majority": 5.1,
+      "say": "cuts per minute 87.2 (most: 5.1)"
+    },
+    {
+      "reel": "ref-9 DfmQducCqJG.mp4",
+      "key": "cutsPerMin",
+      "what": "cuts per minute",
+      "value": 66.4,
+      "majority": 5.1,
+      "say": "cuts per minute 66.4 (most: 5.1)"
+    },
+    {
+      "reel": "ref-15 Dcd1o1EiJle.mp4",
+      "key": "cutsPerMin",
+      "what": "cuts per minute",
+      "value": 56.2,
+      "majority": 5.1,
+      "say": "cuts per minute 56.2 (most: 5.1)"
+    },
+    {
+      "reel": "ref-18 DgiPd8joVFn.mp4",
+      "key": "cutsPerMin",
+      "what": "cuts per minute",
+      "value": 12.8,
+      "majority": 5.1,
+      "say": "cuts per minute 12.8 (most: 5.1)"
+    },
+    {
+      "reel": "ref-2 Df2G2rni8jK.mp4",
+      "key": "medianShot",
+      "what": "median shot (s)",
+      "value": 36.97,
+      "majority": 10.1,
+      "say": "median shot (s) 36.97 (most: 10.1)"
+    },
+    {
+      "reel": "ref-7 DdpT03Niy-B.mp4",
+      "key": "medianShot",
+      "what": "median shot (s)",
+      "value": 0.5,
+      "majority": 10.1,
+      "say": "median shot (s) 0.5 (most: 10.1)"
+    },
+    {
+      "reel": "ref-8 DesSFlECBXA.mp4",
+      "key": "medianShot",
+      "what": "median shot (s)",
+      "value": 0.6,
+      "majority": 10.1,
+      "say": "median shot (s) 0.6 (most: 10.1)"
+    },
+    {
+      "reel": "ref-9 DfmQducCqJG.mp4",
+      "key": "medianShot",
+      "what": "median shot (s)",
+      "value": 0.57,
+      "majority": 10.1,
+      "say": "median shot (s) 0.57 (most: 10.1)"
+    },
+    {
+      "reel": "ref-11 Db8sVOeCQTk.mp4",
+      "key": "medianShot",
+      "what": "median shot (s)",
+      "value": 18.2,
+      "majority": 10.1,
+      "say": "median shot (s) 18.2 (most: 10.1)"
+    },
+    {
+      "reel": "ref-12 DbTm68hiYZG.mp4",
+      "key": "medianShot",
+      "what": "median shot (s)",
+      "value": 21.9,
+      "majority": 10.1,
+      "say": "median shot (s) 21.9 (most: 10.1)"
+    },
+    {
+      "reel": "ref-15 Dcd1o1EiJle.mp4",
+      "key": "medianShot",
+      "what": "median shot (s)",
+      "value": 0.77,
+      "majority": 10.1,
+      "say": "median shot (s) 0.77 (most: 10.1)"
+    },
+    {
+      "reel": "ref-16 DdxKBOYCHLI.mp4",
+      "key": "medianShot",
+      "what": "median shot (s)",
+      "value": 27.33,
+      "majority": 10.1,
+      "say": "median shot (s) 27.33 (most: 10.1)"
+    },
+    {
+      "reel": "ref-17 Df6suvcig-E.mp4",
+      "key": "medianShot",
+      "what": "median shot (s)",
+      "value": 3.33,
+      "majority": 10.1,
+      "say": "median shot (s) 3.33 (most: 10.1)"
+    },
+    {
+      "reel": "ref-18 DgiPd8joVFn.mp4",
+      "key": "medianShot",
+      "what": "median shot (s)",
+      "value": 4.9,
+      "majority": 10.1,
+      "say": "median shot (s) 4.9 (most: 10.1)"
+    },
+    {
+      "reel": "ref-7 DdpT03Niy-B.mp4",
+      "key": "wpm",
+      "what": "words per minute",
+      "value": 96,
+      "majority": 210,
+      "say": "words per minute 96 (most: 210)"
+    },
+    {
+      "reel": "ref-9 DfmQducCqJG.mp4",
+      "key": "wpm",
+      "what": "words per minute",
+      "value": 295,
+      "majority": 210,
+      "say": "words per minute 295 (most: 210)"
+    },
+    {
+      "reel": "ref-17 Df6suvcig-E.mp4",
+      "key": "wpm",
+      "what": "words per minute",
+      "value": 275,
+      "majority": 210,
+      "say": "words per minute 275 (most: 210)"
+    },
+    {
+      "reel": "ref-8 DesSFlECBXA.mp4",
+      "key": "captionY",
+      "what": "caption centre (share of height)",
+      "value": 0.186,
+      "majority": 0.456,
+      "say": "caption centre (share of height) 0.19 (most: 0.46)"
+    },
+    {
+      "reel": "ref-9 DfmQducCqJG.mp4",
+      "key": "captionY",
+      "what": "caption centre (share of height)",
+      "value": 0.231,
+      "majority": 0.456,
+      "say": "caption centre (share of height) 0.23 (most: 0.46)"
+    },
+    {
+      "reel": "ref-15 Dcd1o1EiJle.mp4",
+      "key": "captionY",
+      "what": "caption centre (share of height)",
+      "value": 0.339,
+      "majority": 0.456,
+      "say": "caption centre (share of height) 0.34 (most: 0.46)"
+    },
+    {
+      "reel": "ref-16 DdxKBOYCHLI.mp4",
+      "key": "captionY",
+      "what": "caption centre (share of height)",
+      "value": 0.782,
+      "majority": 0.456,
+      "say": "caption centre (share of height) 0.78 (most: 0.46)"
+    },
+    {
+      "reel": "ref-17 Df6suvcig-E.mp4",
+      "key": "captionY",
+      "what": "caption centre (share of height)",
+      "value": 0.748,
+      "majority": 0.456,
+      "say": "caption centre (share of height) 0.75 (most: 0.46)"
+    },
+    {
+      "reel": "ref-18 DgiPd8joVFn.mp4",
+      "key": "captionY",
+      "what": "caption centre (share of height)",
+      "value": 0.782,
+      "majority": 0.456,
+      "say": "caption centre (share of height) 0.78 (most: 0.46)"
+    },
+    {
+      "reel": "ref-8 DesSFlECBXA.mp4",
+      "key": "captionSize",
+      "what": "caption size (px at 1080)",
+      "value": 98,
+      "majority": 44,
+      "say": "caption size (px at 1080) 98 (most: 44)"
+    },
+    {
+      "reel": "ref-17 Df6suvcig-E.mp4",
+      "key": "captionSize",
+      "what": "caption size (px at 1080)",
+      "value": 62,
+      "majority": 44,
+      "say": "caption size (px at 1080) 62 (most: 44)"
+    },
+    {
+      "reel": "ref-7 DdpT03Niy-B.mp4",
+      "key": "wordsPerCaption",
+      "what": "words per caption",
+      "value": 1.8,
+      "majority": 10.9,
+      "say": "words per caption 1.8 (most: 10.9)"
+    },
+    {
+      "reel": "ref-9 DfmQducCqJG.mp4",
+      "key": "wordsPerCaption",
+      "what": "words per caption",
+      "value": 2.3,
+      "majority": 10.9,
+      "say": "words per caption 2.3 (most: 10.9)"
+    },
+    {
+      "reel": "ref-15 Dcd1o1EiJle.mp4",
+      "key": "wordsPerCaption",
+      "what": "words per caption",
+      "value": 3.8,
+      "majority": 10.9,
+      "say": "words per caption 3.8 (most: 10.9)"
+    },
+    {
+      "reel": "ref-18 DgiPd8joVFn.mp4",
+      "key": "wordsPerCaption",
+      "what": "words per caption",
+      "value": 24.1,
+      "majority": 10.9,
+      "say": "words per caption 24.1 (most: 10.9)"
+    },
+    {
+      "reel": "ref-3 DfkLVkkCC1q.mp4",
+      "key": "satRatio",
+      "what": "colourfulness (satRatio)",
+      "value": 0.148,
+      "majority": 0.302,
+      "say": "colourfulness (satRatio) 0.15 (most: 0.3)"
+    },
+    {
+      "reel": "ref-4 Dfmn-xoiXzu.mp4",
+      "key": "satRatio",
+      "what": "colourfulness (satRatio)",
+      "value": 0.142,
+      "majority": 0.302,
+      "say": "colourfulness (satRatio) 0.14 (most: 0.3)"
+    },
+    {
+      "reel": "ref-6 DcgPMRfCRee.mp4",
+      "key": "satRatio",
+      "what": "colourfulness (satRatio)",
+      "value": 0.141,
+      "majority": 0.302,
+      "say": "colourfulness (satRatio) 0.14 (most: 0.3)"
+    },
+    {
+      "reel": "ref-7 DdpT03Niy-B.mp4",
+      "key": "satRatio",
+      "what": "colourfulness (satRatio)",
+      "value": 0.119,
+      "majority": 0.302,
+      "say": "colourfulness (satRatio) 0.12 (most: 0.3)"
+    },
+    {
+      "reel": "ref-9 DfmQducCqJG.mp4",
+      "key": "satRatio",
+      "what": "colourfulness (satRatio)",
+      "value": 0.147,
+      "majority": 0.302,
+      "say": "colourfulness (satRatio) 0.15 (most: 0.3)"
+    },
+    {
+      "reel": "ref-10 Db3w9qqCY0l.mp4",
+      "key": "satRatio",
+      "what": "colourfulness (satRatio)",
+      "value": 0.491,
+      "majority": 0.302,
+      "say": "colourfulness (satRatio) 0.49 (most: 0.3)"
+    },
+    {
+      "reel": "ref-11 Db8sVOeCQTk.mp4",
+      "key": "satRatio",
+      "what": "colourfulness (satRatio)",
+      "value": 0.408,
+      "majority": 0.302,
+      "say": "colourfulness (satRatio) 0.41 (most: 0.3)"
+    },
+    {
+      "reel": "ref-14 DcCQVa7idWV.mp4",
+      "key": "satRatio",
+      "what": "colourfulness (satRatio)",
+      "value": 0.449,
+      "majority": 0.302,
+      "say": "colourfulness (satRatio) 0.45 (most: 0.3)"
+    },
+    {
+      "reel": "ref-17 Df6suvcig-E.mp4",
+      "key": "satRatio",
+      "what": "colourfulness (satRatio)",
+      "value": 0.573,
+      "majority": 0.302,
+      "say": "colourfulness (satRatio) 0.57 (most: 0.3)"
+    },
+    {
+      "reel": "ref-1 Df0vb2_CFY0.mp4",
+      "key": "warmth",
+      "what": "white balance (% warm)",
+      "value": 10.79,
+      "majority": 3.55,
+      "say": "white balance (% warm) 10.79 (most: 3.55)"
+    },
+    {
+      "reel": "ref-2 Df2G2rni8jK.mp4",
+      "key": "warmth",
+      "what": "white balance (% warm)",
+      "value": 10.31,
+      "majority": 3.55,
+      "say": "white balance (% warm) 10.31 (most: 3.55)"
+    },
+    {
+      "reel": "ref-5 DfzUYwwiLaP.mp4",
+      "key": "warmth",
+      "what": "white balance (% warm)",
+      "value": 10.77,
+      "majority": 3.55,
+      "say": "white balance (% warm) 10.77 (most: 3.55)"
+    },
+    {
+      "reel": "ref-16 DdxKBOYCHLI.mp4",
+      "key": "warmth",
+      "what": "white balance (% warm)",
+      "value": -2.69,
+      "majority": 3.55,
+      "say": "white balance (% warm) -2.69 (most: 3.55)"
+    },
+    {
+      "reel": "ref-18 DgiPd8joVFn.mp4",
+      "key": "warmth",
+      "what": "white balance (% warm)",
+      "value": 10.11,
+      "majority": 3.55,
+      "say": "white balance (% warm) 10.11 (most: 3.55)"
+    },
+    {
+      "reel": "ref-7 DdpT03Niy-B.mp4",
+      "key": "sfxPerMin",
+      "what": "SFX per minute",
+      "value": 57.2,
+      "majority": 4.9,
+      "say": "SFX per minute 57.2 (most: 4.9)"
+    },
+    {
+      "reel": "ref-14 DcCQVa7idWV.mp4",
+      "key": "sfxPerMin",
+      "what": "SFX per minute",
+      "value": 0.8,
+      "majority": 4.9,
+      "say": "SFX per minute 0.8 (most: 4.9)"
+    },
+    {
+      "reel": "ref-16 DdxKBOYCHLI.mp4",
+      "key": "sfxPerMin",
+      "what": "SFX per minute",
+      "value": 1.2,
+      "majority": 4.9,
+      "say": "SFX per minute 1.2 (most: 4.9)"
+    },
+    {
+      "reel": "ref-10 Db3w9qqCY0l.mp4",
+      "key": "captions",
+      "what": "burnt-in captions",
+      "value": false,
+      "majority": true,
+      "say": "no burnt-in captions (13 of 18 have)"
+    },
+    {
+      "reel": "ref-11 Db8sVOeCQTk.mp4",
+      "key": "captions",
+      "what": "burnt-in captions",
+      "value": false,
+      "majority": true,
+      "say": "no burnt-in captions (13 of 18 have)"
+    },
+    {
+      "reel": "ref-12 DbTm68hiYZG.mp4",
+      "key": "captions",
+      "what": "burnt-in captions",
+      "value": false,
+      "majority": true,
+      "say": "no burnt-in captions (13 of 18 have)"
+    },
+    {
+      "reel": "ref-13 Dc8xRVVifPQ.mp4",
+      "key": "captions",
+      "what": "burnt-in captions",
+      "value": false,
+      "majority": true,
+      "say": "no burnt-in captions (13 of 18 have)"
+    },
+    {
+      "reel": "ref-14 DcCQVa7idWV.mp4",
+      "key": "captions",
+      "what": "burnt-in captions",
+      "value": false,
+      "majority": true,
+      "say": "no burnt-in captions (13 of 18 have)"
+    },
+    {
+      "reel": "ref-7 DdpT03Niy-B.mp4",
+      "key": "builds",
+      "what": "caption words appear as spoken",
+      "value": false,
+      "majority": true,
+      "say": "no caption words appear as spoken (9 of 13 have)"
+    },
+    {
+      "reel": "ref-8 DesSFlECBXA.mp4",
+      "key": "builds",
+      "what": "caption words appear as spoken",
+      "value": false,
+      "majority": true,
+      "say": "no caption words appear as spoken (9 of 13 have)"
+    },
+    {
+      "reel": "ref-9 DfmQducCqJG.mp4",
+      "key": "builds",
+      "what": "caption words appear as spoken",
+      "value": false,
+      "majority": true,
+      "say": "no caption words appear as spoken (9 of 13 have)"
+    },
+    {
+      "reel": "ref-15 Dcd1o1EiJle.mp4",
+      "key": "builds",
+      "what": "caption words appear as spoken",
+      "value": false,
+      "majority": true,
+      "say": "no caption words appear as spoken (9 of 13 have)"
+    },
+    {
+      "reel": "ref-10 Db3w9qqCY0l.mp4",
+      "key": "music",
+      "what": "a music bed",
+      "value": false,
+      "majority": true,
+      "say": "no a music bed (6 of 7 have)"
+    },
+    {
+      "reel": "ref-8 DesSFlECBXA.mp4",
+      "key": "open.cuts",
+      "what": "cuts in the first 3 s",
+      "value": 2,
+      "majority": 0,
+      "say": "cuts in the first 3 s 2 (most: 0)"
+    },
+    {
+      "reel": "ref-9 DfmQducCqJG.mp4",
+      "key": "open.cuts",
+      "what": "cuts in the first 3 s",
+      "value": 5,
+      "majority": 0,
+      "say": "cuts in the first 3 s 5 (most: 0)"
+    },
+    {
+      "reel": "ref-15 Dcd1o1EiJle.mp4",
+      "key": "open.cuts",
+      "what": "cuts in the first 3 s",
+      "value": 2,
+      "majority": 0,
+      "say": "cuts in the first 3 s 2 (most: 0)"
+    },
+    {
+      "reel": "ref-9 DfmQducCqJG.mp4",
+      "key": "open.firstWord",
+      "what": "first word at (s)",
+      "value": 3.42,
+      "majority": 0.17,
+      "say": "first word at (s) 3.42 (most: 0.17)"
+    },
+    {
+      "reel": "ref-8 DesSFlECBXA.mp4",
+      "key": "open.words",
+      "what": "words in the first 3 s",
+      "value": 0,
+      "majority": 10,
+      "say": "words in the first 3 s 0 (most: 10)"
+    },
+    {
+      "reel": "ref-9 DfmQducCqJG.mp4",
+      "key": "open.words",
+      "what": "words in the first 3 s",
+      "value": 0,
+      "majority": 10,
+      "say": "words in the first 3 s 0 (most: 10)"
+    },
+    {
+      "reel": "ref-13 Dc8xRVVifPQ.mp4",
+      "key": "open.words",
+      "what": "words in the first 3 s",
+      "value": 5,
+      "majority": 10,
+      "say": "words in the first 3 s 5 (most: 10)"
+    }
+  ],
+  "distinct": [
+    {
+      "key": "medianShot",
+      "score": 3.5866666666666664,
+      "say": "median shot (s): 10.1 (more than usual: ~4.72, 2 studied styles)"
+    },
+    {
+      "key": "wordsPerCaption",
+      "score": 2.9333333333333336,
+      "say": "words per caption: 10.9 (more than usual: ~6.5, 2 studied styles)"
+    },
+    {
+      "key": "cutsPerMin",
+      "score": 2.7166666666666663,
+      "say": "cuts per minute: 5.1 (less than usual: ~21.4, 2 studied styles)"
+    }
+  ]
+}

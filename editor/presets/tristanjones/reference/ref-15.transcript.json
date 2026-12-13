@@ -1,0 +1,773 @@
+{
+  "engine": "whisperx",
+  "model": "large-v3",
+  "language": "en",
+  "device": "cuda",
+  "compute": "float16",
+  "prompt": "",
+  "duration": 30.974,
+  "seconds": 22.5,
+  "words": [
+    {
+      "text": "29",
+      "start": 0.171,
+      "end": 0.351,
+      "p": 0.572,
+      "i": 0
+    },
+    {
+      "text": "non-discount",
+      "start": 0.391,
+      "end": 1.091,
+      "p": 0.808,
+      "i": 1
+    },
+    {
+      "text": "emails",
+      "start": 1.131,
+      "end": 1.372,
+      "p": 0.674,
+      "i": 2
+    },
+    {
+      "text": "to",
+      "start": 1.392,
+      "end": 1.492,
+      "p": 0.869,
+      "i": 3
+    },
+    {
+      "text": "use",
+      "start": 1.592,
+      "end": 1.712,
+      "p": 0.793,
+      "i": 4
+    },
+    {
+      "text": "for",
+      "start": 1.752,
+      "end": 1.852,
+      "p": 0.953,
+      "i": 5
+    },
+    {
+      "text": "your",
+      "start": 1.892,
+      "end": 2.012,
+      "p": 0.934,
+      "i": 6
+    },
+    {
+      "text": "brand.",
+      "start": 2.052,
+      "end": 2.332,
+      "p": 0.892,
+      "i": 7
+    },
+    {
+      "text": "Review",
+      "start": 3.112,
+      "end": 3.372,
+      "p": 0.507,
+      "i": 8
+    },
+    {
+      "text": "stack,",
+      "start": 3.392,
+      "end": 3.612,
+      "p": 0.833,
+      "i": 9
+    },
+    {
+      "text": "Reddit",
+      "start": 3.632,
+      "end": 3.813,
+      "p": 0.728,
+      "i": 10
+    },
+    {
+      "text": "style,",
+      "start": 3.833,
+      "end": 4.073,
+      "p": 0.815,
+      "i": 11
+    },
+    {
+      "text": "us",
+      "start": 4.133,
+      "end": 4.193,
+      "p": 0.69,
+      "i": 12
+    },
+    {
+      "text": "versus",
+      "start": 4.213,
+      "end": 4.493,
+      "p": 0.41,
+      "i": 13
+    },
+    {
+      "text": "them,",
+      "start": 4.513,
+      "end": 4.693,
+      "p": 0.634,
+      "i": 14
+    },
+    {
+      "text": "note",
+      "start": 4.713,
+      "end": 4.893,
+      "p": 0.846,
+      "i": 15
+    },
+    {
+      "text": "style,",
+      "start": 4.913,
+      "end": 5.133,
+      "p": 0.573,
+      "i": 16
+    },
+    {
+      "text": "monthly",
+      "start": 5.173,
+      "end": 5.433,
+      "p": 0.876,
+      "i": 17
+    },
+    {
+      "text": "roundup,",
+      "start": 5.493,
+      "end": 5.813,
+      "p": 0.614,
+      "i": 18
+    },
+    {
+      "text": "founder's",
+      "start": 5.853,
+      "end": 6.174,
+      "p": 0.536,
+      "i": 19
+    },
+    {
+      "text": "note,",
+      "start": 6.214,
+      "end": 6.374,
+      "p": 0.72,
+      "i": 20
+    },
+    {
+      "text": "order",
+      "start": 6.434,
+      "end": 6.614,
+      "p": 0.604,
+      "i": 21
+    },
+    {
+      "text": "milestone,",
+      "start": 6.634,
+      "end": 7.054,
+      "p": 0.711,
+      "i": 22
+    },
+    {
+      "text": "flow",
+      "start": 7.074,
+      "end": 7.294,
+      "p": 0.807,
+      "i": 23
+    },
+    {
+      "text": "chart,",
+      "start": 7.314,
+      "end": 7.554,
+      "p": 0.665,
+      "i": 24
+    },
+    {
+      "text": "airdrop",
+      "start": 7.614,
+      "end": 7.854,
+      "p": 0.492,
+      "i": 25
+    },
+    {
+      "text": "teaser,",
+      "start": 7.874,
+      "end": 8.194,
+      "p": 0.54,
+      "i": 26
+    },
+    {
+      "text": "collection",
+      "start": 8.214,
+      "end": 8.555,
+      "p": 0.922,
+      "i": 27
+    },
+    {
+      "text": "highlight,",
+      "start": 8.595,
+      "end": 8.895,
+      "p": 0.479,
+      "i": 28
+    },
+    {
+      "text": "we",
+      "start": 8.915,
+      "end": 9.015,
+      "p": 0.909,
+      "i": 29
+    },
+    {
+      "text": "went",
+      "start": 9.055,
+      "end": 9.195,
+      "p": 0.81,
+      "i": 30
+    },
+    {
+      "text": "viral,",
+      "start": 9.235,
+      "end": 9.555,
+      "p": 0.724,
+      "i": 31
+    },
+    {
+      "text": "FAQ,",
+      "start": 9.675,
+      "end": 10.115,
+      "p": 0.738,
+      "i": 32
+    },
+    {
+      "text": "myth",
+      "start": 10.315,
+      "end": 10.475,
+      "p": 0.834,
+      "i": 33
+    },
+    {
+      "text": "buster,",
+      "start": 10.515,
+      "end": 10.875,
+      "p": 0.609,
+      "i": 34
+    },
+    {
+      "text": "study",
+      "start": 10.895,
+      "end": 11.156,
+      "p": 0.929,
+      "i": 35
+    },
+    {
+      "text": "highlight,",
+      "start": 11.196,
+      "end": 11.496,
+      "p": 0.44,
+      "i": 36
+    },
+    {
+      "text": "UGC",
+      "start": 11.596,
+      "end": 11.936,
+      "p": 0.859,
+      "i": 37
+    },
+    {
+      "text": "highlight,",
+      "start": 11.976,
+      "end": 12.296,
+      "p": 0.462,
+      "i": 38
+    },
+    {
+      "text": "single",
+      "start": 12.336,
+      "end": 12.596,
+      "p": 0.821,
+      "i": 39
+    },
+    {
+      "text": "long",
+      "start": 12.636,
+      "end": 12.796,
+      "p": 0.844,
+      "i": 40
+    },
+    {
+      "text": "form",
+      "start": 12.836,
+      "end": 13.016,
+      "p": 0.923,
+      "i": 41
+    },
+    {
+      "text": "customer",
+      "start": 13.036,
+      "end": 13.397,
+      "p": 0.853,
+      "i": 42
+    },
+    {
+      "text": "story,",
+      "start": 13.417,
+      "end": 13.757,
+      "p": 0.872,
+      "i": 43
+    },
+    {
+      "text": "product",
+      "start": 14.057,
+      "end": 14.257,
+      "p": 0.993,
+      "i": 44
+    },
+    {
+      "text": "name",
+      "start": 14.297,
+      "end": 14.437,
+      "p": 0.88,
+      "i": 45
+    },
+    {
+      "text": "is",
+      "start": 14.457,
+      "end": 14.557,
+      "p": 0.662,
+      "i": 46
+    },
+    {
+      "text": "calling,",
+      "start": 14.597,
+      "end": 14.917,
+      "p": 0.974,
+      "i": 47
+    },
+    {
+      "text": "ingredient",
+      "start": 15.017,
+      "end": 15.437,
+      "p": 0.844,
+      "i": 48
+    },
+    {
+      "text": "highlight,",
+      "start": 15.477,
+      "end": 15.798,
+      "p": 0.569,
+      "i": 49
+    },
+    {
+      "text": "how's",
+      "start": 15.838,
+      "end": 16.018,
+      "p": 0.724,
+      "i": 50
+    },
+    {
+      "text": "it",
+      "start": 16.058,
+      "end": 16.138,
+      "p": 0.923,
+      "i": 51
+    },
+    {
+      "text": "made,",
+      "start": 16.158,
+      "end": 16.398,
+      "p": 0.874,
+      "i": 52
+    },
+    {
+      "text": "meet",
+      "start": 16.458,
+      "end": 16.618,
+      "p": 0.782,
+      "i": 53
+    },
+    {
+      "text": "the",
+      "start": 16.638,
+      "end": 16.698,
+      "p": 0.989,
+      "i": 54
+    },
+    {
+      "text": "team,",
+      "start": 16.738,
+      "end": 16.958,
+      "p": 0.771,
+      "i": 55
+    },
+    {
+      "text": "why",
+      "start": 16.998,
+      "end": 17.098,
+      "p": 0.569,
+      "i": 56
+    },
+    {
+      "text": "is",
+      "start": 17.118,
+      "end": 17.178,
+      "p": 0.386,
+      "i": 57
+    },
+    {
+      "text": "it",
+      "start": 17.218,
+      "end": 17.298,
+      "p": 0.802,
+      "i": 58
+    },
+    {
+      "text": "so",
+      "start": 17.318,
+      "end": 17.438,
+      "p": 0.591,
+      "i": 59
+    },
+    {
+      "text": "expensive,",
+      "start": 17.478,
+      "end": 17.958,
+      "p": 0.956,
+      "i": 60
+    },
+    {
+      "text": "back",
+      "start": 18.018,
+      "end": 18.178,
+      "p": 0.984,
+      "i": 61
+    },
+    {
+      "text": "in",
+      "start": 18.239,
+      "end": 18.319,
+      "p": 0.775,
+      "i": 62
+    },
+    {
+      "text": "stock,",
+      "start": 18.339,
+      "end": 18.579,
+      "p": 0.915,
+      "i": 63
+    },
+    {
+      "text": "pure",
+      "start": 18.619,
+      "end": 18.839,
+      "p": 0.718,
+      "i": 64
+    },
+    {
+      "text": "educational,",
+      "start": 18.899,
+      "end": 19.439,
+      "p": 0.855,
+      "i": 65
+    },
+    {
+      "text": "community",
+      "start": 19.459,
+      "end": 19.859,
+      "p": 0.912,
+      "i": 66
+    },
+    {
+      "text": "highlight,",
+      "start": 19.899,
+      "end": 20.219,
+      "p": 0.538,
+      "i": 67
+    },
+    {
+      "text": "internal",
+      "start": 20.279,
+      "end": 20.619,
+      "p": 0.9,
+      "i": 68
+    },
+    {
+      "text": "brand",
+      "start": 20.64,
+      "end": 20.84,
+      "p": 0.771,
+      "i": 69
+    },
+    {
+      "text": "update,",
+      "start": 20.86,
+      "end": 21.16,
+      "p": 0.442,
+      "i": 70
+    },
+    {
+      "text": "plain",
+      "start": 21.42,
+      "end": 21.62,
+      "p": 0.892,
+      "i": 71
+    },
+    {
+      "text": "text,",
+      "start": 21.64,
+      "end": 21.86,
+      "p": 0.686,
+      "i": 72
+    },
+    {
+      "text": "single",
+      "start": 21.88,
+      "end": 22.14,
+      "p": 0.858,
+      "i": 73
+    },
+    {
+      "text": "FAQ,",
+      "start": 22.24,
+      "end": 22.64,
+      "p": 0.807,
+      "i": 74
+    },
+    {
+      "text": "why",
+      "start": 22.74,
+      "end": 22.94,
+      "p": 0.919,
+      "i": 75
+    },
+    {
+      "text": "us",
+      "start": 23.02,
+      "end": 23.141,
+      "p": 0.874,
+      "i": 76
+    },
+    {
+      "text": "as",
+      "start": 23.281,
+      "end": 23.381,
+      "p": 0.982,
+      "i": 77
+    },
+    {
+      "text": "seen",
+      "start": 23.421,
+      "end": 23.621,
+      "p": 0.578,
+      "i": 78
+    },
+    {
+      "text": "in",
+      "start": 23.661,
+      "end": 23.781,
+      "p": 0.845,
+      "i": 79
+    },
+    {
+      "text": "specific",
+      "start": 23.821,
+      "end": 24.421,
+      "p": 0.844,
+      "i": 80
+    },
+    {
+      "text": "holiday.",
+      "start": 24.921,
+      "end": 25.381,
+      "p": 0.844,
+      "i": 81
+    },
+    {
+      "text": "If",
+      "start": 25.742,
+      "end": 25.782,
+      "p": 0.958,
+      "i": 82
+    },
+    {
+      "text": "you",
+      "start": 25.822,
+      "end": 25.882,
+      "p": 0.958,
+      "i": 83
+    },
+    {
+      "text": "want",
+      "start": 25.902,
+      "end": 26.002,
+      "p": 0.448,
+      "i": 84
+    },
+    {
+      "text": "the",
+      "start": 26.022,
+      "end": 26.082,
+      "p": 0.977,
+      "i": 85
+    },
+    {
+      "text": "swipe",
+      "start": 26.102,
+      "end": 26.322,
+      "p": 0.752,
+      "i": 86
+    },
+    {
+      "text": "file",
+      "start": 26.362,
+      "end": 26.522,
+      "p": 0.782,
+      "i": 87
+    },
+    {
+      "text": "with",
+      "start": 26.542,
+      "end": 26.662,
+      "p": 0.512,
+      "i": 88
+    },
+    {
+      "text": "all",
+      "start": 26.702,
+      "end": 26.802,
+      "p": 0.885,
+      "i": 89
+    },
+    {
+      "text": "of",
+      "start": 26.822,
+      "end": 26.862,
+      "p": 0.592,
+      "i": 90
+    },
+    {
+      "text": "those",
+      "start": 26.902,
+      "end": 27.042,
+      "p": 0.884,
+      "i": 91
+    },
+    {
+      "text": "29",
+      "start": 27.182,
+      "end": 27.502,
+      "p": 0.576,
+      "i": 92
+    },
+    {
+      "text": "examples,",
+      "start": 27.522,
+      "end": 28.003,
+      "p": 0.826,
+      "i": 93
+    },
+    {
+      "text": "comment",
+      "start": 28.103,
+      "end": 28.443,
+      "p": 0.856,
+      "i": 94
+    },
+    {
+      "text": "the",
+      "start": 28.483,
+      "end": 28.583,
+      "p": 0.888,
+      "i": 95
+    },
+    {
+      "text": "word",
+      "start": 28.623,
+      "end": 28.923,
+      "p": 0.941,
+      "i": 96
+    },
+    {
+      "text": "FAQ.",
+      "start": 28.943,
+      "end": 29.103,
+      "p": 0.407,
+      "i": 97
+    },
+    {
+      "text": "Zen",
+      "start": 29.406,
+      "end": 29.688,
+      "p": 0.915,
+      "i": 98
+    },
+    {
+      "text": "and",
+      "start": 29.85,
+      "end": 29.93,
+      "p": 0.794,
+      "i": 99
+    },
+    {
+      "text": "I'll",
+      "start": 29.951,
+      "end": 30.052,
+      "p": 0.132,
+      "i": 100
+    },
+    {
+      "text": "send",
+      "start": 30.092,
+      "end": 30.294,
+      "p": 0.851,
+      "i": 101
+    },
+    {
+      "text": "over.",
+      "start": 30.374,
+      "end": 30.596,
+      "p": 0.829,
+      "i": 102
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.171,
+      "end": 2.332,
+      "text": "29 non-discount emails to use for your brand.",
+      "words": [
+        0,
+        7
+      ]
+    },
+    {
+      "start": 3.112,
+      "end": 25.381,
+      "text": "Review stack, Reddit style, us versus them, note style, monthly roundup, founder's note, order milestone, flow chart, airdrop teaser, collection highlight, we went viral, FAQ, myth buster, study highlight, UGC highlight, single long form customer story, product name is calling, ingredient highlight, how's it made, meet the team, why is it so expensive, back in stock, pure educational, community highlight, internal brand update, plain text, single FAQ, why us as seen in specific holiday.",
+      "words": [
+        8,
+        81
+      ]
+    },
+    {
+      "start": 25.742,
+      "end": 29.103,
+      "text": "If you want the swipe file with all of those 29 examples, comment the word FAQ.",
+      "words": [
+        82,
+        97
+      ]
+    },
+    {
+      "start": 29.406,
+      "end": 30.596,
+      "text": "Zen and I'll send over.",
+      "words": [
+        98,
+        102
+      ]
+    }
+  ],
+  "source": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\presets\\tristanjones\\reference\\ref-15.mp4",
+  "size": 6366231
+}

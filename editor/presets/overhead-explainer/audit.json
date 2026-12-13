@@ -1,0 +1,10 @@
+{
+  "_about": "overhead-explainer style gates. sameKindMax 99: the one picture box IS the style (a slot beat follows a slot beat by design; the pictures inside change on every phrase). Joins: every MUST join hidden (a picture cutting in on it, a punch-in, or a word step).",
+  "gates": true,
+  "firstSwitch": 1.5,
+  "minHold": 0.5,
+  "sameKindMax": 99,
+  "joins": "must",
+  "textOffFace": true,
+  "coverage": true
+}

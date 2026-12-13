@@ -1,0 +1,60 @@
+{
+ "_about": "Benefic design tokens (M7). Graphics may use ONLY these colours and fonts (check-page fails anything else). profile.json \"design\" overrides.",
+ "colors": {
+  "ink": "#FFFFFF",
+  "paper": "#0E0F12",
+  "accent": "#FF5A36",
+  "accent2": "#FFD23F",
+  "muted": "#B4B8C2",
+  "stroke": "#000000"
+ },
+ "css": {
+  "card": "rgba(14,15,18,0.86)",
+  "line": "rgba(255,255,255,0.18)",
+  "shadow": "rgba(0,0,0,0.55)",
+  "lift": "0 18px 44px rgba(0,0,0,0.45)",
+  "field": "radial-gradient(110% 80% at 12% 0%, rgba(255,90,54,0.30) 0%, rgba(255,90,54,0) 55%), linear-gradient(170deg, #1A1C21 0%, #0E0F12 100%)",
+  "grain": "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>\")"
+ },
+ "fonts": {
+  "display": {
+   "family": "Inter",
+   "fallback": "Arial, sans-serif"
+  },
+  "text": {
+   "family": "Inter",
+   "fallback": "Arial, sans-serif"
+  },
+  "caption": {
+   "family": "Inter",
+   "fallback": "Arial, sans-serif"
+  },
+  "serif": {
+   "family": "Instrument Serif",
+   "fallback": "Georgia, serif"
+  }
+ },
+ "fontFiles": [
+  {
+   "family": "Inter",
+   "file": "Inter-Variable.ttf",
+   "weight": "100 900"
+  },
+  {
+   "family": "Instrument Serif",
+   "file": "InstrumentSerif-Regular.ttf",
+   "weight": "400"
+  },
+  {
+   "family": "Instrument Serif",
+   "file": "InstrumentSerif-Italic.ttf",
+   "weight": "400",
+   "style": "italic"
+  }
+ ],
+ "captions": {},
+ "safe": {
+  "_about": "M16 platform safe zones for 9:16 (app buttons/text measured at 1080x1920 in engine/lib/gfx.mjs SAFE_ZONES): all (union, default) | instagram | tiktok | shorts | none",
+  "platform": "all"
+ }
+}
