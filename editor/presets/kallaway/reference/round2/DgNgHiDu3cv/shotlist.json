@@ -1,0 +1,803 @@
+{
+  "duration": 118.28,
+  "cutsPerMin": 12.2,
+  "medianShot": 4.3,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 4.713,
+      "dur": 4.71,
+      "transition": "start",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "R",
+        "This is",
+        "people",
+        "addicted",
+        "storytelling,",
+        "if you"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "This is how to get people addicted to your storytelling, even if you talk about super boring topics.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 4.713,
+      "end": 6.715,
+      "dur": 2,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "called",
+        "Illusion of novelty",
+        "And this"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "It's called the illusion of novelty. And",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.52,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 6.715,
+      "end": 12.304,
+      "dur": 5.59,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "1 framework",
+        "is the",
+        "ultimate",
+        "storytelling",
+        "hack",
+        "boring"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "this one framework is the ultimate storytelling hack for boring businesses. Step one is the new reveal.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.64,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 12.304,
+      "end": 17.267,
+      "dur": 4.96,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "you have",
+        "to make",
+        "aboring",
+        "feel new,.",
+        "reveal",
+        "that"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "The first thing you have to do to make a boring topic feel new is reveal that something has changed about it.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.56,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 17.267,
+      "end": 20.479,
+      "dur": 3.21,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "I make",
+        "about",
+        "drinking",
+        "water",
+        "boring",
+        "topic"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "Let's say I make content about drinking water, the most boring topic ever.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 20.479,
+      "end": 21.063,
+      "dur": 0.58,
+      "transition": "jump",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "If I say,",
+        "drinking"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "If I say,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 21.063,
+      "end": 22.397,
+      "dur": 1.33,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Drinking water is good to",
+        "Drinking water is good for you",
+        "wateris",
+        "good for you,."
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "drinking water is good for you, well",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.53,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 22.397,
+      "end": 25.567,
+      "dur": 3.17,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "well then",
+        "your",
+        "because",
+        "knew",
+        "But",
+        "if I say"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "then, I've lost your attention because you already knew that. But instead if I say,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 25.567,
+      "end": 34.493,
+      "dur": 8.93,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "ERIG",
+        "New research s",
+        "New research shows that",
+        "drinkinge",
+        "drinking water at a",
+        "specific t"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "there's new research that says drinking water at a specific time of day will give you more energy than coffee. All of a sudden, I just revealed something new about that old topic. Now",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 34.493,
+      "end": 37.079,
+      "dur": 2.59,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "New reveal",
+        "Ultimate",
+        "Storytelling",
+        "Contrast",
+        "Framing",
+        "step2"
+      ],
+      "textKinds": [
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "step two in the framework is called contrast framing.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.46,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 37.079,
+      "end": 41.625,
+      "dur": 4.55,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "take",
+        "that new",
+        "reveal",
+        "position",
+        "against",
+        "the old"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "And this is when you take that new reveal and position it against the old way of thinking. So",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.5,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 41.625,
+      "end": 51.26,
+      "dur": 9.63,
+      "transition": "cut",
+      "shotSize": null,
+      "subject": null,
+      "position": null,
+      "camera": null,
+      "light": null,
+      "textOnScreen": [
+        "Old Advice.",
+        "New Reveal",
+        "New research shows that",
+        "Drinking water is good for you",
+        "drinking water at a",
+        "Old Advice"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "in the water example, I might say something like this. Now everyone knows you should drink eight cups of water per day to stay healthy. Well it turns out, that number's made up. And what actually matters more isn't how much you See,",
+      "made": {
+        "guess": "code_render",
+        "as": "graphic/card",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 51.26,
+      "end": 57.266,
+      "dur": 6.01,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Old Belief",
+        "How much?",
+        "When?",
+        "Ra",
+        "New Reveal",
+        "created"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "now I've created a comparative relationship between what you currently believe, the amount of water, and my new reveal, the timing. And",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.53,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 57.266,
+      "end": 60.769,
+      "dur": 3.5,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "L",
+        "3",
+        "makes",
+        "alot",
+        "curious",
+        "to see"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "label@middle",
+        "subtitle@middle"
+      ],
+      "said": "this makes you a lot more curious to see if my new reveal is true.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    },
+    {
+      "n": 15,
+      "start": 60.769,
+      "end": 70.529,
+      "dur": 9.76,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "New reveal",
+        "M ximu",
+        "Imat",
+        "Normal",
+        "Maximum",
+        "Impact"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Step three in the framework is called urgency. And I like to refer to this as the turbo button. If you really wanna make your stories 10 out of 10 addicting, you should add urgency on top of your new reveal. And",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.45,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_015.jpg"
+    },
+    {
+      "n": 16,
+      "start": 70.529,
+      "end": 75.701,
+      "dur": 5.17,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "something",
+        "around",
+        "timeliness,",
+        "just happened",
+        "or",
+        "about to"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "this is usually something based around timeliness. Something just happened, or something is about to close forever. So",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.48,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_016.jpg"
+    },
+    {
+      "n": 17,
+      "start": 75.701,
+      "end": 85.46,
+      "dur": 9.76,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "How much? & when?",
+        "8 cups/day+ Timing",
+        "New study published",
+        "research",
+        "jounal",
+        "Drinking water &"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "for the water example, it could be something like a new study just published that shows the timeliness of drinking water matters. That new study creates urgency which amplifies the effect of the reveal. Now",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.34,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_017.jpg"
+    },
+    {
+      "n": 18,
+      "start": 85.46,
+      "end": 88.589,
+      "dur": 3.13,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "New reveal",
+        "Contrast",
+        "Framing",
+        "Ultimate",
+        "Storytelling",
+        "Urgency"
+      ],
+      "textKinds": [
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "the last step, step four in the framework, is called bullseye proof. Because",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_018.jpg"
+    },
+    {
+      "n": 19,
+      "start": 88.589,
+      "end": 93.677,
+      "dur": 5.09,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Drink",
+        "Drink 8 cups",
+        "Drink 8 cups of water",
+        "mile of",
+        "getting",
+        "thing"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "the last mile of getting this whole thing to work is making the viewer believe that your new reveal is true.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.44,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_019.jpg"
+    },
+    {
+      "n": 20,
+      "start": 93.677,
+      "end": 97.639,
+      "dur": 3.96,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "layer on",
+        "some",
+        "proof",
+        "justify",
+        "the viewer",
+        "believe"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "So this is where you layer on some proof to justify why the viewer should believe you.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_020.jpg"
+    },
+    {
+      "n": 21,
+      "start": 97.639,
+      "end": 100.475,
+      "dur": 2.84,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "medium-soft, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Drink 8 cups of water",
+        "New reveal = Timing",
+        "Professional",
+        "Professional study",
+        "Professional study.",
+        "professional"
+      ],
+      "textKinds": [
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "That professional study is the thing that seals the deal. Without",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.48,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_021.jpg"
+    },
+    {
+      "n": 22,
+      "start": 100.475,
+      "end": 104.771,
+      "dur": 4.3,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Without",
+        "your wild",
+        "claim",
+        "reveal",
+        "may fall",
+        "flat,"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "proof, your wild claim reveal may fall flat, so this is an insurance policy.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_022.jpg"
+    },
+    {
+      "n": 23,
+      "start": 104.771,
+      "end": 108.483,
+      "dur": 3.71,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Ultimate",
+        "Contrast",
+        "Framing",
+        "Storytelling",
+        "4 steps",
+        "combined"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Those four steps combine together to create the illusion that something is novel,",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_023.jpg"
+    },
+    {
+      "n": 24,
+      "start": 108.483,
+      "end": 109.86,
+      "dur": 1.38,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "even",
+        "actually",
+        "boring."
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "even if it's actually boring.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.65,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_024.jpg"
+    },
+    {
+      "n": 25,
+      "start": 109.86,
+      "end": 118.285,
+      "dur": 8.43,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "\"novelty\"",
+        "and",
+        "a full",
+        "breakdown",
+        "of this",
+        "framework,"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Comment novelty and I'll send you a full breakdown of this framework with more examples and a clawed skill that you can feed in to automatically apply it to your own scripts.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.44,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_025.jpg"
+    }
+  ],
+  "transcript": "DgNgHiDu3cv.transcript.json"
+}

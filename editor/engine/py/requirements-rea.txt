@@ -1,0 +1,32 @@
+# M44 rea-video venv (engine/py/.venv-rea, Python 3.11.4), pinned 2026-12-12. Separate from .venv so torch/whisperx pins stay untouched.
+# rea-video itself: engine/vendor/rea-video @ 79840bd201216ffa040a9ac93d4eaf1a0cda0266 (v0.1.0), installed with: pip install "engine/vendor/rea-video[ocr,asr]"
+# then: pip uninstall -y opencv-python; pip install --force-reinstall --no-deps opencv-python-headless; pip install onnxruntime==1.20.1 (1.32 segfaults on import here); pip install certifi
+attrs==26.1.0
+certifi==2026.11.20
+colorama==0.4.6
+coloredlogs==15.0.1
+flatbuffers==26.12.11
+humanfriendly==10.1
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+mpmath==1.3.0
+numpy==2.4.6
+onnxruntime==1.20.1
+opencv-python-headless==4.14.0.94
+packaging==26.4
+pillow==13.0.0
+protobuf==7.37.0
+pyclipper==1.4.0
+pyreadline3==3.5.6
+PyYAML==6.0.4
+rapidocr-onnxruntime==1.4.4
+referencing==0.37.0
+rpds-py==2026.9.1
+shapely==2.2.0
+sherpa-onnx==2.0.4
+sherpa-onnx-core==2.0.4
+six==1.17.0
+sympy==1.14.0
+tqdm==4.70.1
+typing_extensions==4.16.0
+videomd==1.2.0

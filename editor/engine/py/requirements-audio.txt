@@ -1,0 +1,29 @@
+# M51 librosa venv (engine/py/.venv-audio, Python 3.14.4 from C:\Users\User\AppData\Local\Python\pythoncore-3.14-64; librosa 1.0.x needs Python >= 3.12, the 3.11 base cannot install it), pinned 2026-12-13.
+# Separate from .venv so torch/whisperx/numpy pins stay untouched. Rebuild: py -3.14 -m venv .venv-audio; .venv-audio\Scripts\python.exe -m pip install --cache-dir ..\..\.cache\pip -r requirements-audio.txt
+# Licences (read from the installed metadata 2026-12-13): librosa ISC; numpy BSD-3 (+0BSD/MIT/Zlib/CC0 parts); scipy, numba BSD; scikit-learn, soundfile, pooch, joblib, lazy-loader BSD-3; llvmlite BSD-2 + Apache-2.0 WITH LLVM-exception; decorator BSD-2; msgpack Apache-2.0; narwhals MIT; soxr LGPL-2.1-or-later (pip-installed, dynamically linked). Link-only, never vendored.
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+cloudpickle==3.1.3
+decorator==5.3.2
+idna==3.22
+joblib==1.6.0
+lazy-loader==0.6
+librosa==1.0.1
+llvmlite==0.50.0
+msgpack==1.2.4
+narwhals==2.31.0
+numba==0.68.1
+numpy==2.5.5
+packaging==26.4
+platformdirs==4.14.10
+pooch==1.9.0
+pycparser==3.12
+requests==2.34.2
+scikit-learn==1.10.0
+scipy==1.18.1
+soundfile==0.14.0
+soxr==1.2.0
+threadpoolctl==3.8.0
+typing_extensions==4.16.0
+urllib3==2.8.0

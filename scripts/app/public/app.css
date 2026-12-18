@@ -73,13 +73,44 @@ input::placeholder, textarea::placeholder { color: var(--muted); }
 /* stage icons and badges: each stage has its own colour */
 .sico { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .sico .f { fill: currentColor; stroke: none; }
-.st-torecord { color: var(--yellow); } .st-recorded { color: var(--blue); } .st-edited { color: #b07ce8; } .st-posted { color: var(--green); } .st-archived, .st-active { color: var(--muted); }
+.st-torecord { color: var(--yellow); } .st-recording { color: var(--accent); }.st-recorded { color: var(--blue); } .st-edited { color: #b07ce8; } .st-posted { color: var(--green); } .st-archived, .st-active { color: var(--muted); }
 .stbadge { display: inline-flex; align-items: center; gap: 5px; font: 600 11px/1 'Outfit', sans-serif; letter-spacing: .3px; padding: 5px 8px; border-radius: 5px; background: var(--card); white-space: nowrap; }
 
 .tag { display: inline-flex; align-items: center; font: 500 11px/1 'Outfit', sans-serif; padding: 4px 7px; border-radius: 5px; background: var(--p-icon); color: var(--muted); white-space: nowrap; }
 .kw { font: 600 10px/1 'Outfit', sans-serif; letter-spacing: 1.8px; padding: 4px 6px; border: 1.5px solid var(--line); border-radius: 5px; color: var(--muted); white-space: nowrap; }
 
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 200; background: var(--text); color: var(--bg); padding: 11px 18px; font-weight: 500; border-radius: 8px; box-shadow: 4px 4px 0 var(--accent); max-width: min(680px, calc(100vw - 32px)); }
+.toast-act { margin-left: 14px; font: 600 13px/1 'Outfit', sans-serif; color: var(--accent); background: none; border: 2px solid var(--accent); border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+.toast-act:hover { background: var(--accent); color: #fff; }
+
+/* 2026-12-13 the stage bar: shows a stage's list, never moves a script. Same on the homepage and the script page */
+.groups { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 18px; border-bottom: 2px solid var(--line); }
+.groups a { font: 500 16px/1 'Outfit', sans-serif; color: var(--muted); text-decoration: none; border-bottom: 3px solid transparent; margin-bottom: -2px; padding: 10px 14px 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: color .15s; }
+.groups a:hover { color: var(--text); }
+.groups a.on { color: var(--text); border-bottom-color: var(--accent); }
+.groups a:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; border-radius: 6px; }
+.groups a .n { font-size: 12px; font-weight: 600; padding: 3px 7px; border-radius: 10px; background: var(--p-icon); }
+.groups a.on .n { background: var(--accent); color: #fff; }
+.groups .arrow { align-self: center; color: var(--line); font-size: 14px; }
+.groups.compact { margin: 0; padding: 0 20px; gap: 2px; }
+.groups.compact a { font-size: 13.5px; padding: 8px 10px 9px; gap: 6px; }
+.groups.compact a .n { font-size: 11px; padding: 2px 6px; }
+
+/* 2026-12-13 Move to...: the one control that changes a script's stage */
+.mvbtn { display: inline-flex; align-items: center; gap: 5px; font: 500 12px/1 'Outfit', sans-serif; color: var(--text); background: var(--card); border: 2px solid var(--frame); border-radius: 6px; padding: 5px 8px; cursor: pointer; white-space: nowrap; transition: transform .15s, box-shadow .15s, color .15s; }
+.mvbtn:hover, .mvbtn[aria-expanded="true"] { color: var(--accent); transform: translate(-2px,-2px); box-shadow: 3px 3px 0 var(--shadow); }
+.mvbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mvbtn .car { font-size: 10px; opacity: .7; }
+.movemenu { position: fixed; z-index: 180; min-width: 230px; background: var(--card); border: 2px solid var(--frame); border-radius: 8px; box-shadow: 6px 6px 0 var(--shadow); padding: 6px; display: flex; flex-direction: column; gap: 2px; }
+html[data-theme="dark"] .movemenu { border-color: var(--line); }
+.movemenu .mm-h { font: 500 10.5px/1.3 'Outfit', sans-serif; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); padding: 6px 8px 7px; max-width: 280px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.movemenu button { display: flex; align-items: center; gap: 9px; width: 100%; text-align: left; font: 500 14px/1 'Outfit', sans-serif; color: var(--text); background: none; border: 0; border-radius: 6px; padding: 9px 8px; cursor: pointer; }
+.movemenu button:hover, .movemenu button:focus-visible { background: var(--well); outline: none; }
+.movemenu button:focus-visible { box-shadow: inset 0 0 0 2px var(--accent); }
+.movemenu .mm-l { flex: 1; }
+.movemenu .here { cursor: default; }
+.movemenu .here .mm-l { font-weight: 600; }
+.movemenu .mm-here { font-size: 11px; color: var(--muted); }
 
 /* a small dialog (new script help) */
 .scrim { position: fixed; inset: 0; z-index: 150; background: rgba(0,0,0,.5); display: grid; place-items: center; padding: 16px; }

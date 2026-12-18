@@ -3,9 +3,10 @@
 //   - per-frame face scan: blink-safe cut edges, look-away windows (keep vs cover)
 //   - script-aligned take finding (Smith-Waterman with fuzzy word equality)
 //   - equal-power join crossfades (used by cut.mjs renderAudio)
+import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { ROOT, FFMPEG, BeneficError, run, readJSON, writeJSON, exists, ensureDir, log } from './util.mjs';
+import { ROOT, FFMPEG, BeneficError, run, readJSON, writeJSON, exists, ensureDir, log, whisperLang } from './util.mjs';
 import { norm, FILLERS } from './detect.mjs';
 import { PY } from './stt.mjs';
 
@@ -25,11 +26,11 @@ export async function py(args, what) {
 
 /** silero-vad islands of a WAV, cached next to `cacheFile`. Returns {islands:[{a,b}], raw:[{a,b}], probs, hop}. */
 export async function vadIslands(wav, cacheFile, { minPause = 0.7 } = {}) {
-  const c = await readJSON(cacheFile);
-  if (c && c.wav === path.basename(wav) && c.minPause === minPause) return c;
+  const c = await readJSON(cacheFile), st = fs.existsSync(wav) ? fs.statSync(wav) : null, sig = st ? `${st.size}:${Math.round(st.mtimeMs)}` : null;
+  if (c && c.wav === path.basename(wav) && c.minPause === minPause && c.sig != null && c.sig === sig) return c;   // BE1 low: same name, new content = run again
   await ensureDir(path.dirname(cacheFile));
   await py(['precision.py', 'vad', wav, cacheFile, '--min-pause', String(minPause)], 'speech detection (silero-vad)');
-  const v = await readJSON(cacheFile); v.wav = path.basename(wav); await writeJSON(cacheFile, v);
+  const v = await readJSON(cacheFile); v.wav = path.basename(wav); v.sig = sig; await writeJSON(cacheFile, v);
   return v;
 }
 
@@ -39,7 +40,7 @@ export async function transcribeParts(wav, parts, outFile, { model = 'large-v3-t
   const pf = outFile.replace(/\.json$/, '.in.json');
   await writeJSON(pf, parts.map((p) => [r3(p[0]), r3(p[1])]));
   const args = ['precision.py', 'parts', wav, pf, outFile, '--model', model];
-  if (language) args.push('--language', language);
+  if (whisperLang(language)) args.push('--language', whisperLang(language));   // BE1 #21
   if (device) args.push('--device', device);
   const t0 = Date.now();
   try { await py(args, 'part-by-part transcription'); }

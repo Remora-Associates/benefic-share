@@ -48,8 +48,9 @@ async function download(url, dest) {
 
 // ---------- the rungs: each returns candidates { url, title, creator, licence, licenceUrl, landing, w, h, source } ----------
 async function openverse(q, fmt) {
-  const j = await getJSON(`https://api.openverse.org/v1/images/?q=${encodeURIComponent(q)}&page_size=20&mature=false${fmt === '9:16' ? '' : '&aspect_ratio=wide'}`);
-  return (j.results || []).map((x) => ({ url: x.url, title: x.title, creator: x.creator, licence: `CC ${String(x.license || '').toUpperCase()} ${x.license_version || ''}`.trim(), licenceUrl: x.license_url, landing: x.foreign_landing_url, w: x.width, h: x.height, source: 'openverse', via: x.source }));
+  // BE1 #37: only licences that allow commercial use and changes (a cut / crop is a change): no NC, no ND
+  const j = await getJSON(`https://api.openverse.org/v1/images/?q=${encodeURIComponent(q)}&page_size=20&mature=false&license_type=commercial,modification${fmt === '9:16' ? '' : '&aspect_ratio=wide'}`);
+  return (j.results || []).filter((x) => !/(^|-)n[cd](-|$)/i.test(String(x.license || ''))).map((x) => ({ url: x.url, title: x.title, creator: x.creator, licence: `CC ${String(x.license || '').toUpperCase()} ${x.license_version || ''}`.trim(), licenceUrl: x.license_url, landing: x.foreign_landing_url, w: x.width, h: x.height, source: 'openverse', via: x.source }));
 }
 async function wikimedia(q) {
   const j = await getJSON(`https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(q + ' filetype:bitmap')}&gsrlimit=15&prop=imageinfo&iiprop=url|extmetadata|size|mime&iiurlwidth=1600`);
@@ -89,6 +90,7 @@ async function slotsOf(job, { beat, query }) {
 
 /** Hunt: 3 options per slot down the ladder; logs every option; writes the look-sheet. */
 export async function huntAssets(job, { beat = null, query = null, n = 3, archive = false } = {}) {
+  if (beat != null && !/^[A-Za-z0-9][A-Za-z0-9_-]{0,40}$/.test(String(beat))) throw new BeneficError(`Bad beat id "${beat}"`, 'A beat is an id from plan/beatmap.json, e.g. B05 or B09-P2');   // BE1 #42: it becomes a folder name
   const pDir = projectDir(job), slots = await slotsOf(job, { beat, query });
   const fmt = (await (await import('./styles.mjs')).formatOf(job).catch(() => null)) || '9:16';
   const svc = await pickService('images', { job });
@@ -98,7 +100,7 @@ export async function huntAssets(job, { beat = null, query = null, n = 3, archiv
     // 1. the user's own library
     // (asking for old film skips it: every option is then archive film; the Studio shows the library in its own row)
     const own = archive || s.archive ? { results: [] } : await searchLibrary(s.query, { n, job, minScore: 1.5 }).catch(() => ({ results: [] }));
-    for (const r of own.results.filter((x) => !x.inJob)) if (opts.length < n) opts.push({ id: `${s.beat}-${opts.length + 1}`, ref: r.ref, file: null, sheet: r.sheet, tier: 'own', source: 'library', title: r.name, desc: r.desc, creator: 'you', licence: 'yours', w: r.w, h: r.h, kind: r.kind, dur: r.dur });
+    for (const r of own.results.filter((x) => !x.inJob)) if (opts.length < n) opts.push({ id: `${s.beat}-${opts.length + 1}`, ref: r.ref, file: null, sheet: r.sheet, tier: 'own', source: 'library', title: r.name, desc: r.desc, creator: r.licence ? (r.origin || 'archive') : 'you', licence: r.licence || 'yours', ...(r.licence ? { landing: r.page || null, credit: r.credit || null } : {}), w: r.w, h: r.h, kind: r.kind, dur: r.dur });   // BE1 #38: a library clip with a licence sidecar (archive film) keeps its credit
     tried.push(`library ${own.results.length}`);
     // M39: public-domain archive film, when asked for (--archive, the Studio's "Old film", or broll.archive on the beat)
     let arch = null;
@@ -278,7 +280,7 @@ export async function pickOption(job, optId) {
 export async function credits(job) {
   const L = await readLedger(job), lines = [];
   let archive = false;
-  for (const [beat, s] of Object.entries(L.slots)) { const o = s.options.find((x) => x.id === s.pick); if (o?.tier === 'archive') archive = true; if (o && o.tier !== 'own') lines.push(`${beat}: "${o.title}"${o.creator ? ` by ${o.creator}` : ''} (${o.licence}${o.licenceUrl ? `, ${o.licenceUrl}` : ''}) ${o.landing || ''}`.trim()); }
+  for (const [beat, s] of Object.entries(L.slots)) { const o = s.options.find((x) => x.id === s.pick); if (o?.tier === 'archive' || o?.credit) archive = true; if (o && (o.tier !== 'own' || o.credit)) lines.push(`${beat}: "${o.title}"${o.creator ? ` by ${o.creator}` : ''} (${o.licence}${o.licenceUrl ? `, ${o.licenceUrl}` : ''}) ${o.landing || ''}`.trim()); }
   if (archive) { const { CREDIT } = await import('./retro.mjs'); lines.push(`${CREDIT}.`); }
   return lines;
 }

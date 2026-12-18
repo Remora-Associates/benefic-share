@@ -312,6 +312,9 @@ export async function qaRun(job, { video = null } = {}) {
       if (sync.of >= 3 && sync.agree >= Math.ceil(sync.of / 2) && Math.abs(sync.lagMs) > 80) {
         add('lip-sync', 'fail', 0, `sound is ${Math.abs(sync.lagMs)} ms ${sync.lagMs > 0 ? 'late' : 'early'} against the mouth (${sync.agree}/${sync.of} windows agree)`);
         if (!video) sync.fix = await syncFix(pDir, sync, duration).catch(() => null);
+      } else if (sync.of < 3 && sync.overall && sync.overall.z >= 3 && Math.abs(sync.overall.lagMs) > 80 && sync.windows.every((w) => Math.abs(w.lagMs - sync.overall.lagMs) <= 60)) {
+        // BE1 #17: a reel under ~45 s has < 3 windows, so it could never FAIL; a clear whole-reel lag is now a check (look at it)
+        add('lip-sync', 'check', 0, `sound may be ${Math.abs(sync.overall.lagMs)} ms ${sync.overall.lagMs > 0 ? 'late' : 'early'} against the mouth (short reel: ${sync.of} window${sync.of === 1 ? '' : 's'}, too few to fail on; watch the mouth)`);
       }
     }
   }
@@ -334,6 +337,15 @@ export async function qaRun(job, { video = null } = {}) {
   // ---- M41: names spelled as the glossary says (captions + graphic text); M42: nothing under the app's buttons ----
   try { for (const x of await (await import('./glossary.mjs')).captionIssues(job)) add('spelling', x.sev, Math.min(x.t, duration), x.msg); } catch (e) { add('spelling', 'check', 0, `glossary check failed: ${e.message}`); }
   try { const SZ = await import('./safezone.mjs'); for (const x of await SZ.zoneIssues(job, { duration })) add('safe-zone', x.sev, Math.min(x.t, duration), x.msg, x.t2 != null ? Math.min(x.t2, duration) : null); } catch (e) { add('safe-zone', 'check', 0, `safe-zone check failed: ${e.message}`); }
+  // ---- B10: the hook check (first ~3 s of speech + the title text vs the method brain's hook rules); CHECKs only, never a FAIL ----
+  let hookRes = null;
+  try { hookRes = await (await import('./hookcheck.mjs')).hookCheckJob(job); for (const x of hookRes.items.filter((i) => i.sev !== 'info')) add('hook', 'check', 0, x.msg); } catch (e) { add('hook', 'check', 0, `hook check failed: ${e.message}`); }
+
+  // ---- M48: motion of each rendered graphic layer (gfx/<id>.mov): readout always; FAIL/CHECK when the style's motion gates are on ----
+  let motionRes = null;
+  try { motionRes = await (await import('./motion.mjs')).motionGates(job); for (const x of motionRes.errors) add('motion', 'fail', Math.min(x.at ?? 0, duration), x.msg); for (const x of motionRes.warnings) add('motion', 'check', Math.min(x.at ?? 0, duration), x.msg); } catch (e) { add('motion', 'check', 0, `motion check failed: ${e.message}`); }
+  // ---- K11: kw-scene rules (style audit.json "scenes": { "on": true }): auto layout, camera per panel, same recipe twice, elements, events/min ----
+  try { const sc = await (await import('./kwscenes.mjs')).sceneRulesJob(job, projectDir(job), { motion: motionRes }); if (sc) { for (const x of sc.errors) add('scenes', 'fail', Math.min(x.at ?? 0, duration), x.msg); for (const x of sc.warnings) add('scenes', 'check', Math.min(x.at ?? 0, duration), x.msg); } } catch (e) { add('scenes', 'check', 0, `scene rules failed: ${e.message}`); }
 
   // ---- 10 fps contact sheets (6×5 = 3 s each, white gaps) + a frame per issue ----
   const font = timestampFont();
@@ -358,6 +370,8 @@ export async function qaRun(job, { video = null } = {}) {
     `Flicker ratio (M15): max ${flickerStats.ratioMax} (smooth motion ~0.5, flag > 2.5), ${flickerStats.frames} flickering frame(s).`,
     ...(txStats.length ? [`Transitions (M19): ${txStats.map((t) => (t.measured ? `join ${t.join} ${t.type} ${t.frames} fr at ${t.at}s (in ${t.entry} / out ${t.exit}, progress ${t.p25}→${t.p50}→${t.p75}, ${t.reversals} back)` : `join ${t.join} not measured`)).join('; ')}. Voice: a hard cut at every join (picture-only windows).`] : []),
     `ffmpeg cross-check: blackdetect ${crosscheck.black.ffmpeg} (${crosscheck.black.matched} also ours), freezedetect ${crosscheck.frozen.ffmpeg} (${crosscheck.frozen.matched} also ours), silences ≥ 1.5 s ${crosscheck.silence}.`,
+    hookRes ? `Hook check (B10): opening "${hookRes.opening || '(none)'}" · title text "${hookRes.title || '(none)'}" · ${hookRes.items.filter((i) => i.sev !== 'info').length} flag(s)${hookRes.items.some((i) => i.sev === 'info') ? ' · opener list not found, skipped' : ''}. ${hookRes.judge}` : null,
+    motionRes?.rows?.length ? (await import('./motion.mjs')).formatGates(motionRes).split(String.fromCharCode(10)).filter((l) => !/^\s+(ERROR|WARN)/.test(l)).join('  ' + String.fromCharCode(10)) : null,
     `Sheets: \`qa/sheets/\` (10 fps, 3 s per sheet, sheet N starts at ${'(N−1)×3'} s). **Look at the sheets around each issue**, and skim the rest.`].filter((x) => x != null);
   await writeFileAtomic(path.join(pDir, 'qa-report.md'), md.join('\n') + '\n');
   const out = { at: new Date().toISOString(), video: path.relative(pDir, file).split(path.sep).join('/'), pass, issues, sync, frames: fr.length, crosscheck, flicker: flickerStats, transitions: txStats };

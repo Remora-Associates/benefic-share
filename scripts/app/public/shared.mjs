@@ -7,8 +7,10 @@ const RSShared = (() => {
   const STAGES = [
     { key: 'active', label: 'Scripts', hash: '', verb: 'Back to Scripts' },
     { key: 'torecord', label: 'To record', hash: 'to-record', verb: 'Ready to record' },
-    { key: 'recorded', label: 'Recorded', hash: 'recorded', verb: 'Mark recorded' },
-    { key: 'edited', label: 'Edited', hash: 'edited', verb: 'Mark edited' },
+    { key: 'recording', label: 'Recording today', hash: 'recording-today', verb: 'Recording today' },   // 2026-12-13
+    { key: 'recorded', label: 'Recorded and edited', hash: 'recorded', verb: 'Mark recorded' },
+    // 2026-12-13: Edited is folded into "Recorded and edited" (the app shows it there); the key stays valid so Benefic can still set it
+    { key: 'edited', label: 'Edited', hash: 'edited', verb: 'Mark edited', extra: true, into: 'recorded' },
     { key: 'posted', label: 'Posted', hash: 'posted', verb: 'Mark posted' },
     { key: 'archived', label: 'Archived', hash: 'archived', verb: 'Archive', extra: true }   // only shown when something is in it
   ];

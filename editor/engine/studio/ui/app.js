@@ -78,18 +78,26 @@ export async function enterReview(job) {
 export function leaveReview() { S.active = false; pauseAll(); }
 export const bundle = () => S.B;
 export const answerAsk = (id, label, text) => answer(id, label, text);
-let es = null;
+let es = null, openSeq = 0;
+/** 2026-12-13: the page's one event stream (shell.js), filtered to this job; a plain EventSource only if the shell isn't there. */
+function jobStream(job) {
+  if (!window.__studioEvents) return new EventSource(`/api/events?job=${encodeURIComponent(job)}`);
+  const L = {}; const sub = window.__studioEvents.open(job, (t, e) => (L[t] || []).forEach((f) => f(e)));
+  return { addEventListener: (t, f) => (L[t] ||= []).push(f), close: () => sub.close() };
+}
 async function openJob(job, keepT = false) {
-  const first = S.job !== job;
+  const first = S.openedJob !== job;   // BE1 #34: "first" = this job's first finished open (an open cut short by a newer one doesn't count)
   S.job = job;
+  const seq = ++openSeq, stale = () => seq !== openSeq;   // BE1 #34: a later openJob (another video picked) wins; this one stops
   const asked = Date.now();
   const B = await api('GET', `/api/job/${encodeURIComponent(job)}`);
+  if (stale()) return;
   if (S.notesAt > asked && S.B?.notes) B.notes = S.B.notes; else S.notesAt = asked;   // a newer notes refresh wins over this bundle
   S.B = B; S.brollDrag = null;   // a slid B-roll now shows from the new spec
   const tlj = B.timeline;
   if (tlj) {
     const [n, d] = tlj.fps.split('/').map(Number); S.fps = n / (d || 1);
-    S.segs = tlj.tracks.V1.map((v) => ({ clip: v.clip, in: v.srcIn / S.fps, out: v.srcOut / S.fps, why: v.why || '', words: v.words, ...(v.reframe ? { rf: v.reframe, rfIn: v.srcIn / S.fps } : {}) }));
+    S.segs = tlj.tracks.V1.map((v) => ({ clip: v.clip, in: v.srcInSec ?? v.srcIn / S.fps, out: v.srcOutSec ?? v.srcOut / S.fps, why: v.why || '', words: v.words, ...(v.reframe ? { rf: v.reframe, rfIn: v.srcInSec ?? v.srcIn / S.fps } : {}) }));
   } else S.segs = [];
   S.base = JSON.stringify(S.segs.map(({ clip, in: i, out }) => [clip, +i.toFixed(3), +out.toFixed(3)]));
   S.undo = []; S.sel = -1;
@@ -105,14 +113,20 @@ async function openJob(job, keepT = false) {
     }
     if (c.filmstrip && !S.film[job + c.id]) { const img = new Image(); img.src = media(c.filmstrip.file); S.film[job + c.id] = img; img.onload = drawTL; }
   }));
+  if (stale()) return;
+  S.openedJob = job;
   if (first) {
     if (es) es.close();
-    es = new EventSource(`/api/events?job=${encodeURIComponent(job)}`);
+    es = jobStream(job);
     es.addEventListener('version', (e) => { const d = JSON.parse(e.data); onVersion(d); });
     es.addEventListener('notes', () => refreshNotes());
     es.addEventListener('listening', (e) => setClaude(JSON.parse(e.data).on));
     es.addEventListener('render', (e) => onRender(JSON.parse(e.data)));
-    es.addEventListener('ask', (e) => showAsk(JSON.parse(e.data)));
+    es.addEventListener('ask', (e) => {   // BE1 #30: "answered" arrives as {job} (no question): hide it, and the pill/drawer forget it too
+      const d = JSON.parse(e.data), q = d?.question && Array.isArray(d.options) ? d : null;
+      if (S.B) S.B.ask = q;
+      showAsk(q); setClaude(S.listening);
+    });
     S.zoom = 0; S.scroll = 0;
   }
   vR.src = B.cut ? `${media(B.cut.file)}?v=${Math.round(B.cut.mtime)}` : '';
@@ -122,7 +136,7 @@ async function openJob(job, keepT = false) {
   setClaude(B.listening);
   if (B.ask) showAsk(B.ask);
   if (B.render?.running || B.render?.queued) onRender(B.render);
-  loadGfx(); await loadGrade(); await loadSound(); loadClips(); loadSort(first);
+  loadGfx(); await loadGrade(); await loadSound(); if (stale()) return; loadClips(); loadSort(first);
   renderTop(); renderScript(); renderNotes(); renderPlan(); renderChecks(); updateEditBar(); setMode(S.mode);
   renderGuide(job, { keepStep: !first });   // M29
   if (!S.zoom) fitZoom();
@@ -144,6 +158,7 @@ function onRender(r) {
     return;
   }
   btn.lastChild.textContent = ' Apply & render';
+  if (S.baseBefore != null) { if (!r.ok) S.base = S.baseBefore; S.baseBefore = null; }   // BE1 #33
   el.textContent = r.state === 'cancelled' ? '✖ render stopped' : r.ok ? `✔ rendered${r.result?.verify ? ` · verify ${r.result.verify.pass ? 'PASS' : 'needs a look'}` : ''}` : `✖ ${r.result?.error || 'render failed'}`;
   if (r.ok) uiToast(`${S.job}: render finished.`, null, { ms: 15000 });
   updateEditBar();
@@ -267,7 +282,7 @@ function renderNotes() {
   for (const n of notes) {
     const d = document.createElement('div'); d.className = 'note';
     d.className = `note${S.selNote === n.id ? ' sel' : ''}`; d.dataset.id = n.id;
-    d.innerHTML = `<div class="hd"><span class="id">#${n.id.slice(1)}</span><span class="t">${mmss(n.t)}${n.t2 != null ? `–${mmss(n.t2)}` : ''}</span><span class="dim small">v${n.version ?? '?'}</span><span class="spacer"></span><span class="pill ${n.status}">${NOTE_WORD[n.status] || n.status}</span></div>`;
+    d.innerHTML = `<div class="hd"><span class="id">#${n.id.slice(1)}</span><span class="t">${mmss(n.t)}${n.t2 != null ? `–${mmss(n.t2)}` : ''}</span><span class="dim small">v${n.version ?? '?'}</span><span class="spacer"></span><span class="pill ${esc(n.status)}">${esc(NOTE_WORD[n.status] || n.status)}</span></div>`;
     if (n.tag || n.target || n.final) { const m = document.createElement('div'); m.className = 'dim small meta'; m.textContent = [n.final ? 'last note' : '', n.tag || '', n.target ? `about ${n.target}` : ''].filter(Boolean).join(' · '); d.append(m); }
     d.querySelector('.t').onclick = () => selectNote(n);
     if (n.frame) { const img = document.createElement('img'); img.src = media(n.closeup || n.frame) + `?${n.id}`; img.title = 'open the full frame'; img.onclick = () => window.open(media(n.frame)); d.append(img); }
@@ -391,7 +406,7 @@ function setMode(m) {
 }
 function pauseAll() { S.playing = false; for (const v of [vA, vB, vR]) v.pause(); snd.stop(); setIcon($('#playBtn'), 'play'); S.shuttle = 0; $('#shuttle').hidden = true; }
 function prep(el, clip, t) {
-  const c = S.B.clips[clip]; const src = c.voice || c.proxy;
+  const c = S.B.clips[clip]; const src = c?.voice || c?.proxy;   // BE1 low: a segment whose clip left the bundle no longer throws
   if (!src) return;
   if (el.dataset.clip !== clip) { el.dataset.clip = clip; el.src = media(src); el.load(); }
   const set = () => { el.currentTime = Math.max(0, t); };
@@ -572,8 +587,8 @@ function renderSound() {
   });
 }
 async function saveSound(payload) {
-  try { await api('POST', `/api/job/${encodeURIComponent(S.job)}/sound`, payload); toast('Mix saved: rendering it (Claude is told)'); }
-  catch (e) { toast(`Could not save the mix: ${e.message}`); }
+  try { await api('POST', `/api/job/${encodeURIComponent(S.job)}/sound`, payload); toast('Mix saved: rendering it (Claude is told)'); return true; }
+  catch (e) { toast(`Could not save the mix: ${e.message}`); return false; }
 }
 
 // ---------- the monitor ----------
@@ -669,7 +684,7 @@ function drawScreenMain() {
   g.setTransform(dpr, 0, 0, dpr, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, screen.width, screen.height);
   let el, rot = 0;
   if (S.mode === 'rendered') el = vR;
-  else { el = S.live.active; const s = S.segs[S.live.k]; rot = s ? S.B.clips[s.clip].rotate || 0 : 0; }
+  else { el = S.live.active; const s = S.segs[S.live.k]; rot = s ? S.B.clips[s.clip]?.rotate || 0 : 0; }
   if (!el || el.readyState < 2) return;
   if (gradeLive()) {
     const clip = S.mode === 'rendered' ? S.segs[segAt(S.T)]?.clip : S.segs[S.live.k]?.clip;
@@ -686,6 +701,10 @@ function drawScreenMain() {
       const cs = view.h / vh; g.save(); g.beginPath(); g.rect(view.x, view.y, view.w, view.h); g.clip(); g.filter = 'blur(10px)'; g.drawImage(el, view.x + (view.w - vw * cs) / 2, view.y, vw * cs, view.h); g.restore();
       g.drawImage(el, 0, 0, vw, vh, view.x, view.y + (view.h - view.w * vh / vw) / 2, view.w, view.w * vh / vw);
     }
+    else if (ls.rf.band) {   // zoom-out band: the wider crop fitted to the width, centred on the fill colour (the render: scale + pad)
+      const bh = view.w * vh / cw; g.fillStyle = ls.rf.band.fill; g.fillRect(view.x, view.y, view.w, view.h);
+      g.drawImage(el, x, 0, cw, vh, view.x, view.y + (view.h - bh) / 2, view.w, bh);
+    }
     else g.drawImage(el, x, 0, cw, vh, view.x, view.y, view.w, view.h);
     if (gradeLive()) { const m = grader.vignette(view.w * dpr, view.h * dpr); if (m) { g.save(); g.globalCompositeOperation = 'multiply'; g.drawImage(m, view.x, view.y, view.w, view.h); g.restore(); }  grader.finishDraw?.(g, view, dpr, S.T); }
     drawGfx(); return;
@@ -695,7 +714,7 @@ function drawScreenMain() {
   const rf = reframeAt(S.T);
   if (rf) {   // the other half shows the face, re-framed exactly as the render does it
     g.save(); g.beginPath();
-    if (rf.y0 != null) { g.rect(view.x, view.y + view.h / 2, view.w, view.h / 2); g.clip(); g.translate(0, (0.5 - rf.y0) * view.h); }
+    if (rf.y0 != null) { const tp = rf.top ?? 0.5; g.rect(view.x, view.y + view.h * tp, view.w, view.h * (1 - tp)); g.clip(); g.translate(0, (tp - rf.y0) * view.h); }   // M63: a style's split height
     else { g.rect(view.x, view.y, view.w / 2, view.h); g.clip(); g.translate(-rf.x0 * view.w, 0); }
     paint(); g.restore();
   }
@@ -931,7 +950,7 @@ function openEdit() {
   if (!any) f.append(el('div', { className: 'dim small', textContent: 'Nothing here to edit by typing (no caption, graphic or sound effect on screen; mark I and O to remove a stretch). Leave a note instead (N).' }));
   const x = el('button', { className: 'sm ghost', textContent: 'Close' }); x.onclick = closeEdit;
   f.append(el('div', { className: 'row' }, [el('span', { className: 'spacer' }), x]), el('div', { className: 'qf', textContent: 'Each edit is applied, re-rendered and checked in the new preview: it shows "done" only when the change is really there.' }));
-  f.addEventListener('keydown', (ev) => { ev.stopPropagation(); if (ev.key === 'Escape') closeEdit(); });
+  f.onkeydown = (ev) => { ev.stopPropagation(); if (ev.key === 'Escape') closeEdit(); };   // BE1 low: one handler (addEventListener stacked one per open)
   f.hidden = false; setTimeout(() => f.querySelector('textarea, input')?.focus(), 0);
 }
 // ---------- Style: click a graphic or caption, change its look (live), save → only that graphic re-renders ----------
@@ -1116,9 +1135,9 @@ function copyComments() {
 
 // ---------- ask ----------
 function showAsk(q) {
-  const m = $('#ask'); if (!q) { m.hidden = true; return; }
+  const m = $('#ask'); if (!q?.question) { m.hidden = true; return; }
   $('#askQ').textContent = q.question; const box = $('#askOpts'); box.innerHTML = '';
-  for (const o of q.options) {
+  for (const o of q.options || []) {
     const b = document.createElement('button'); b.innerHTML = `<b></b><div class="muted small"></div>`; b.querySelector('b').textContent = o.label; b.querySelector('div').textContent = o.detail || '';
     if (o.image) { const img = document.createElement('img'); img.src = media(o.image); b.append(img); }
     b.onclick = () => answer(q.id, o.label, ''); box.append(b);
@@ -1157,6 +1176,7 @@ async function applyEdits() {
   try {
     pauseAll();
     await api('POST', `/api/job/${encodeURIComponent(S.job)}/edit`, { segments: S.segs.map(({ clip, in: i, out, why }) => ({ clip, in: i, out, why })), note, verify: $('#verifyChk').checked });
+    S.baseBefore = S.base;   // BE1 #33: put back if the render fails, so the edits stay unsaved and Apply can retry
     S.base = JSON.stringify(S.segs.map(({ clip, in: i, out }) => [clip, +i.toFixed(3), +out.toFixed(3)]));   // the render will bring it back as the new version
     $('#renderLine').textContent = '⏳ rendering…'; updateEditBar();
   } catch (e) { toast(e.message); }
@@ -1294,6 +1314,7 @@ function drawTL() {
     const [my, mh] = laneY('music'), off = SM ? -SM.offset : P.grid.offset || 0;
     for (const t of P.grid.beats) { const x = tx(t + off); if (x < GUT || x > W) continue; g.fillStyle = '#5a5f69'; g.fillRect(x, my + mh / 2, 1, mh / 2 - 2); }
     P.grid.bars.forEach((t, k) => { const x = tx(t + off); if (x < GUT || x > W) return; g.fillStyle = P.grid.drops.includes(k) ? '#ff5c6c' : '#c9c34a'; g.fillRect(x, my + 2, 2, mh - 4); });
+    for (const h of P.grid.hits || []) { const x = tx(h.t + off); if (x < GUT || x > W) continue; const hh = Math.max(3, Math.round((mh / 2 - 2) * h.s)); g.fillStyle = '#25d0c2'; g.fillRect(x - 1, my + mh / 2 - hh, 3, hh); }   // M52: strong music hits (height = strength)
   }
   const [wy, wh] = laneY('words');   // words
   g.font = '11px Inter, "Segoe UI", sans-serif';
@@ -1307,7 +1328,7 @@ function drawTL() {
   for (let x = Math.max(GUT, 0); x < W; x++) {
     const T = fromX(x); if (T < 0 || T > total()) continue;
     const k = segAt(T), s = S.segs[k]; if (!s) continue;   // no cut yet (a sort session): nothing on the timeline
-    const c = S.B.clips[s.clip], PK = S.peaks[S.job + s.clip]; if (!PK) continue;
+    const c = S.B.clips[s.clip], PK = S.peaks[S.job + s.clip]; if (!PK || !c) continue;
     const t = s.in + (T - st[k]); const m = c.peaksMap || { a: 0, b: 1 };
     const ii = Math.round((m.a + m.b * t) * PK.rate); const v = Math.sqrt(Math.min(1, (PK.data[ii] || 0) * (PK.gain || 1) / 99));
     g.fillStyle = c.audio === 'mic' ? '#46c480' : '#c9a227'; g.fillRect(x, ay + ah / 2 - v * (ah - 4) / 2, 1, Math.max(1, v * (ah - 4)));
@@ -1467,7 +1488,7 @@ tl.addEventListener('pointerdown', (e) => {
     const mv = (ev) => {
       const d = (ev.clientX - r.left - x0) / S.zoom;
       if (h.edge === 'in') s.in = snap(Math.max(0, Math.min(orig.in + d, s.out - 0.2)));
-      else s.out = snap(Math.max(s.in + 0.2, Math.min(orig.out + d, c.duration)));
+      else s.out = snap(Math.max(s.in + 0.2, Math.min(orig.out + d, c?.duration ?? Infinity)));
       const L = S.live; L.active = L.active || vA; prep(L.active, s.clip, h.edge === 'in' ? s.in : s.out - 1 / S.fps); L.k = h.k;
       $('#tc').textContent = `${h.edge === 'in' ? 'in' : 'out'} ${mmss(h.edge === 'in' ? s.in : s.out)} (source)`;
       drawTL();

@@ -21,6 +21,7 @@ import { finishSettings, finishRgb, finishYuv } from './finish.mjs';
 import { lufs } from './sound.mjs';
 import { movesFilter, conformInsert, brollGraph } from './moves.mjs';
 import { slotGraph } from './slots.mjs';
+import { splitGraph } from './split.mjs';   // M63
 import { socialCopy } from './social.mjs';
 
 export const PRESETS = {
@@ -191,7 +192,7 @@ async function renderFinal(C, P, preset, dir, list, enc, out) {
     if (splits.length) { f.push(`${cur}split=${splits.length + 1}[b0]${splits.map((_, i) => `[r${i}]`).join('')}`); cur = '[b0]'; }
     splits.forEach((g, i) => {
       const en = `enable='between(t,${g.on},${g.off - 0.001})'`;
-      if (C.format === '9:16') f.push(`[r${i}]crop=iw:ih/2:0:ih*${g.reframe.y0}[c${i}]`, `${cur}[c${i}]overlay=0:main_h/2:${en}[sp${i}]`);
+      if (C.format === '9:16') f.push(...splitGraph(g.reframe, `[r${i}]`, cur, `sp${i}`, en));
       else f.push(`[r${i}]crop=iw/2:ih:iw*${g.reframe.x0}:0[c${i}]`, `${cur}[c${i}]overlay=0:0:${en}[sp${i}]`);
       cur = `[sp${i}]`;
     });
@@ -291,6 +292,7 @@ export async function exportResolve(job, { copyOriginals = false, captionsMov = 
   const res = [], assets = new Map(); let rid = 1;
   const fmt = (w, h, fps) => { const k = `${w}x${h}@${fps}`; let r = res.find((x) => x.k === k); if (!r) { const [a, b] = fps.split('/').map(Number); r = { k, id: `r${rid++}`, xml: `<format id="__ID__" name="FFVideoFormat${w}x${h}p${Math.round(a / (b || 1))}" frameDuration="${(b || 1)}/${a}s" width="${w}" height="${h}" colorSpace="1-1-1 (Rec. 709)"/>` }; r.xml = r.xml.replace('__ID__', r.id); res.push(r); } return r.id; };
   const seqFmt = fmt(W, H, C.fpsStr);
+  const tcf = (f) => (/^(30000|60000)\/1001$/.test(String(f?.str ?? f)) ? 'DF' : 'NDF');   // BE1 low: 29.97 / 59.94 use drop-frame timecode (Resolve, the camera)
   const asset = async (file, { video = false, audio = true, w, h, fps = C.fpsStr, tc = null, name = null, channels = 2 } = {}) => {
     if (assets.has(file)) return assets.get(file);
     const dur = await probeDur(file), id = `r${rid++}`;
@@ -395,7 +397,7 @@ export async function exportResolve(job, { copyOriginals = false, captionsMov = 
     const conform = '<adjust-conform type="none"/>';
     const tr = `<adjust-transform position="${s.pos || '0 0'}" scale="${s.scale.toFixed(6)} ${s.scale.toFixed(6)}"${s.rot ? ` rotation="${(360 - s.rot) % 360}"` : ''}/>`;
     const kids = s.kids.sort((a, b) => a.t - b.t).map((k) => `\n          ${k.xml}`).join('');
-    return `        <asset-clip ref="${s.A.id}" offset="${T(s.offset)}" name="${xmlEsc(s.A.name)}" start="${T(s.start)}" duration="${T(s.dur)}" format="${fmt(s.A.video ? C.byId.get(s.v.clip).probe.video.width : W, s.A.video ? C.byId.get(s.v.clip).probe.video.height : H, s.A.fps)}" tcFormat="NDF">\n          ${conform}${tr}<adjust-volume amount="-96dB"/>${kids}${s.markers.map((m) => `\n          ${m}`).join('')}\n        </asset-clip>`;
+    return `        <asset-clip ref="${s.A.id}" offset="${T(s.offset)}" name="${xmlEsc(s.A.name)}" start="${T(s.start)}" duration="${T(s.dur)}" format="${fmt(s.A.video ? C.byId.get(s.v.clip).probe.video.width : W, s.A.video ? C.byId.get(s.v.clip).probe.video.height : H, s.A.fps)}" tcFormat="${tcf(s.A.fps)}">\n          ${conform}${tr}<adjust-volume amount="-96dB"/>${kids}${s.markers.map((m) => `\n          ${m}`).join('')}\n        </asset-clip>`;
   }).join('\n');
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE fcpxml>
@@ -408,7 +410,7 @@ export async function exportResolve(job, { copyOriginals = false, captionsMov = 
   <library>
     <event name="Benefic ${xmlEsc(job)}">
       <project name="${xmlEsc(job)}">
-        <sequence format="${seqFmt}" duration="${T(C.duration)}" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+        <sequence format="${seqFmt}" duration="${T(C.duration)}" tcStart="0s" tcFormat="${tcf(C.fpsStr)}" audioLayout="stereo" audioRate="48k">
           <spine>
 ${spineXml}
           </spine>
@@ -472,7 +474,8 @@ export async function exportJob(job, { preset = null, mp4 = true, resolve = true
     await renderFinal(C, P, pr, work, r.list, enc, file);
     log('  3/3 verifying…');
     V = await verify(C, P, pr, file);
-    if (social && E.social !== false) { log('  social copy (Instagram / TikTok upload)…'); SC = await socialCopy(file); }
+    if (social && E.social !== false) { log('  social copy (Instagram / TikTok upload)…'); SC = await socialCopy(file);
+      try { SC.post = await (await import('./postkit.mjs')).postKit(SC.file, { job }); log(`  post kit → ${path.basename(SC.post.file)}`); } catch (e) { P.warn.push(`post kit: ${e.message}`); } }   // B13
     if (pr.H > pr.W) {   // M42: Instagram's zones on what gets uploaded (the social copy, else the MP4)
       try { const SZ = await import('./safezone.mjs'), up = SC?.file || file; ZN = await SZ.zoneSheet(job, { file: up, out: up.replace(/\.mp4$/i, '-safezone.jpg') }); log(`  Instagram safe zones: ${ZN.issues.length ? `${ZN.issues.length} in a zone` : 'clear'}`); }
       catch (e) { P.warn.push(`safe-zone sheet: ${e.message}`); }
@@ -494,6 +497,7 @@ export async function exportJob(job, { preset = null, mp4 = true, resolve = true
     capFile ? `Caption: \`exports/${path.basename(capFile)}\` (from the RUBRIC script)${scr ? ` · script ${scr.id} ${scr.ids.length ? `→ Edited (${scr.via})` : `left at ${scr.skipped[0]?.was || 'its stage'}`}` : ''}` : null, file ? `**${pass ? 'PASS' : 'NEEDS A LOOK'}** · ${pr.label} · \`exports/${path.basename(file)}\` · ${mb.toFixed(1)} MB · ${(V.bitrate / 1e6).toFixed(1)} Mb/s · encoder ${enc}` : '_(no MP4 this time)_', '',
     SC ? `Social copy: **${SC.pass ? 'PASS' : 'NEEDS A LOOK'}** · \`exports/${path.basename(SC.file)}\` · ${SC.info.mb.toFixed(1)} MB · ${SC.info.width}×${SC.info.height} · ${SC.info.fps} fps constant · H.264 RF ${SC.crf} · AAC 160k stereo · web optimized` : null,
     ...(SC ? SC.checks.filter((c) => !c.ok).map((c) => `CHECK social copy: ${c.name} (${c.got})`) : []), SC ? '' : null,
+    SC?.post ? `Post kit (B13): \`exports/${path.basename(SC.post.file)}\` (caption draft from the ${SC.post.caption}, cover at ${SC.post.coverAt} s${SC.post.cover ? ` → \`exports/${path.basename(SC.post.cover)}\`` : ''}, posting checklist)` : null,
     ZN?.sheet ? `Instagram safe zones: **${ZN.issues.length ? `FAIL (${ZN.issues.length})` : 'PASS'}** · sheet \`exports/${path.basename(ZN.sheet)}\` (the app's top bar, bottom caption + buttons and right-hand buttons in red)` : null, ...(ZN?.issues || []).map((x) => `FAIL safe zone ${x.t.toFixed(1)} s: ${x.msg}`), ZN?.sheet ? '' : null,
     ...P.warn.map((w) => `CHECK ${w}`), P.warn.length ? '' : null,
     V ? '| Check | Result |' : null, V ? '|---|---|' : null, ...(V ? V.checks.map((c) => `| ${c.ok ? '✔' : '✖'} ${c.name} | ${c.got} |`) : []), '',
@@ -502,6 +506,13 @@ export async function exportJob(job, { preset = null, mp4 = true, resolve = true
     ...(R?.notes || []).map((n) => `NOTE ${n}`)].filter((x) => x != null);
   await writeFileAtomic(path.join(C.pDir, 'export-report.md'), md.join('\n') + '\n');
   const project = await loadProject(job);
+  const prevEx = project.stages.export;
+  if (!file && prevEx?.status === 'stale') {   // BE1 #15: a Resolve-only run doesn't refresh the old MP4, so the stage stays stale
+    project.stages.export = { ...prevEx, at: new Date().toISOString(), note: `${R ? 'Resolve timeline redone; ' : ''}the MP4 is still out of date (${prevEx.note || 'stale'}): export again without --no-mp4` };
+    await saveProject(project);
+    log('⚠ Export: Resolve timeline only; the MP4 is still stale → export-report.md');
+    return { job, pass: false, stale: true, preset: name, file, social: SC, safezone: null, caption: capFile, script: scr, checks: [], warnings: P.warn, resolve: R, report: path.join(C.pDir, 'export-report.md') };
+  }
   project.stages.export = { status: pass ? 'done' : 'running', at: new Date().toISOString(), note: `${file ? `${name} ${pass ? 'verified' : 'needs a look'}` : 'no mp4'}${R ? ' + Resolve timeline' : ''}` };
   await saveProject(project);
   log(`${pass ? '✔' : '⚠'} Export ${pass ? 'PASS' : 'NEEDS A LOOK'} in ${((Date.now() - t0) / 1000).toFixed(0)} s → export-report.md`);

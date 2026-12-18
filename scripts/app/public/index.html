@@ -111,16 +111,10 @@
   td .cm { display: inline-flex; align-items: center; gap: 6px; }
   td .cm i { width: 8px; height: 8px; border-radius: 50%; background: var(--yellow); }
   .empty { color: var(--muted); padding: 30px 0; font-size: 15px; }
-  /* the stages: Scripts, To record, Recorded, Edited, Posted (and Archived when something is in it) */
-  .groups { display: flex; gap: 4px; margin: 0 0 18px; border-bottom: 2px solid var(--line); }
-  .groups button { font: 500 16px/1 'Outfit', sans-serif; color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -2px; padding: 10px 14px 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: color .15s; }
-  .groups button:hover { color: var(--text); }
-  .groups button.on { color: var(--text); border-bottom-color: var(--accent); }
-  .groups button .n { font-size: 12px; font-weight: 600; padding: 3px 7px; border-radius: 10px; background: var(--p-icon); }
-  .groups button.on .n { background: var(--accent); color: #fff; }
-  .groups { flex-wrap: wrap; }
-  .groups .arrow { align-self: center; color: var(--line); font-size: 14px; }
+  /* the stage bar (.groups) lives in app.css: it only shows a stage's list. Move to... on each card is what changes a stage */
   .cover .stbadge { position: absolute; left: 12px; bottom: 10px; }
+  .cover .mvbtn { position: absolute; right: 12px; bottom: 10px; }
+  td.mv { width: 1%; }
   .problems { border: 2px solid var(--yellow); border-radius: 8px; padding: 10px 14px; margin-bottom: 20px; font-size: 13.5px; }
   .problems b { color: var(--yellow); }
   @media (max-width: 640px) { header.home { flex-wrap: wrap; } .tr { margin-left: 0; flex-wrap: wrap; } .search { flex-basis: 100%; } .sep { display: none; } }
@@ -146,7 +140,7 @@
     </div>
   </header>
   <div class="problems" id="problems" hidden></div>
-  <nav class="groups" id="groups" aria-label="Section"></nav>
+  <nav class="groups" id="groups" aria-label="Show stage (moves nothing)"></nav>
   <div class="bar" id="bar">
     <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
       <input type="search" id="q" placeholder="Search scripts, hooks, captions" autocomplete="off" aria-label="Search"><kbd>/</kbd></label>
@@ -184,7 +178,9 @@
   const fromHash = () => { const h = location.hash.slice(1); const st = STAGES.find(x => x.hash && x.hash === h); return st ? st.key : 'active'; };
   let GROUP = fromHash();
   const sortNow = () => (SORT === 'moved' && GROUP === 'active' ? 'mine' : SORT);
-  window.addEventListener('hashchange', () => { GROUP = fromHash(); TAG = 'all'; render(); });
+  const syncHash = () => { const g = fromHash(); if (g === GROUP) return; GROUP = g; TAG = 'all'; RS.moveMenu.close(); render(); };
+  window.addEventListener('hashchange', syncHash); window.addEventListener('popstate', syncHash);
+  const MV = id => '<button type="button" class="mvbtn" data-mv="' + esc(id) + '" aria-haspopup="menu" aria-expanded="false" title="Move this script to another stage (m)">Move to&hellip;<span class="car">&#9662;</span></button>';
   // Cards or List, remembered on this computer (cards unless you picked List)
   let VIEW = local.get('rubric-scripts:view') === 'list' ? 'list' : 'cards';
 
@@ -217,7 +213,7 @@
     const n = Store.state.order.indexOf(s.id) + 1, hid = Store.hookId(s), w = scriptWords(s), cm = Store.openComments(s).length;
     return '<a class="card" href="/s/' + encodeURIComponent(s.id) + '" data-id="' + esc(s.id) + '"' + (sortNow() === 'mine' ? ' draggable="true"' : '') + '>' +
       '<div class="cover"><span class="num">' + String(n).padStart(2, '0') + '</span><span class="kw">' + esc(s.keyword) + '</span>' + art(s, 96) + '<span class="grip"></span>' +
-        badge(s) + '</div>' +
+        badge(s) + MV(s.id) + '</div>' +
       '<div class="bd"><h3>' + esc(s.title) + '</h3>' +
         '<p class="hookq"><b>' + esc(hid.toUpperCase()) + '</b>' + esc(Store.hookText(s, hid)) + '</p>' +
         '<div class="meta">' + (s.versions && s.versions.b ? '<span title="This script has two versions. Pick one on the script page."><b>' + esc(Store.ver(s) === 'b' ? (s.versions.b.label || 'Version B') : (s.versions.b.aLabel || 'Version A')) + '</b> version</span>' : '') + '<span><b>' + s.hooks.length + '</b> hooks</span><span><b>' + w + '</b> words, ~' + secs(w) + ' s</span>' +
@@ -239,23 +235,23 @@
       '<td><b>' + s.hooks.length + '</b></td>' +
       '<td class="muted"><b>' + w + '</b> words, ~' + secs(w) + ' s</td>' +
       '<td>' + (cm ? '<span class="cm"><i></i><b>' + cm + '</b></span>' : '<span class="muted">0</span>') + '</td>' +
-      '<td class="muted" title="Created ' + esc(day(s.created)) + '">' + (GROUP !== 'active' ? esc(Store.stageAt(s) ? day(Store.stageAt(s)) : '-') : esc(ago(Store.edited(s)))) + '</td></tr>';
+      '<td class="muted" title="Created ' + esc(day(s.created)) + '">' + (GROUP !== 'active' ? esc(Store.stageAt(s) ? day(Store.stageAt(s)) : '-') : esc(ago(Store.edited(s)))) + '</td>' +
+      '<td class="mv">' + MV(s.id) + '</td></tr>';
   }
-  const table = list => '<div class="tablewrap"><table><thead><tr><th>#</th><th>Keyword</th><th>Script and chosen hook</th><th>Tags</th><th>Hooks</th><th>Length</th><th>Comments</th><th>' + (GROUP !== 'active' ? 'Moved here' : 'Edited') + '</th></tr></thead>' +
+  const table = list => '<div class="tablewrap"><table><thead><tr><th>#</th><th>Keyword</th><th>Script and chosen hook</th><th>Tags</th><th>Hooks</th><th>Length</th><th>Comments</th><th>' + (GROUP !== 'active' ? 'Moved here' : 'Edited') + '</th><th>Stage</th></tr></thead>' +
     '<tbody>' + list.map(row).join('') + '</tbody></table></div>';
 
   function render() {
     const everything = Store.scripts, all = everything.filter(s => Store.stage(s) === GROUP), list = visible(), view = $('view');
-    const count = k => everything.filter(s => Store.stage(s) === k).length;
-    const shown = STAGES.filter(x => !x.extra || count(x.key) || GROUP === x.key);
-    $('groups').innerHTML = shown.map((x, i) => (i && !x.extra ? '<span class="arrow" aria-hidden="true">&rsaquo;</span>' : '') +
-      '<button type="button" data-group="' + x.key + '" class="' + (GROUP === x.key ? 'on' : '') + '"><span class="st-' + x.key + '" style="display:inline-flex">' + stageIco(x.key) + '</span>' + esc(x.label) + '<span class="n">' + count(x.key) + '</span></button>').join('');
+    // the stage bar only switches the list (a link to #to-record etc.); Move to... on a card is what changes a stage
+    $('groups').innerHTML = RS.stageNav(GROUP, x => x.hash ? '#' + x.hash : '/');
     const EMPTY = {
       active: 'No scripts waiting for review. Ask your agent for more with /rubricscripts.',
-      torecord: 'Nothing ready to record. Open a script and press <b>Ready to record</b> once you\'re happy with it.',
-      recorded: 'Nothing recorded yet. Open a script and press <b>Mark recorded</b> once you\'ve filmed it.',
-      edited: 'Nothing edited yet. Press <b>Mark edited</b> on a script when your editor sends the cut back.',
-      posted: 'Nothing posted yet. Press <b>Mark posted</b> on a script once it\'s live.',
+      torecord: 'Nothing ready to record. Use <b>Move to&hellip; &gt; To record</b> on a script once you\'re happy with it.',
+      recording: 'Nothing on today\'s list. Use <b>Move to&hellip; &gt; Recording today</b> on a script in To record.',
+      recorded: 'Nothing recorded yet. Use <b>Move to&hellip; &gt; Recorded and edited</b> once you\'ve filmed it.',
+      edited: 'Nothing edited yet.',
+      posted: 'Nothing posted yet. Use <b>Move to&hellip; &gt; Posted</b> on a script once it\'s live.',
       archived: 'Nothing archived.'
     };
     view.className = sortNow() === 'mine' && VIEW === 'cards' ? 'mine' : '';
@@ -288,10 +284,13 @@
   document.addEventListener('click', e => {
     if (e.target.closest('#addCard')) { $('newDlg').hidden = false; $('newCopy').focus(); return; }
     const vb = e.target.closest('[data-view]'); if (vb) { VIEW = vb.dataset.view; local.set('rubric-scripts:view', VIEW); render(); return; }
+    // Move to... on a card or row: opens the menu, never the script
+    const mv = e.target.closest('[data-mv]'); if (mv) { e.preventDefault(); e.stopPropagation(); RS.moveMenu.open(mv, mv.dataset.mv, render); return; }
     // a click anywhere on a list row opens that script (the title is a real link too, for keys and new tabs)
     const tr = e.target.closest('tr.row');
     if (tr && !e.target.closest('a')) { const href = '/s/' + encodeURIComponent(tr.dataset.id); if (e.ctrlKey || e.metaKey) window.open(href, '_blank'); else location.href = href; return; }
-    const g = e.target.closest('[data-group]'); if (g) { const h = STAGES.find(x => x.key === g.dataset.group).hash, want = h ? '#' + h : ''; if (location.hash !== want) history.pushState(null, '', want || location.pathname); GROUP = g.dataset.group; TAG = 'all'; render(); return; }
+    const g = e.target.closest('[data-group]');
+    if (g && !(e.ctrlKey || e.metaKey || e.shiftKey)) { e.preventDefault(); const h = STAGES.find(x => x.key === g.dataset.group).hash, want = h ? '#' + h : ''; if (location.hash !== want) history.pushState(null, '', want || location.pathname); GROUP = g.dataset.group; TAG = 'all'; render(); return; }
     const t = e.target.closest('[data-tag]'); if (t) { TAG = t.dataset.tag; render(); return; }
     const so = e.target.closest('[data-sort]'); if (so) { SORT = so.dataset.sort; local.set('rubric-scripts:sort', SORT); render(); }
   });
@@ -299,6 +298,11 @@
   $('src').addEventListener('change', e => { SRC = e.target.value; render(); });
   document.addEventListener('keydown', e => {
     if (e.key === '/' && !e.target.matches('input, textarea')) { e.preventDefault(); $('q').focus(); $('q').select(); }
+    // m on a focused card or row opens its Move to... menu
+    if (e.key === 'm' && !e.ctrlKey && !e.metaKey && !e.altKey && !e.target.matches('input, textarea, select')) {
+      const host = document.activeElement && document.activeElement.closest('[data-id]'), b = host && host.querySelector('[data-mv]');
+      if (b) { e.preventDefault(); RS.moveMenu.open(b, b.dataset.mv, render); }
+    }
     if (e.key === 'Escape') { if (!$('newDlg').hidden) { $('newDlg').hidden = true; return; } if (document.activeElement === $('q')) { $('q').value = ''; Q = ''; render(); $('q').blur(); } }
   });
 

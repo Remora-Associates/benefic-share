@@ -1,0 +1,653 @@
+{
+  "duration": 123.83,
+  "cutsPerMin": 9.2,
+  "medianShot": 5.08,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 2.542,
+      "dur": 2.54,
+      "transition": "start",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPORTGARD",
+        "REPORT CARD",
+        "Term3-Honors",
+        "Math",
+        "AAAA",
+        "English"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "If you did well in school, but your content's not working, you're",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 2.542,
+      "end": 4.75,
+      "dur": 2.21,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "suffering",
+        "Smart Kid Problem.",
+        "This is",
+        "Why Smart People Fail",
+        "The Smart Kid Problem"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "probably suffering from the smart kid problem.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.54,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 4.75,
+      "end": 25,
+      "dur": 20.25,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "by far",
+        "the biggest reason",
+        "whyd",
+        "smartd",
+        "have"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "This is by far the biggest reason why smart people have trouble on social media. Smart kids in school were rewarded for three things. Word counts, word choice, and critical thinking. The problem is, all three of these work against you in the content world. In school, all of your papers and assignments had a minimum word count. Must be 5,000 words, or So this is something you have",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.66,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 25,
+      "end": 31.25,
+      "dur": 6.25,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "AIMELEON DORE",
+        "9EW YOR",
+        "AINE LEON DORE",
+        "AIME LEO",
+        "AIME LEON OORE"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "to retrain your brain to accept, which goes against what you were taught. In school, they also rewarded people for using bigger words. He or she with the biggest vocabulary",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.57,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 31.25,
+      "end": 44.5,
+      "dur": 13.25,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Less",
+        "More",
+        "late",
+        "Valuelate",
+        "03",
+        "Critical Thinking"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "typically sounded the best, and therefore won.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.62,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 44.5,
+      "end": 48.792,
+      "dur": 4.29,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Hook",
+        "Your idea is",
+        "Perspicacious",
+        "Vourideals",
+        "Body",
+        " Body"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.62,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 48.792,
+      "end": 52.333,
+      "dur": 3.54,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "MEWYORA",
+        "STANDARDIZEDTEST",
+        "SCORE",
+        "Section2",
+        "STANDARDIZED TEST"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Even the standardized tests all rewarded tons of superfluous knowledge.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.49,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 52.333,
+      "end": 52.958,
+      "dur": 0.63,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "hard light, frame left, three-quarter front, neutral",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "mean?"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "label@middle"
+      ],
+      "said": "See what I mean?",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.63,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 52.958,
+      "end": 55.5,
+      "dur": 2.54,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Real World",
+        "Content",
+        "Sinmpla Worda",
+        "real",
+        "especially",
+        "content,"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "In the real world, especially in content, it's the opposite.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 55.5,
+      "end": 68.333,
+      "dur": 12.83,
+      "transition": "wipe",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "Xlize this paradigm",
+        "Body",
+        "Optimize engagement",
+        "CTA",
+        "AHA!"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "The goal is to actually dumb down your word choice as far as you can to increase the amount of people that can fully understand it. Intelligence in content is communicated via the ahas on the way out, not the word choice on the way in.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.53,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 68.333,
+      "end": 73.417,
+      "dur": 5.08,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "AIME LEON ORE",
+        "AIME LEON OORE",
+        "VEMy",
+        "make",
+        "content,"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "So again, when you make content, you have to leave your thesaurus at home and simplify everything as much as possible. And",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 73.417,
+      "end": 80.375,
+      "dur": 6.96,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "01",
+        "Word Count",
+        "02",
+        "Word Choice",
+        "Overthinking...",
+        "Overthinking"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "the last problem is overthinking. This is the biggest thing that prevents most smart people from winning in content and business.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.58,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 80.375,
+      "end": 87.292,
+      "dur": 6.92,
+      "transition": "wipe",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEONGORE",
+        "stion?",
+        "Question?",
+        "00:00",
+        "15:57",
+        "31:14"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "School celebrates the idea of long, interrupted thought. They literally ask you to explore all possibilities before coming to an answer.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 87.292,
+      "end": 89.583,
+      "dur": 2.29,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "in the content",
+        "and in",
+        "general,"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "But in the content world, and in business in general,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    },
+    {
+      "n": 15,
+      "start": 89.583,
+      "end": 91.917,
+      "dur": 2.33,
+      "transition": "wipe",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Action",
+        "Rewards",
+        "you actually",
+        "rewarded",
+        "maximum",
+        "action."
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "you actually get rewarded for maximum action.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.66,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_015.jpg"
+    },
+    {
+      "n": 16,
+      "start": 91.917,
+      "end": 104.667,
+      "dur": 12.75,
+      "transition": "wipe",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Best",
+        "Worst",
+        "Wait, what if...?",
+        "Thought time.",
+        "85%",
+        "Thought time"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "The worst possible thing you can do in these worlds is be a chronic overthinker. And to quote the modern philosopher, an idiot in motion will always be a genius at rest. So again, you have to retrain yourself to minimize thought time so you can take more action. Now",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.66,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_016.jpg"
+    },
+    {
+      "n": 17,
+      "start": 104.667,
+      "end": 107.458,
+      "dur": 2.79,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "MEWYORA",
+        "smart",
+        "never",
+        "disadvantage,",
+        "but"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "being smart is never a disadvantage, but in this world,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.53,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_017.jpg"
+    },
+    {
+      "n": 18,
+      "start": 107.458,
+      "end": 114.917,
+      "dur": 7.46,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "you",
+        "guardrails",
+        "protect",
+        "from yourself..",
+        "If you want.",
+        "have"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "it requires you building in guardrails to protect you from yourself. If you want to win, you have to avoid the smart kid problem at all costs.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_018.jpg"
+    },
+    {
+      "n": 19,
+      "start": 114.917,
+      "end": 115.875,
+      "dur": 0.96,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "MEWYORE",
+        "resonated",
+        "you,"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "If this resonated with you,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.63,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_019.jpg"
+    },
+    {
+      "n": 20,
+      "start": 115.875,
+      "end": 123.833,
+      "dur": 7.96,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "comment \"Smart\"",
+        "and",
+        "my",
+        "of thed",
+        "7 other",
+        "common"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "comment smart and I'll send you my list of the seven other common problems that smart people suffer from that really prevents their content from outperforming.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_020.jpg"
+    }
+  ],
+  "transcript": "DfpJ4UOMfkn.transcript.json"
+}

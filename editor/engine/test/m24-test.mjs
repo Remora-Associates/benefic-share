@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { spawnSync } from 'node:child_process';
 import { ROOT, FFMPEG, PATHS, runOk, readJSON } from '../lib/util.mjs';
 import { launch } from '../lib/cdp.mjs';
 import { imageDiff } from '../lib/png.mjs';
@@ -64,10 +65,27 @@ function makeJob(fmt) {
   const proj = JSON.parse(fs.readFileSync(path.join(SRC, 'project.json'), 'utf8')); proj.job = F.job; delete proj.stages.graphics;
   fs.writeFileSync(path.join(P2, 'project.json'), JSON.stringify(proj, null, 2));
   for (const f of ['timeline.json', 'conform/words.json', 'analysis/media.json']) fs.copyFileSync(path.join(SRC, f), path.join(P2, f));
-  const cut = path.join(P2, 'conform', 'cut.mp4');
-  if (!fs.existsSync(cut)) { try { fs.linkSync(path.join(SRC, 'conform', 'cut.mp4'), cut); } catch { fs.copyFileSync(path.join(SRC, 'conform', 'cut.mp4'), cut); fs.utimesSync(cut, fs.statSync(path.join(SRC, 'conform', 'cut.mp4')).atime, fs.statSync(path.join(SRC, 'conform', 'cut.mp4')).mtime); } }
+  // S8 (review 2026-12-13): since audit #6 (2026-12-11, util.mjs canvasSize) the graphics canvas takes the cut's real shape
+  // from timeline.json. The 16:9 job used to hard-link _m15-gfx's portrait cut (540x960), so it got a 608x1080 canvas and
+  // 6 overlays ran off it (171 -> 165/171). Now the 16:9 job gets a real 960x540 cut, made like m30-camera's: the portrait
+  // take (304x540) at x 120 over a blurred copy, the speaker in the left third (made once; its own file, no hard link).
+  const cut = path.join(P2, 'conform', 'cut.mp4'), wideMark = path.join(P2, 'conform', 'cut.16x9-made');
+  if (fmt === '16:9') {
+    if (!fs.existsSync(wideMark) || !fs.existsSync(cut)) {
+      fs.rmSync(cut, { force: true });
+      const r = spawnSync(FFMPEG, ['-v', 'error', '-nostdin', '-y', '-i', path.join(SRC, 'conform', 'cut.mp4'), '-filter_complex', '[0:v]split[a][b];[a]scale=960:540:force_original_aspect_ratio=increase,crop=960:540,gblur=sigma=24,eq=brightness=-0.08[bg];[b]scale=-2:540[fg];[bg][fg]overlay=120:0,format=yuv420p[v]', '-map', '[v]', '-map', '0:a?', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', '-c:a', 'copy', cut], { stdio: 'inherit' });
+      if (r.status !== 0) throw new Error('could not make the 16:9 test cut');
+      fs.writeFileSync(wideMark, 'portrait take over a blurred copy, 960x540 (m24-test)');
+    }
+    const tl = JSON.parse(fs.readFileSync(path.join(P2, 'timeline.json'), 'utf8')); tl.width = 960; tl.height = 540; fs.writeFileSync(path.join(P2, 'timeline.json'), JSON.stringify(tl, null, 2));
+  } else if (!fs.existsSync(cut)) { try { fs.linkSync(path.join(SRC, 'conform', 'cut.mp4'), cut); } catch { fs.copyFileSync(path.join(SRC, 'conform', 'cut.mp4'), cut); fs.utimesSync(cut, fs.statSync(path.join(SRC, 'conform', 'cut.mp4')).atime, fs.statSync(path.join(SRC, 'conform', 'cut.mp4')).mtime); } }
   const faces = JSON.parse(fs.readFileSync(path.join(SRC, 'analysis', 'faces.json'), 'utf8'));
-  if (fmt === '16:9') for (const fr of faces.frames) if (fr.face) { fr.face.x = +(0.15 + (fr.face.x - 0.3) * 0.56).toFixed(4); fr.face.w = +(fr.face.w * 0.56).toFixed(4); }
+  // the portrait frame sits at x 120..424 of 960: map the face boxes onto it, keyed to the new cut (gfx.mjs faces(): size +
+  // mtime) so the build keeps them instead of re-scanning (YuNet also finds the big blurred face in the background copy)
+  if (fmt === '16:9') {
+    for (const fr of faces.frames) if (fr.face) { fr.face.x = +(0.125 + fr.face.x * (304 / 960)).toFixed(4); fr.face.w = +(fr.face.w * (304 / 960)).toFixed(4); }
+    const st = fs.statSync(cut); faces.key = `${st.size}-${Math.round(st.mtimeMs)}`; fs.rmSync(path.join(P2, 'analysis', 'head.json'), { force: true });
+  }
   fs.writeFileSync(path.join(P2, 'analysis', 'faces.json'), JSON.stringify(faces));
   return P2;
 }

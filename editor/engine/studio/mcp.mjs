@@ -22,7 +22,7 @@ async function ensureServer() {
   if (s && await ping(s.port)) return s.port;
   const child = spawn(process.execPath, [path.join(HERE, 'server.mjs')], { cwd: ROOT, detached: true, stdio: 'ignore', windowsHide: true });
   child.unref();
-  for (let i = 0; i < 50; i++) { await new Promise((r) => setTimeout(r, 200)); const t = readState(); if (t && t.pid === child.pid && await ping(t.port)) return t.port; }
+  for (let i = 0; i < 50; i++) { await new Promise((r) => setTimeout(r, 200)); const t = readState(); if (t && (t.pid === child.pid || t.pid !== s?.pid) && await ping(t.port)) return t.port; }   // BE1 #28: or the Studio another start made
   throw new Error('The Studio server did not start. Run it by hand to see why: node engine/studio/server.mjs');
 }
 async function api(method, p, body, timeoutMs = 30000, signal) {
@@ -119,7 +119,7 @@ const TOOLS = {
     schema: { type: 'object', properties: { jobs: { type: 'array', items: { type: 'string' }, description: 'Job names' }, seconds: { type: 'number', description: `Max seconds to wait (default ${WAIT_DEFAULT})` } }, required: ['jobs'] },
     async run(a, signal) {
       const secs = Math.max(5, Math.min(WAIT_DEFAULT, +a.seconds || WAIT_DEFAULT));
-      const { data } = await api('GET', `/api/wait-any?jobs=${(a.jobs || []).map(enc).join(',')}&seconds=${secs}`, null, (secs + 30) * 1000, signal);
+      const { data } = await api('GET', `/api/wait-any?jobs=${enc(JSON.stringify(a.jobs || []))}&seconds=${secs}`, null, (secs + 30) * 1000, signal);
       if (!data.items?.length) return `Nothing from the user on ${a.jobs.join(', ')} in ${secs} s: call studio_wait_any again (or stop if they said they are done).`;
       const st = await stateLine(data.job);
       return `JOB ${data.job}\n${itemsText(data.job, data.items)}${st ? `\n\nSTATE ${st}` : ''}`.replace(/call studio_wait again/g, `call studio_wait_any again with jobs [${a.jobs.join(', ')}]`);
@@ -130,7 +130,7 @@ const TOOLS = {
     schema: { type: 'object', properties: { job, status: { type: 'string' } }, required: ['job'] },
     async run(a) {
       const { port, data } = await api('GET', `/api/job/${enc(a.job)}/notes`);
-      const list = data.filter((n) => !a.status || n.status === a.status).map((n) => ({ ...n, frame: n.frame ? path.join(ROOT, 'projects', a.job, n.frame) : null, closeup: n.closeup ? path.join(ROOT, 'projects', a.job, n.closeup) : null }));
+      const list = data.filter((n) => !a.status || n.status === a.status).map((n) => { const abs = (r) => (r ? path.join(ROOT, 'projects', a.job, r) : null); return { ...n, frame: abs(n.frame), closeup: abs(n.closeup), ...(n.before ? { before: { ...n.before, frame: abs(n.before.frame) } } : {}), ...(n.fix ? { fix: { ...n.fix, frame: abs(n.fix.frame) } } : {}) }; });   // BE1 #23
       void port;
       return list.length ? list.map(noteText).join('\n') : 'No notes.';
     },

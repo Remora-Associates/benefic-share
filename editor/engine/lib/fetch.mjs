@@ -127,7 +127,8 @@ export async function fetchMedia(job, url, opts = {}) {
     const P = await probe(kept[0]);
     const side = { ...sidecarOf(d.info, url, section, as), audioOnly, files: kept.map((f) => path.basename(f)), extras: extras.map((f) => path.relative(destDir, f)),
       media: P.ok ? { duration: P.duration ?? null, video: P.video ? { width: P.video.width, height: P.video.height, codec: P.video.codec, fps: P.video.fps?.value ?? null, hdr: !!P.hdr } : null, audio: P.audio?.[0] ? { codec: P.audio[0].codec, rate: P.audio[0].sampleRate ?? null } : null } : null };
-    const sidecar = path.join(destDir, `${path.basename(kept[0], path.extname(kept[0]))}.fetch.json`);
+    // BE1 #41: never over an existing sidecar (an --audio-only fetch of a video already there has the same base name): hard rule 1
+    const sidecar = await freeName(destDir, path.basename(kept[0], path.extname(kept[0])), '.fetch.json');
     await writeJSON(sidecar, side);
     return { job, url, as, cached: false, ...side, files: kept, extras, sidecar };
   } finally {

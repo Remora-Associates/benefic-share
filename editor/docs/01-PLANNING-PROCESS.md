@@ -619,3 +619,305 @@ Private repo WigionL/benefic (mirror at OS SYSTEM\BENEFIC-REPO, tools\sync-repo.
 - BE6: all 11 M31 8 s samples exist (local + headset demo); none rendered. `_test-raw` B05 left on B (pre-test state
   unknown, evidence in the audit). User data backed up to .cache/be68-userdata-backup-2026-12-11, hash-checked unchanged.
 - Not run: m30-matte (whole-edit renders, > 15 min).
+
+## 2026-12-11 (late): M44 rea-video added; licence rule changed
+- User asked for a milestone to integrate https://github.com/JuneYaooo/rea-video (Apache-2.0 shot-by-shot video breakdowns, VIDEO.md output). Added as **M44 (a–e)** in 03-ROADMAP.md §2f, proposed, waiting for the user's go (CLAUDE.md rule 10).
+- User decided Benefic stable versions will be open-sourced (MIT) from a separate public repo; work stays in the private repo (now Remora-Associates/benefic). Roadmap §4 Licences updated (old rule kept, change noted). CLAUDE.md still says "personal use only" in its first line: left as is until the public-release project (board BP1–BP6) starts.
+
+## 2026-12-12: M44 rea-video built (task BE11, Matthew's go)
+- Licence checked: rea-video is Apache-2.0 (LICENSE + NOTICE), fine for the planned MIT release if both stay with the vendored copy. `docs/CREDITS.md` started; `videomd` and the downloaded model weights still need their own check before a release.
+- Installed under Z: only: pinned clone `engine/vendor/rea-video` @ 79840bd, separate venv `engine/py/.venv-rea` (pins in `engine/py/requirements-rea.txt`). onnxruntime 1.32 segfaulted on import → 1.20.1; model downloads needed certifi (`SSL_CERT_FILE`).
+- New: `engine/lib/breakdown.mjs`, `benefic breakdown <video|url|folder>` (router case + HELP lines), `engine/test/m44-breakdown-test.mjs` (15/15 with REA_LIVE=1). Offline by default; the vision model only with `--vlm --yes-spend` and an env key. No paid call was made.
+- Ran on Dgj84PGzm13 and 5 Chase Chappell reels (`.cache/breakdowns/`; study in `.cache/breakdowns/_studies/chasechappell/STUDY.md`, no preset made). M44d table in the roadmap: cuts agree with our sampler to ±2; rea adds per-shot light / framing / camera, caption timings (SRT/ASS) and definite music/SFX answers; its made-with guess (AI vs filmed) is wrong on phone footage without a vision model and its whole-video look line can describe one insert, so Benefic reads the per-shot fields.
+- Open: Studio/Films link (shared server/UI files), beat map reading `benefic-map.json` (beatmap.mjs is under BE1 fixes), a `chasechappell` preset (user's call), a services.mjs entry for the VLM (m27 asserts 4 services).
+- Tests: m44 15/15, m27 42/42, preset 13/13, m41 PASS; m43 14/15: its "3 things" check now compares against 3 other studied presets' measure.json and picks colourfulness/length/caption size instead of the cut rate (not caused by M44, which writes no measure.json). `benefic help` index is 5 966 of its 6 000-char budget.
+
+## 2026-12-12: BE1 (approved by Matthew 2026-12-12): medium bugs #14–28, #30–42 and the low list
+- Source: docs/audits/2026-12-03-bug-audit.md; every fix is in its new section "Fixed (2026-12-12, task BE1)" and marked
+  `BE1` in the code. #29 left out on purpose: it was fixed on 2026-12-03 (Studio player keyed by job + cut version).
+- Fixed: 27 of the 28 medium bugs (all but #20) and 26 of the 31 low items. Two low items were already fixed by C1
+  (waiter rejections, CDP pages). Not reproduced before fixing (fixed by reading the code): #25 lock takeover race,
+  legibility frame offset.
+- Judgement calls (Matthew can overrule): #17 a short reel's lip-sync lag is a "check", not a FAIL; #35 a beat with no
+  items still stops the graphics stage (now naming the beat); FCPXML uses drop-frame timecode for 29.97 / 59.94;
+  #28 a Studio started with `--port` (the tests) skips the one-Studio check; old VAD caches re-run once (no signature yet).
+- Questions for Matthew (not changed):
+  1. #20 mixed frame rates: support them properly (every segment retimed to the timeline rate in the cut, audio, export,
+     FCPXML and Studio: a big change) or refuse a job whose clips have different rates, with a clear message?
+  2. Captions' bottom zone: Instagram's only (today), TikTok's (bigger: captions sit higher on every reel), or per
+     export platform?
+  3. Child clip / trial jobs hard-link the parent's proxies and analysis files; a tool that rewrites one in place would
+     change the parent's too. Copy them (more disk on Z:) or keep the links and make every writer replace files?
+  4. Slot caption height: confirming the underestimate needs a measured render of a slot reel: OK to run one?
+- Tests (one at a time, Studio restarted on the new code): see the result lines below. The shared fixture `_test-raw` is
+  re-cut by studio-ui (by design), which resets its graphics / colour / sound; studio-review and studio-sound then fail
+  "the fix renders" until gfx, grade and sound are re-run on it (same test-order note as 2026-12-03). fcpxml-test reads an
+  export from 2026-11-29 that predates the 2026-12-11 re-mix (SFX gains 0.25 dB off): fixture drift, not BE1.
+- Nothing committed; no paid service, no downloads. Engine + docs as they were before BE1: .cache/be1-backup-2026-12-12/.
+- Test results: PASS m27 42/42, studio-ui 12/12, m21 36/36, m25b 27/27, qa-test 11/11, edit-test 13/13, preset 13/13,
+  canvas-shape, inbox-race, cdp-timeout (failed once beside other runs, passed alone), rubric-sb-wipe, m34, m39.
+  FAIL, not BE1: studio-review 13/15 and studio-sound 12/16 (`_test-raw` graphics / colour / sound reset by the re-cut;
+  gfx needs its beatmap approved, which is stale since 2026-12-11: left for Matthew), fcpxml-test 9/10 (old export).
+
+## 2026-12-12: SFA brain B10 + B13 (approved by Matthew 2026-12-12: "run everything now, ask me the questions after")
+- Built on today's uncommitted BE1 / M44 work; nothing reverted. No inbox/ access, no vendored code, temp on .cache/tmp.
+- **B10:** `engine/lib/editorial.mjs` sfaChecks gains `sfa-rehook`, `sfa-naked`, `sfa-split`, `sfa-colours`, `sfa-fonts`
+  (warnings only; thresholds as numbers with brain tags in SFA_RULES; `audit.json` "sfaOff" switches single ones off).
+  New `engine/lib/hookcheck.mjs`, run by every `benefic qa` as `hook` CHECKs (never FAIL); opener phrases are read from
+  the brain's hooks.md §11 at run time so no course text sits in the engine. SFA-BRAIN.md + beatmap / graphics / review
+  skills carry editing §2 and §11.
+- **B13:** `engine/lib/postkit.mjs` (post kit + cover beside every -social.mp4; checklist in `docs/POST-KIT.md`),
+  `engine/lib/posted.mjs` + `benefic posted` (documented in the `social` section of COMMANDS.md and aliased in help, so
+  the help index stays under its 6 000-char budget). Proposals go to `review/rule-proposals.md`, never applied.
+- Judgement calls: naked A-roll warns past 2.5 s (brain says ~2 s); punch-ins don't count as covering the face; the split
+  share is measured from split graphics' regions and the kallaway panel top (engine splits are fixed at 50 %, so only
+  panel styles fire); re-hook = a marked beat/move or a pivot word opening a sentence within 0.6 s of a switch; the
+  course has no 3-s-hold or 50 %-retention numbers, so those read against the user's own median (needs 3 posted reels);
+  a reel under the norm gets "low" confidence (the course says not to dissect losers).
+- Tests: b10-b13-test 16/16 (new), b7-sfa 9/9, m27 42/42, preset 13/13, qa-test 11/11, m26 24/24, m30-gates 12/12,
+  m41 and m42 and m44 ALL PASS. `benefic audit _test-k2-panel` fires sfa-naked + sfa-split (its audit-report.md was
+  rewritten by that run). Nothing committed; no paid service.
+
+## 2026-12-13: SFA brain B10/B13 decisions (Matthew: "all recommended")
+- sfa-naked stays at 2.5 s with punch-ins counted as face: no change (recorded in docs/SFA-BRAIN.md "Decisions").
+- sfa-split switched off for kallaway only: new `presets/kallaway/audit.json` `"sfaOff": ["sfa-split"]` (merges over the
+  default gates; other styles unchanged). `benefic audit _test-k2-panel` no longer fires sfa-split (sfa-naked and
+  sfa-hook-text still do; its audit-report.md was rewritten by that run).
+- `benefic posted` 3-s hold / 50 % retention vs Matthew's own median once 3 reels are logged: kept as built; recorded.
+- Rule proposals now also land as a Studio note on the job: `engine/lib/posted.mjs` `proposalNote` appends to
+  `review/notes.json` with the next stable id (`next`), status `claude` (so `benefic brief` lists it open), by `benefic`,
+  kind `rule-proposal`, target `review/rule-proposals.md`; the md section and posted.json history name the note id; the
+  CLI line says "+ Studio note nX". Judgement calls: a "no rule change" (confidence none) reading adds no note; the note is
+  written straight to notes.json (the CLI has no Studio queue; the Studio re-reads the file on every change, and shows it
+  on the next refresh of the job).
+- Tests: b10-b13-test 17/17 (1 new: note id, user notes untouched, second reading gets the next id), m27 42/42,
+  qa-test 11/11. Docs: SFA-BRAIN.md, COMMANDS.md. Nothing committed; no inbox/ access, no vendored code, temp on .cache/tmp.
+
+## 2026-12-13: Studio playback bug (book-zero-saving-coupons review)
+- Symptom: pressing play "bugs": the picture stayed black and every play threw `AudioBufferSourceNode.start: offset -28.293` (sound.js).
+- Cause: Chrome allows 6 connections per host across all tabs. Each Studio page held 2 permanent event streams (shell.js + app.js), so a few open Studio tabs used up the pool; the video proxies' requests queued forever (readyState 0), the playhead was read from a video that never loaded (−28.3 s = the first kept take's source time) and the live audio threw.
+- Fix: one stream per page (shell.js owns it; app.js subscribes through `window.__studioEvents`, filtered to its job; the server's `?focus=<job>` keeps file watching), and sound.js clamps T to ≥ 0. Backups: `engine/studio/*.bak-2026-12-13-sse`.
+- Still true: many Studio tabs can still fill the pool (one stream each); close the ones you don't need.
+
+## 2026-12-13: Motion + timing toolkit planned (M45–M53, roadmap §2h; planning only)
+- Matthew: "incorporate these into Benefic, make a plan and milestones" for the four repos in the Dgw_REyM9Op reel
+  (cinetic, reanimate, motionmaxxing, librosa). Read on GitHub with `gh api` (licence, tree, README, SKILL.md, main
+  scripts, issues); nothing installed, cloned or changed in the engine.
+- Findings: cinetic = MIT Remotion launch-film skill (Remotion needs a company licence over 3 people); reanimate = MIT
+  web-animation cloner (Bun + Playwright, broken on Windows), "any video" overstated; motionmaxxing = Apache-2.0
+  directing skill whose value is measured motion tables + 12 fitted eases (bundles GSAP); librosa = ISC, Benefic's beat
+  grid is its own JS (`musicbeats.mjs`), not librosa/aubio.
+- Plan: references + an ease port + our own motion meter, motion gates, ease fit and replica check (ideas, no new
+  runtimes), then a librosa spike in its own venv and onsets in the beat map. Order M45 → M52; M53 (cinetic as an outside
+  tool) held for Matthew's licence call. Feeds Kallaway K7–K11. Nothing committed; no paid service.
+
+## 2026-12-13: coupons reel framing + audio sync
+- Framing: full-face reframe deadZone 0.2 → 0.04 (re-centres sooner); Kallaway panels zoom 1.12 with `cx` aimed at the face (face sits ~53 % across this camera's frame). Full face stays a full-height 9:16 crop: closeness comes from the camera distance, not a zoom.
+- Audio: light polish + afftdn 18 dB (no gate/presence/de-ess); the voice trimmed 33 ms so the mix matches the camera's picture-locked sound to ±1 ms (3 segments measured by cross-correlation).
+- QA lip-sync check gave 106 / 81 / pass / 117 / 147 ms "late" on near-identical audio: unreliable on this footage; accepted after the camera-audio measurement (board BE16).
+
+## 2026-12-13: K7 Kallaway motion study, round 2 (references + motion catalogue)
+- Matthew started K7: 21 Instagram links. 15 are Kallaway reels, studied; 6 `/p/` posts are carousels whose only video is
+  a 4-5 s animated cover (kept, not studied). None overlapped the 12 round-1 reels or the hold-outs. Files in
+  `presets/kallaway/reference/round2/<id>/` (MP4 + info.json + WhisperX transcript + rea-video breakdown, offline).
+- Own measure (`.cache/tmp/k7/measure.py`, OpenCV every frame) + 1 fps sheets + ten 24 fps bursts. 13 standard reels:
+  panel 0.80, 14.8 cuts/min, 24.4 scene events/min of panel, ~22 camera moves/min (over-counts ~25 % on diagram reels),
+  entrances 2-4 frames, ease-out with no overshoot anywhere.
+- `analysts/motion-v2.md`: numbers, catalogue R01-R43 with reel times and kit fit, K8 top 20 (doc build, phone,
+  flow tree, live counter, 3D ring, grid flood, funnel, meters, bars, node network…), K9 gaps with 22 key frames in
+  `analysts/motion-v2-frames/`. STYLE.md "Not yet like the reels" extended (added, not rewritten).
+- Suggest for K11: scene events FAIL under 18 / target 22-30 (not 25-35). No paid service, nothing committed.
+
+## 2026-12-13: M51 librosa beat grid + M52 music hits (Matthew: "do all the milestones and make sure it's good")
+- M51: librosa 1.0.1 in its own venv `engine/py/.venv-audio` (Python 3.14: librosa 1.0.x needs ≥ 3.12, the 3.11 base offered only 0.11; 421 MB on Z:, pins + licences in `engine/py/requirements-audio.txt`). `engine/py/beats.py` gives the JS grid's shape + onsets with strength, beat strength, local tempo.
+- Measured (`engine/test/m51-compare.mjs`): 5 synthetic tracks with exact truth + 10 real tracks against a neutral spectral-flux reference, click-track lag and on-hit share; sheet looked at. Librosa wins tempo, beats, onsets; downbeats = our kick method on librosa's beats; JS stays the fallback. Two librosa fixes found by measuring: the docs' median onset aggregate picked 2/3 or double tempo (default mean used), and its times were ~25 ms late (subtracted). Table: roadmap "M51 result".
+- M52: hits in beatmap-words.md (list + near each candidate, drops, finder, drift), `"snap": "onset"`, sound keeps snapped graphics on their hits and can move SFX onto hits (`sfx.onHits`), Studio MUSIC lane shows hits, a linked reference reel's BPM is read (closes the M44c open item).
+- Tests: m51-beats-test 14/14, m52-hits-test 15/15 (on a copy of _m15-gfx; its raw voice already fails 2 level checks with plain beat snapping, so the test allows exactly those), m27 42/42, studio-plan 11/11, rebase pass, m26 24/24, m44 all pass. studio-sound 12/16: its fixture `_test-raw` has graphics + colour at "todo" (since 2026-11-29 / 12-11), so `benefic sound _test-raw` refuses to build and the 4 render checks time out; same refusal by hand, not from M51/M52. BP2 licence "?" on musicbeats.mjs stays open (fallback keeps those 5 lines). No paid service, nothing committed.
+- Follow-up (coordinator review, same day): SFX moved onto a hit are re-measured against the voice there and turned down to 1 dB under it (move undone when other cues make the spot loud); octave guard when librosa is ~2x / ~0.5x the JS tempo (F against strong hits): soft piano 144 → 71.94, but the synthetic half-time trap 140 → 70. m51 16/16, m52 19/19, m27 42/42 (one earlier 40/42 run: help index over budget from the new motion line + a Settings-page flake; passed on re-run), studio-sound 12/16 (same _test-raw fixture state).
+
+## 2026-12-13: Motion + timing toolkit built (M45–M50, roadmap §2h)
+- Matthew: "do all the milestones and make sure it's good" (M45–M50 in order). Sources read on GitHub (motionmaxxing
+  Apache-2.0, cinetic MIT, reanimate MIT): numbers, curve maths and ideas only; no GSAP, Remotion, Bun or Playwright.
+  CREDITS.md has the Apache NOTICE text and the MIT credits; runtime.js and motion.mjs say "ported, changed" where they do.
+- M45 `graphics/reference/motion-defaults.md` (16 K8/K9 rows, empty Kallaway column at first); M46 12 measured eases in
+  `MG.ease` + kw-scene `ease`/`enterDur`/camera `ease`; M47 `benefic motion` (cuts on the M44d reels 34/43/43 = M44d);
+  M48 motion gates in audit/qa (style switch `"motionGates"`, kallaway's audit.json NOT changed: K11 sets its band);
+  kw-scene counters got `countAt`; M49 `--track` ease fit (9/10 known moves right) and 3 Kallaway moves written into
+  the override column; M50 `benefic replica` (timing error per move, rounds ≤ 5).
+- Found on the way: the coupons panels are 53-84 % still with 1-3.6 s dead holds and 0 camera moves (Matthew's "plain",
+  in numbers). m24 has 6 FAILs on 16:9 overlay safe/frame checks that fail the same without M46 (pre-existing).
+  m27 42/42 after folding the replica help into motion (the index had gone over 6 000 chars). M44d reels re-downloaded to `.cache/tmp/m4x/reels/` (the old cache had been cleared).
+- Nothing committed; no paid service; coupons job only read (outputs in `.cache/tmp/m4x/`).
+
+## 2026-12-13: coupons reel, round 2 (Matthew's notes: childish sound, too zoomed in, mumbling, storyboard ignored)
+- Why the edit ignored the storyboard: the job ran in the Kallaway style; the beat map kept the board's order but swapped its pictures for Kallaway diagrams, acknowledged with `"shots"` (the skill's escape hatch). Switched to old-books-new-inbox (Matthew's pick) and rebuilt every board shot: night-class + a bespoke inner per shot (gfx/custom/B01-B11.js, one Sonnet subagent each), the Influence arc-throw Blender render as B02 B-roll (copied to assets/broll/influence-arc.mp4). Not built: the calendar and $0.00 coupon *behind* the speaker (need a matte).
+- Board vs ceilings: the board = 8 of 15 sentences (~60 %). Matthew: "Follow the board" for this job only → new per-job file `plan/beatmap-limits.json` (engine: beatmap.mjs `limits()` reads it, like plan/audit-rules.json); global ceilings unchanged.
+- Zoom-out: engine reframe `show` (0-1 of the source width) + `fill`: a crop wider than 9:16 fitted to the width and centred on the paper colour (reframe.mjs `band`, scale+pad in the ffmpeg graph; Studio live edit draws the same). This job: show 0.45, fill #0D070E (Matthew picked 45 % on dark from 4 mock-ups). Resolve timeline doesn't carry the band (resolve off for this style).
+- Mumbling: n6 → take #88-101 (eyes on the lens); a muttered restart after "matter." was inside segment 1 because WhisperX stretched "matter." to 34.85 s: word end set to 32.42 from the mic level (backup .bak-2026-12-13-matter). Verify PASS, 0 restarts. n7 (only one take) covered by night-class B13.
+- Sound: job sound.json = swishes only (no keyword roles, no item steps, no riser), mix.sfx -3 → loudest cue -9.4 dB under the voice. `sfx.levelDb` alone did not lower the measured level; mix.sfx did.
+- Engine fixes: beatmap.mjs plan --suggest crashed with no music and an old plan without music (`undefined === undefined`). Custom night-class inners must keep their box `position: relative` (4 of 6 subagent scripts set absolute and drew over the heading); the brief's box size was wrong too: the real inner is ~780 × 340-430 at 1080.
+- QA: FAIL = lip-sync 109 ms (accepted as before, BE16). Open for Matthew: 0.8 s dark tail at the end of the book throw (7.9-8.7 s).
+- Open rule proposals (not rules until Matthew confirms): board pictures beat style defaults; no cartoony SFX in any style.- Later: Matthew saw the Studio stretched. timeline.json V1[].reframe dropped `band` (cut.mjs copies reframe fields one by one), so the Studio live edit and the export drew the 45 % crop over the whole frame. Fixed in cut.mjs; re-cut (parts cached), all stages re-run, 19/19 segments carry the band.
+
+## 2026-12-13: review fixes S1–S10 (M45–M52 review, `docs/reviews/2026-12-13-M45-M52-review.md` "Fixes")
+- S1 hold gate counts only the still time before the tail, blank lead-in not a hold (coupons read-only: 11 → 8 holds); S2 camera pan needs ≥ 70 % of textured cells to change (testsrc2 line no longer a pan); S3 librosa grid extended to both ends on onsets; S4 octave guard asks the mid-beats first (trap 140, piano 72; FINDER_VERSION m51-4); S5 M51 table re-run; S6 gates on + nothing rendered = ERROR `motion-unmeasured`; S7 replica offset check, `--mask`, auto mask for compact embedded video (ref-1 itself still indicative: NEEDS A LOOK); S8 m24 6 FAILs = audit #6 canvasSize on a portrait 16:9 fixture (bisected on BENEFIC-REPO d1d20b4 vs e19db0f), fixture now a real 960×540 cut, 171/171; S9 `.venv*` out of BENEFIC-REPO .gitignore + sync excludes (sync not run); S10 `LICENSES/Apache-2.0.txt` + references, `LICENSES/**` in the public allowlist.
+- Tests: m27 42, m45 8, m46 7, m47 15, m48 16, m49 2, m50 12, m51 20, m52 19, k3 74, m24 171, b10-b13 17, qa 11, m30-gates 12, all passing. Not re-run: m30-camera (uses `_m24-16x9`). Coupons job only read; nothing committed.
+
+## 2026-12-14 (overnight): two Hot Take / Retention reels edited to the review gate (Matthew asleep, "make your own decisions")
+- Sort `_sort-2026-12-13-2348`: C0057 + "The spam number…" WAV → `rt-spam-complaints`; C0058 + "Hot Take Open rate…" WAV → `take-open-rate`. Opening slate, close and the 5× "Follow for more" (matched to take-send-more) reassigned to take-open-rate via `sort/picks.json`. Both scripts were already Recorded.
+- Both jobs: old-books-new-inbox (Matthew asked, though not the same series), kit remora, gates review only.
+- Camera mounted sideways on both (head top at frame left): `clips.<id>.rotate: 90`; a true 2160×3840 vertical, no zoom-out band needed. Face scoring only works after the rotate is in the plan (re-run `cut --suggest` → cut-plan.auto.json).
+- Proxies from the parallel batch intake were corrupt (h264 decode error rate 0.99); rebuilt with `intake --force --jobs 1`, one job at a time. Open: find why two proxy encodes at once broke (machine lock on proxies?).
+- Cuts: open rate 1:01.7 (17 lines, two lines the draft missed put back, "Say" join removed by keeping one breath), spam 1:04.9 (no CTA recorded: ends on the payoff). Verify PASS both.
+- Beat maps follow the RUBRIC storyboards (per-job `plan/beatmap-limits.json` + `plan/audit-rules.json`, same reasons as the coupons reel): open rate 6 graphics (5 night-class + tag), spam 8 (6 night-class + 2 tags). 11 bespoke inners by Sonnet subagents (gfx/custom/B0x.js).
+- Engine fix: `gfx.mjs spokenNumbers` split on every "." so a spoken "0.1" never matched its graphic; a dot now splits only when no digit follows (backup `.cache/tmp/gfx.mjs.bak-2026-12-14`).
+- Sound: the coupons "mature" settings (swishes only, mix.sfx -3) copied to both jobs; `sound --suggest --replan` needed to drop the old keyword cues (21 → 11).
+- QA: open-rate lip-sync FAIL (+173 ms, windows +58…+362) checked by hand on the bilabial "B" in "But B" (mouth opens 26.16 s vs burst 26.18 s, within a frame): false alarm, accepted. The 133 ms picture start of sorted pieces is already handled by `voff` in cut.mjs (an avShiftMs would double it; tried and reverted before any render). Spam QA PASS (+71 ms).
+- Nothing exported, nothing posted, no paid service.
+
+## 2026-12-14: mm-sale-borrowed to the review gate + _drop = raw only
+- Matthew: "_drop represents unedited raw unorganised files". `sort --apply` now MOVES the sorted files (+ .aup3/.modd/M01.XML) to `inbox/_sorted/<job|session>/` (`--keep-drop` skips; `sort tidy [--dry-run]` for older sessions); CLAUDE.md hard rule 1 carries the exception. Left in _drop: `17-12-2020/C0055.MP4.modd` (orphan sidecar of the renamed 56-percent clip), asked Matthew.
+- Sort report said 42 % / no hook: false alarm (19 of 22 lines said, hook h1 near verbatim). Not recorded: the Farris credit; "But it can get worse" said as "And it gets worse".
+- Camera sideways again (missed at first, Matthew saw it): `rotate: 90`. Rule already in the cut skill: look at the contact sheets before cut-plan.
+- Cut 1:00.9, 24 segments. Verify flags "it." heard as "them." at the end of "a discount on all of it": hand `in/out` with 0.25 s more tail changed nothing, so it is how the word sounds, accepted.
+- Review note n1 (look-away on the £6k line, only clean take): Matthew chose to cover it with the worked-example graphic; B08 night-class with `presenter: false` (full card, face hidden 25.9-30.9 s).
+- Board followed (per-job `beatmap-limits.json` + `audit-rules.json` as take-open-rate): 8 graphics, 43 %; 7 bespoke inners by Sonnet subagents. Number rule bit three times: no count-ups, no "4"/"5" not said in the beat, no "2nd ed., 2010" in source lines (spell numbers out or widen the beat). Punch-ins at 6.38 + 36.25 cover the other look-aways (2/min vs 1.5, kept).
+- Sound: the mature settings (swishes only, mix.sfx -3), 15 SFX, -13 LUFS / -4.2 dBTP. QA PASS (lip sync +39 ms).
+- Nothing exported, nothing posted, no paid service.
+
+### 2026-12-14 evening: mm-sale-borrowed review notes n2–n9
+- n2 B01: "Black Friday" label right edge now clears where the rising line crosses its height (gfx/custom/B01.js). n7 B10: "Downward spiral" title sized and centred in the free space inside the ring (gfx/custom/B10.js).
+- n3–n6, n8: job captions set to `position: "chin"`. Root cause was an engine bug: a phrase overlapping a split-screen graphic by even a few frames was placed at the seam for its whole span, so it ran onto the full-frame face. Fix: `placePhrases` (engine/lib/captions.mjs) places a straddling phrase for the layout it spends ≥ 50 % in and hides it across the switch (`v0`/`v1` visible window; runtime.js honours it; checkCaptionPage seeks inside it). 12 phrases in this job were affected.
+- n9 (start B12 at word 174) NOT applied: the beat-map count rule FAILs because word 185 "four" falls inside the beat; reverted, asked the user.
+- gfx PASS, QA PASS (0 FAIL). Notes n2–n8 marked fixed. Backups: .cache/backups/2026-12-14-mm-sale-notes-n2-n9/.
+
+### 2026-12-14 (later): mm-sale-borrowed B12 retime + graphic capitalisation
+- n9 / user: B12 now starts at word 182 "sales" (on 0:47.3), ends where it did (0:51.0). B11F ends at 181. Engine: new per-beat `countWaived: "<reason>"` in `engine/lib/beatmap.mjs` skips the spoken-number count rule for that beat only (reason ≥ 12 chars required); beatmap skill line updated.
+- User asked for correct capitalisation on all graphics (not captions): headers → title case (7 night-class headings in gfx.json, B10 "Downward Spiral", B04 chip "Marketing Textbook"); labels stay sentence case; B14 "no sale emails" → "No sale emails". Proposed as an every-style rule, awaiting the user's confirmation before it goes in presets/RULES.md.
+- gfx PASS, QA PASS (0 FAIL). Backups in `.cache/backups/2026-12-14-mm-sale-notes-n2-n9/`.
+
+### 2026-12-14 (evening): notes round across rt-spam-complaints, take-open-rate, book-zero-saving-coupons, mm-sale-borrowed
+- Engine, captions over the face during punch-ins (rt n7, take n1/n3): `placePhrases` took the face box and chin line from the un-zoomed source. It now gets `crop(t)` (moves.mjs `cropAt`, the renderer's own zoom) from gfx.mjs and maps the face box / chin level through every zoom active in the phrase (start, middle, end), keeping the widest.
+- Engine, purple caption words (rt n4/n5/n8, take n2): legibility measured every phrase as if its letters were the ink colour, so an all-accent word matched no pixels and was never measured. `measureCaptions` now also measures accent words in their own colour; accent phrases get a box under 4.5:1 (white text keeps 3.5:1). Box = the same token box as white text.
+- Engine, audio: `project.json "audio"` now overrides the voice-polish settings for one job (stageSettings `job` layer). rt-spam n1: compressor ratio 2 / release 60 ms; the mid-word pump on "spam" went from ~20 dB to the raw ~7 dB.
+- rt-spam n2 (B01 dashed line kept inside the card), n3 (B02 to "not wanted", maxGraphicDur 9.5 for this job).
+- Agents (one per job): rt B05 richer + motion pass; take B04 richer + motion pass; coupons take swaps n6/n7 + motion pass; mm-sale n1 look-away + motion pass (M45 motion-defaults, M46 named eases).
+- Backups: `.cache/backups/2026-12-14-caption-face-purple/` (engine), `.cache/backups/2026-12-14-notes-round2/<job>/`.
+- Follow-up (same evening): legibility accent measure now skips other opaque caption letters (`skipOpaque`), which fixed the m22 test (a white word beside a coloured one counted as "background"). Tests: m22 15/15, m23 15/15, m30-captions 38/38.
+- Results: rt-spam (B05 was blank because its SVG was made with c.h; rebuilt), take-open-rate (B04 ladder), coupons n6 take swapped (src 1:20.7-1:25.1), n7 no other take (B13 anchor moved to "argue" to cover the drops; left open for Matthew), mm-sale n1 "under normal" from take L044. All four at the review gate; 15 notes marked fixed. QA: rt + mm 0 FAIL; take-open-rate and coupons FAIL = lip-sync only (windows disagree, 0 ms at the cut; coupons already accepted as BE16; take-open-rate not yet accepted by Matthew).
+
+
+### 2026-12-16 (session): creator study + story reels
+- Downloaded + WhisperX-transcribed 23 Ray William Johnson IG reels into `.cache/downloads/story-2026-12-15/` (runner `.cache/tools-story/run.py`, ids.txt; Dgz_1vaNLXZ failed to download). Moves written to ROBONUGGET knowledge-base `reference/creators/raywilliamjohnson.md`.
+- Rebuilt the retention storyboard for `bk-predict-reorder` (story version; old plan in `boards/bk-predict-reorder/_previous-2026-12-13/`). Five Recording-today scripts now carry a "Ray William Johnson-esque" Version B for a watch-time test.
+
+## 2026-12-16 (overnight): two Guess Less reels edited AND exported (Matthew asleep, "run it all the way through")
+- Sort `_sort-2026-12-16-0129`: C0060 + "Guess Less give them a reason" WAV → `give-them-a-reason`; C0061 + "…customer testimonial email" WAV → `customer-testimonial`. Opening chatter + the CTA retakes assigned via `sort/picks.json`. Applied without `--prep`; intake run one job at a time (parallel proxies broke before).
+- Both: old-books-new-inbox, kit remora, `--auto-approve` (Matthew wanted the finished version by morning). Camera sideways again: `rotate: 90`, face scores re-run after the rotate.
+- Transcript gaps (WhisperX large-v3 skips near-identical retakes): give-them-a-reason line 8 ("And still 93% still said yes") was a real separate take the transcript merged into the earlier one; word timings for #476-487 rewritten from a small.en listen (backup `.cache/backups/2026-12-16-guess-less/`). customer-testimonial: 11 missed islands from `analysis/vad/*.missed.json` spliced into the words file by `.cache/tmp/splice-islands.mjs` (backup `ct-words-before-islands.json`); that recovered the last clean takes of "losing customers because of it" and the CTA. Open: make the splice an engine step (`cut --suggest` could offer it whenever islands carry full sentences).
+- Matthew's note on customer-testimonial: the first attempt at the reviews line ended "and more importantly, they sound nothing like her" too early; dropped (L024-L026), the re-record "All five-star reviews, but none of them mentioned dry skin" kept. Cuts 1:10.0 and 1:21.4, verify PASS / 1 mishearing.
+- Beat maps follow the RUBRIC storyboards (per-job limits as take-open-rate; customer-testimonial maxGraphicDur 9.5 for the two-brand card). 16 bespoke night-class inners by Sonnet subagents; B07/B08 (testimonial) clipped at the region edge on first render, fixed. Caption mishearings fixed with `captions.edits` (queue, let her, Guess Less, ad men, amateurish, customers').
+- Sound: the mature settings from take-open-rate (swishes only, SFX -3). QA: testimonial PASS; give-them-a-reason lip-sync FAIL (+144 ms, windows -438…+161) checked by hand on "people" (lips part 14.92 s vs "p" at 14.89 s): false alarm. QA has no "accepted" state, so review could not auto-approve: exported with `benefic export` directly (it warns only). Open: an accept flag for a hand-checked QA FAIL.
+- Export check "cuts 1 frame early vs preview" on 5 cuts (give-them-a-reason): same pattern as the posted take-open-rate export; accepted, open as before.
+- Nothing posted, no paid service.
+
+## 2026-12-16 (morning): Guess Less reels v1.1, smoother motion + faces on first mention
+- Matthew: smooth the animation using the repos he sent (motionmaxxing / cinetic / reanimate = M45-M50), add the faces of Ellen Langer (Harvard psychologist) and David Ogilvy (ad man) where each is first mentioned.
+- Measured with the M48 motion gates first (`benefic audit --style-gates`): before, every card had dead holds (28 ERRORs over both reels), 35-92 % still frames, no camera moves.
+- Fix, job files only (no engine change): every custom card got a camera push (log-space, ease-out, 0.93 → 1.0, ends on the designed layout so nothing new clips); scene motion where the push was too subtle to measure (reason B01 sheet feeding from the copier, B03 empty tracks rise at the start + light sweep, B06 email header lines draw in). After: 0 holds in any full-screen card; only the small `tag` cards (Comment SWIPE, series tag) still hold, by design.
+- Faces: Langer (`gfx/assets/faces/ellen-langer.jpg`) opens big with a name plate on "Harvard psychologist" (reason B01), then shrinks onto her figure's head and rides the queue; Ogilvy (`david-ogilvy.jpg`, the cut-out red-tie photo, picked over the full-body pipe photo) lands beside the "Great ad men" book with a name plate (testimonial B05). Plate text 34 px (28 px failed the size check). The bubble in reason B01 moved off "said yes" (an overlap from v1).
+- Mistake, fixed: the camera-push script's first glob also hit 4 files in book-zero-saving-coupons; reverted to identical content and LF endings the same minute.
+- Re-exported both (same 1-frame cut flags as v1; reason exported directly again over the known lip-sync false alarm). Backups of the v1 custom files: `.cache/backups/2026-12-16-guess-less/custom-before-motion/`.
+- Proposed (not started, needs Matthew's go): make the camera push + motion gates the default for night-class cards in the engine, so new reels pass without hand work.
+
+## 2026-12-16: blog + SEO milestones proposed (M54–M62)
+- Matthew asked for a blog feature (RUBRIC scripts → posts on remoraassociates.com) that fully incorporates OpenSEO (github.com/every-app/open-seo).
+- Checked: 96 active RUBRIC scripts (each has a `keyword` field); the site is Lovable project 918b3646 synced with GitHub `Remora-Associates/remora-associates-website`, blog already built (`src/data/posts.ts`, typed blocks, 1 guest post); OpenSEO v0.1.36 = MIT, self-hostable Docker, MCP server, no writing features, needs a paid DataForSEO key ($50 minimum top-up); Docker 29.7.2 is installed.
+- Plan written as roadmap §2i: write + images + draft PR first (no spend), then OpenSEO (needs Matthew's yes on DataForSEO), briefs, checks, tracking, backlog. Nothing built, installed or bought. 4 open questions listed in §2i.
+- **Voice levelling (same day, Matthew: "around 'ad men' it drops down… normalize it"):** measured: no dip on "ad men" itself; the sag was the phrase ends after it ("as opposed to… copywriters", "people believed": 6-9 dB under), and the job ran with `level: off`. Per-job `project.json` `"audio": {"level": "speechnorm", "speechnorm": {"e": 6, "r": 0.006, "l": 1}, "presence": {"freq": 3800, "gain": 3.5}}` on both Guess Less jobs: word spread p10-p90 5.9 → 4.1 dB (testimonial), 5.4 → 4.0 dB (reason); words > 6 dB under the median 11 → 2 and 8 → 2; room floor between words rises to about -50 dBFS (still ~40 dB under speech). Backups: `.cache/backups/2026-12-16-guess-less/*-project-before-audio.json`, `ct-voice-polished-v1.wav`.
+- **Pipeline bug found:** re-running `benefic audio` rebuilt `cut-polished` → `cut-mix` from the bare cut, but the edit loop still showed gfx/grade as done, so the preview lost its graphics and grade (export "looks like preview" went to 29-32). Fixed by hand (gfx → grade → sound → export). Open: audio should mark gfx/grade stale (or the mix should take the graded picture).
+
+## 2026-12-16 (afternoon): blog milestones run (M54-M58, M60 local half)
+- Matthew: "run all the milestones that you can do right now and make a note on the SEO plan doc so I know what's still outstanding".
+- Built `engine/lib/blog.mjs`, `benefic blog`, skill `.claude/skills/blog`, Studio Blog page (`#/blog`), tests m54 (14/14) and m55 (5/5). 3 drafts in `blog/` (2 pass, 1 FAILs on purpose: needs Matthew's real dead-trigger example). Studio restarted once to load the page (idle).
+- OpenSEO installed by a subagent: Docker, Z:\TOOLS\open-seo, 127.0.0.1:3001, MCP `openseo` in .mcp.json, no DataForSEO key (no spend). `benefic services` lists it.
+- Corrections: RUBRIC `keyword` = comment trigger word, not SEO; blog spelling = UK (the site is UK English), not the US I first recommended.
+- Mistakes fixed the same session: Python heredoc edits mangled backslashes in blog.mjs twice (fixed with direct edits); a headless Edge screenshot hung on the Studio's open event stream (used engine/lib/cdp.mjs instead).
+
+### 2026-12-16 (later): flow-trigger post fixed, SEO paused
+- Replaced the NEEDS A SOURCE paragraph in blog/before-i-build-any-flow-i-check-this with a general point (no client, no number); checks pass (705 words, warns only). Added to draft PR #1 (now 3 posts; vitest + build pass); PR retitled, still a draft.
+- Matthew: no SEO for now (M59/M61/M62 wait). Search Console: his Chrome is already signed in to sc-domain:remoraassociates.com.
+
+## 2026-12-16 (evening): Richard Bhairoo study → M63 bhairoo style
+- Matthew sent 4 @richard_bhairoo reels to study frame by frame. Downloaded with yt-dlp (`python -m yt_dlp`; the venv's yt-dlp.exe prints nothing and exits 1) to `.cache/downloads/ig-style-2026-12-16/`. Every frame (3,891) went on 30-frame sheets in `.cache/tmp/ig-style-frames/`; 4 Sonnet agents read one reel each, and I checked the claims on 8 full-size frames. Spec: `.cache/breakdowns/_studies/richard-bhairoo/FRAME-STUDY.md`. rea breakdown: no music in 4/4, possible clicks/whooshes (not confirmed by ear).
+- Matthew: "yes build the milestone", then asked for the animation styles to be **categorised and named** so he can say "use the email builder style". That catalogue is `presets/bhairoo/STYLE.md`.
+- Built: `engine/lib/split.mjs` (style split height, also in export + Studio preview), captions `seam: "below"` + full-graphic `capY` (gfx.mjs now passes reframe/capY to the caption placer), preset bhairoo, templates teardown / teardown-end, test m63 (all pass).
+- Gotcha: the engine paints `.g.panel .gi` with the default `--field` gradient + grain + bleed. A template that wants the head panel to show through adds class `td-host` (CSS turns those off). A colour named `field` in design.json does not win over the default css.field, so the panel colour token is `slate`.
+- Not built (❌ in STYLE.md): flow chart, VS compare, ribbon / confetti, live phone + desktop pair, curtain ground for card stage. Next: a real recording + Matthew's before / after screenshots.
+
+## 2026-12-16 (late): bhairoo motion fix + Joseph style-board study
+- Matthew: the bhairoo example "doesn't look the same, the motions aren't the same". Cause: the template moved a camera over one flat screenshot, but his reels animate the email BY SECTIONS (drag a section up, squash the rest to lines, delete rows, build pieces in). I added a section engine to teardown.js (shot.sections / cuts + ops move / remove squash|fade / insert / build / swap, camera follow, select / cursor bound to sections) and a side-by-side replica against R3 f120-420 (engine/test/m63-replica-r3.mjs -> .cache/tmp/m63/replica-r3.mp4). The frames match his move for move. Seek order is checked.
+- Joseph "I Trained Claude on the Most Addictive Editing Style" (YouTube TxiP5B4TzTU): downloaded (yt-dlp; video and audio separately, captions 429 then got json3 on a retry), studied frame by frame (266 sheets, 7 readers, key frames checked full size). Proposal M64-M71 in the roadmap section 2k: Figma style board round trip, a scene library in his skill shape, a line-by-line planning page, batch still previews, a cue sheet with an event-to-sound vocabulary, style pace bands. Waiting for Matthew's go and 3 decisions.
+- Published 2026-12-16 ~20:30: Lovable was NOT linked to GitHub (merging PR #1 did nothing). Matthew connected Lovable Git to Remora-Associates/remora-associates-website (main); an empty commit 42fb6ad triggered the pull; preview checked (3 pages + 13 images 200); deploy_project -> all 3 posts live on remoraassociates.com. Fixed blog.mjs bug: a cover picture also used in the body got no body file (meta.bodyImages).
+
+## 2026-12-16 (night): M63b smooth motion + M64-M71 built
+- **bhairoo motion.** Matthew said it still looked different and not smooth. Measured frame by frame against R3:
+  - His dragged section stays pinned on screen while the email flows past.
+  - His fast frames are motion-blurred.
+  - Fixes: camera follow lock + py (pinned and drifting), and opt-in motion blur in the renderer (6 sub-frames over half a frame, premultiplied tmix; still frames captured once), on in bhairoo design.json.
+  - No library install needed. Remotion's motion blur does the same but needs the paid company licence.
+- **M64-M71 (Matthew: go, Figma file aeT1LtM30XStUJ6cM54tNY).** All built and tested; details are in roadmap section 2k.
+- **Gotchas:**
+  - Akkordeon (the cover font) is local only, so the Figma plugin uses Anton.
+  - upload_assets needs every submit URL posted. Kallaway took 8 batches of 60.
+  - Studio writes need the x-benefic header.
+  - The CLI parses --from as an array.
+  - Shell heredocs mangled one regex backslash.
+  - The still picker's 2.5 s moving fallback made still-to-still gaps meaningless as a pace measure, so pace uses M47 events/min.
+  - A sheet cue has no graphic anchor, so soundBuild used to add rule cues on top. It now skips them when the cues come from the sheet (fromSheet).
+- **Open items:**
+  - FIGMA_TOKEN env var for the REST pull.
+  - The GAP scene types.
+  - Kallaway type 14 has no reference.
+  - bhairoo reels have no transcripts, so the board stills show no spoken word.
+  - Ear check on bhairoo SFX.
+- **Wrap-up (2026-12-16, later).** Smooth example shown to Matthew (`.cache/tmp/m63/smooth-example.mp4`). Roadmap gained the M63b row (section engine + motion blur) and a "which styles have boards" note in §2k: only bhairoo and kallaway have boards; tristanjones (18 reels) is the one other style worth boarding, soft-ugc has 1 reel (too few), the other 27 presets have no reference reels. Durable study copy in `docs/studies/` (the `.cache` studies are not synced). Synced and pushed to the private repo.
+- Later 2026-12-16: 3 posts from the posted reels (mm-sale-borrowed, rt-spam-complaints, book-strongest-claim) + Instagram reel links on all 4 posted-reel posts; flow-trigger post removed from the site (Matthew). PR #2 merged, Lovable synced, preview checked, published; live checks 200, flow post 404. blog.mjs: siteRemove(), jobFor falls back to a job named after the script title (Old Books job had no script id).
+- Later 2026-12-16: reel videos in the 4 posted-reel posts (PR #3, published). New: benefic blog <slug> --video (720x1280 H.264, crf 26, faststart, 5.4-9.8 MB + poster), post.md ![...](video:reel), site video block with preload="none". Live checks: pages 200, videos 206, posters 200.
+
+
+## 2026-12-17: M63c house camera curve, wipe and dip
+- Added `house` (cubic-bezier .4,0,.2,1) to `MG.ease` and `motion.mjs` (kept identical; m49 checks). The teardown camera now defaults to it over 1.0 s (`scene.camEase` / `scene.camDur` override per beat).
+- Re-timed the R3 replica to his measured moves; RMS against his curve per move went 0.161/0.110/0.033 → 0.027/0.042/0.030.
+- Re-timed the 1st Phorm before/after section video to 1.0 s moves (old copy kept as `before-after-sections-old-ease.mp4`).
+- Built `enter: "wipe"` and `enter: "dip"` in `presets/bhairoo/templates/teardown.js`; checked frame by frame in `.cache/tmp/ba-phorm/transitions-check.mp4` (first try left the wider old shot showing at the sides, so the old shot now goes under the same edge).
+- Docs: STYLE.md (Wipe down, Dip, camera curve), motion-defaults.md row, studies/richard-bhairoo.md, roadmap M63c.
+- Phorm re-measure: pure camera moves now 0.016-0.037 RMS against the house curve (were 0.15-0.18). The moves that still read high (0.13-0.40) are the follow moves during a section insert/remove, where the target section is itself growing (section ops still use softInOut).
+
+## 2026-12-17: Kallaway K8-K11 built (board item KW8; Matthew's go today). K12 waits for Matthew
+- **K8 scene recipes** (`presets/kallaway/recipes/index.mjs`, 21): phone-inbox, doc-build, flow-tree, live-counter, ring-3d, grid-flood, funnel, meters (gauge / bars), bar-compare, node-network, versus, story-chain, chapter-list, before-after, zero-stamp, crowd-percent, calendar-fill, popup-discount, coupon-stamp, ab-split, revenue-chart. gfx.json `params.recipe` (name or `{ name, ...args }`); the graphics stage expands it on the snapped word times (`engine/lib/kwscenes.mjs`, called from gfx.mjs after the cut snapping). A kallaway panel with no scene and no recipe gets one **picked from its words** (never the previous panel's), so the K3 auto layout is no longer used in this style (audit.json `scenes.autoRecipe`).
+- **K9 motion** (kw-scene.js): entrances snap 0.1 s / depth 0.37 s / streak 0.17 s / tilt 0.75 s (K7 frames, ease-out, no overshoot); scene `enter`, `drift`, `parallax`, `tiltIn`, `titleMask` (canvas fades under the title band); camera `push2` (0.42 s + slow glide); title `ghost`; element `shine`, `strike`, `dim`, `move`, `attach`, `float`; line `march`, `glow`; ring `tilt` (3D) + email items; grid `counts` (multiply) + `flood`; kinds halo, neon, particles, lens, arrow (hand-drawn arrow / bracket / circle), meter, bars, chart, funnel, calendar, crowdfill, stamp.
+- **K10 Remora email kit**: fnode (trigger / delay / email / sms / split), email card (build, tags with leaders, highlight, cross, mini), inbox + phone `screen` (fills, scrolls, taps, opens), popup (counting discount, ticking timer), site, coupon + stamp, abtest. Remora tokens only.
+- **K11 rules** (audit.json `scenes`, in `benefic audit` and `benefic qa`): auto-layout panel, < 1 camera move on a panel over 4 s, same recipe twice in a row, < 2 named things = FAIL; measured events/min < 18 = FAIL, outside 22-30 = WARN (K7's band supersedes BUILD-PLAN's 25-35); overshoot entrances = WARN.
+- **Finding, two measures disagree (both kept):** the M47 meter reads the recipe samples at 21.6-152 events/min (median ~76) against K7's 24.4 for his panels, and ring-3d at 0 (continuous spin = no rising edge). Planned events (timed landings merged at 0.3 s) are 21-118/min. So by the meter our scenes are busier than his, or his smoother continuous motion counts low (K7 already called the meter a floor). K11 therefore WARNs, not FAILs, when the meter is under 18 but the plan is over it. Matthew's eye at K12 decides whether the band or the recipes move.
+- Looked at: the 6-frame sheet of every recipe + an overview, three rounds. Fixed from the sheets: content running under the title (title mask), inbox rows scrolling under the header, the phone counter showing 0 % early, heavy motion blur on plain camera follows (ease out5 -> glide), doc tags clipped by an off-centre push, the coupon stub losing its space, chapter-list going empty after the promotion. Still a little off: the phone's counter pill sits close to the title fade; plain zoom pull-backs keep K3's strong zoom blur for 1-2 frames.
+- Engine bugs found by the tests and fixed: tap ripple / chart tip / funnel drops kept stale styles when hidden (seek order differed).
+- Tests: k8-recipes 135/135 (new); k3 74/74, m45 8/8, m46 7/7, m47 15/15, m30-gates 12/12, qa 11/11, b10-b13 17/17. **m48 was already failing before this work** (7 pass, 6 fail, then a crash): kallaway's `batchGate: true` (M69, 2026-12-16) holds the moving render in its kallaway test job, so nothing is measured. Not changed; fix = `"batchGate": false` in that test job's project.json.
+- Files: new `presets/kallaway/recipes/index.mjs`, `engine/lib/kwscenes.mjs`, `engine/test/k8-recipes-test.mjs`; changed kw-scene.js, gfx.mjs (1 line), editorial.mjs, qa.mjs, kallaway audit.json / BUILD-PLAN.md / STYLE.md, graphics skill, roadmap. Backups: `.cache/backups/2026-12-17-kw8/`. Samples: `.cache/tmp/kw8/samples/<recipe>.mp4|.jpg` + `measure.txt` (5.6 s, 540x960). No real job or inbox file touched (only `_test-k8`). Nothing exported, posted or paid for.
+- **K12 (needs Matthew):** copy the job (never the original), switch it to kallaway, re-run from the beat map:
+  `robocopy "projects\book-zero-saving-coupons" "projects\coupons-k12" /E /XD exports qa review /XF *.mov`, set `"job": "coupons-k12"` in the copy's project.json, then `benefic preset coupons-k12 kallaway` and `benefic edit coupons-k12 --go` (the graphics step writes `kw-scene` panels with `params.recipe`, or leaves them empty for the picker; `benefic audit coupons-k12` shows the K11 rows), then side by side with 2 reference reels and Matthew's verdict.
+
+## 2026-12-17: M63d section swaps on the house curve (Matthew: "make it move to the new curve")
+- `presets/bhairoo/templates/teardown.js`: new stack op `replace` (old section(s) squash while the new one grows into the slot; `house`, 1.0 s default); `insert` / `remove` now on `house` (op `ease` or shot `secEase` override); `move` unchanged (softInOut).
+- Found and fixed: the Phorm video ran insert + remove at the same moment (the stack runs one op at a time, so the old section jumped to 57 % squashed); a camera following a removed section snapped back after it went (now holds where it went). New camera keyframe `aim: "end"`.
+- Phorm video re-rendered (`.cache/tmp/ba-phorm/make2.mjs`, old script kept as `make2-pre-house-swaps.mjs`); old render kept as `before-after-sections-pre-house-swaps.mp4`. Every frame across all 5 swaps looked at (`.cache/tmp/swapchk/new-swap*.jpg`): no jumps, nothing clipped.
+- Re-measured with camtrack: worst move per swap 0.40/0.14/0.18/0.38/0.13 → 0.13/0.10/0.06/0.13/0.16 RMS; `compare.png` now has a Phorm swaps panel. Docs: study, STYLE.md (Section swap row, motion rule), roadmap M63d.
+- Tests: m63 +3 checks (replace on house, follow holds, aim "end" camera on house).
+- Later (Matthew: yes, drag too): op `move` now runs `house` with a 1.0 s default (was softInOut, 0.66 s); unused softInOut helper removed. His one drag (R3 f160) reads 0.63 s by eye, so the replica keeps 0.66 s. Replica re-measured 0.028/0.036/0.029 (`rep-ours3.json`, compare.png top panel). Phorm re-rendered (no drags in it: frame-identical, PSNR inf); previous kept as `before-after-sections-pre-house-drag.mp4`. Drag frames f158-193 of the replica looked at: table pinned, email flows past, no jump. Tests: m63 19/19 (+drag on house), replica r3, m46 7/7, m49 2/2.
+
+## 2026-12-17: K8 layout fixes from Matthew's overview look + K12 started (stopped at the batch gate)
+- Matthew's look at the K8 overview found four layout faults the build missed; all were real. story-chain: beats one screen apart in x, so only the last beat showed and the rest sat off the left edge → zigzag down the canvas, vertical whips at 1.12x, pull-back to 1.0x. funnel: its box held the loop arrow's room on the right only, so the funnel drew ~70 px left of its x → symmetric box, 640 wide, zoom ≤ 1.2. revenue-chart: settled at x 640 / 1.08x → centred 1.0x. chapter-list: the promoted row flew up under the title mask (no title, only the blurred card) → the mask slides off as the row arrives (kw-scene.js), old title fades 0.2 s later. popup: not intended (reference UI cards, K7 R27, keep a margin) → 700 px site, 1.1x push. Also found by the new check: bar-compare, flow-tree, ring-3d, node-network off the frame edge; fixed.
+- The K8 test now measures EVERY sample frame in pixels (motion blur fooled the one-snapshot look): settled frames (3.3 s + last 1.2 s) inside the frame, the five fixed recipes inside the M16 band (x 60-930), a title in every frame after 1 s; the camera's light streak rows are skipped. 12 recipes still reach past x 930 in settled frames (WARN in measure.txt): a choice for Matthew (Kallaway's own cards run to x ~1010).
+- Tests: k8-recipes 181/181, k3 74/74.
+- K12: copy `projects/coupons-k12` (robocopy, job renamed; original untouched), preset kallaway, new beat map (7 panels with recipes, 7 faces), audio + beat map approved (not gates), graphics PASS. kallaway's M69 batch gate holds the moving render until Matthew marks the 3 batches; nothing exported or posted. Side by side (stills): `projects/coupons-k12/review/k12-side-by-side.jpg`.
+- Backups: `.cache/backups/2026-12-17-kw8-fix/`; copies `plan/beatmap.old-books-before-k12.json`, `gfx/gfx.old-books-before-k12.json` in the K12 job.

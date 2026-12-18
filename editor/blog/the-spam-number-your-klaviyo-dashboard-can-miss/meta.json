@@ -1,0 +1,139 @@
+{
+  "slug": "the-spam-number-your-klaviyo-dashboard-can-miss",
+  "script": "rt-spam-complaints",
+  "title": "The spam number your Klaviyo dashboard can miss",
+  "job": "rt-spam-complaints",
+  "exported": true,
+  "pictures": [
+    {
+      "name": "B01",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\rt-spam-complaints\\gfx\\stills\\B01.png"
+    },
+    {
+      "name": "B02",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\rt-spam-complaints\\gfx\\stills\\B02.png"
+    },
+    {
+      "name": "B03",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\rt-spam-complaints\\gfx\\stills\\B03.png"
+    },
+    {
+      "name": "B04",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\rt-spam-complaints\\gfx\\stills\\B04.png"
+    },
+    {
+      "name": "B05",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\rt-spam-complaints\\gfx\\stills\\B05.png"
+    },
+    {
+      "name": "B06",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\rt-spam-complaints\\gfx\\stills\\B06.png"
+    },
+    {
+      "name": "B07",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\rt-spam-complaints\\gfx\\stills\\B07.png"
+    },
+    {
+      "name": "B08",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\rt-spam-complaints\\gfx\\stills\\B08.png"
+    },
+    {
+      "name": "frame@2.8",
+      "kind": "export frame, graphic B01 panel (\"Your spam complaint rate in Klaviyo probably looks fine and that's exa…\"); frame@2.8full = with the speaker"
+    },
+    {
+      "name": "frame@12.1",
+      "kind": "export frame, graphic B02 panel (\"So a spam complaint is when someone reports spam as opposed to unsubsc…\"); frame@12.1full = with the speaker"
+    },
+    {
+      "name": "frame@25.9",
+      "kind": "export frame, graphic B03 panel (\"recommends staying below a 0.1, but a 0.3 is like the hard ceiling. bu…\"); frame@25.9full = with the speaker"
+    },
+    {
+      "name": "frame@30.9",
+      "kind": "export frame, graphic B04 panel (\"Klaviyo underreports the spam complaint rates.…\"); frame@30.9full = with the speaker"
+    },
+    {
+      "name": "frame@41.2",
+      "kind": "export frame, graphic B05 panel (\"The fix is Google Postmaster Tools is completely free and it shows all…\"); frame@41.2full = with the speaker"
+    },
+    {
+      "name": "frame@48.6",
+      "kind": "export frame, graphic B06 panel (\"Just segment and send to the most engaged list and widen over time.…\"); frame@48.6full = with the speaker"
+    },
+    {
+      "name": "frame@54.9",
+      "kind": "export frame, graphic B07 panel (\"If Klaviyo and Gmail disagree, then the truth is probably somewhere in…\"); frame@54.9full = with the speaker"
+    },
+    {
+      "name": "frame@60.8",
+      "kind": "export frame, graphic B08 panel (\"Google Postmaster Tools for your domain, if you haven't done so alread…\"); frame@60.8full = with the speaker"
+    },
+    {
+      "name": "cover",
+      "kind": "reel cover",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\rt-spam-complaints\\exports\\rt-spam-complaints-shorts-cover.jpg"
+    }
+  ],
+  "state": "live",
+  "created": "2026-12-16T21:03:24.258Z",
+  "pr": "https://github.com/Remora-Associates/remora-associates-website/pull/2",
+  "updated": "2026-12-16T22:01:30.177Z",
+  "keyword": "gmail spam complaint rate",
+  "cover": "frame@25.9",
+  "words": 680,
+  "check": {
+    "ok": true,
+    "fails": 0,
+    "warns": 2
+  },
+  "bodyImages": [
+    "frame@25.9",
+    "frame@41.2",
+    "frame@48.6"
+  ],
+  "images": [
+    "frame@25.9",
+    "frame@41.2",
+    "frame@48.6"
+  ],
+  "imagesMade": [
+    {
+      "f": "card.jpg",
+      "kb": 31
+    },
+    {
+      "f": "hero.jpg",
+      "kb": 50
+    },
+    {
+      "f": "frame_25_9.jpg",
+      "kb": 47
+    },
+    {
+      "f": "frame_41_2.jpg",
+      "kb": 56
+    },
+    {
+      "f": "frame_48_6.jpg",
+      "kb": 50
+    }
+  ],
+  "stamps": {
+    "live": "2026-12-16T21:17:18.307Z"
+  },
+  "video": {
+    "mb": 5.6,
+    "crf": 26,
+    "posterKb": 54,
+    "from": "projects\\rt-spam-complaints\\exports\\rt-spam-complaints-shorts.mp4"
+  }
+}

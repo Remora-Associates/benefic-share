@@ -42,6 +42,13 @@ const HELP = `Benefic: Claude-driven video editor
   benefic services               M27: optional cloud services (all off by default; keys only from environment variables)
       --on <id> / --off <id>     switch one (elevenlabs, assemblyai, groq, pexels)
   benefic frames <video|job>     M27: contact sheets within a fixed budget (<= 2 fps, <= 100 frames, 20 a sheet, times burnt in)
+  benefic motion <video|job|folder>  M47 motion meter: cuts, pops, dead stops, hard starts, stepping, stills, tails,
+                                 events + camera moves a minute → motion.json + strip PNG; --range a-b --crop x,y,w,h --out <dir>;
+                                 M49 --track x,y,w,h --range a-b: follow one moving element, fit the measured eases
+  benefic blog [<script|slug>]     M54-M57: RUBRIC script / finished reel -> blog post for remoraassociates.com
+      --prep  --build  --check  --images  --video  --notes  --done <n> [--note txt]  --approve  --pr [--dry] [--no-check]   (--list = all)
+  benefic replica <ref> --range a-b --job <job> --beat <id>  M50: our beat rendered at the reference's fps vs the
+                                 reference: timing error per move (limit 80 ms), pixel mismatch, side-by-side sheet; rounds ≤ 5
       --section 1:02-1:10  only a range   --max N  frame cap (default 100)   --tile 320  tile width
   benefic styles [<job>]         M28: every whole-edit style (cards + 8 s samples); with a job: its recommendation
       --suggest      redo the engine's draft   --recommend a,b --why "reason a | reason b"   Claude's own pick
@@ -63,6 +70,8 @@ const HELP = `Benefic: Claude-driven video editor
   benefic sort                   M33: what waits in inbox/_drop (camera files + mic WAVs, any mix) and the sort sessions
       --new [--all] [--name x]   a session: intake + fast transcript + match to the RUBRIC scripts → sort-report.md
   benefic sort <session>         match again (scripts changed, or picks made in the Studio Sort tab)
+  benefic sort tidy [--dry-run]  move already-sorted files (+ .aup3/.modd/XML) out of _drop → inbox/_sorted/<job|session>
+                                 (--apply does this itself; --keep-drop skips it)
       --apply [--only a,b] [--prep] [--no-mark]   one inbox job per script (pieces cut by stream copy + script.txt),
                                  the scripts marked Recorded in RUBRIC Scripts; --prep starts intake + transcript on each
   benefic doctor                 check tools (and which milestone needs each)
@@ -148,8 +157,15 @@ const HELP = `Benefic: Claude-driven video editor
   benefic trial <job>           M40 trial reels: --styles a,b,c → 3 versions of the approved cut, one style each (own export + social)
   benefic retro <name>          M38 retro archive footage: --script f.txt → --search → --survey → --frames → --cut --pick 1A,2B
                                  (archive.org public-domain films; 9:16 rough cut, clean clips, shot list + licences)
+  benefic breakdown <video|url|folder>  M44 rea-video shot-by-shot breakdown, offline: SHOTLIST.md + VIDEO.md + report under
+                                 .cache/breakdowns/<id>/; --job <job> links it; folder + --style <name> = lighting/camera/SFX block
+                                 in STYLE.md; --force redo; --vlm --yes-spend = paid vision model (asks first)
   benefic social <job|mp4>      Instagram/TikTok upload copy beside the export (1080x1920 H.264 RF 22, same fps constant,
-                                 AAC 160k stereo, web optimized; checked). Every export makes one; --no-social skips it
+                                 AAC 160k stereo, web optimized; checked). Every export makes one; --no-social skips it.
+                                 B13: + <name>-post.md (caption draft, cover frame, posting checklist) + <name>-cover.jpg
+  benefic posted <job> --views N B13: a posted reel's numbers (--hold3 % --hold5 % --ret50 % --shares N --saves N --follows N
+                                 --conversions N) vs the brain's analytics rules + your earlier reels -> one PROPOSED rule
+                                 change in review/rule-proposals.md (never applied; review/posted.json keeps the history)
   benefic deliver <job> [opts]   M26: from the finished export + the sound stems: with-music master, without-music master
                                  (voice + SFX, -14 LUFS), phone copy under 30 MB -> exports/deliver/, deliver-report.md
       --video <mp4>  which export (default: the newest exports/<job>-*.mp4)   --phone-mb N   size cap (default 30)
@@ -178,11 +194,14 @@ function parseArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a.startsWith('--')) {
-      const k = a.slice(2);
-      if (k === 'jobs') flags.jobs = Number(argv[++i]);
-      else if (k === 'from') (flags.from = flags.from || []).push(argv[++i]);
-      else if (['engine', 'model', 'language', 'device', 'batch', 'note', 'port', 'target', 'only', 'video', 'file', 'rule', 'preset', 'section', 'label', 'compare', 'check', 'done', 'music', 'gates', 'exports', 'as', 'cookies', 'max-height', 'name', 'script', 'import-hf', 'from', 'make', 'format', 'reframe', 'style', 'motus', 'engines', 'use', 'next', 'default', 'enable', 'disable', 'slots', 'to', 'phone-mb', 'crf', 'link', 'version', 'stage', 'on', 'off', 'max', 'tile', 'mix', 'recommend', 'why', 'kit', 'dir', 'site', 'beat', 'query', 'pick', 'drop', 'n', 'job', 'kind', 'still', 'look', 'line', 'film', 'collections', 'crop', 'archive-frames', 'styles', 'glossary', 'add', 'platform'].includes(k)) flags[k] = argv[++i];
-      else flags[k] = true;
+      // BE1 #40: --x=y works (--preset=warm was ignored), and a value flag never takes the next flag as its value
+      // (--check --json made "--json" the check value); with no value it reads true
+      const eq = a.indexOf('='), k = eq > 2 ? a.slice(2, eq) : a.slice(2);
+      const val = () => (eq > 2 ? a.slice(eq + 1) : argv[i + 1] != null && !argv[i + 1].startsWith('--') ? argv[++i] : true);
+      if (k === 'jobs') flags.jobs = Number(val());
+      else if (k === 'from') { const v = val(); if (v !== true) (flags.from = flags.from || []).push(v); }
+      else if (['engine', 'model', 'language', 'device', 'batch', 'note', 'port', 'target', 'only', 'video', 'file', 'rule', 'preset', 'section', 'label', 'compare', 'check', 'done', 'music', 'gates', 'exports', 'as', 'cookies', 'max-height', 'name', 'script', 'import-hf', 'from', 'make', 'format', 'reframe', 'style', 'motus', 'engines', 'use', 'next', 'default', 'enable', 'disable', 'slots', 'to', 'phone-mb', 'crf', 'link', 'version', 'stage', 'on', 'off', 'max', 'tile', 'mix', 'recommend', 'why', 'kit', 'dir', 'site', 'beat', 'query', 'pick', 'drop', 'n', 'job', 'kind', 'still', 'look', 'line', 'film', 'collections', 'crop', 'archive-frames', 'styles', 'glossary', 'add', 'platform', 'views', 'hold3', 'hold5', 'ret50', 'shares', 'saves', 'follows', 'conversions', 'range', 'out', 'track', 'axis', 'rounds', 'ref', 'limit', 'mask', 'media', 'offset-limit', 'done'].includes(k)) flags[k] = val();
+      else flags[k] = eq > 2 ? a.slice(eq + 1) : true;
     } else pos.push(a);
   }
   return { pos, flags };
@@ -409,8 +428,17 @@ async function mainInner() {
       let src = pos[1];
       if (!/\.mp4$/i.test(src)) { const d = path.join((await import('../lib/project.mjs')).projectDir(src), 'exports'); const c = fs.existsSync(d) ? fs.readdirSync(d).filter((n) => /\.mp4$/i.test(n) && !/-social\.mp4$/i.test(n)).map((n) => path.join(d, n)).sort((a, b) => fs.statSync(b).mtimeMs - fs.statSync(a).mtimeMs) : []; if (!c.length) throw new BeneficError(`No export in ${d}`, `benefic export ${src} first`); src = c[0]; }
       const r = await socialCopy(src, { crf: flags.crf ? Number(flags.crf) : undefined });
-      out([`${r.pass ? 'PASS' : 'NEEDS A LOOK'}: ${r.file}  ${r.info.mb.toFixed(1)} MB (export ${r.info.masterMb.toFixed(1)} MB)`, ...r.checks.map((c) => `  ${c.ok ? 'ok  ' : 'FAIL'} ${c.name}: ${c.got}`)].join(String.fromCharCode(10)), r);
+      try { r.post = await (await import('../lib/postkit.mjs')).postKit(r.file, { job: /\.mp4$/i.test(pos[1]) ? undefined : pos[1] }); } catch (e) { r.post = { error: e.message }; }   // B13 post kit
+      out([`${r.pass ? 'PASS' : 'NEEDS A LOOK'}: ${r.file}  ${r.info.mb.toFixed(1)} MB (export ${r.info.masterMb.toFixed(1)} MB)`, ...r.checks.map((c) => `  ${c.ok ? 'ok  ' : 'FAIL'} ${c.name}: ${c.got}`), r.post?.file ? `Post kit: ${r.post.file}` : `Post kit not made: ${r.post?.error}`].join(String.fromCharCode(10)), r);
       if (!r.pass) process.exitCode = 1;
+      break;
+    }
+    case 'posted': {   // B13: a posted reel's numbers -> a proposed rule change (never applied)
+      if (!pos[1]) throw new BeneficError('Missing job name', 'benefic posted <job> --views N [--hold3 %] [--hold5 %] [--ret50 %] [--shares N] [--saves N] [--follows N] [--conversions N]');
+      const num = (k) => (flags[k] == null || flags[k] === true ? null : Number(String(flags[k]).replace(/[,%]/g, '')));
+      const nums = Object.fromEntries(['views', 'hold3', 'hold5', 'ret50', 'shares', 'saves', 'follows', 'conversions'].map((k) => [k, num(k)]));
+      const r = await (await import('../lib/posted.mjs')).postedJob(pos[1], nums);
+      out([`${r.verdict.toUpperCase()}: ${pos[1]}`, ...r.lines.map((l) => `  ${l}`), `Proposed (confidence ${r.proposal.conf}; ${r.proposal.brain}): ${r.proposal.change}`, ...(r.proposal.note ? [`  ${r.proposal.note}`] : []), `Not applied. Written to ${r.file}${r.note ? ` + Studio note ${r.note}` : ""}`].join(String.fromCharCode(10)), r);
       break;
     }
     case 'deliver': {   // M26: with- and without-music masters + a phone copy (< 30 MB) from the finished export and the sound stems
@@ -423,6 +451,11 @@ async function mainInner() {
       break;
     }
     case 'gfx': {
+      if (flags.batches && pos[1]) {   // M69: benefic gfx <job> --batches [ok|note|pending <id|all> ["note text"]]
+        const BT = await import('../lib/batches.mjs'), [verb, id, ...rest] = pos.slice(2);
+        const B = verb ? await BT.setBatch(pos[1], id || 'all', verb, rest.join(' ')) : await readJSON(path.join(ROOT, 'projects', pos[1], 'gfx', 'batches.json'));
+        out(B ? BT.formatBatches(B) : `No batches yet: run benefic gfx ${pos[1]}`, B || {}); break;
+      }
       if (flags['import-hf']) {   // M16: benefic gfx --import-hf <block> [--as name] [--from dir] [--force] [--allow-net]
         await (await import('../lib/engines.mjs')).needTool('hyperframes', 'benefic gfx --import-hf');
         const { importBlock } = await import('../lib/hfimport.mjs');
@@ -463,6 +496,11 @@ async function mainInner() {
     case 'sound': {
       if (flags.roles) { const r = await soundRoles(); out(r.map((x) => `${x.role.padEnd(10)} ${String(x.count).padStart(3)}  ${x.about}`).join(String.fromCharCode(10)), r); break; }
       if (!pos[1]) throw new BeneficError('Missing job name', 'benefic sound <job> --suggest');
+      if (flags.sheet) {   // M70: the readable cue sheet (sound/cue_sheet.md) and --sheet apply → sound/cues.json
+        const CS = await import('../lib/cuesheet.mjs');
+        if (pos[2] === 'apply') { const r = await CS.applySheet(pos[1]); out(`${r.cues} cue(s) from the sheet → sound/cues.json${r.kept ? ` (+ ${r.kept} of your own kept)` : ''}${r.unknown.length ? `; unknown sound names (not applied): ${r.unknown.join(', ')}` : ''}. Next: benefic sound ${pos[1]}`, r); break; }
+        const r = await CS.writeSheet(pos[1]); out(`${r.rows} row(s) → ${r.file} (edit the Sound column, then benefic sound ${pos[1]} --sheet apply)`, r); break;
+      }
       if (flags.suggest || flags.replan) {
         const r = await soundSuggest(pos[1], { replan: !!flags.replan });
         out([r.kept ? `Cues already planned (${r.cues}): ${r.file}  (--replan to redo the rule cues)` : `${r.cues} SFX cue(s) -> ${r.file}${r.reveal ? ` (reveal: ${r.reveal})` : ''}`, ...(r.dropped || []).map((d) => `  dropped: ${d}`),
@@ -777,6 +815,21 @@ async function mainInner() {
       out(SZ.formatZones(r, pos[1]), r); if (r.issues?.length) process.exitCode = 1;
       break;
     }
+    case 'breakdown': {   // M44: rea-video shot-by-shot breakdowns (engine/lib/breakdown.mjs)
+      if (!pos[1]) throw new BeneficError('Missing video', 'benefic breakdown <video|url|folder> [--job <job>] [--style <name>] [--force] [--vlm --yes-spend]');
+      const BD = await import('../lib/breakdown.mjs'), NLb = String.fromCharCode(10);
+      const o = { job: flags.job && flags.job !== true ? flags.job : null, vlm: !!flags.vlm, yesSpend: !!flags['yes-spend'], force: !!flags.force, cookies: flags.cookies && flags.cookies !== true ? flags.cookies : null };
+      const isDir = fs.existsSync(pos[1]) && fs.statSync(pos[1]).isDirectory();
+      if (isDir || (flags.style && flags.style !== true)) {
+        if (!flags.style || flags.style === true) throw new BeneficError('A folder needs --style <name>', 'benefic breakdown <folder> --style <name> (or give one video)');
+        const r = await BD.breakdownStudy(pos[1], flags.style, { ...o, max: flags.max ? Number(flags.max) : 12 });
+        out([`${r.reels.length} reels broken down: ${r.reels.map((x) => `${x.name} (${x.shots} shots)`).join(', ')}`, `rea block → ${path.relative(ROOT, r.md)}${r.inPreset ? '' : ` (no preset "${r.style}" yet: run benefic style ${r.style} --from <folder> first to put it in STYLE.md)`}`, ...r.study.rules.map((x) => `  ${x}`), 'NEEDS A LOOK: check the rules against the storyboards before the user confirms them.'].join(NLb), r);
+        break;
+      }
+      const r = await BD.breakdownOne(pos[1], o);
+      out([`${r.shots} shots (${r.list.cutsPerMin} cuts/min)${r.cached ? ', cached' : ''} → ${path.relative(ROOT, r.dir)}`, `  ${path.relative(ROOT, r.shotlist)} · VIDEO.md · report.html · storyboard.jpg`, ...(r.linked ? [`  linked: ${path.relative(ROOT, r.linked)}`] : []), (() => { const S = BD.reaStudy([{ name: r.id, list: r.list, map: r.map }]); return `  look (per shot): light ${S.light[0]?.k || '-'}; mostly ${S.shotSizes[0]?.k || '-'}; camera ${S.camera[0]?.k || '-'}`; })(), `  sound: music ${r.map.music.present ? 'yes' : 'no'}${r.map.music.bpm ? ` ${r.map.music.bpm} BPM` : ''}, ${r.map.sfx.length} SFX candidates; captions ${r.map.captions.srt || 'none'}`].join(NLb), r);
+      break;
+    }
     case 'glossary': {   // M41: names spelled right: terms, mishearings in the words, caption spelling
       if (!pos[1]) throw new BeneficError('Missing job name', 'benefic glossary <job> [--add "Term = misheard, misheard"] [--fix]');
       const G = await import('../lib/glossary.mjs');
@@ -843,9 +896,15 @@ async function mainInner() {
           r.files.some((f) => !f.sorted) ? 'Next: benefic sort --new' : ''].filter(Boolean).join('\n'), r);
         break;
       }
+      if (flags.tidy || pos[1] === 'tidy') {   // move sorted files out of inbox/_drop into inbox/_sorted/<job|session>
+        const r = await S.sortTidy({ only: pos[1] && pos[1] !== 'tidy' ? pos[1] : null, dryRun: !!flags['dry-run'] });
+        out([`${r.dryRun ? 'Would move' : 'Moved'} ${r.moves.length} file(s) out of _drop:`, ...r.moves.map((m) => `  ${m.from} → ${m.to}`), ...r.left.map((s) => `  left: ${s}`)].join('\n'), r);
+        break;
+      }
       if (flags.apply) {
-        const r = await S.sortApply(pos[1], { only: flags.only, prep: !!flags.prep, noMark: !!flags['no-mark'] });
+        const r = await S.sortApply(pos[1], { only: flags.only, prep: !!flags.prep, noMark: !!flags['no-mark'], keepDrop: !!flags['keep-drop'] });
         out([...r.jobs.map((j) => `  ${j.script} → inbox\\${j.job} (${j.files.length} file(s) + script.txt)`),
+          ...(r.tidy ? [`Moved ${r.tidy.moves.length} file(s) out of _drop → inbox\\_sorted`, ...r.tidy.left.map((s) => `  left in _drop: ${s}`)] : []),
           r.marked.via === 'skipped' ? 'RUBRIC Scripts not changed (--no-mark)' : `Marked Recorded in RUBRIC Scripts (${r.marked.via === 'app' ? 'through the app' : 'state.json'}): ${r.marked.ids.join(', ')}`,
           `Next: benefic edit <job> for each${flags.prep ? ' (prep started in the background)' : ''}`].join('\n'), r);
         break;
@@ -887,6 +946,53 @@ async function mainInner() {
       const { frames } = await import('../lib/frames.mjs');
       const r = await frames(pos[1], { section: flags.section, max: flags.max ? Number(flags.max) : 100, tile: flags.tile ? Number(flags.tile) : 320 });
       out(`${r.frames} frames at ${r.fps} fps from ${r.from.toFixed(1)}-${r.to.toFixed(1)} s → ${r.sheets.length} sheet(s):\n${r.sheets.map((s) => '  ' + s).join('\n')}`, r);
+      break;
+    }
+    case 'motion': {   // M47: the motion meter (engine/lib/motion.mjs); M49 --track: ease fit of one moving element
+      if (!pos[1]) throw new BeneficError('Missing video, job or folder', 'benefic motion <video|job|folder> [--range a-b] [--crop x,y,w,h] [--out <dir>] [--beat B03]');
+      const M = await import('../lib/motion.mjs'), NLm = String.fromCharCode(10), outDir = flags.out && flags.out !== true ? path.resolve(flags.out) : null;
+      const range = M.parseRange(flags.range), crop = flags.crop && flags.crop !== true ? flags.crop : null;
+      if (flags.track) {
+        const r = await M.trackFit(pos[1], { range, crop: crop || (flags.track !== true ? flags.track : null), outDir, axis: flags.axis && flags.axis !== true ? flags.axis : null });
+        out(M.formatTrack(r), r); break;
+      }
+      const isDir = fs.existsSync(pos[1]) && fs.statSync(pos[1]).isDirectory();
+      if (isDir) { const r = await M.motionFolder(pos[1], { outDir, range, crop }); out([`${r.rows.length} videos → ${r.outDir}`, r.md].join(NLm), { outDir: r.outDir, rows: r.rows.map((x) => ({ file: x.file, json: x.json, strip: x.strip, summary: x.summary })) }); break; }
+      if (fs.existsSync(pos[1])) { const r = await M.motionVideo(pos[1], { range, crop, outDir }); out(M.formatMotion(r), r); break; }
+      const r = await M.motionJob(pos[1], { outDir, crop, beats: flags.beat && flags.beat !== true ? String(flags.beat).split(',') : null });
+      out([`${r.job}: ${r.beats.length} graphic beats of ${path.relative(ROOT, r.video)} (graphics field)`, ...r.beats.map((b) => `${b.beat} ${M.formatMotion(b)}`)].join(NLm), { job: r.job, beats: r.beats.map((b) => ({ beat: b.beat, json: b.json, strip: b.strip, summary: b.summary })) });
+      break;
+    }
+    case 'blog': {   // M54-M57 + M60 local: RUBRIC scripts / finished reels -> blog posts on remoraassociates.com (engine/lib/blog.mjs)
+      const BL = await import('../lib/blog.mjs'), NLb = String.fromCharCode(10);
+      if (flags.list || !pos[1]) { const L = await BL.list(); out(L.length ? L.map((m) => `${m.slug.padEnd(44)} ${String(m.state).padEnd(9)} ${m.check ? (m.check.ok ? 'checks ok' : `${m.check.fails} FAIL`) : 'no draft '}  ${m.words ? m.words + ' w' : ''}${m.openNotes ? `  ${m.openNotes} open note(s)` : ''}${m.pr ? `  ${m.pr}` : ''}`).join(NLb) : 'No blog posts yet: benefic blog <script-id> --prep', L); break; }
+      if (flags.prep) { const r = await BL.prep(pos[1], { force: !!flags.force }); out(`blog/${r.slug}/source.md written (${r.transcript ? (r.exported ? 'from the exported reel' : 'from the cut, not exported') : 'script only'}; ${r.pictures} picture(s)). Next: write blog/${r.slug}/post.md (skill .claude/skills/blog), then benefic blog ${r.slug} --build`, r); break; }
+      const slug = await BL.resolveSlug(pos[1]); if (!slug) throw new BeneficError(`No blog post for "${pos[1]}"`, `benefic blog ${pos[1]} --prep`);
+      if (flags.check) { const c = await BL.checkPost(slug); out([`${slug}: ${c.ok ? 'PASS' : 'FAIL'} (${c.words} words)`, ...c.results.map((r) => `  ${r.level.padEnd(4)} [${r.id}] ${r.msg}`)].join(NLb), { ok: c.ok, words: c.words, results: c.results }); if (!c.ok) process.exitCode = 1; break; }
+      if (flags.build) { const r = await BL.build(slug), c = r.check; out([`blog/${slug}/post.json + preview.html + check.md: ${c.ok ? 'PASS' : 'FAIL'} (${c.words} words)`, ...c.results.map((x) => `  ${x.level.padEnd(4)} [${x.id}] ${x.msg}`)].join(NLb), { ok: c.ok, words: c.words, results: c.results }); if (!c.ok) process.exitCode = 1; break; }
+      if (flags.video) { const r = await BL.video(slug); out(`  video/reel.mp4  ${r.mb} MB (crf ${r.crf}) · poster ${r.posterKb} KB`, r); break; }
+      if (flags.images) { const r = await BL.images(slug); out(r.made.map((m) => `  images/${m.f}  ${m.kb} KB`).join(NLb), r); break; }
+      if (flags.notes) { const n = await BL.loadNotes(slug); const o = n.notes.filter((x) => !x.done); out(o.length ? o.map((x) => `#${x.id}${x.block ? ` [block ${x.block}${x.quote ? `: "${x.quote}"` : ''}]` : ''} ${x.text}`).join(NLb) : `${slug}: no open notes`, o); break; }
+      if (flags.done) { const x = await BL.doneNote(slug, flags.done, typeof flags.note === 'string' ? flags.note : ''); out(`note #${x.id} done`, x); break; }
+      if (flags.approve) { const m = await BL.setState(slug, 'approved'); out(`${slug} approved`, m); break; }
+      if (flags.pr) { const more = []; for (const x of pos.slice(2)) { const sx = await BL.resolveSlug(x); if (!sx) throw new BeneficError(`No blog post for "${x}"`, `benefic blog ${x} --prep`); more.push(sx); } const r = await BL.openPr([slug, ...more], { dry: !!flags.dry, check: !flags['no-check'] }); out(r.dry ? `branch ${r.branch} committed locally (${r.tests}); not pushed (--dry)` : `Draft PR: ${r.pr} (${r.tests}). Merging it publishes the post.`, r); break; }
+      throw new BeneficError('What should blog do?', 'benefic help blog');
+    }
+    case 'boards': {   // M64-M67 style boards (engine/lib/boards.mjs)
+      if (!pos[1]) throw new BeneficError('Missing style', 'benefic boards <style> --stills | --library | --figma | --pull');
+      const BD = await import('../lib/boards.mjs');
+      if (flags.stills) { const r = await BD.sceneStills(pos[1], { force: !!flags.force, only: flags.only && flags.only !== true ? String(flags.only).split(',') : null }); out(BD.formatStills(r), r); break; }
+      if (flags.library) { const r = await BD.sceneLibrary(pos[1], { force: !!flags.force }); out(`${r.style}: ${r.made.length} scene folders → presets/${r.style}/scenes/ (INDEX.md)${r.gaps.length ? `; not buildable yet: ${r.gaps.join(', ')}` : ''}`, r); break; }
+      if (flags.pace) { const r = await BD.paceFromReferences(pos[1]); const P = r.pace; out([`${r.style}: speaker-alone share band ${Math.round(P.arollShare[0] * 100)}-${Math.round(P.arollShare[1] * 100)} % (median ${Math.round(P.medians.arollShare * 100)} %), motion ${P.eventsPerMin[0]}-${P.eventsPerMin[1]} events/min (median ${P.medians.eventsPerMin}) → presets/${r.style}/audit.json pace`, ...P.reels.map((x) => `  ${x.ref}: ${Math.round(x.arollShare * 100)} % speaker alone, ${x.eventsPerMin} events/min`)].join(String.fromCharCode(10)), r); break; }
+      if (flags.pull) { const r = await BD.pullBoard(pos[1], { from: [flags.from].flat().find((x) => typeof x === 'string') || null, apply: !!flags.apply }); out(BD.formatPull(r), r); break; }
+      throw new BeneficError('What should boards do?', 'benefic help boards');
+    }
+    case 'replica': {   // M50: replica check of one beat against a reference clip (engine/lib/replica.mjs)
+      if (!pos[1]) throw new BeneficError('Missing reference video', 'benefic replica <ref.mp4> --range a-b [--crop x,y,w,h] --job <job> --beat <id> [--limit 80] [--reset]');
+      const RP = await import('../lib/replica.mjs'), M = await import('../lib/motion.mjs');
+      const r = await RP.replica(pos[1], { range: M.parseRange(flags.range), crop: flags.crop && flags.crop !== true ? flags.crop : null, job: flags.job, beat: flags.beat, limitMs: flags.limit ? Number(flags.limit) : 80, maxRounds: flags.rounds ? Number(flags.rounds) : 5, reset: !!flags.reset,
+        mask: flags.mask && flags.mask !== true ? flags.mask : null, media: flags.media === 'keep' ? 'keep' : 'auto', judgeOffset: !flags['offset-free'], offsetLimitMs: flags['offset-limit'] ? Number(flags['offset-limit']) : 80 });
+      out(RP.formatReplica(r), r); if (!r.pass) process.exitCode = 1;
       break;
     }
     case 'approve': {

@@ -1,0 +1,304 @@
+{
+  "duration": 38.8,
+  "cutsPerMin": 12.4,
+  "medianShot": 3,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 3,
+      "dur": 3,
+      "transition": "start",
+      "shotSize": null,
+      "subject": null,
+      "position": null,
+      "camera": null,
+      "light": null,
+      "textOnScreen": [
+        "Video Script",
+        "AVA",
+        "VideoScript",
+        "is the",
+        "Ultimate Scriptwriting Format",
+        "for"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "This is the ultimate script writing format for short form video.",
+      "made": {
+        "guess": "code_render",
+        "as": "graphic/card",
+        "p": 0.37,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 3,
+      "end": 5.72,
+      "dur": 2.72,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "Video Script",
+        "Hook",
+        "Lock-inzone",
+        "you",
+        "the Hook,."
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "First you start with the hook, then you go into the lock-in zone.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.41,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 5.72,
+      "end": 9.64,
+      "dur": 3.92,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "hard light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "underrated",
+        "2to 3",
+        "sentences",
+        "right",
+        "after"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Very underrated two to three sentences that come right after the hook that nobody talks about.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.69,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 9.64,
+      "end": 19.4,
+      "dur": 9.76,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "Hook",
+        "Lock-inzone",
+        "Bodyblock1",
+        "Body block1",
+        "Lock-in zone"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Then you've got body block one, re-hook one, body block two, re-hook two, optional body block three, optional closing, and a CTA with an aligned lead magnet.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.55,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 19.4,
+      "end": 21.6,
+      "dur": 2.2,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, push-in",
+      "light": "hard light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "don't know",
+        "write",
+        "just",
+        "this.",
+        "It"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "If you don't know how to write scripts, just follow this.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.62,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 21.6,
+      "end": 29.6,
+      "dur": 8,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed, pull-out",
+      "light": "medium-soft, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITM",
+        "KITH",
+        "Lock-inzone",
+        "Bodyblock1",
+        "Vie",
+        "Views"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "It works for every niche, every type of content. It'll get you views, followers, and leads. I've literally done billions of views myself on this one script writing structure alone.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.57,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 29.6,
+      "end": 32.24,
+      "dur": 2.64,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "\"Scripts'",
+        "will",
+        "even",
+        "comment",
+        "tactical"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "Now to help you with this even more, comment scripts and I will send you",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.63,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 32.24,
+      "end": 36.12,
+      "dur": 3.88,
+      "transition": "wipe",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "tactical",
+        "doc",
+        "down",
+        "to5",
+        "things"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "a tactical doc breaking down the three to five things for each of those sections",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.48,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 36.12,
+      "end": 38.8,
+      "dur": 2.68,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "you must do",
+        "scripts",
+        "hold",
+        "attention",
+        "better."
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "you must do in your scripts to hold attention way better.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.68,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    }
+  ],
+  "transcript": "DfzlY0XMeeN.transcript.json"
+}

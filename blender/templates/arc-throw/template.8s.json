@@ -31,7 +31,8 @@
     "centre_y_px": 360,
     "line_gap_px": 18,
     "colour": [243, 234, 213],
-    "in_start_s": 0.10, "out_start_s": 7.15, "stagger_s": 0.08, "dur_s": 0.5,
+    "in_start_comment": "2026-12-13 image-from-frame-1 rule: was 0.10; negative so the first word is already ~3/4 faded in on frame 1",
+    "in_start_s": -0.2, "out_start_s": 7.15, "stagger_s": 0.08, "dur_s": 0.5,
     "blur_px": 14, "rise_px": 26
   },
   "render": { "eevee_samples": 64, "motion_blur_shutter": 0.5 }

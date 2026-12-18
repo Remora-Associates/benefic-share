@@ -121,8 +121,10 @@ def cmd_eyesheet(a):
         grp = want[c0:c0 + 40]
         sel = "+".join(f"eq(n\\,{n})" for n in grp)
         raw = subprocess.run([a.ffmpeg, "-v", "error", "-nostdin", "-i", a.video, "-vf", f"select='{sel}'" + (f",{vf}" if vf else ""), "-fps_mode", "passthrough",
-                              "-pix_fmt", "rgb24", "-f", "rawvideo", "-"], capture_output=True).stdout
-        fr = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
+                              "-pix_fmt", "rgb24", "-f", "rawvideo", "-"], capture_output=True)
+        if raw.returncode != 0:   # BE1 low: an ffmpeg failure was ignored (blank / missing tiles, no error)
+            sys.exit(f"eyesheet: ffmpeg failed ({raw.returncode}): {raw.stderr.decode('utf-8', 'replace').strip()[-300:]}")
+        fr = np.frombuffer(raw.stdout, np.uint8)[: (len(raw.stdout) // (H * W * 3)) * H * W * 3].reshape(-1, H, W, 3)
         for n, im in zip(grp, fr): img[n] = im
     TW, TH, cols = 200, 64, 8
     sheet = Image.new("RGB", (cols * (TW + 2), ((len(tiles) + cols - 1) // cols) * (TH + 2)), (40, 40, 40))

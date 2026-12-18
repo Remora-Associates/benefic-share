@@ -1,0 +1,424 @@
+{
+  "style": "kallaway",
+  "ref": "ref-6",
+  "src": "presets/kallaway/reference/ref-6.mp4",
+  "duration": 102.37,
+  "fps": 30,
+  "crop": [
+    0,
+    0,
+    1,
+    0.63
+  ],
+  "key": "12919754-1796332632996-{\"crop\":[0,0,1,0.63],\"hold\":0.4,\"diff\":7,\"stable\":2.2,\"every\":2.5,\"minGap\":0.5,\"_about\":\"M64 scene stills: the area measured for scene changes = title + graphics canvas, above the captions (y ~0.66) and the speaker panel.\"}",
+  "scenes": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "t": 0.2,
+      "word": "true",
+      "why": "first",
+      "diff": 0
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "t": 2.7,
+      "word": "of",
+      "why": "moving",
+      "diff": 16.9
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "t": 3.2,
+      "word": "five",
+      "why": "new look",
+      "diff": 7.3
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "t": 5.7,
+      "word": "attention",
+      "why": "moving",
+      "diff": 34.2
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "t": 8.2,
+      "word": "hijack",
+      "why": "moving",
+      "diff": 41
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "t": 10.233,
+      "word": "one",
+      "why": "new look",
+      "diff": 21.4
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "t": 12.733,
+      "word": "an",
+      "why": "moving",
+      "diff": 15.9
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "t": 14.033,
+      "word": "result",
+      "why": "new look",
+      "diff": 7
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "t": 17.6,
+      "word": "here's",
+      "why": "moving",
+      "diff": 14.4
+    },
+    {
+      "n": 10,
+      "file": "10.png",
+      "t": 18.367,
+      "word": "60",
+      "why": "new look",
+      "diff": 13.4
+    },
+    {
+      "n": 11,
+      "file": "11.png",
+      "t": 20.467,
+      "word": "minutes.",
+      "why": "new look",
+      "diff": 13.8
+    },
+    {
+      "n": 12,
+      "file": "12.png",
+      "t": 22.967,
+      "word": "two",
+      "why": "moving",
+      "diff": 22.7
+    },
+    {
+      "n": 13,
+      "file": "13.png",
+      "t": 24.133,
+      "word": "specific",
+      "why": "new look",
+      "diff": 11.3
+    },
+    {
+      "n": 14,
+      "file": "14.png",
+      "t": 26.633,
+      "word": "specific",
+      "why": "moving",
+      "diff": 36.1
+    },
+    {
+      "n": 15,
+      "file": "15.png",
+      "t": 29.133,
+      "word": "example",
+      "why": "moving",
+      "diff": 30.5
+    },
+    {
+      "n": 16,
+      "file": "16.png",
+      "t": 30.7,
+      "word": "thousand",
+      "why": "new look",
+      "diff": 12.5
+    },
+    {
+      "n": 17,
+      "file": "17.png",
+      "t": 33.2,
+      "word": "exactly",
+      "why": "moving",
+      "diff": 38.2
+    },
+    {
+      "n": 18,
+      "file": "18.png",
+      "t": 35.7,
+      "word": "can",
+      "why": "moving",
+      "diff": 43
+    },
+    {
+      "n": 19,
+      "file": "19.png",
+      "t": 37.367,
+      "word": "dollars",
+      "why": "new look",
+      "diff": 14.4
+    },
+    {
+      "n": 20,
+      "file": "20.png",
+      "t": 38.4,
+      "word": "words",
+      "why": "new look",
+      "diff": 8.2
+    },
+    {
+      "n": 21,
+      "file": "21.png",
+      "t": 40.7,
+      "word": "is",
+      "why": "new look",
+      "diff": 22.6
+    },
+    {
+      "n": 22,
+      "file": "22.png",
+      "t": 43.2,
+      "word": "already",
+      "why": "moving",
+      "diff": 25.2
+    },
+    {
+      "n": 23,
+      "file": "23.png",
+      "t": 45.7,
+      "word": "that",
+      "why": "moving",
+      "diff": 38.6
+    },
+    {
+      "n": 24,
+      "file": "24.png",
+      "t": 46.2,
+      "word": "is",
+      "why": "new look",
+      "diff": 7.5
+    },
+    {
+      "n": 25,
+      "file": "25.png",
+      "t": 48.7,
+      "word": "Shelby",
+      "why": "moving",
+      "diff": 54.8
+    },
+    {
+      "n": 26,
+      "file": "26.png",
+      "t": 50.2,
+      "word": "to",
+      "why": "new look",
+      "diff": 40.1
+    },
+    {
+      "n": 27,
+      "file": "27.png",
+      "t": 52.7,
+      "word": "years.",
+      "why": "moving",
+      "diff": 16.3
+    },
+    {
+      "n": 28,
+      "file": "28.png",
+      "t": 55.2,
+      "word": "far.",
+      "why": "moving",
+      "diff": 47.4
+    },
+    {
+      "n": 29,
+      "file": "29.png",
+      "t": 58.367,
+      "word": "soon",
+      "why": "moving",
+      "diff": 41.4
+    },
+    {
+      "n": 30,
+      "file": "30.png",
+      "t": 60.867,
+      "word": "attention.",
+      "why": "moving",
+      "diff": 20.5
+    },
+    {
+      "n": 31,
+      "file": "31.png",
+      "t": 62.2,
+      "word": "painting",
+      "why": "new look",
+      "diff": 23.3
+    },
+    {
+      "n": 32,
+      "file": "32.png",
+      "t": 64.7,
+      "word": "get",
+      "why": "moving",
+      "diff": 17.9
+    },
+    {
+      "n": 33,
+      "file": "33.png",
+      "t": 67.2,
+      "word": "number",
+      "why": "moving",
+      "diff": 36.5
+    },
+    {
+      "n": 34,
+      "file": "34.png",
+      "t": 67.833,
+      "word": "wanna",
+      "why": "new look",
+      "diff": 40.7
+    },
+    {
+      "n": 35,
+      "file": "35.png",
+      "t": 69.3,
+      "word": "experience",
+      "why": "new look",
+      "diff": 11.3
+    },
+    {
+      "n": 36,
+      "file": "36.png",
+      "t": 70.833,
+      "word": "happy",
+      "why": "new look",
+      "diff": 11.2
+    },
+    {
+      "n": 37,
+      "file": "37.png",
+      "t": 72.367,
+      "word": "possible.",
+      "why": "new look",
+      "diff": 10.3
+    },
+    {
+      "n": 38,
+      "file": "38.png",
+      "t": 74.867,
+      "word": "make",
+      "why": "moving",
+      "diff": 42.4
+    },
+    {
+      "n": 39,
+      "file": "39.png",
+      "t": 77.567,
+      "word": "to",
+      "why": "moving",
+      "diff": 35.9
+    },
+    {
+      "n": 40,
+      "file": "40.png",
+      "t": 78.9,
+      "word": "video",
+      "why": "new look",
+      "diff": 11.1
+    },
+    {
+      "n": 41,
+      "file": "41.png",
+      "t": 81.4,
+      "word": "five",
+      "why": "moving",
+      "diff": 22.9
+    },
+    {
+      "n": 42,
+      "file": "42.png",
+      "t": 82.233,
+      "word": "graphics",
+      "why": "new look",
+      "diff": 9
+    },
+    {
+      "n": 43,
+      "file": "43.png",
+      "t": 84.733,
+      "word": "the",
+      "why": "moving",
+      "diff": 44.7
+    },
+    {
+      "n": 44,
+      "file": "44.png",
+      "t": 87.233,
+      "word": "faster",
+      "why": "moving",
+      "diff": 46
+    },
+    {
+      "n": 45,
+      "file": "45.png",
+      "t": 90.067,
+      "word": "these",
+      "why": "moving",
+      "diff": 20.6
+    },
+    {
+      "n": 46,
+      "file": "46.png",
+      "t": 91.167,
+      "word": "hook",
+      "why": "new look",
+      "diff": 20
+    },
+    {
+      "n": 47,
+      "file": "47.png",
+      "t": 93.667,
+      "word": "videos",
+      "why": "moving",
+      "diff": 39
+    },
+    {
+      "n": 48,
+      "file": "48.png",
+      "t": 95.967,
+      "word": "my",
+      "why": "new look",
+      "diff": 50.7
+    },
+    {
+      "n": 49,
+      "file": "49.png",
+      "t": 98.033,
+      "word": "five",
+      "why": "new look",
+      "diff": 7.2
+    },
+    {
+      "n": 50,
+      "file": "50.png",
+      "t": 99.867,
+      "word": "exact",
+      "why": "new look",
+      "diff": 7.1
+    },
+    {
+      "n": 51,
+      "file": "51.png",
+      "t": 102.267,
+      "word": "better.",
+      "why": "moving",
+      "diff": 55.1
+    }
+  ]
+}

@@ -6,6 +6,7 @@ description: Benefic stage 9 (M10), review and revisions. Automatic QA of the fi
 # Review & revisions (M10)
 
 **Method brain (B7):** run Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\EDITOR\BRAINS\short-form-academy\brain\editing.md §14 (editor QA checklist) on the review render, plus a silent watch and an eyes-closed listen; benefic audit adds sfa-* warnings. Cite the brain section in each note. User rules and the style win (docs/SFA-BRAIN.md).
+**Hook check (B10, 2026-12-12):** `benefic qa` adds `hook` CHECKs from the first ~3 s of speech + the title text (opener phrases read from hooks.md §11; title missing / over 5 words / echoing the speech / a question; no shared word = possible misalignment, hooks §2). Look at the hook frames, then write ONE line in the review note judging what no script can: on-target, a curiosity loop from contrast, the silent check and the eyes-closed check (hooks.md §9 A-B), and whether the reel stays inside its signature style (editing.md §11). Posting and analytics after export: the post kit and `benefic posted` (docs/SFA-BRAIN.md, B13).
 
 Goal: one or two rounds of notes take the edit from about 85% to done, and the editor learns from each.
 

@@ -146,7 +146,7 @@ export async function searchLibrary(query, { n = 5, job = null, kind = null, min
     const recent = (d.c.uses || []).filter((u) => now - Date.parse(u.at) < 30 * 864e5 && u.job !== job).length;
     const inJob = job ? (d.c.uses || []).some((u) => u.job === job) : false;
     const fresh = Math.max(0.5, 1 - 0.15 * recent);
-    return { id: d.c.id, ref: `lib:${d.c.id}`, score: +(s * fresh).toFixed(2), raw: +s.toFixed(2), fresh, inJob, hit, name: d.c.name, path: d.c.path, kind: d.c.kind, dur: d.c.dur, w: d.c.w, h: d.c.h, desc: d.c.desc || null, sheet: d.c.sheet, uses: (d.c.uses || []).length, lastUsed: (d.c.uses || []).at(-1)?.at || null };
+    return { id: d.c.id, ref: `lib:${d.c.id}`, score: +(s * fresh).toFixed(2), raw: +s.toFixed(2), fresh, inJob, hit, name: d.c.name, path: d.c.path, kind: d.c.kind, dur: d.c.dur, w: d.c.w, h: d.c.h, desc: d.c.desc || null, sheet: d.c.sheet, ...(d.c.licence ? { licence: d.c.licence, origin: d.c.source || null, page: d.c.page || null, credit: d.c.credit || null } : {}), uses: (d.c.uses || []).length, lastUsed: (d.c.uses || []).at(-1)?.at || null };
   }).filter((r) => r.raw >= minScore).sort((a, b) => b.score - a.score);
   return { query, results: scored.slice(0, n), total: scored.length, undescribed: idx.clips.filter((c) => !c.missing && !c.desc).length };
 }

@@ -48,7 +48,8 @@ async function loadJob(job, { needAudio = true } = {}) {
     const w = await readJSON(path.join(pDir, 'analysis', 'words', `${id}.json`));
     if (!w) continue;
     const v = c.probe.video || {};
-    const fps = v.fps?.value > 0 ? v.fps : { num: 30, den: 1, value: 30, str: '30/1' };
+    // BE1 low: r_frame_rate can read 1000 / 90000 on phone (VFR) files: above 120 use the average rate, else 30
+    const fps = v.fps?.value > 0 && v.fps.value <= 120 ? v.fps : v.avgFps?.value > 0 && v.avgFps.value <= 120 ? v.avgFps : { num: 30, den: 1, value: 30, str: '30/1' };
     const astart = c.probe.audio?.[0]?.startTime ?? 0;
     const voff = (v.startTime ?? 0) - astart;   // picture start on the audio clock (clip time 0 = first audio sample)
     clips.set(id, { id, asset: c, words: w.words, fps, voff, ca: needAudio ? await loadClipAudio(pDir, c, byId, sync.clips) : null, language: w.language });
@@ -896,7 +897,7 @@ export async function cutApply(job, opts = {}) {
 
   // timeline.json: the single source of truth (V1 picture, A1 voice, A1-cam scratch muted, later tracks empty)
   const fpsStr = V.fps.str;
-  const V1 = R.segments.map((o, k) => ({ id: `v1-${String(k + 1).padStart(3, '0')}`, clip: o.clip, media: J.clips.get(o.clip).asset.path, srcIn: o.fa, srcOut: o.fb, recIn: o.recIn, recOut: o.recOut, ...(o.shiftF ? { shift: o.shiftF } : {}), ...(o.holdF ? { hold: o.holdF } : {}), words: o.words.length ? [o.words[0], o.words[o.words.length - 1]] : null, exact: !!o.exact, why: o.why, ...(rotOf(plan, o.clip) ? { rotate: rotOf(plan, o.clip) } : {}), ...(o.reframe ? { reframe: { mode: o.reframe.mode, cw: o.reframe.cw, keys: o.reframe.keys, ...(o.reframe.shots?.length ? { shots: o.reframe.shots } : {}), ...(o.reframe.fit?.length ? { fit: o.reframe.fit } : {}) } } : {}) }));
+  const V1 = R.segments.map((o, k) => ({ id: `v1-${String(k + 1).padStart(3, '0')}`, clip: o.clip, media: J.clips.get(o.clip).asset.path, srcIn: o.fa, srcOut: o.fb, srcInSec: o.srcIn, srcOutSec: o.srcOut, recIn: o.recIn, recOut: o.recOut, ...(o.shiftF ? { shift: o.shiftF } : {}), ...(o.holdF ? { hold: o.holdF } : {}), words: o.words.length ? [o.words[0], o.words[o.words.length - 1]] : null, exact: !!o.exact, why: o.why, ...(rotOf(plan, o.clip) ? { rotate: rotOf(plan, o.clip) } : {}), ...(o.reframe ? { reframe: { mode: o.reframe.mode, cw: o.reframe.cw, keys: o.reframe.keys, ...(o.reframe.shots?.length ? { shots: o.reframe.shots } : {}), ...(o.reframe.fit?.length ? { fit: o.reframe.fit } : {}), ...(o.reframe.band ? { band: o.reframe.band } : {}) } } : {}) }));
   const A1 = R.segments.map((o, k) => {
     const C = J.clips.get(o.clip), m = C.ca.map;
     return { id: `a1-${String(k + 1).padStart(3, '0')}`, clip: o.clip, role: C.ca.kind === 'mic' ? 'primary' : 'camera', asset: C.ca.primary, media: J.byId.get(C.ca.primary).path,

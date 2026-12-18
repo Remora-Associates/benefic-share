@@ -37,7 +37,7 @@ const BOARDS = process.env.RUBRIC_STORYBOARDS_DIR || 'Z:\\Remora Associates\\CLA
 const BOARDS_URL = process.env.RUBRIC_STORYBOARDS_URL || 'http://127.0.0.1:5303';                                 // RUBRIC_STORYBOARDS_URL
 // ---------- END CONFIG ----------
 
-// the stages a script moves through: Scripts (active) > To record > Recorded > Edited > Posted, plus Archived (public/shared.mjs)
+// the stages a script moves through: Scripts (active) > To record > Recording today > Recorded and edited (recorded + edited) > Posted, plus Archived (public/shared.mjs)
 const { STATUSES, spoken, applyOps } = RSShared;
 
 const PUBLIC = path.join(HERE, 'public');
@@ -103,7 +103,7 @@ function saveState(st) {
 // a file when that script has moved to another stage. EDITING NOTES.md is yours: written once, never overwritten.
 const ED_STAGES = [
   { key: 'recorded', dir: '1 - READY TO EDIT', label: 'Ready to edit (filmed, not edited yet)' },
-  { key: 'torecord', dir: '0 - COMING UP (not filmed yet)', label: 'Coming up (scripted, not filmed yet)' },
+  { key: 'torecord', keys: ['torecord', 'recording'], dir: '0 - COMING UP (not filmed yet)', label: 'Coming up (scripted, not filmed yet)' },   // + Recording today (2026-12-13)
   { key: 'edited', dir: '2 - EDITED', label: 'Edited' },
   { key: 'posted', dir: '3 - POSTED', label: 'Posted' }
 ];
@@ -125,7 +125,7 @@ function videoDoc(s, it, n) {
   const stamps = Object.assign({ recorded: it.recordedAt }, it.stamps), L = [];
   L.push('# ' + s.title, '');
   L.push('- **Video id:** `' + s.id + '` (use this in the project and export file names)');
-  L.push('- **Stage:** ' + (ED_STAGES.find(x => x.key === (it.status || s.status)) || {}).label + (stamps.recorded ? ', filmed ' + fmtDay(stamps.recorded) : ''));
+  L.push('- **Stage:** ' + (ED_STAGES.find(x => (x.keys || [x.key]).includes(it.status || s.status)) || {}).label + (stamps.recorded ? ', filmed ' + fmtDay(stamps.recorded) : ''));
   if (s.versions && s.versions.b) L.push('- **Version:** ' + (V ? 'B (the rewrite)' : 'A (the original)') + ', the one Matthew picked in the app');
   L.push('- **Length:** about ' + Math.round(spoken(hookText(chosen) + ' ' + body).split(/\s+/).length / 3.8) + ' seconds');
   if (s.tags.length) L.push('- **Topic:** ' + s.tags.join(', '));
@@ -150,7 +150,7 @@ function exportEditor() {
     fs.mkdirSync(EDITOR, { recursive: true });
     const index = [], lists = {};
     ED_STAGES.forEach(g => {
-      const dir = path.join(EDITOR, g.dir), mine = sorted.filter(s => stageOf(s) === g.key);
+      const dir = path.join(EDITOR, g.dir), mine = sorted.filter(s => (g.keys || [g.key]).includes(stageOf(s)));
       fs.mkdirSync(dir, { recursive: true });
       mine.forEach((s, i) => { writeIfChanged(path.join(dir, s.id + '.md'), videoDoc(s, st.items[s.id] || {}, i + 1)); index.push({ id: s.id, title: s.title, stage: g.key, file: g.dir + '/' + s.id + '.md' }); });
       lists[g.key] = mine;

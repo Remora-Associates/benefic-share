@@ -1,0 +1,466 @@
+{
+  "duration": 108.29,
+  "cutsPerMin": 7.2,
+  "medianShot": 5.71,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 43.042,
+      "dur": 43.04,
+      "transition": "start",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITHE",
+        "KITH",
+        "91",
+        "Text hook",
+        "hacks",
+        "Text hook."
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "This is the ultimate guide for improving your text hooks. Most people don't know this, but the secret to great hooks isn't about what you say, it's about what you write in the text right here. This is called the title text. Here's a rapid guide on exactly how to make it better. First, the substance of what to actually write. There are six main categories of text hooks that do well. You can see them right here. Each one of them includes some subject, and then one of three core components. A pain point reminder, a dream outcome teaser, or a future potential state change. Almost all great text hooks are one of these three combinations. Now when you write text hooks, you want to be as specific as possible. The number 22 days is much better than a few weeks. The number $2,700 is much better than a couple thousand. You also want to use power words in the text hook as much as you can.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.33,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 43.042,
+      "end": 46.458,
+      "dur": 3.42,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "3",
+        "phrases",
+        "heat",
+        "missiles",
+        "for"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "These are one to three word phrases that are heat seeking missiles for attention.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 46.458,
+      "end": 54.875,
+      "dur": 8.42,
+      "transition": "cut",
+      "shotSize": null,
+      "subject": null,
+      "position": null,
+      "camera": null,
+      "light": null,
+      "textOnScreen": [
+        "KITH",
+        "text-hook-machine.skill",
+        "the grade move.",
+        "Eery check kw nam apire Be hasie",
+        "Social media.",
+        "explaineda"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "If you comment text, I'll send you my text hook power word mining skill, where you can just feed in all the videos from your niche, and it will mine the best performing power words for you.",
+      "made": {
+        "guess": "screen_capture",
+        "as": "screen rec",
+        "p": 0.33,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 54.875,
+      "end": 65.625,
+      "dur": 10.75,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "KITHE",
+        "01 Substance",
+        "No Filler Words",
+        "quick",
+        "the"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Two more quick things on the substance. Number one, don't use generic or transition words. And, but, therefore, you don't need those in the text hook. And number two, don't use punctuation other than parentheses and quotation marks.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 65.625,
+      "end": 68.5,
+      "dur": 2.88,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "commas",
+        "semi-colons",
+        "writing",
+        "book."
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "You don't need commas or semicolons. We're not writing a full book.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.54,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 68.5,
+      "end": 72,
+      "dur": 3.5,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "01 Substance",
+        "02",
+        "Design",
+        "The Best AI Tools I Use",
+        "The Best Al ToolsI Use"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Now onto the design. Make sure the font you use is extremely readable.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.48,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 72,
+      "end": 74.792,
+      "dur": 2.79,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "Oftentimes",
+        "system",
+        "and",
+        "or",
+        "is"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "Oftentimes the system font in Reels or CapCut is good enough.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.63,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 74.792,
+      "end": 81.25,
+      "dur": 6.46,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, cool",
+      "textOnScreen": [
+        "KITHE",
+        "ChatGPT can now sell",
+        "things for you",
+        "things for you.",
+        "P",
+        "things for you "
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "You want to place the text hook about a third of the way down from the top of the screen, not blocking someone's eyes or mouth.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 81.25,
+      "end": 87.083,
+      "dur": 5.83,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "KI",
+        "2",
+        "max",
+        "you",
+        "break"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "It should be two lines max, and you should break the line intuitively where the phrasing of the words go together.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 87.083,
+      "end": 92.958,
+      "dur": 5.88,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "The Best Al ToolsI.",
+        "Use Nobody Knows About",
+        "The Best Al Tools I.",
+        "The Best Al ToolsI",
+        "The Best Al Tools I",
+        "The Best Al Tools "
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "Don't separate two words that will be typically read together as one word on one line and the other on the next line. Keep the phrasing together. Now that",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.35,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 92.958,
+      "end": 98.667,
+      "dur": 5.71,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "02",
+        "Design",
+        "01 Substance",
+        "Level1",
+        "Level 1"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "was all the level one stuff with text hooks. There are several other advanced text hook tactics that you should also be doing as well.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.39,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 98.667,
+      "end": 101,
+      "dur": 2.33,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "number",
+        "thing",
+        "improve",
+        "videos,"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "This is the number one thing to improve in your videos.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.65,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 101,
+      "end": 105.625,
+      "dur": 4.63,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITHE",
+        "KITH",
+        "comment",
+        "my",
+        "breakdown",
+        "beginner"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Comment, text, and I'll send you my full breakdown, beginner and advanced, for exactly how to write text hooks,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.41,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 105.625,
+      "end": 108.292,
+      "dur": 2.67,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pull-out",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "give",
+        "text",
+        "power",
+        "mining",
+        "skill."
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "and give you the text hook power word mining skill.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.55,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    }
+  ],
+  "transcript": "Dfx2dzvuI2V.transcript.json"
+}

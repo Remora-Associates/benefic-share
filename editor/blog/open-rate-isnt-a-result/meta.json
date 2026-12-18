@@ -1,0 +1,128 @@
+{
+  "slug": "open-rate-isnt-a-result",
+  "script": "take-open-rate",
+  "title": "Hot Take: Open rate isn't a result",
+  "job": "take-open-rate",
+  "exported": true,
+  "pictures": [
+    {
+      "name": "B01",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\take-open-rate\\gfx\\stills\\B01.png"
+    },
+    {
+      "name": "B02",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\take-open-rate\\gfx\\stills\\B02.png"
+    },
+    {
+      "name": "B03",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\take-open-rate\\gfx\\stills\\B03.png"
+    },
+    {
+      "name": "B04",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\take-open-rate\\gfx\\stills\\B04.png"
+    },
+    {
+      "name": "B05",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\take-open-rate\\gfx\\stills\\B05.png"
+    },
+    {
+      "name": "B06",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\take-open-rate\\gfx\\stills\\B06.png"
+    },
+    {
+      "name": "frame@1.8",
+      "kind": "export frame, graphic B01 panel (\"most brands judge emails by their open rates,…\"); frame@1.8full = with the speaker"
+    },
+    {
+      "name": "frame@12.7",
+      "kind": "export frame, graphic B02 panel (\"Mail privacy protection loads every image in your email before anyone …\"); frame@12.7full = with the speaker"
+    },
+    {
+      "name": "frame@26.2",
+      "kind": "export frame, graphic B03 panel (\"Say you have two subject lines. So, A gets more opens, so you pick A. …\"); frame@26.2full = with the speaker"
+    },
+    {
+      "name": "frame@40.5",
+      "kind": "export frame, graphic B04 panel (\"Clicks are closer to the truth and placed orders are closer still. and…\"); frame@40.5full = with the speaker"
+    },
+    {
+      "name": "frame@53.9",
+      "kind": "export frame, graphic B05 panel (\"the very top of your next report. And open rates at the very bottom. a…\"); frame@53.9full = with the speaker"
+    },
+    {
+      "name": "frame@60.8",
+      "kind": "export frame, graphic B06 panel (\"people have made a purchase. Follow for more.…\"); frame@60.8full = with the speaker"
+    },
+    {
+      "name": "cover",
+      "kind": "reel cover",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\take-open-rate\\exports\\take-open-rate-shorts-cover.jpg"
+    }
+  ],
+  "state": "live",
+  "created": "2026-12-16T11:38:44.234Z",
+  "pr": "https://github.com/Remora-Associates/remora-associates-website/pull/1",
+  "updated": "2026-12-16T22:01:08.725Z",
+  "keyword": "email open rate",
+  "cover": "frame@27.7",
+  "words": 962,
+  "check": {
+    "ok": true,
+    "fails": 0,
+    "warns": 1
+  },
+  "images": [
+    "frame@27.7",
+    "frame@12.6",
+    "frame@41",
+    "frame@54.5"
+  ],
+  "imagesMade": [
+    {
+      "f": "card.jpg",
+      "kb": 35
+    },
+    {
+      "f": "hero.jpg",
+      "kb": 56
+    },
+    {
+      "f": "frame_12_6.jpg",
+      "kb": 54
+    },
+    {
+      "f": "frame_27_7.jpg",
+      "kb": 53
+    },
+    {
+      "f": "frame_41.jpg",
+      "kb": 60
+    },
+    {
+      "f": "frame_54_5.jpg",
+      "kb": 54
+    }
+  ],
+  "stamps": {
+    "pr": "2026-12-16T11:50:14.201Z",
+    "live": "2026-12-16T20:25:38.924Z"
+  },
+  "bodyImages": [
+    "frame@12.6",
+    "frame@27.7",
+    "frame@41",
+    "frame@54.5"
+  ],
+  "video": {
+    "mb": 5.4,
+    "crf": 26,
+    "posterKb": 55,
+    "from": "projects\\take-open-rate\\exports\\take-open-rate-shorts.mp4"
+  }
+}

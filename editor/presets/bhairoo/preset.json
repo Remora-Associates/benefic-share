@@ -1,0 +1,35 @@
+{
+  "name": "bhairoo",
+  "label": "Split teardown (Richard Bhairoo)",
+  "extends": "default",
+  "format": "9:16",
+  "status": "building",
+  "about": "Richard Bhairoo (@richard_bhairoo) teardown reels: the email / pop-up being redesigned in a charcoal top panel (56 % of the frame) with a camera that scrolls and zooms over it, fake Figma cursors with role tags, a spotlight, type-ins and swaps; one uncut talking-head take below; one white caption line just under the seam; an optional coral claim box; a BEFORE / AFTER finale on dark maroon. 4 reels studied frame by frame 2026-12-16 (.cache/breakdowns/_studies/richard-bhairoo/FRAME-STUDY.md). M63.",
+  "source": {
+    "kind": "reference",
+    "refs": [
+      { "title": "Dg3JsL0gYwh.mp4", "local": ".cache/downloads/ig-style-2026-12-16/Dg3JsL0gYwh.mp4" },
+      { "title": "DgqNJ7hh1RM.mp4", "local": ".cache/downloads/ig-style-2026-12-16/DgqNJ7hh1RM.mp4" },
+      { "title": "Dgx4gPntubV.mp4", "local": ".cache/downloads/ig-style-2026-12-16/Dgx4gPntubV.mp4" },
+      { "title": "DgyQzvXSkua.mp4", "local": ".cache/downloads/ig-style-2026-12-16/DgyQzvXSkua.mp4" }
+    ]
+  },
+  "notReproduced": [
+    "the design itself: you supply the before / after screenshots (or Figma exports) of the email or pop-up you are tearing down",
+    "a real screen recording of Figma editing (the camera, cursors and type-ins stand in for it; a recording can be dropped in as a B-roll insert instead)",
+    "the full-frame head opener and the punch-in closer (use benefic moves if wanted)"
+  ],
+  "card": {
+    "kind": "short",
+    "aspect": "9:16",
+    "blurb": "The email or pop-up you redesigned on top, you below in one take; cursors, zooms and a spotlight carry the pace; ends on before / after.",
+    "say": "edit this teardown in the bhairoo style",
+    "tags": ["teardown", "email", "pop-up", "before-after", "split"],
+    "cues": ["a talking-head recording about redesigning an email or pop-up", "before and after screenshots of the design"],
+    "needs": { "inputs": "one talking-head take + before and after screenshots (long PNGs are fine) in gfx/assets/" },
+    "lends": ["captions", "tokens"],
+    "pace": "fast",
+    "paceNote": "a change in the top panel every 0.5-2 s; the head is never cut.",
+    "settings": []
+  }
+}

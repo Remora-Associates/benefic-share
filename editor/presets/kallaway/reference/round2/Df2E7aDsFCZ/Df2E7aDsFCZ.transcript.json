@@ -1,0 +1,2380 @@
+{
+ "engine": "whisperx",
+ "model": "large-v3",
+ "language": "en",
+ "device": "cuda",
+ "compute": "float16",
+ "prompt": "Umm, so, uh, I mean, like, you know. Okay so, I-I think, hmm, let me, let me start again.",
+ "duration": 82.546,
+ "seconds": 25.8,
+ "words": [
+  {
+   "text": "Here's",
+   "start": 0.031,
+   "end": 0.151,
+   "p": 0.124,
+   "i": 0
+  },
+  {
+   "text": "how",
+   "start": 0.171,
+   "end": 0.231,
+   "p": 0.0,
+   "i": 1
+  },
+  {
+   "text": "to",
+   "start": 0.251,
+   "end": 0.291,
+   "p": 0.002,
+   "i": 2
+  },
+  {
+   "text": "find",
+   "start": 0.311,
+   "end": 0.491,
+   "p": 0.783,
+   "i": 3
+  },
+  {
+   "text": "the",
+   "start": 0.531,
+   "end": 0.611,
+   "p": 0.836,
+   "i": 4
+  },
+  {
+   "text": "best",
+   "start": 0.712,
+   "end": 0.972,
+   "p": 0.87,
+   "i": 5
+  },
+  {
+   "text": "new",
+   "start": 1.132,
+   "end": 1.312,
+   "p": 0.905,
+   "i": 6
+  },
+  {
+   "text": "formats",
+   "start": 1.392,
+   "end": 1.872,
+   "p": 0.781,
+   "i": 7
+  },
+  {
+   "text": "that",
+   "start": 1.992,
+   "end": 2.093,
+   "p": 0.973,
+   "i": 8
+  },
+  {
+   "text": "are",
+   "start": 2.133,
+   "end": 2.233,
+   "p": 0.672,
+   "i": 9
+  },
+  {
+   "text": "not",
+   "start": 2.333,
+   "end": 2.553,
+   "p": 0.773,
+   "i": 10
+  },
+  {
+   "text": "currently",
+   "start": 2.673,
+   "end": 3.053,
+   "p": 0.746,
+   "i": 11
+  },
+  {
+   "text": "being",
+   "start": 3.093,
+   "end": 3.293,
+   "p": 0.671,
+   "i": 12
+  },
+  {
+   "text": "used",
+   "start": 3.454,
+   "end": 3.654,
+   "p": 0.678,
+   "i": 13
+  },
+  {
+   "text": "in",
+   "start": 3.814,
+   "end": 3.874,
+   "p": 0.856,
+   "i": 14
+  },
+  {
+   "text": "your",
+   "start": 3.914,
+   "end": 4.054,
+   "p": 0.806,
+   "i": 15
+  },
+  {
+   "text": "niche.",
+   "start": 4.114,
+   "end": 4.314,
+   "p": 0.895,
+   "i": 16
+  },
+  {
+   "text": "This",
+   "start": 4.634,
+   "end": 4.754,
+   "p": 0.946,
+   "i": 17
+  },
+  {
+   "text": "is",
+   "start": 4.815,
+   "end": 4.875,
+   "p": 0.759,
+   "i": 18
+  },
+  {
+   "text": "called",
+   "start": 4.915,
+   "end": 5.155,
+   "p": 0.819,
+   "i": 19
+  },
+  {
+   "text": "transpositioning.",
+   "start": 5.355,
+   "end": 6.156,
+   "p": 0.895,
+   "i": 20
+  },
+  {
+   "text": "Most",
+   "start": 6.316,
+   "end": 6.456,
+   "p": 0.874,
+   "i": 21
+  },
+  {
+   "text": "people",
+   "start": 6.476,
+   "end": 6.676,
+   "p": 0.872,
+   "i": 22
+  },
+  {
+   "text": "study",
+   "start": 6.696,
+   "end": 6.936,
+   "p": 0.777,
+   "i": 23
+  },
+  {
+   "text": "competitors",
+   "start": 6.956,
+   "end": 7.456,
+   "p": 0.754,
+   "i": 24
+  },
+  {
+   "text": "inside",
+   "start": 7.677,
+   "end": 8.157,
+   "p": 0.817,
+   "i": 25
+  },
+  {
+   "text": "their",
+   "start": 8.197,
+   "end": 8.357,
+   "p": 0.825,
+   "i": 26
+  },
+  {
+   "text": "niche",
+   "start": 8.397,
+   "end": 8.657,
+   "p": 0.748,
+   "i": 27
+  },
+  {
+   "text": "for",
+   "start": 8.737,
+   "end": 8.857,
+   "p": 0.946,
+   "i": 28
+  },
+  {
+   "text": "inspiration.",
+   "start": 8.938,
+   "end": 9.558,
+   "p": 0.881,
+   "i": 29
+  },
+  {
+   "text": "The",
+   "start": 9.618,
+   "end": 9.698,
+   "p": 0.838,
+   "i": 30
+  },
+  {
+   "text": "problem",
+   "start": 9.718,
+   "end": 9.958,
+   "p": 0.788,
+   "i": 31
+  },
+  {
+   "text": "is,",
+   "start": 10.018,
+   "end": 10.138,
+   "p": 0.822,
+   "i": 32
+  },
+  {
+   "text": "everyone",
+   "start": 10.359,
+   "end": 10.779,
+   "p": 0.765,
+   "i": 33
+  },
+  {
+   "text": "is",
+   "start": 10.819,
+   "end": 10.899,
+   "p": 0.606,
+   "i": 34
+  },
+  {
+   "text": "copying",
+   "start": 10.939,
+   "end": 11.319,
+   "p": 0.907,
+   "i": 35
+  },
+  {
+   "text": "each",
+   "start": 11.379,
+   "end": 11.499,
+   "p": 0.86,
+   "i": 36
+  },
+  {
+   "text": "other,",
+   "start": 11.559,
+   "end": 11.74,
+   "p": 0.848,
+   "i": 37
+  },
+  {
+   "text": "which",
+   "start": 11.76,
+   "end": 11.88,
+   "p": 0.9,
+   "i": 38
+  },
+  {
+   "text": "is",
+   "start": 11.92,
+   "end": 12.22,
+   "p": 0.786,
+   "i": 39
+  },
+  {
+   "text": "why",
+   "start": 12.24,
+   "end": 12.3,
+   "p": 0.0,
+   "i": 40
+  },
+  {
+   "text": "nothing",
+   "start": 12.44,
+   "end": 12.72,
+   "p": 0.783,
+   "i": 41
+  },
+  {
+   "text": "feels",
+   "start": 12.74,
+   "end": 13.001,
+   "p": 0.706,
+   "i": 42
+  },
+  {
+   "text": "new.",
+   "start": 13.081,
+   "end": 13.281,
+   "p": 0.876,
+   "i": 43
+  },
+  {
+   "text": "But",
+   "start": 13.441,
+   "end": 13.521,
+   "p": 0.981,
+   "i": 44
+  },
+  {
+   "text": "the",
+   "start": 13.541,
+   "end": 13.621,
+   "p": 0.833,
+   "i": 45
+  },
+  {
+   "text": "best",
+   "start": 13.641,
+   "end": 13.781,
+   "p": 0.918,
+   "i": 46
+  },
+  {
+   "text": "creators",
+   "start": 13.801,
+   "end": 14.161,
+   "p": 0.731,
+   "i": 47
+  },
+  {
+   "text": "never",
+   "start": 14.281,
+   "end": 14.482,
+   "p": 0.898,
+   "i": 48
+  },
+  {
+   "text": "look",
+   "start": 14.522,
+   "end": 14.682,
+   "p": 0.847,
+   "i": 49
+  },
+  {
+   "text": "for",
+   "start": 14.722,
+   "end": 14.802,
+   "p": 0.912,
+   "i": 50
+  },
+  {
+   "text": "formats",
+   "start": 14.842,
+   "end": 15.262,
+   "p": 0.891,
+   "i": 51
+  },
+  {
+   "text": "inside",
+   "start": 15.482,
+   "end": 15.963,
+   "p": 0.876,
+   "i": 52
+  },
+  {
+   "text": "their",
+   "start": 16.003,
+   "end": 16.163,
+   "p": 0.741,
+   "i": 53
+  },
+  {
+   "text": "niche.",
+   "start": 16.203,
+   "end": 16.423,
+   "p": 0.995,
+   "i": 54
+  },
+  {
+   "text": "Instead,",
+   "start": 16.683,
+   "end": 17.104,
+   "p": 0.841,
+   "i": 55
+  },
+  {
+   "text": "they",
+   "start": 17.344,
+   "end": 17.484,
+   "p": 0.722,
+   "i": 56
+  },
+  {
+   "text": "look",
+   "start": 17.524,
+   "end": 17.744,
+   "p": 0.744,
+   "i": 57
+  },
+  {
+   "text": "outside.",
+   "start": 17.964,
+   "end": 18.385,
+   "p": 0.896,
+   "i": 58
+  },
+  {
+   "text": "For",
+   "start": 18.505,
+   "end": 18.585,
+   "p": 0.888,
+   "i": 59
+  },
+  {
+   "text": "example,",
+   "start": 18.605,
+   "end": 18.925,
+   "p": 0.829,
+   "i": 60
+  },
+  {
+   "text": "this",
+   "start": 19.005,
+   "end": 19.205,
+   "p": 0.809,
+   "i": 61
+  },
+  {
+   "text": "visual",
+   "start": 19.285,
+   "end": 19.605,
+   "p": 0.762,
+   "i": 62
+  },
+  {
+   "text": "format",
+   "start": 19.625,
+   "end": 20.006,
+   "p": 0.837,
+   "i": 63
+  },
+  {
+   "text": "I'm",
+   "start": 20.066,
+   "end": 20.166,
+   "p": 0.758,
+   "i": 64
+  },
+  {
+   "text": "making",
+   "start": 20.206,
+   "end": 20.406,
+   "p": 0.98,
+   "i": 65
+  },
+  {
+   "text": "right",
+   "start": 20.466,
+   "end": 20.626,
+   "p": 0.52,
+   "i": 66
+  },
+  {
+   "text": "now",
+   "start": 20.646,
+   "end": 20.826,
+   "p": 0.808,
+   "i": 67
+  },
+  {
+   "text": "didn't",
+   "start": 21.107,
+   "end": 21.387,
+   "p": 0.764,
+   "i": 68
+  },
+  {
+   "text": "exist",
+   "start": 21.507,
+   "end": 21.907,
+   "p": 0.708,
+   "i": 69
+  },
+  {
+   "text": "in",
+   "start": 22.027,
+   "end": 22.107,
+   "p": 0.834,
+   "i": 70
+  },
+  {
+   "text": "the",
+   "start": 22.147,
+   "end": 22.207,
+   "p": 0.994,
+   "i": 71
+  },
+  {
+   "text": "social",
+   "start": 22.287,
+   "end": 22.568,
+   "p": 0.951,
+   "i": 72
+  },
+  {
+   "text": "media",
+   "start": 22.608,
+   "end": 22.848,
+   "p": 0.977,
+   "i": 73
+  },
+  {
+   "text": "niche.",
+   "start": 22.888,
+   "end": 23.128,
+   "p": 0.787,
+   "i": 74
+  },
+  {
+   "text": "I",
+   "start": 23.348,
+   "end": 23.408,
+   "p": 0.673,
+   "i": 75
+  },
+  {
+   "text": "saw",
+   "start": 23.448,
+   "end": 23.628,
+   "p": 0.907,
+   "i": 76
+  },
+  {
+   "text": "it",
+   "start": 23.648,
+   "end": 23.708,
+   "p": 0.746,
+   "i": 77
+  },
+  {
+   "text": "in",
+   "start": 23.788,
+   "end": 23.849,
+   "p": 0.753,
+   "i": 78
+  },
+  {
+   "text": "the",
+   "start": 23.869,
+   "end": 23.969,
+   "p": 0.836,
+   "i": 79
+  },
+  {
+   "text": "tech",
+   "start": 24.049,
+   "end": 24.269,
+   "p": 0.79,
+   "i": 80
+  },
+  {
+   "text": "niche",
+   "start": 24.349,
+   "end": 24.569,
+   "p": 0.84,
+   "i": 81
+  },
+  {
+   "text": "and",
+   "start": 24.669,
+   "end": 24.749,
+   "p": 0.878,
+   "i": 82
+  },
+  {
+   "text": "was",
+   "start": 24.769,
+   "end": 24.889,
+   "p": 0.63,
+   "i": 83
+  },
+  {
+   "text": "the",
+   "start": 24.929,
+   "end": 25.009,
+   "p": 0.835,
+   "i": 84
+  },
+  {
+   "text": "first",
+   "start": 25.049,
+   "end": 25.25,
+   "p": 0.704,
+   "i": 85
+  },
+  {
+   "text": "one",
+   "start": 25.35,
+   "end": 25.45,
+   "p": 0.737,
+   "i": 86
+  },
+  {
+   "text": "to",
+   "start": 25.49,
+   "end": 25.55,
+   "p": 0.888,
+   "i": 87
+  },
+  {
+   "text": "bring",
+   "start": 25.57,
+   "end": 25.73,
+   "p": 0.8,
+   "i": 88
+  },
+  {
+   "text": "it",
+   "start": 25.75,
+   "end": 25.81,
+   "p": 0.756,
+   "i": 89
+  },
+  {
+   "text": "over.",
+   "start": 25.89,
+   "end": 26.07,
+   "p": 0.875,
+   "i": 90
+  },
+  {
+   "text": "And",
+   "start": 26.17,
+   "end": 26.25,
+   "p": 0.835,
+   "i": 91
+  },
+  {
+   "text": "that's",
+   "start": 26.27,
+   "end": 26.39,
+   "p": 0.861,
+   "i": 92
+  },
+  {
+   "text": "one",
+   "start": 26.41,
+   "end": 26.51,
+   "p": 0.067,
+   "i": 93
+  },
+  {
+   "text": "of",
+   "start": 26.53,
+   "end": 26.571,
+   "p": 0.332,
+   "i": 94
+  },
+  {
+   "text": "the",
+   "start": 26.591,
+   "end": 26.651,
+   "p": 0.993,
+   "i": 95
+  },
+  {
+   "text": "reasons",
+   "start": 26.691,
+   "end": 26.891,
+   "p": 0.854,
+   "i": 96
+  },
+  {
+   "text": "I",
+   "start": 26.931,
+   "end": 26.951,
+   "p": 0.998,
+   "i": 97
+  },
+  {
+   "text": "was",
+   "start": 26.991,
+   "end": 27.071,
+   "p": 0.833,
+   "i": 98
+  },
+  {
+   "text": "able",
+   "start": 27.111,
+   "end": 27.251,
+   "p": 0.638,
+   "i": 99
+  },
+  {
+   "text": "to",
+   "start": 27.271,
+   "end": 27.331,
+   "p": 0.75,
+   "i": 100
+  },
+  {
+   "text": "grow",
+   "start": 27.371,
+   "end": 27.551,
+   "p": 0.978,
+   "i": 101
+  },
+  {
+   "text": "to",
+   "start": 27.591,
+   "end": 27.711,
+   "p": 0.667,
+   "i": 102
+  },
+  {
+   "text": "100,000",
+   "start": 27.751,
+   "end": 28.292,
+   "p": 0.669,
+   "i": 103
+  },
+  {
+   "text": "followers",
+   "start": 28.312,
+   "end": 28.752,
+   "p": 0.744,
+   "i": 104
+  },
+  {
+   "text": "in",
+   "start": 28.852,
+   "end": 28.932,
+   "p": 0.845,
+   "i": 105
+  },
+  {
+   "text": "less",
+   "start": 28.972,
+   "end": 29.132,
+   "p": 0.842,
+   "i": 106
+  },
+  {
+   "text": "than",
+   "start": 29.152,
+   "end": 29.273,
+   "p": 0.882,
+   "i": 107
+  },
+  {
+   "text": "five",
+   "start": 29.313,
+   "end": 29.513,
+   "p": 0.765,
+   "i": 108
+  },
+  {
+   "text": "months.",
+   "start": 29.553,
+   "end": 29.773,
+   "p": 0.955,
+   "i": 109
+  },
+  {
+   "text": "And",
+   "start": 29.973,
+   "end": 30.033,
+   "p": 0.0,
+   "i": 110
+  },
+  {
+   "text": "it's",
+   "start": 30.053,
+   "end": 30.153,
+   "p": 0.16,
+   "i": 111
+  },
+  {
+   "text": "not",
+   "start": 30.193,
+   "end": 30.313,
+   "p": 0.89,
+   "i": 112
+  },
+  {
+   "text": "that",
+   "start": 30.353,
+   "end": 30.473,
+   "p": 0.874,
+   "i": 113
+  },
+  {
+   "text": "this",
+   "start": 30.493,
+   "end": 30.653,
+   "p": 0.759,
+   "i": 114
+  },
+  {
+   "text": "edit",
+   "start": 30.713,
+   "end": 30.873,
+   "p": 0.777,
+   "i": 115
+  },
+  {
+   "text": "style",
+   "start": 30.893,
+   "end": 31.173,
+   "p": 0.876,
+   "i": 116
+  },
+  {
+   "text": "is",
+   "start": 31.253,
+   "end": 31.333,
+   "p": 0.69,
+   "i": 117
+  },
+  {
+   "text": "best,",
+   "start": 31.413,
+   "end": 31.733,
+   "p": 0.932,
+   "i": 118
+  },
+  {
+   "text": "it's",
+   "start": 31.973,
+   "end": 32.074,
+   "p": 0.882,
+   "i": 119
+  },
+  {
+   "text": "that",
+   "start": 32.094,
+   "end": 32.234,
+   "p": 0.724,
+   "i": 120
+  },
+  {
+   "text": "nobody",
+   "start": 32.354,
+   "end": 32.714,
+   "p": 0.836,
+   "i": 121
+  },
+  {
+   "text": "was",
+   "start": 32.774,
+   "end": 32.934,
+   "p": 0.626,
+   "i": 122
+  },
+  {
+   "text": "using",
+   "start": 33.134,
+   "end": 33.394,
+   "p": 0.772,
+   "i": 123
+  },
+  {
+   "text": "it.",
+   "start": 33.434,
+   "end": 33.494,
+   "p": 0.895,
+   "i": 124
+  },
+  {
+   "text": "So",
+   "start": 33.594,
+   "end": 33.734,
+   "p": 0.925,
+   "i": 125
+  },
+  {
+   "text": "in",
+   "start": 33.794,
+   "end": 33.874,
+   "p": 0.908,
+   "i": 126
+  },
+  {
+   "text": "this",
+   "start": 33.974,
+   "end": 34.194,
+   "p": 0.741,
+   "i": 127
+  },
+  {
+   "text": "niche,",
+   "start": 34.294,
+   "end": 34.534,
+   "p": 0.814,
+   "i": 128
+  },
+  {
+   "text": "it",
+   "start": 34.734,
+   "end": 34.794,
+   "p": 0.998,
+   "i": 129
+  },
+  {
+   "text": "popped",
+   "start": 34.874,
+   "end": 35.154,
+   "p": 0.917,
+   "i": 130
+  },
+  {
+   "text": "off",
+   "start": 35.214,
+   "end": 35.334,
+   "p": 0.964,
+   "i": 131
+  },
+  {
+   "text": "the",
+   "start": 35.354,
+   "end": 35.454,
+   "p": 0.653,
+   "i": 132
+  },
+  {
+   "text": "feed.",
+   "start": 35.494,
+   "end": 35.734,
+   "p": 0.893,
+   "i": 133
+  },
+  {
+   "text": "So",
+   "start": 35.854,
+   "end": 35.934,
+   "p": 0.923,
+   "i": 134
+  },
+  {
+   "text": "if",
+   "start": 35.954,
+   "end": 35.994,
+   "p": 0.997,
+   "i": 135
+  },
+  {
+   "text": "you",
+   "start": 36.034,
+   "end": 36.134,
+   "p": 0.895,
+   "i": 136
+  },
+  {
+   "text": "want",
+   "start": 36.174,
+   "end": 36.355,
+   "p": 0.794,
+   "i": 137
+  },
+  {
+   "text": "more",
+   "start": 36.415,
+   "end": 36.595,
+   "p": 0.71,
+   "i": 138
+  },
+  {
+   "text": "exposure",
+   "start": 36.635,
+   "end": 37.155,
+   "p": 0.869,
+   "i": 139
+  },
+  {
+   "text": "to",
+   "start": 37.195,
+   "end": 37.295,
+   "p": 0.914,
+   "i": 140
+  },
+  {
+   "text": "top",
+   "start": 37.375,
+   "end": 37.655,
+   "p": 0.927,
+   "i": 141
+  },
+  {
+   "text": "formats",
+   "start": 37.695,
+   "end": 38.135,
+   "p": 0.785,
+   "i": 142
+  },
+  {
+   "text": "outside",
+   "start": 38.295,
+   "end": 38.735,
+   "p": 0.837,
+   "i": 143
+  },
+  {
+   "text": "your",
+   "start": 38.755,
+   "end": 38.875,
+   "p": 0.864,
+   "i": 144
+  },
+  {
+   "text": "niche,",
+   "start": 38.915,
+   "end": 39.155,
+   "p": 0.802,
+   "i": 145
+  },
+  {
+   "text": "this",
+   "start": 39.335,
+   "end": 39.455,
+   "p": 0.886,
+   "i": 146
+  },
+  {
+   "text": "is",
+   "start": 39.475,
+   "end": 39.535,
+   "p": 0.772,
+   "i": 147
+  },
+  {
+   "text": "what",
+   "start": 39.555,
+   "end": 39.675,
+   "p": 0.757,
+   "i": 148
+  },
+  {
+   "text": "you",
+   "start": 39.695,
+   "end": 39.795,
+   "p": 0.927,
+   "i": 149
+  },
+  {
+   "text": "do.",
+   "start": 39.835,
+   "end": 39.975,
+   "p": 0.996,
+   "i": 150
+  },
+  {
+   "text": "You",
+   "start": 40.095,
+   "end": 40.175,
+   "p": 0.987,
+   "i": 151
+  },
+  {
+   "text": "can't",
+   "start": 40.195,
+   "end": 40.355,
+   "p": 0.861,
+   "i": 152
+  },
+  {
+   "text": "use",
+   "start": 40.456,
+   "end": 40.536,
+   "p": 0.844,
+   "i": 153
+  },
+  {
+   "text": "your",
+   "start": 40.576,
+   "end": 40.676,
+   "p": 0.875,
+   "i": 154
+  },
+  {
+   "text": "explore",
+   "start": 40.716,
+   "end": 41.076,
+   "p": 0.85,
+   "i": 155
+  },
+  {
+   "text": "feed",
+   "start": 41.096,
+   "end": 41.296,
+   "p": 0.783,
+   "i": 156
+  },
+  {
+   "text": "because",
+   "start": 41.336,
+   "end": 41.516,
+   "p": 0.928,
+   "i": 157
+  },
+  {
+   "text": "that's",
+   "start": 41.536,
+   "end": 41.676,
+   "p": 0.571,
+   "i": 158
+  },
+  {
+   "text": "probably",
+   "start": 41.716,
+   "end": 41.976,
+   "p": 0.85,
+   "i": 159
+  },
+  {
+   "text": "already",
+   "start": 42.096,
+   "end": 42.356,
+   "p": 0.784,
+   "i": 160
+  },
+  {
+   "text": "tailored",
+   "start": 42.436,
+   "end": 42.836,
+   "p": 0.85,
+   "i": 161
+  },
+  {
+   "text": "too",
+   "start": 42.936,
+   "end": 43.116,
+   "p": 0.871,
+   "i": 162
+  },
+  {
+   "text": "much",
+   "start": 43.156,
+   "end": 43.336,
+   "p": 0.82,
+   "i": 163
+  },
+  {
+   "text": "for",
+   "start": 43.396,
+   "end": 43.556,
+   "p": 0.789,
+   "i": 164
+  },
+  {
+   "text": "your",
+   "start": 43.596,
+   "end": 43.716,
+   "p": 0.876,
+   "i": 165
+  },
+  {
+   "text": "niche.",
+   "start": 43.776,
+   "end": 43.976,
+   "p": 0.701,
+   "i": 166
+  },
+  {
+   "text": "So",
+   "start": 44.196,
+   "end": 44.276,
+   "p": 0.834,
+   "i": 167
+  },
+  {
+   "text": "instead",
+   "start": 44.316,
+   "end": 44.657,
+   "p": 0.715,
+   "i": 168
+  },
+  {
+   "text": "in",
+   "start": 44.777,
+   "end": 44.877,
+   "p": 0.885,
+   "i": 169
+  },
+  {
+   "text": "sandcastles.ai,",
+   "start": 44.957,
+   "end": 45.957,
+   "p": 0.785,
+   "i": 170
+  },
+  {
+   "text": "there",
+   "start": 45.997,
+   "end": 46.137,
+   "p": 0.819,
+   "i": 171
+  },
+  {
+   "text": "is",
+   "start": 46.177,
+   "end": 46.237,
+   "p": 0.746,
+   "i": 172
+  },
+  {
+   "text": "a",
+   "start": 46.277,
+   "end": 46.337,
+   "p": 0.333,
+   "i": 173
+  },
+  {
+   "text": "global",
+   "start": 46.437,
+   "end": 46.937,
+   "p": 0.926,
+   "i": 174
+  },
+  {
+   "text": "search",
+   "start": 46.997,
+   "end": 47.257,
+   "p": 0.854,
+   "i": 175
+  },
+  {
+   "text": "tool",
+   "start": 47.297,
+   "end": 47.537,
+   "p": 0.823,
+   "i": 176
+  },
+  {
+   "text": "that",
+   "start": 47.577,
+   "end": 47.657,
+   "p": 1.0,
+   "i": 177
+  },
+  {
+   "text": "allows",
+   "start": 47.697,
+   "end": 47.957,
+   "p": 0.84,
+   "i": 178
+  },
+  {
+   "text": "you",
+   "start": 47.997,
+   "end": 48.077,
+   "p": 0.999,
+   "i": 179
+  },
+  {
+   "text": "to",
+   "start": 48.117,
+   "end": 48.177,
+   "p": 0.752,
+   "i": 180
+  },
+  {
+   "text": "search",
+   "start": 48.217,
+   "end": 48.457,
+   "p": 0.803,
+   "i": 181
+  },
+  {
+   "text": "top",
+   "start": 48.657,
+   "end": 48.978,
+   "p": 0.872,
+   "i": 182
+  },
+  {
+   "text": "outlier",
+   "start": 49.158,
+   "end": 49.518,
+   "p": 0.738,
+   "i": 183
+  },
+  {
+   "text": "videos",
+   "start": 49.558,
+   "end": 49.958,
+   "p": 0.846,
+   "i": 184
+  },
+  {
+   "text": "across",
+   "start": 50.258,
+   "end": 50.618,
+   "p": 0.824,
+   "i": 185
+  },
+  {
+   "text": "any",
+   "start": 50.858,
+   "end": 51.038,
+   "p": 0.786,
+   "i": 186
+  },
+  {
+   "text": "niche",
+   "start": 51.118,
+   "end": 51.378,
+   "p": 0.834,
+   "i": 187
+  },
+  {
+   "text": "based",
+   "start": 51.578,
+   "end": 51.858,
+   "p": 0.921,
+   "i": 188
+  },
+  {
+   "text": "on",
+   "start": 51.918,
+   "end": 52.018,
+   "p": 0.836,
+   "i": 189
+  },
+  {
+   "text": "metrics.",
+   "start": 52.078,
+   "end": 52.478,
+   "p": 0.889,
+   "i": 190
+  },
+  {
+   "text": "So",
+   "start": 52.638,
+   "end": 52.718,
+   "p": 0.816,
+   "i": 191
+  },
+  {
+   "text": "I'll",
+   "start": 52.758,
+   "end": 52.878,
+   "p": 0.794,
+   "i": 192
+  },
+  {
+   "text": "just",
+   "start": 52.898,
+   "end": 53.018,
+   "p": 0.792,
+   "i": 193
+  },
+  {
+   "text": "enter",
+   "start": 53.099,
+   "end": 53.359,
+   "p": 0.848,
+   "i": 194
+  },
+  {
+   "text": "above",
+   "start": 53.479,
+   "end": 53.699,
+   "p": 0.875,
+   "i": 195
+  },
+  {
+   "text": "50,000",
+   "start": 53.799,
+   "end": 54.259,
+   "p": 0.618,
+   "i": 196
+  },
+  {
+   "text": "views",
+   "start": 54.299,
+   "end": 54.559,
+   "p": 0.736,
+   "i": 197
+  },
+  {
+   "text": "above",
+   "start": 54.699,
+   "end": 54.939,
+   "p": 0.801,
+   "i": 198
+  },
+  {
+   "text": "2%",
+   "start": 54.979,
+   "end": 55.099,
+   "p": 0.828,
+   "i": 199
+  },
+  {
+   "text": "engagement",
+   "start": 55.299,
+   "end": 55.799,
+   "p": 0.832,
+   "i": 200
+  },
+  {
+   "text": "score",
+   "start": 55.839,
+   "end": 56.099,
+   "p": 0.837,
+   "i": 201
+  },
+  {
+   "text": "in",
+   "start": 56.239,
+   "end": 56.319,
+   "p": 0.865,
+   "i": 202
+  },
+  {
+   "text": "the",
+   "start": 56.339,
+   "end": 56.419,
+   "p": 0.837,
+   "i": 203
+  },
+  {
+   "text": "last",
+   "start": 56.459,
+   "end": 56.699,
+   "p": 0.768,
+   "i": 204
+  },
+  {
+   "text": "six",
+   "start": 56.759,
+   "end": 56.979,
+   "p": 0.918,
+   "i": 205
+  },
+  {
+   "text": "months",
+   "start": 57.039,
+   "end": 57.259,
+   "p": 0.804,
+   "i": 206
+  },
+  {
+   "text": "with",
+   "start": 57.32,
+   "end": 57.5,
+   "p": 0.845,
+   "i": 207
+  },
+  {
+   "text": "less",
+   "start": 57.58,
+   "end": 57.78,
+   "p": 0.881,
+   "i": 208
+  },
+  {
+   "text": "than",
+   "start": 57.82,
+   "end": 57.94,
+   "p": 0.752,
+   "i": 209
+  },
+  {
+   "text": "a",
+   "start": 57.96,
+   "end": 58.0,
+   "p": 0.416,
+   "i": 210
+  },
+  {
+   "text": "500",
+   "start": 58.1,
+   "end": 58.32,
+   "p": 0.833,
+   "i": 211
+  },
+  {
+   "text": "X",
+   "start": 58.34,
+   "end": 58.36,
+   "p": 0.0,
+   "i": 212
+  },
+  {
+   "text": "outlier.",
+   "start": 58.38,
+   "end": 58.58,
+   "p": 0.402,
+   "i": 213
+  },
+  {
+   "text": "And",
+   "start": 59.48,
+   "end": 59.56,
+   "p": 0.875,
+   "i": 214
+  },
+  {
+   "text": "I'll",
+   "start": 59.58,
+   "end": 59.7,
+   "p": 0.91,
+   "i": 215
+  },
+  {
+   "text": "sort",
+   "start": 59.74,
+   "end": 59.981,
+   "p": 0.817,
+   "i": 216
+  },
+  {
+   "text": "those",
+   "start": 60.001,
+   "end": 60.221,
+   "p": 0.812,
+   "i": 217
+  },
+  {
+   "text": "from",
+   "start": 60.261,
+   "end": 60.381,
+   "p": 0.857,
+   "i": 218
+  },
+  {
+   "text": "best",
+   "start": 60.441,
+   "end": 60.641,
+   "p": 0.838,
+   "i": 219
+  },
+  {
+   "text": "to",
+   "start": 60.682,
+   "end": 60.742,
+   "p": 0.994,
+   "i": 220
+  },
+  {
+   "text": "worst.",
+   "start": 60.782,
+   "end": 61.062,
+   "p": 0.841,
+   "i": 221
+  },
+  {
+   "text": "Then",
+   "start": 61.282,
+   "end": 61.442,
+   "p": 0.827,
+   "i": 222
+  },
+  {
+   "text": "I",
+   "start": 61.482,
+   "end": 61.522,
+   "p": 0.661,
+   "i": 223
+  },
+  {
+   "text": "can",
+   "start": 61.563,
+   "end": 61.663,
+   "p": 0.695,
+   "i": 224
+  },
+  {
+   "text": "search",
+   "start": 61.683,
+   "end": 61.863,
+   "p": 0.731,
+   "i": 225
+  },
+  {
+   "text": "the",
+   "start": 61.903,
+   "end": 61.983,
+   "p": 0.834,
+   "i": 226
+  },
+  {
+   "text": "database",
+   "start": 62.003,
+   "end": 62.363,
+   "p": 0.7,
+   "i": 227
+  },
+  {
+   "text": "with",
+   "start": 62.383,
+   "end": 62.504,
+   "p": 0.874,
+   "i": 228
+  },
+  {
+   "text": "any",
+   "start": 62.664,
+   "end": 62.804,
+   "p": 0.772,
+   "i": 229
+  },
+  {
+   "text": "keyword,",
+   "start": 62.924,
+   "end": 63.405,
+   "p": 0.9,
+   "i": 230
+  },
+  {
+   "text": "niche,",
+   "start": 63.525,
+   "end": 63.805,
+   "p": 0.837,
+   "i": 231
+  },
+  {
+   "text": "or",
+   "start": 63.945,
+   "end": 64.025,
+   "p": 0.667,
+   "i": 232
+  },
+  {
+   "text": "format",
+   "start": 64.146,
+   "end": 64.526,
+   "p": 0.788,
+   "i": 233
+  },
+  {
+   "text": "type.",
+   "start": 64.566,
+   "end": 64.746,
+   "p": 0.979,
+   "i": 234
+  },
+  {
+   "text": "And",
+   "start": 64.826,
+   "end": 64.906,
+   "p": 0.938,
+   "i": 235
+  },
+  {
+   "text": "it",
+   "start": 64.926,
+   "end": 64.987,
+   "p": 0.574,
+   "i": 236
+  },
+  {
+   "text": "reveals",
+   "start": 65.047,
+   "end": 65.427,
+   "p": 0.8,
+   "i": 237
+  },
+  {
+   "text": "all",
+   "start": 65.647,
+   "end": 65.787,
+   "p": 0.749,
+   "i": 238
+  },
+  {
+   "text": "the",
+   "start": 65.828,
+   "end": 65.948,
+   "p": 0.819,
+   "i": 239
+  },
+  {
+   "text": "top",
+   "start": 65.968,
+   "end": 66.128,
+   "p": 0.868,
+   "i": 240
+  },
+  {
+   "text": "videos",
+   "start": 66.148,
+   "end": 66.468,
+   "p": 0.798,
+   "i": 241
+  },
+  {
+   "text": "for",
+   "start": 66.508,
+   "end": 66.668,
+   "p": 0.84,
+   "i": 242
+  },
+  {
+   "text": "me.",
+   "start": 66.689,
+   "end": 66.809,
+   "p": 0.55,
+   "i": 243
+  },
+  {
+   "text": "I",
+   "start": 66.969,
+   "end": 67.009,
+   "p": 0.969,
+   "i": 244
+  },
+  {
+   "text": "can",
+   "start": 67.029,
+   "end": 67.109,
+   "p": 0.895,
+   "i": 245
+  },
+  {
+   "text": "then",
+   "start": 67.129,
+   "end": 67.249,
+   "p": 0.69,
+   "i": 246
+  },
+  {
+   "text": "either",
+   "start": 67.309,
+   "end": 67.489,
+   "p": 0.839,
+   "i": 247
+  },
+  {
+   "text": "watch",
+   "start": 67.529,
+   "end": 67.73,
+   "p": 0.945,
+   "i": 248
+  },
+  {
+   "text": "them",
+   "start": 67.77,
+   "end": 67.85,
+   "p": 0.99,
+   "i": 249
+  },
+  {
+   "text": "in",
+   "start": 67.87,
+   "end": 67.93,
+   "p": 0.601,
+   "i": 250
+  },
+  {
+   "text": "a",
+   "start": 67.97,
+   "end": 67.99,
+   "p": 0.934,
+   "i": 251
+  },
+  {
+   "text": "new",
+   "start": 68.03,
+   "end": 68.11,
+   "p": 0.952,
+   "i": 252
+  },
+  {
+   "text": "tab",
+   "start": 68.15,
+   "end": 68.411,
+   "p": 0.988,
+   "i": 253
+  },
+  {
+   "text": "or",
+   "start": 68.531,
+   "end": 68.631,
+   "p": 0.514,
+   "i": 254
+  },
+  {
+   "text": "deep",
+   "start": 68.751,
+   "end": 68.971,
+   "p": 0.936,
+   "i": 255
+  },
+  {
+   "text": "analyze",
+   "start": 69.071,
+   "end": 69.452,
+   "p": 0.887,
+   "i": 256
+  },
+  {
+   "text": "them",
+   "start": 69.492,
+   "end": 69.612,
+   "p": 0.928,
+   "i": 257
+  },
+  {
+   "text": "to",
+   "start": 69.652,
+   "end": 69.712,
+   "p": 0.874,
+   "i": 258
+  },
+  {
+   "text": "get",
+   "start": 69.752,
+   "end": 69.852,
+   "p": 0.779,
+   "i": 259
+  },
+  {
+   "text": "the",
+   "start": 69.892,
+   "end": 69.952,
+   "p": 0.879,
+   "i": 260
+  },
+  {
+   "text": "transcript",
+   "start": 70.012,
+   "end": 70.513,
+   "p": 0.784,
+   "i": 261
+  },
+  {
+   "text": "and",
+   "start": 70.553,
+   "end": 70.633,
+   "p": 0.846,
+   "i": 262
+  },
+  {
+   "text": "all",
+   "start": 70.753,
+   "end": 70.873,
+   "p": 0.738,
+   "i": 263
+  },
+  {
+   "text": "the",
+   "start": 70.893,
+   "end": 70.974,
+   "p": 0.791,
+   "i": 264
+  },
+  {
+   "text": "information",
+   "start": 70.994,
+   "end": 71.394,
+   "p": 0.858,
+   "i": 265
+  },
+  {
+   "text": "about",
+   "start": 71.434,
+   "end": 71.574,
+   "p": 0.862,
+   "i": 266
+  },
+  {
+   "text": "the",
+   "start": 71.614,
+   "end": 71.694,
+   "p": 0.835,
+   "i": 267
+  },
+  {
+   "text": "idea",
+   "start": 71.754,
+   "end": 72.055,
+   "p": 1.0,
+   "i": 268
+  },
+  {
+   "text": "and",
+   "start": 72.135,
+   "end": 72.235,
+   "p": 0.785,
+   "i": 269
+  },
+  {
+   "text": "hook.",
+   "start": 72.275,
+   "end": 72.515,
+   "p": 0.869,
+   "i": 270
+  },
+  {
+   "text": "This",
+   "start": 72.756,
+   "end": 72.916,
+   "p": 0.877,
+   "i": 271
+  },
+  {
+   "text": "is",
+   "start": 72.996,
+   "end": 73.076,
+   "p": 0.812,
+   "i": 272
+  },
+  {
+   "text": "the",
+   "start": 73.116,
+   "end": 73.196,
+   "p": 0.836,
+   "i": 273
+  },
+  {
+   "text": "easiest",
+   "start": 73.296,
+   "end": 73.557,
+   "p": 0.872,
+   "i": 274
+  },
+  {
+   "text": "way",
+   "start": 73.597,
+   "end": 73.697,
+   "p": 0.837,
+   "i": 275
+  },
+  {
+   "text": "to",
+   "start": 73.737,
+   "end": 73.797,
+   "p": 0.766,
+   "i": 276
+  },
+  {
+   "text": "get",
+   "start": 73.817,
+   "end": 73.917,
+   "p": 0.67,
+   "i": 277
+  },
+  {
+   "text": "exposed",
+   "start": 73.957,
+   "end": 74.397,
+   "p": 0.815,
+   "i": 278
+  },
+  {
+   "text": "to",
+   "start": 74.418,
+   "end": 74.538,
+   "p": 0.572,
+   "i": 279
+  },
+  {
+   "text": "top",
+   "start": 74.638,
+   "end": 74.878,
+   "p": 0.992,
+   "i": 280
+  },
+  {
+   "text": "new",
+   "start": 74.918,
+   "end": 75.038,
+   "p": 0.96,
+   "i": 281
+  },
+  {
+   "text": "formats",
+   "start": 75.098,
+   "end": 75.499,
+   "p": 0.838,
+   "i": 282
+  },
+  {
+   "text": "across",
+   "start": 75.599,
+   "end": 75.979,
+   "p": 0.853,
+   "i": 283
+  },
+  {
+   "text": "other",
+   "start": 76.059,
+   "end": 76.24,
+   "p": 0.767,
+   "i": 284
+  },
+  {
+   "text": "niches",
+   "start": 76.26,
+   "end": 76.6,
+   "p": 0.781,
+   "i": 285
+  },
+  {
+   "text": "without",
+   "start": 76.84,
+   "end": 77.241,
+   "p": 0.79,
+   "i": 286
+  },
+  {
+   "text": "seeing",
+   "start": 77.301,
+   "end": 77.581,
+   "p": 0.872,
+   "i": 287
+  },
+  {
+   "text": "all",
+   "start": 77.661,
+   "end": 77.781,
+   "p": 0.784,
+   "i": 288
+  },
+  {
+   "text": "the",
+   "start": 77.821,
+   "end": 77.922,
+   "p": 0.664,
+   "i": 289
+  },
+  {
+   "text": "noise",
+   "start": 78.002,
+   "end": 78.302,
+   "p": 0.925,
+   "i": 290
+  },
+  {
+   "text": "from",
+   "start": 78.342,
+   "end": 78.482,
+   "p": 0.671,
+   "i": 291
+  },
+  {
+   "text": "scrolling",
+   "start": 78.562,
+   "end": 78.923,
+   "p": 0.84,
+   "i": 292
+  },
+  {
+   "text": "on",
+   "start": 78.963,
+   "end": 79.043,
+   "p": 0.871,
+   "i": 293
+  },
+  {
+   "text": "social.",
+   "start": 79.103,
+   "end": 79.443,
+   "p": 0.846,
+   "i": 294
+  },
+  {
+   "text": "Comment",
+   "start": 79.584,
+   "end": 79.844,
+   "p": 0.803,
+   "i": 295
+  },
+  {
+   "text": "format",
+   "start": 79.884,
+   "end": 80.204,
+   "p": 0.804,
+   "i": 296
+  },
+  {
+   "text": "I'll",
+   "start": 80.224,
+   "end": 80.344,
+   "p": 0.851,
+   "i": 297
+  },
+  {
+   "text": "send",
+   "start": 80.364,
+   "end": 80.465,
+   "p": 0.804,
+   "i": 298
+  },
+  {
+   "text": "through",
+   "start": 80.485,
+   "end": 80.645,
+   "p": 0.71,
+   "i": 299
+  },
+  {
+   "text": "the",
+   "start": 80.665,
+   "end": 80.745,
+   "p": 0.823,
+   "i": 300
+  },
+  {
+   "text": "link",
+   "start": 80.785,
+   "end": 80.985,
+   "p": 0.874,
+   "i": 301
+  },
+  {
+   "text": "and",
+   "start": 81.025,
+   "end": 81.105,
+   "p": 0.82,
+   "i": 302
+  },
+  {
+   "text": "the",
+   "start": 81.125,
+   "end": 81.185,
+   "p": 0.845,
+   "i": 303
+  },
+  {
+   "text": "instructions",
+   "start": 81.205,
+   "end": 81.686,
+   "p": 0.894,
+   "i": 304
+  },
+  {
+   "text": "for",
+   "start": 81.706,
+   "end": 81.786,
+   "p": 0.997,
+   "i": 305
+  },
+  {
+   "text": "how",
+   "start": 81.806,
+   "end": 81.886,
+   "p": 0.889,
+   "i": 306
+  },
+  {
+   "text": "to",
+   "start": 81.906,
+   "end": 81.966,
+   "p": 0.749,
+   "i": 307
+  },
+  {
+   "text": "set",
+   "start": 82.006,
+   "end": 82.147,
+   "p": 0.892,
+   "i": 308
+  },
+  {
+   "text": "this",
+   "start": 82.187,
+   "end": 82.307,
+   "p": 0.838,
+   "i": 309
+  },
+  {
+   "text": "up.",
+   "start": 82.407,
+   "end": 82.507,
+   "p": 0.991,
+   "i": 310
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.031,
+   "end": 4.314,
+   "text": "Here's how to find the best new formats that are not currently being used in your niche.",
+   "words": [
+    0,
+    16
+   ]
+  },
+  {
+   "start": 4.634,
+   "end": 6.156,
+   "text": "This is called transpositioning.",
+   "words": [
+    17,
+    20
+   ]
+  },
+  {
+   "start": 6.316,
+   "end": 9.558,
+   "text": "Most people study competitors inside their niche for inspiration.",
+   "words": [
+    21,
+    29
+   ]
+  },
+  {
+   "start": 9.618,
+   "end": 13.281,
+   "text": "The problem is, everyone is copying each other, which is why nothing feels new.",
+   "words": [
+    30,
+    43
+   ]
+  },
+  {
+   "start": 13.441,
+   "end": 16.423,
+   "text": "But the best creators never look for formats inside their niche.",
+   "words": [
+    44,
+    54
+   ]
+  },
+  {
+   "start": 16.683,
+   "end": 18.385,
+   "text": "Instead, they look outside.",
+   "words": [
+    55,
+    58
+   ]
+  },
+  {
+   "start": 18.505,
+   "end": 23.128,
+   "text": "For example, this visual format I'm making right now didn't exist in the social media niche.",
+   "words": [
+    59,
+    74
+   ]
+  },
+  {
+   "start": 23.348,
+   "end": 26.07,
+   "text": "I saw it in the tech niche and was the first one to bring it over.",
+   "words": [
+    75,
+    90
+   ]
+  },
+  {
+   "start": 26.17,
+   "end": 29.773,
+   "text": "And that's one of the reasons I was able to grow to 100,000 followers in less than five months.",
+   "words": [
+    91,
+    109
+   ]
+  },
+  {
+   "start": 29.973,
+   "end": 33.494,
+   "text": "And it's not that this edit style is best, it's that nobody was using it.",
+   "words": [
+    110,
+    124
+   ]
+  },
+  {
+   "start": 33.594,
+   "end": 35.734,
+   "text": "So in this niche, it popped off the feed.",
+   "words": [
+    125,
+    133
+   ]
+  },
+  {
+   "start": 35.854,
+   "end": 39.975,
+   "text": "So if you want more exposure to top formats outside your niche, this is what you do.",
+   "words": [
+    134,
+    150
+   ]
+  },
+  {
+   "start": 40.095,
+   "end": 43.976,
+   "text": "You can't use your explore feed because that's probably already tailored too much for your niche.",
+   "words": [
+    151,
+    166
+   ]
+  },
+  {
+   "start": 44.196,
+   "end": 52.478,
+   "text": "So instead in sandcastles.ai, there is a global search tool that allows you to search top outlier videos across any niche based on metrics.",
+   "words": [
+    167,
+    190
+   ]
+  },
+  {
+   "start": 52.638,
+   "end": 58.58,
+   "text": "So I'll just enter above 50,000 views above 2% engagement score in the last six months with less than a 500 X outlier.",
+   "words": [
+    191,
+    213
+   ]
+  },
+  {
+   "start": 59.48,
+   "end": 61.062,
+   "text": "And I'll sort those from best to worst.",
+   "words": [
+    214,
+    221
+   ]
+  },
+  {
+   "start": 61.282,
+   "end": 64.746,
+   "text": "Then I can search the database with any keyword, niche, or format type.",
+   "words": [
+    222,
+    234
+   ]
+  },
+  {
+   "start": 64.826,
+   "end": 66.809,
+   "text": "And it reveals all the top videos for me.",
+   "words": [
+    235,
+    243
+   ]
+  },
+  {
+   "start": 66.969,
+   "end": 72.515,
+   "text": "I can then either watch them in a new tab or deep analyze them to get the transcript and all the information about the idea and hook.",
+   "words": [
+    244,
+    270
+   ]
+  },
+  {
+   "start": 72.756,
+   "end": 79.443,
+   "text": "This is the easiest way to get exposed to top new formats across other niches without seeing all the noise from scrolling on social.",
+   "words": [
+    271,
+    294
+   ]
+  },
+  {
+   "start": 79.584,
+   "end": 82.507,
+   "text": "Comment format I'll send through the link and the instructions for how to set this up.",
+   "words": [
+    295,
+    310
+   ]
+  }
+ ]
+}

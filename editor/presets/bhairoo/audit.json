@@ -1,0 +1,60 @@
+{
+  "_about": "bhairoo (M63): the 56 % graphics panel is the style's look (sfa-split off); the head is one uncut take on purpose and the panel is the motion (sfa-motion and sfa-naked still run: they count the panel's moves).",
+  "sfaOff": [
+    "sfa-split"
+  ],
+  "batchGate": true,
+  "_batchGate": "M69 (Matthew 2026-12-16: on for new styles only): the moving render waits until every batch of still previews looks right (Studio Line plan page or benefic gfx <job> --batches ok all).",
+  "pace": {
+    "_about": "M71 (2026-12-16): measured from 4 reference reels (benefic boards bhairoo --pace). arollShare = share shown as the speaker alone (benefic audit WARNs outside the band); eventsPerMin = M47 moving events a minute on the graphics area (also written to motion.eventsPerMin for the M48 gate).",
+    "arollShare": [
+      0,
+      0.11
+    ],
+    "eventsPerMin": [
+      38.21,
+      101
+    ],
+    "medians": {
+      "arollShare": 0.032,
+      "eventsPerMin": 77.3
+    },
+    "reels": [
+      {
+        "ref": "ref-1",
+        "duration": 28.12,
+        "arollShare": 0,
+        "heldSceneGap": 4.3,
+        "eventsPerMin": 94.06
+      },
+      {
+        "ref": "ref-2",
+        "duration": 22.41,
+        "arollShare": 0.078,
+        "heldSceneGap": 2.6,
+        "eventsPerMin": 75.11
+      },
+      {
+        "ref": "ref-3",
+        "duration": 39.32,
+        "arollShare": 0,
+        "heldSceneGap": 2.65,
+        "eventsPerMin": 79.46
+      },
+      {
+        "ref": "ref-4",
+        "duration": 39.98,
+        "arollShare": 0.063,
+        "heldSceneGap": 9.54,
+        "eventsPerMin": 45.11
+      }
+    ]
+  },
+  "motion": {
+    "eventsPerMin": [
+      38.21,
+      101
+    ],
+    "_eventsPerMin": "M71: measured on the references (benefic boards <style> --pace); checked per graphic by the M48 motion gates (benefic audit --style-gates)"
+  }
+}

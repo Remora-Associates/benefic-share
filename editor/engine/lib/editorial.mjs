@@ -17,7 +17,8 @@
 //   W score          a 1-2 given a full / split / full-frame treatment; a 5 given only an overlay after 45 s
 //   W momentum       more than a third of the reasons are "momentum" (decorating, not explaining)
 //   W pace           body over 9 moments a minute; a face stretch over 75 s that is not marked left_alone
-// B7 Short Form Academy warnings (sfa-hook-text, sfa-motion, sfa-captions, sfa-length): see sfaChecks below; on unless a style says "sfa": false.
+// B7 Short Form Academy warnings (sfa-hook-text, sfa-motion, sfa-captions, sfa-length; B10: sfa-rehook, sfa-naked, sfa-split, sfa-colours,
+// sfa-fonts): see sfaChecks below; on unless a style says "sfa": false (all of them) or "sfaOff": ["sfa-split", ...] (some).
 // M30 style gates (a style turns them on in presets/<style>/audit.json "gates": true; benefic audit --style-gates forces them):
 //   E joins          every visible join (camera jump score "must", or "small" too with joins: "small") is hidden: a framing
 //                    change across it (punch / A-B), a full / split / B-roll moment over it, or a card landing on it (±0.08 s)
@@ -26,6 +27,7 @@
 //   E first-switch   the first switch off the plain face after firstSwitch (1.5 s)
 //   E text-face      a placed graphic's text box or a caption over the face (gfx/spec.json boxes vs the face boxes)
 //   E coverage       captions: a spoken word missing, shown twice or out of order (captions.mjs checkCoverage)
+// M48 motion gates (audit.json "motionGates": true, or --style-gates): engine/lib/motion.mjs motionGates on each gfx/<id>.mov
 import path from 'node:path';
 import { BeneficError, log, readJSON, writeJSON, writeFileAtomic, fmtTime } from './util.mjs';
 import { projectDir, loadProject } from './project.mjs';
@@ -34,7 +36,7 @@ import { BEAT_DEFAULTS, LAYOUTS, validatePlan, timeBeats } from './beatmap.mjs';
 import { jumpScores, zoomAt } from './moves.mjs';
 import { checkCoverage } from './captions.mjs';
 
-export const AUDIT_GATES = { sfa: true, gates: false, firstSwitch: 1.5, minHold: 0.5, sameKindMax: 1, joins: 'must', textOffFace: true, coverage: true };
+export const AUDIT_GATES = { sfa: true, sfaOff: [], gates: false, firstSwitch: 1.5, minHold: 0.5, sameKindMax: 1, joins: 'must', textOffFace: true, coverage: true };
 
 /** The M30 style gates as a pure function. joins: jumpScores() rows; moves: gfx.json moves; moments: auditPlan's;
  *  spec: gfx/spec.json (placed boxes + caption phrases) or null; words: conform words; F: faces.json; W/H: the spec canvas. */
@@ -205,14 +207,20 @@ export function auditPlan({ beats = [], inserts = [], moves = [], hook = null, d
 
 // B7 Short Form Academy checks (brain: BRAINS\short-form-academy\brain\editing.md; map in docs/SFA-BRAIN.md). WARNINGS only,
 // so no style breaks; a style turns them off with presets/<style>/audit.json "sfa": false.
-export const SFA_RULES = { motionGap: 5.0, hookTextBy: 0.5, capWords: 3, capChars: 18, capShare: 0.10, maxLength: 90 };
+export const SFA_RULES = { motionGap: 5.0, hookTextBy: 0.5, capWords: 3, capChars: 18, capShare: 0.10, maxLength: 90,
+  // B10 (2026-12-12): re-hook gap [scripts §4, hooks §9: a major re-hook every 20-30 s], naked A-roll [editing §5: ~2 s max],
+  // split share [editing §7: ~50 %], caption colours + reel fonts [editing §11: 2-3 colours, 3 fonts]
+  rehookGap: 30, rehookNear: 0.6, nakedMax: 2.5, splitTarget: 0.5, splitTol: 0.15, capColours: 3, maxFonts: 3 };
+// B10: a sentence that opens on one of these and lands on a switch counts as a re-hook (a beat map may also mark beats "rehook": true)
+const PIVOTS = new Set(['but', 'therefore', 'however', 'yet', 'except', 'now', "here's", 'heres', 'so']);
 const PHRASE_LOOKS = new Set(['pop', 'karaoke', 'clean', 'highlight', 'pill', 'wipe', 'neon']);   // looks that show phrases (stacked / word / slam / M30 modes are deliberate styles)
 
 /** The SFA checks as a pure function: moments (auditPlan's), moves (gfx.json), hook (gfx.json), joins (timeline.json, visible
  *  jump cuts count as motion), captions (gfx/spec.json captions: { look, phrases }), duration. → warnings [{check, msg, at?}] */
-export function sfaChecks({ moments = [], moves = [], hook = null, joins = [], captions = null, duration, rules = SFA_RULES }) {
-  const R = { ...SFA_RULES, ...rules }, W = [];
-  const warn = (check, msg, at = null) => W.push({ check, msg, ...(at != null ? { at: r3(at) } : {}) });
+export function sfaChecks({ moments = [], moves = [], hook = null, joins = [], captions = null, duration, rules = SFA_RULES,
+  words = null, rehooks = [], leftAlone = [], graphics = null, frame = null, fonts = null, off = [] }) {
+  const R = { ...SFA_RULES, ...rules }, W = [], OFF = new Set(off || []);
+  const warn = (check, msg, at = null) => { if (!OFF.has(check)) W.push({ check, msg, ...(at != null ? { at: r3(at) } : {}) }); };
   // title text from frame 1 [editing §8, hooks §2]
   const hookText = (hook?.lines?.length) || moments.some((m) => m.textLed && m.on <= R.hookTextBy);
   if (!hookText) warn('sfa-hook-text', `no title text on screen from frame 1: give the hook ~3 words that say what it is about (not the spoken line), e.g. gfx.json hook.lines; RUBRIC hooks carry it as [SHOW: text "..."] [editing §8]`, 0);
@@ -231,6 +239,57 @@ export function sfaChecks({ moments = [], moves = [], hook = null, joins = [], c
     if (long.length / ph.length > R.capShare) warn('sfa-captions', `${long.length} of ${ph.length} caption phrases are over ${R.capWords} words or ${R.capChars} characters (first at ${fmtTime(long[0].s)}): group 2-3 words as phrases are read [editing §8]`, long[0].s);
   }
   if (duration > R.maxLength) warn('sfa-length', `${fmtTime(duration)} long: most shorts land 45-60 s, over ${R.maxLength} s is too long; cut fluff lines [editing §13, §0]`);
+  // B10 re-hooks: a marked beat / move ("rehook": true) or a pivot word opening a sentence on a switch; none in a 30 s stretch warns
+  if (words?.length && duration > R.rehookGap) {
+    const switches = [...moments.map((m) => +m.on), ...moves.map((m) => +m.from)].filter(Number.isFinite);
+    const marks = rehooks.map(Number).filter(Number.isFinite);
+    words.forEach((w, i) => {
+      const t = +w.start, prev = words[i - 1], word = String(w.text || '').toLowerCase().replace(/[’]/g, "'").replace(/[^a-z']/g, '');
+      if (PIVOTS.has(word) && (!prev || /[.?!]["')]*$/.test(String(prev.text))) && switches.some((s) => Math.abs(s - t) <= R.rehookNear)) marks.push(t);
+    });
+    let prev = 0;
+    for (const t of [...marks.sort((a, b) => a - b), duration]) {
+      if (t - prev > R.rehookGap) warn('sfa-rehook', `${(t - prev).toFixed(0)} s with no re-hook (${fmtTime(prev)}-${fmtTime(t)}): a "but" / "therefore" turn landing on a switch (or a beat marked "rehook": true) every 20-30 s [scripts §4, editing §7]`, prev);
+      prev = Math.max(prev, t);
+    }
+  }
+  // B10 naked A-roll: face + captions only (no graphic, B-roll or hook block; punch-ins and pushes are still the face) over ~2 s
+  {
+    const cover = moments.filter((m) => m.state !== 'punch').map((m) => [+m.on, +m.off]);
+    if (hook?.lines?.length) cover.push([0, Number.isFinite(+hook.until) ? +hook.until : 3]);
+    for (const [a, b] of leftAlone) cover.push([+a, +b]);   // a stretch the beat map left alone on purpose (with a why) is a decision
+    const naked = []; let p = 0;
+    for (const [a, b] of [...cover.filter(([a, b]) => Number.isFinite(a) && Number.isFinite(b)).sort((x, y) => x[0] - y[0]), [duration, duration]]) { if (a - p > R.nakedMax) naked.push([p, a]); p = Math.max(p, b); }
+    if (naked.length) {
+      const top = naked.reduce((x, y) => (y[1] - y[0] > x[1] - x[0] ? y : x));
+      warn('sfa-naked', `${naked.length} stretch(es) of face + captions only over ${R.nakedMax} s (longest ${(top[1] - top[0]).toFixed(1)} s at ${fmtTime(top[0])}; first at ${fmtTime(naked[0][0])}): break them with big text or a split, or mark the beat left_alone with a why [editing §5]`, naked[0][0]);
+    }
+  }
+  // B10 split share: where the reel uses split, the visual takes ~50 % of the frame (time-weighted over the split graphics)
+  if (graphics?.length && frame?.W && frame?.H) {
+    let tot = 0, wsum = 0;
+    for (const g of graphics) {
+      const d = Math.max(0, (+g.off || 0) - (+g.on || 0)); if (!d) continue;
+      let share = null;
+      if (g.presenter?.panel && Number.isFinite(+g.presenter.panel.y) && frame.H > frame.W) share = +g.presenter.panel.y / frame.H;   // creator in a lower panel: the visual is everything above it
+      else if (g.layout === 'split' && g.region) share = frame.H > frame.W ? +g.region.h / frame.H : +g.region.w / frame.W;
+      if (share == null || !Number.isFinite(share)) continue;
+      tot += share * d; wsum += d;
+    }
+    if (wsum > 0) {
+      const share = tot / wsum;
+      if (Math.abs(share - R.splitTarget) > R.splitTol) warn('sfa-split', `split screens give the visual ${Math.round(share * 100)} % of the frame (over ${wsum.toFixed(1)} s); the course splits at ~${Math.round(R.splitTarget * 100)} %, creator below [editing §7]`);
+    }
+  }
+  // B10 caption colours (fill, now, emphasis, box) and the reel's font families: 2-3 colours, 3 fonts
+  if (captions?.style) {
+    const st = captions.style, cols = new Set([st.color, st.now, st.emph, st.box ? 'var(--card)' : null].filter(Boolean));
+    if (cols.size > R.capColours) warn('sfa-colours', `captions use ${cols.size} colours (${[...cols].join(', ')}): 2-3 colours, 1-2 main + 1 accent [editing §11]`);
+  }
+  if (fonts) {
+    const fam = new Set(Object.values(fonts).map((f) => (typeof f === 'string' ? f : f?.family)).filter(Boolean));
+    if (fam.size > R.maxFonts) warn('sfa-fonts', `${fam.size} font families in the reel's design (${[...fam].join(', ')}): 3 at most, 1 bold primary, 1 caption, 1 accent used sparingly [editing §11]`);
+  }
   return W;
 }
 
@@ -272,16 +331,30 @@ export async function auditJob(job, { strict = false, gates: forceGates = false 
     if (!F) gates.errors.push({ check: 'joins', msg: 'no face boxes yet (analysis/faces.json): run the graphics stage first, then audit again' });
     A.errors.push(...gates.errors); A.pass = !A.errors.length;
   }
-  if (G.sfa !== false) {   // B7: Short Form Academy warnings
-    const spec = await readJSON(path.join(pDir, 'gfx', 'spec.json'));
-    A.warnings.push(...sfaChecks({ moments: A.moments, moves: gfx.moves || [], hook: gfx.hook || null, joins: tl.joins || [], captions: spec?.captions || null, duration }));
+  // M48 motion gates: M47 on each rendered graphic layer (on with audit.json "motionGates": true, or --style-gates)
+  let motion = null;
+  if (G.motionGates || forceGates) {
+    try { motion = await (await import('./motion.mjs')).motionGates(job, { force: true }); A.errors.push(...motion.errors); A.warnings.push(...motion.warnings); A.pass = !A.errors.length; }
+    catch (e) { A.warnings.push({ check: 'motion', msg: `motion gates could not run: ${e.message}` }); }
   }
+  if (G.sfa !== false) {   // B7: Short Form Academy warnings (B10: + re-hooks, naked A-roll, split share, caption colours, fonts)
+    const spec = await readJSON(path.join(pDir, 'gfx', 'spec.json'));
+    const rehooks = [...beats.filter((b) => plan.beats.find((x) => x.id === b.id)?.rehook).map((b) => b.on), ...(gfx.moves || []).filter((m) => m.rehook).map((m) => +m.from)];
+    const leftAlone = beats.filter((b) => b.left_alone).map((b) => [b.on ?? b.start, b.off ?? b.end]);
+    A.warnings.push(...sfaChecks({ moments: A.moments, moves: gfx.moves || [], hook: gfx.hook || null, joins: tl.joins || [], captions: spec?.captions || null, duration,
+      words, rehooks, leftAlone, graphics: spec?.graphics || null, frame: spec ? { W: spec.W, H: spec.H } : null, fonts: spec?.design?.fonts || null, off: G.sfaOff || [] }));
+  }
+  if (G.pace) { try { const BD = await import('./boards.mjs'), spec = await readJSON(path.join(pDir, 'gfx', 'spec.json')); A.warnings.push(...BD.paceChecks(spec, duration, G.pace)); } catch (e) { A.warnings.push({ check: 'pace', msg: `pace bands could not be checked: ${e.message}` }); } }   // M71
+  let scenes = null;   // K11 (2026-12-17): kw-scene rules (audit.json "scenes": { "on": true, ... }): auto layout, camera, same recipe, elements, events/min
+  if (G.scenes?.on) { try { scenes = await (await import('./kwscenes.mjs')).sceneRulesJob(job, pDir, { motion }); if (scenes) { A.errors.push(...scenes.errors); A.warnings.push(...scenes.warnings); A.pass = !A.errors.length; } } catch (e) { A.warnings.push({ check: 'kw-scenes', msg: `scene rules could not run: ${e.message}` }); } }
   const pass = A.pass && (!strict || !A.warnings.length);
   const out = { job, at: new Date().toISOString(), pass, strict, format, gates: gates ? gates.stats : null, errors: A.errors, warnings: A.warnings, stats: A.stats, validator: v.errors.length, rules: R,
     moments: A.moments.map((m) => ({ id: m.id, on: r3(m.on), off: r3(m.off), state: m.state, component: m.component, textLed: !!m.textLed, reason: m.reason || null, score: m.score ?? null })) };
   await writeJSON(path.join(pDir, 'plan', 'audit.json'), out);
   const S = A.stats;
   const md = [`# Editorial audit: ${job}`, '', `**${pass ? 'PASS' : 'FAIL'}** · ${A.errors.length} error(s), ${A.warnings.length} warning(s)${strict ? ' (strict: warnings fail)' : ''} · ${format} · ${fmtTime(duration)}`, '',
+    ...(motion ? [(await import('./motion.mjs')).formatGates(motion).split(String.fromCharCode(10)).filter((l) => !/^\s+(ERROR|WARN)/.test(l)).join(String.fromCharCode(10)), ''] : []),
+    ...(scenes ? [(await import('./kwscenes.mjs')).formatScenes(scenes), ''] : []),
     ...(gates ? [`Style gates: ${gates.stats.joinsHidden}/${gates.stats.joinsToHide} visible joins hidden · ${gates.stats.faceChecked} text boxes checked against the face${gates.stats.coverage ? ` · captions ${gates.stats.coverage}` : ''}`, ''] : []),
     `${S.moments} moments (${S.graphicBeats} graphic beats, ${S.inserts} inserts, ${S.punches} punch-ins) · first change at ${S.firstChange ?? '-'} s · text-led ${Math.round(S.textLedShare * 100)} % · speaker visible ${Math.round(S.speakerVisible * 100)} % (split ${S.splitSec} s) · scores 5:${S.scores[5]} 4:${S.scores[4]} 3:${S.scores[3]} 2:${S.scores[2]} 1:${S.scores[1]} · left alone ${S.leftAlone}`, ''];
   for (const e of A.errors) md.push(`ERROR [${e.check}]${e.at != null ? ` ${fmtTime(e.at)}` : ''} ${e.msg}`);
@@ -293,5 +366,5 @@ export async function auditJob(job, { strict = false, gates: forceGates = false 
   await writeFileAtomic(path.join(pDir, 'audit-report.md'), md.join('\n') + '\n');
   log(`${pass ? '✔' : '✖'} Audit ${pass ? 'PASS' : 'FAIL'}: ${A.errors.length} error(s), ${A.warnings.length} warning(s) → audit-report.md`);
   void project;
-  return { job, pass, errors: A.errors, warnings: A.warnings, stats: S, gates: gates ? gates.stats : null, report: path.join(pDir, 'audit-report.md'), json: path.join(pDir, 'plan', 'audit.json') };
+  return { job, pass, errors: A.errors, warnings: A.warnings, stats: S, gates: gates ? gates.stats : null, motion: motion ? { on: motion.on, rows: motion.rows } : null, report: path.join(pDir, 'audit-report.md'), json: path.join(pDir, 'plan', 'audit.json') };
 }

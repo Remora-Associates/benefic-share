@@ -10,7 +10,7 @@ const DATA = path.resolve(process.env.RUBRIC_SCRIPTS_DATA || path.join(HERE, 'da
 const PORT = Number(process.env.RUBRIC_SCRIPTS_PORT) || 50011;
 const CHANNELS = ['tiktok', 'instagram', 'threads', 'youtube-shorts'];
 import RSShared from './public/shared.mjs';
-const { STATUSES } = RSShared;   // Scripts > To record > Recorded > Edited > Posted, plus Archived (public/shared.mjs)
+const { STATUSES } = RSShared;   // Scripts > To record > Recording today > Recorded and edited > Posted, plus Archived (public/shared.mjs)
 const DASH = String.fromCharCode(0x2014);              // the long dash: AI tell, never in copy
 const problems = [], warnings = [];
 const bad = (where, msg) => problems.push(where + ': ' + msg);
@@ -27,9 +27,9 @@ raw.scripts.forEach((s, i) => {
   if (!/^[a-z0-9][a-z0-9-]*$/.test(s.id || '')) bad(w, 'id must be lowercase letters, numbers and dashes');
   if (ids.has(s.id)) bad(w, 'id used twice'); ids.add(s.id);
   ['keyword', 'title', 'body', 'caption'].forEach(f => { if (!String(s[f] || '').trim()) bad(w, f + ' is empty'); });
-  if (!Array.isArray(s.hooks) || !s.hooks.length) bad(w, 'needs hooks (1 to 5)');
+  if (!Array.isArray(s.hooks) || !s.hooks.length) bad(w, 'needs hooks (1 to 6)');
   else {
-    if (s.hooks.length > 5) bad(w, 'at most 5 hooks');
+    if (s.hooks.length > 6) bad(w, 'at most 6 hooks');
     const hid = new Set();
     s.hooks.forEach((h, j) => {
       if (!/^h\d+$/.test(h.id || '')) bad(w, 'hook ' + (j + 1) + ' id must be h1, h2, h3...');

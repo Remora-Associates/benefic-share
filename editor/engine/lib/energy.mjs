@@ -7,7 +7,7 @@
 // while the cut is unchanged); read in Node (audio.mjs readWav), never one ffmpeg call per sentence.
 import fs from 'node:fs';
 import path from 'node:path';
-import { BeneficError, readJSON, writeJSON, exists } from './util.mjs';
+import { BeneficError, readJSON, writeJSON, exists, renameRetry } from './util.mjs';
 import { readWav, extractWav } from './audio.mjs';
 import { sentencesOf } from './beatmap.mjs';
 
@@ -62,7 +62,7 @@ async function voiceOf(pDir) {
   let file = mt(voice) >= mt(cut) && mt(voice) > 0 ? voice : null;
   if (!file) {
     if (!exists(cut)) throw new BeneficError('No cut to measure', 'Run the cut first');
-    if (mt(own) < mt(cut)) await extractWav(cut, own);
+    if (mt(own) < mt(cut)) { const tmp = own.replace(/\.wav$/, `.part-${process.pid}.wav`); await extractWav(cut, tmp); await renameRetry(tmp, own); }   // BE1 low: an interrupted extract never leaves a truncated energy.wav that looks current
     file = own;
   }
   const w = readWav(file);

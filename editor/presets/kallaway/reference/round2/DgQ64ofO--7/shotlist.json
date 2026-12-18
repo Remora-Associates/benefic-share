@@ -1,0 +1,518 @@
+{
+  "duration": 87.75,
+  "cutsPerMin": 10.3,
+  "medianShot": 3.79,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 1.251,
+      "dur": 1.25,
+      "transition": "start",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "How to be an ADDICTIVE",
+        "Founders to Follow Based",
+        "content creator",
+        "ounders to Follow Based",
+        "The reason",
+        "2,033"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "The reason your videos are flopping",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.64,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 1.251,
+      "end": 4.129,
+      "dur": 2.88,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "you're",
+        "way too",
+        "much",
+        "Borrowed Authority.",
+        "I've worked",
+        "1.2M followers"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "is because you're using way too much borrowed authority.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 4.129,
+      "end": 6.59,
+      "dur": 2.46,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "2.7M followers",
+        "312 following",
+        "3.1M followers",
+        "419 following",
+        "Wealth With Purpose",
+        "Creator School"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "I've worked on dozens of high-profile personal brands",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.48,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 6.59,
+      "end": 9.009,
+      "dur": 2.42,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "a huge",
+        "problem",
+        "Isee",
+        "over and over.",
+        "There are",
+        "2"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "and this is a huge problem I see over and over.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 9.009,
+      "end": 27.319,
+      "dur": 18.31,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "1",
+        "Demonstrated Authority",
+        "Best",
+        "Bestd",
+        "est",
+        "theproductcoache"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "There are three types of authority you can build in your videos. Demonstrated authority, owned authority, and borrowed authority. These signal trust in this order. Demonstrated is the best and borrowed is the worst. Demonstrated authority is when you share proof of results you've gotten for others. Owned authority is where you share proof of results you've gotten for yourself.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.4,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 27.319,
+      "end": 30.948,
+      "dur": 3.63,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "authority",
+        "you justify",
+        "claim",
+        "someone",
+        "else's",
+        "proof."
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "And borrowed authority is when you justify your claim with someone else's proof.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 30.948,
+      "end": 36.662,
+      "dur": 5.71,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "For example,",
+        "myhook",
+        "something",
+        "like,",
+        "thisis",
+        "the only"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "For example, imagine my hook was something like, this is the only storytelling framework you need to get million view videos.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.36,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 36.662,
+      "end": 40.457,
+      "dur": 3.79,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "next line,",
+        "I wanna",
+        "proof",
+        "that",
+        "validates",
+        "what I'm"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "In my next line, I wanna add proof that validates what I'm about to say.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 40.457,
+      "end": 57.683,
+      "dur": 17.23,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Hook",
+        "This is the only storytelling framework",
+        "you need to get million viewvideos.",
+        "Thisis the only storytelling framework",
+        "you need to get million view videos..",
+        "Demonstrated Authority"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Demonstrated authority would be using something like, I taught this method to five people and they all got million view videos in the first two weeks. Owned authority would be something like, I personally used this and it got me two million view videos in the first two weeks. But borrowed authority would be something like, Hormozy used this and it got him million view videos.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.32,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 57.683,
+      "end": 60.102,
+      "dur": 2.42,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "era,",
+        "authority",
+        "is no",
+        "good enough",
+        "because",
+        "Founders to Follow Based"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "In this era, borrowed authority is no longer good enough",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.58,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 60.102,
+      "end": 68.11,
+      "dur": 8.01,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Founders to Follow Based",
+        "content creator",
+        "on Your Situation",
+        "How to be an ADDICTIVE",
+        "Founders toFolow Based",
+        "OX"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "because everybody is borrowing from the same few people. And rather than trust a derivative curator, I'd rather just go to the source they're borrowing from in the first place. Now",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.63,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 68.11,
+      "end": 72.489,
+      "dur": 4.38,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "a beginner,",
+        "have",
+        "results,",
+        "it's okay",
+        "borrowed",
+        "authority,"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "as a beginner, when you don't have results, it's okay to use borrowed authority, but you want to sprint",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 72.489,
+      "end": 75.075,
+      "dur": 2.59,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "@youra",
+        "58.0K Followe",
+        "@youraccount",
+        "57.8K Followers",
+        "64.6K Followers",
+        "204.4K Followers"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "to building your own results so you can ascend",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.41,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 75.075,
+      "end": 76.618,
+      "dur": 1.54,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "to owned",
+        "demonstrated.",
+        "It's very",
+        "37",
+        "58.2K 17",
+        "posts"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "to owned or demonstrated.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    },
+    {
+      "n": 15,
+      "start": 76.618,
+      "end": 81.039,
+      "dur": 4.42,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "37",
+        "59.0K_17",
+        "posts",
+        "followers following",
+        "@youraccount",
+        "59.8K 17"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "It's very tough to win if all your authority is being built on the back of someone else's proof.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.53,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_015.jpg"
+    },
+    {
+      "n": 16,
+      "start": 81.039,
+      "end": 87.754,
+      "dur": 6.71,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "and",
+        "a full doc",
+        "all the",
+        "different ways",
+        "canuse",
+        "proof to"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Comment authority and I'll send you a full doc of all the different ways you can use proof to build stronger authority in your content.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.44,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_016.jpg"
+    }
+  ],
+  "transcript": "DgQ64ofO--7.transcript.json"
+}

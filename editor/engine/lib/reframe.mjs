@@ -200,7 +200,11 @@ export async function reframeCut(J, R, plan, rotVf, srcSize) {
   for (const [clip, segs] of byClip) {
     const C = J.clips.get(clip), fps = C.fps.value, opt = reframeOpts(plan, clip), vf = rotVf(clip);
     const { w: sw, h: shh } = srcSize(clip);
-    const cw = Math.min(1, (shh * aspect) / sw);
+    // 2026-12-13 zoom-out: "show" (0-1 of the source width) wider than the target's own crop = a band: the wider crop fitted
+    // to the width, centred on "fill" (the style's paper colour), so a head-and-shoulders landscape shot isn't face-only.
+    const natural = Math.min(1, (shh * aspect) / sw), show = +opt.show || 0;
+    const cw = show > natural ? Math.min(1, show) : natural;
+    const band = cw > natural ? { fill: /^#[0-9a-f]{6}$/i.test(opt.fill || '') ? opt.fill : '#000000' } : null;
     const proxy = path.join(J.pDir, C.asset.outputs?.proxy || '');
     const pad = Math.round(fps);   // context either side of each segment
     const ranges = segs.map((o) => [Math.max(0, o.fa - pad), o.fb - 1 + pad]);
@@ -211,7 +215,7 @@ export async function reframeCut(J, R, plan, rotVf, srcSize) {
       samples = cache ? Object.values(cache.frames).sort((a, b) => a.n - b.n) : [];
     }
     for (const o of segs) {
-      if (opt.mode === 'center' || opt.mode === 'fit' || !exists(proxy)) { o.reframe = { mode: exists(proxy) ? opt.mode : 'center', cw: +cw.toFixed(5), keys: [[0, +((1 - cw) / 2).toFixed(5)]] }; report.push({ clip, fa: o.fa, mode: o.reframe.mode }); continue; }
+      if (opt.mode === 'center' || opt.mode === 'fit' || !exists(proxy)) { o.reframe = { mode: exists(proxy) ? opt.mode : 'center', cw: +cw.toFixed(5), keys: [[0, +((1 - cw) / 2).toFixed(5)]], ...(band && opt.mode !== 'fit' ? { band } : {}) }; report.push({ clip, fa: o.fa, mode: o.reframe.mode }); continue; }
       const { d } = await frameDiffs(proxy, fps, o.fa, o.fb - 1, vf);
       const shots = shotStarts(d, o.fa);
       let targets;
@@ -222,7 +226,7 @@ export async function reframeCut(J, R, plan, rotVf, srcSize) {
       }
       const { xs, stats, fit } = followPath(o.fa, o.fb, fps, targets, shots, cw, opt);
       const keys = simplify(xs, 0.5 / sw);
-      o.reframe = { mode: opt.mode, cw: +cw.toFixed(5), keys, shots: shots.map((s) => s - o.fa), ...(fit.length ? { fit } : {}), stats };
+      o.reframe = { mode: opt.mode, cw: +cw.toFixed(5), keys, shots: shots.map((s) => s - o.fa), ...(fit.length ? { fit } : {}), ...(band ? { band } : {}), stats };
       report.push({ clip, fa: o.fa, mode: opt.mode, keys: keys.length, ...stats });
     }
   }
@@ -244,14 +248,16 @@ function reframeVfRaw(rf, srcW, srcH, outW, outH, cmdFile, fps, tag) {
     return `split=2[rfa][rfb];[rfa]scale=${outW}:${outH}:force_original_aspect_ratio=increase,crop=${outW}:${outH},boxblur=20:2[rfbg];[rfb]scale=${outW}:-2[rffg];[rfbg][rffg]overlay=(W-w)/2:(H-h)/2,`;
   }
   const keys = rf.keys;
+  // a band (zoom-out): the crop fitted to the width, centred on the fill colour; otherwise the crop fills the frame
+  const fitOut = rf.band ? `scale=${outW}:-2:flags=bicubic,pad=${outW}:${outH}:0:(oh-ih)/2:color=0x${rf.band.fill.slice(1)}` : `scale=${outW}:${outH}:flags=bicubic`;
   let crop;
-  if (keys.length === 1 || keys.every((k) => px(k[1]) === px(keys[0][1]))) crop = `crop=${cwPx}:${srcH}:${px(keys[0][1])}:0,scale=${outW}:${outH}:flags=bicubic`;
+  if (keys.length === 1 || keys.every((k) => px(k[1]) === px(keys[0][1]))) crop = `crop=${cwPx}:${srcH}:${px(keys[0][1])}:0,${fitOut}`;
   else {
     const last = keys[keys.length - 1][0], lines = []; let prev = null;
     for (let k = 0; k <= last; k++) { const v = px(keyAt(keys, k)); if (v !== prev) { lines.push(`${Math.max(0, (k - 0.5) / fps).toFixed(4)} crop@${tag} x ${v};`); prev = v; } }
     fs.writeFileSync(cmdFile, lines.join('\n') + '\n');
     const f = cmdFile.replace(/\\/g, '/').replace(/:/g, '\\:').replace(/'/g, "\\'");
-    crop = `sendcmd=f='${f}',crop@rf=${cwPx}:${srcH}:${px(keys[0][1])}:0,scale=${outW}:${outH}:flags=bicubic`;
+    crop = `sendcmd=f='${f}',crop@rf=${cwPx}:${srcH}:${px(keys[0][1])}:0,${fitOut}`;
   }
   if (!rf.fit?.length) return `${crop},`;
   // shots with no face (slides, screens): the fitted frame over a blur, switched on for those frames only (≤ 40 windows)

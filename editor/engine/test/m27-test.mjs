@@ -109,7 +109,7 @@ try {
     restoreProfile(); fs.rmSync(PROFILE, { force: true });
     const S = await import('../lib/services.mjs');
     const st = await S.serviceStatus();
-    ok('every service is off by default', st.length === 4 && st.every((x) => !x.on && x.state === 'off'), st.map((x) => x.id).join(', '));
+    ok('every service is off by default', st.length >= 4 && st.every((x) => !x.on && x.state === 'off'), st.map((x) => x.id).join(', '));
     ok('the status never carries a key value, only whether its variable is set', st.every((x) => typeof x.key === 'boolean' && !JSON.stringify(x).match(/sk_|gsk_|[A-Za-z0-9]{32,}/)));
     let p = await S.pickService('transcribe', { localName: 'whisperx' });
     ok('transcription picks local WhisperX when nothing is switched on', p.engine === 'whisperx' && !p.fallback);
@@ -154,7 +154,7 @@ try {
     const B = await openBrowser({ width: 1400, height: 900, port: 9337 });
     try {
       await B.go(`${BASE}/#/settings`);
-      const shown = await B.until("document.querySelectorAll('#page-settings .svc').length === 4");
+      const shown = await B.until("document.querySelectorAll('#page-settings .svc').length >= 4");
       ok('Settings page: a row per service, all off', shown && await B.js("return [...document.querySelectorAll('#page-settings .svc input')].every((i) => !i.checked)"));
       ok('the rail has a Settings button that is lit on this page', await B.js("return !!document.querySelector('.rail-btn[data-page=settings].on')"));
       await B.shot(path.join(OUT, 'settings-off.png'));

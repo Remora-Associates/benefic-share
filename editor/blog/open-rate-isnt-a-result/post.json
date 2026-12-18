@@ -1,0 +1,296 @@
+{
+  "slug": "open-rate-isnt-a-result",
+  "label": "Article",
+  "title": "Email Open Rate Isn't a Result: What to Judge On",
+  "articleTitle": "Your Email Open Rate Isn't a Result. Here's What to Judge Your Emails On Instead",
+  "excerpt": "Apple Mail can count an open that never happened. Here's why open rate is the weakest number in your Klaviyo report, and what to put at the top instead.",
+  "metaDescription": "Apple Mail Privacy Protection inflates email open rates in Klaviyo. Here's why opens mislead your subject line tests, and what to judge emails on instead.",
+  "authorName": "Matthew Morris",
+  "authorRole": "founder of Remora Associates",
+  "authorBio": "Matthew Morris is the founder of Remora Associates. A data analyst turned email and SMS strategist, he builds Klaviyo flows, campaigns and SMS for DTC brands on their own customer data instead of guesswork.",
+  "image": {
+    "src": "/images/blog/open-rate-isnt-a-result/hero.jpg",
+    "thumbnail": "/images/blog/open-rate-isnt-a-result/card.jpg",
+    "alt": "Two subject lines compared side by side, A picked on opens while B gets more orders"
+  },
+  "body": [
+    {
+      "kind": "paragraph",
+      "content": [
+        "Most brands still judge an email by its open rate. It's the first number in the report, it moves every time you change a subject line, and it feels like proof that people are paying attention. But if a lot of your subscribers read their email in Apple Mail, some of those opens never happened, and that can lead you to keep the subject line that actually sold less."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "So in this post I'll go through why the email open rate stopped being a reliable number, how it quietly picks the wrong winner in your tests, and what I'd put at the top of your report instead."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "This post started as a short video, which you can watch here or ",
+        {
+          "kind": "link",
+          "text": "on Instagram",
+          "href": "https://www.instagram.com/remorawigion/reel/Dg9-px1B0gi/"
+        },
+        "."
+      ]
+    },
+    {
+      "kind": "video",
+      "src": "/videos/blog/open-rate-isnt-a-result/reel.mp4",
+      "poster": "/videos/blog/open-rate-isnt-a-result/poster.jpg",
+      "caption": "The original reel",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Why the email open rate is inflated"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "An open is tracked when a tiny image in your email loads. For years that was a decent stand-in for \"someone looked at this\", because the image only loaded when a person opened the email."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "Then Apple brought in Mail Privacy Protection. When it's switched on, Apple Mail loads the images in your email before anyone reads it. ",
+        {
+          "kind": "link",
+          "text": "Klaviyo's own help centre",
+          "href": "https://help.klaviyo.com/hc/en-us/articles/4416791883163-How-to-identify-iOS15-Mail-Privacy-Protection-opens"
+        },
+        " says this causes a false open event to be tracked in Klaviyo, and that it artificially inflates your open rates. ",
+        {
+          "kind": "link",
+          "text": "Apple describes the feature",
+          "href": "https://support.apple.com/guide/iphone/use-mail-privacy-protection-iphf084865c7/ios"
+        },
+        " from the other side: it stops senders from seeing whether you've opened the email they sent you."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "So someone can count as an open without ever looking at your email. Nobody did anything wrong here, it's just that the number now measures something different from what most reports assume it does."
+      ]
+    },
+    {
+      "kind": "image",
+      "src": "/images/blog/open-rate-isnt-a-result/frame_12_6.jpg",
+      "alt": "The Apple Mail Privacy Protection setting loading every image before the email is read",
+      "caption": "Images load before anyone reads the email, so Klaviyo logs an open"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Where it actually costs you"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "And you might be asking, if every email gets the same inflation, why does it matter? It matters most in the one place brands lean on opens the hardest, which is subject line testing."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "Say you test two subject lines. Subject line A gets more opens, so you pick A and roll it out to everyone. But subject line B got more orders. If you pick the winner by open rate, your report has just picked the loser, and you'll carry that lesson into every campaign after it."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "That happens because opens and orders don't always move together. A subject line can be good at getting an open and bad at getting a sale, and when part of your opens aren't real people, the gap between the two gets harder to see."
+      ]
+    },
+    {
+      "kind": "image",
+      "src": "/images/blog/open-rate-isnt-a-result/frame_27_7.jpg",
+      "alt": "Two subject lines side by side, A picked on opens and B ahead on orders",
+      "caption": "A wins on opens, B wins on orders"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Opens aren't useless, they're just the weakest signal"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "That doesn't mean you should stop looking at open rates altogether. They're still useful as a rough health check, for example if opens drop off a cliff across every email at once, that's worth looking into. They're just the weakest signal you've got."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "So I think of the numbers in a Klaviyo report as a ladder, from weakest to strongest:"
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        [
+          {
+            "kind": "strong",
+            "text": "Opens:"
+          },
+          " the weakest, because some of them are machines loading images."
+        ],
+        [
+          {
+            "kind": "strong",
+            "text": "Clicks:"
+          },
+          " closer to the truth, because a person had to tap something."
+        ],
+        [
+          {
+            "kind": "strong",
+            "text": "Placed orders:"
+          },
+          " closer still, because someone actually bought."
+        ],
+        [
+          {
+            "kind": "strong",
+            "text": "Revenue per recipient:"
+          },
+          " the best of the lot."
+        ]
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "Revenue per recipient is simply the money the email made, divided by the number of people you sent it to. It's useful because it takes both the size of your send and the value of the orders into account, so you can compare a small targeted email with a big one fairly."
+      ]
+    },
+    {
+      "kind": "image",
+      "src": "/images/blog/open-rate-isnt-a-result/frame_41.jpg",
+      "alt": "Revenue per recipient at the top, with orders, clicks and opens below it",
+      "caption": "Clicks are closer to the truth, revenue per recipient is the best of the lot"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "What I'd change in your next report"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "So what I'd do is put revenue per recipient at the very top of your next report, and open rate at the very bottom. That one change shifts every conversation about your emails from \"did people open it\" to \"did it make money\"."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "And I'd judge every subject line test on placed orders, not opens. If your test hasn't got enough orders yet to call a winner, that's a reason to let it run longer, not a reason to fall back on opens."
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "How to run a subject line test you can trust"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "A few habits make the difference between a test that teaches you something and one that just confirms whatever the open rate says."
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        [
+          {
+            "kind": "strong",
+            "text": "Decide the winning metric before you send."
+          },
+          " Write down that the test will be judged on placed orders or revenue per recipient. If you pick the metric after you've seen the results, it's very easy to pick whichever one makes your favourite subject line look good."
+        ],
+        [
+          {
+            "kind": "strong",
+            "text": "Change one thing at a time."
+          },
+          " If version B has a different subject line, a different preview text and a different send time, you won't know which of those made the difference."
+        ],
+        [
+          {
+            "kind": "strong",
+            "text": "Give it enough orders to mean something."
+          },
+          " Orders are rarer than opens, so a test judged on orders needs a bigger send or more time. That's the trade-off for measuring something real."
+        ],
+        [
+          {
+            "kind": "strong",
+            "text": "Keep a record of what won and why."
+          },
+          " One test is a data point. A list of twenty tests, all judged on orders, starts to tell you what your customers actually respond to."
+        ]
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "And if you want to see how much of your audience is affected, ",
+        {
+          "kind": "link",
+          "text": "Klaviyo's guide on identifying these opens",
+          "href": "https://help.klaviyo.com/hc/en-us/articles/4416791883163-How-to-identify-iOS15-Mail-Privacy-Protection-opens"
+        },
+        " walks through how to spot them in your account."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "The next time an open rate looks great, just ask how many of those people bought. If the answer is \"not many\", the open rate wasn't telling you much in the first place."
+      ]
+    },
+    {
+      "kind": "image",
+      "src": "/images/blog/open-rate-isnt-a-result/frame_54_5.jpg",
+      "alt": "A report reordered with revenue per recipient first and open rate last",
+      "caption": "Swap the order: revenue per recipient first, opens last"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Want a second pair of eyes on your Klaviyo report?"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "This is the kind of thing we look at first when we take over an account, because a report that ranks emails by opens will keep steering you towards the wrong ones. If you'd like us to go through yours, you can ",
+        {
+          "kind": "link",
+          "text": "book a call",
+          "href": "/book-a-call"
+        },
+        " or read more about ",
+        {
+          "kind": "link",
+          "text": "how Matthew works",
+          "href": "/associates/matthew"
+        },
+        ". There's also more on reading your numbers honestly on ",
+        {
+          "kind": "link",
+          "text": "the blog",
+          "href": "/blog"
+        },
+        "."
+      ]
+    }
+  ]
+}

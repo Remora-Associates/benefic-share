@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Klaviyo Flow Live but Not Sending? Check the Trigger (preview)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Manrope:wght@600;700;800&display=swap">
+<style>
+:root{--bg:oklch(0.14 0.02 320);--fg:oklch(0.96 0.01 320);--muted:oklch(0.72 0.03 320);--glow:oklch(0.68 0.17 320);--card:oklch(0.18 0.03 320);--border:oklch(1 0 0 / 9%)}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 "DM Sans",system-ui,sans-serif}
+.intro{text-align:center;padding:72px 20px 40px;background:radial-gradient(60% 50% at 50% 0%,color-mix(in oklab,var(--glow) 35%,transparent),transparent 70%)}
+.eyebrow{color:var(--glow);font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.1;max-width:900px;margin:16px auto}
+.by{color:var(--muted)}
+article{max-width:768px;margin:0 auto;padding:0 20px 96px;color:var(--muted)}
+article p,article ul,article figure{margin:0 0 24px}
+h2{color:var(--fg);font-size:30px;line-height:1.25;padding-top:24px;margin:0 0 16px}
+h3{color:var(--fg);font-size:23px;padding-top:12px;margin:0 0 12px}
+strong{color:var(--fg);font-weight:600} a{color:var(--glow)} li{margin-bottom:12px} li::marker{color:var(--glow)}
+figure img{width:100%;height:auto;border-radius:10px} figcaption{text-align:center;font-size:14px;margin-top:10px}
+.author{border-top:1px solid var(--border);margin-top:56px;padding-top:32px}
+.card{max-width:380px;margin:0 auto 48px;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--card)}
+.card img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block}.card div{padding:20px}.card b{font:700 19px/1.3 Manrope,sans-serif;color:var(--fg)}
+.card p{color:var(--muted);margin:10px 0 0;font-size:15px}
+.chk{max-width:768px;margin:0 auto 32px;padding:12px 18px;border-radius:10px;font-size:14px;background:oklch(0.3 0.06 150)}
+[data-block].hl{outline:2px dashed var(--glow);outline-offset:6px}
+</style></head><body>
+<div class="intro"><div class="eyebrow">Article</div><h1>Your Klaviyo Flow Is Live but Not Sending. Here's the One Thing I Check First</h1><div class="by">By Matthew Morris, founder of Remora Associates</div></div>
+<div class="chk">Checks pass · 705 words · 5 flag(s): WARN 705 words (aim 900–1600) · WARN &quot;klaviyo flow not sending&quot; is not in the title or the article title · WARN &quot;klaviyo flow not sending&quot; is not in the first 100 words · WARN no H2 mentions &quot;klaviyo&quot; · WARN target &quot;klaviyo flow not sending&quot; has no search data yet (OpenSEO / DataForSEO not connected): a judgement call</div>
+<div class="card"><img src="images/card.jpg" alt="Title card reading Klaviyo flow live but not sending" onerror="this.remove()"><div><b>Klaviyo Flow Live but Not Sending? Check the Trigger</b><p>A flow can be live for months and never send a single email, with nothing on screen looking wrong. The trigger is the first thing to check.</p></div></div>
+<article>
+<p data-block="1">A Klaviyo flow can be live for months and never send a single email. The status says live, the emails look finished, the filters make sense, and nothing on the screen looks wrong. So it's easy to assume the flow is working and that it just isn't making much money.</p>
+<p data-block="2">That's why, before I build any flow or rewrite a single email in one, I check one thing first: whether the trigger is actually firing.</p>
+<h2 data-block="3">What the trigger is</h2>
+<p data-block="4">Every flow in Klaviyo starts with a trigger. That's the event that drops someone into the flow, like Viewed Product for a browse abandonment flow, Added to Cart for a cart flow or Started Checkout for a checkout flow.</p>
+<p data-block="5">If that event never arrives, the flow has nothing to start from. It doesn't error, it doesn't warn you, it just sits there waiting. In plain words, it's waiting for a signal that never comes.</p>
+<h2 data-block="6">Why a trigger can be dead</h2>
+<p data-block="7">And you might be asking, how does a trigger end up dead in the first place? There are a few common ways.</p>
+<ul data-block="8"><li><strong>Duplicate metrics.</strong> Accounts can end up with two different metrics that have the same name, like two Viewed Product events. If the flow is built on the one that isn't receiving any events, it looks live but never starts.</li><li><strong>Onsite tracking isn't set up.</strong> Viewed Product needs Klaviyo's onsite tracking on your store. Syncing your product catalogue doesn't fire Viewed Product on its own, so a catalogue that looks fine in Klaviyo doesn't mean browsing is being tracked.</li><li><strong>The person isn't identified.</strong> Browse events only fire for people Klaviyo can already identify, usually because they've signed up or clicked through from one of your emails. An anonymous visitor browsing your site won't enter a browse flow at all.</li></ul>
+<p data-block="9">None of these show up as a problem on the flow itself, which is why they can go unnoticed for so long. Every email that flow should have sent in that time is a chance you've missed.</p>
+<h2 data-block="10">How to check if your trigger is working</h2>
+<p data-block="11">The test is simple, and it takes a couple of minutes.</p>
+<ul data-block="12"><li><strong>Open a real profile.</strong> Use your own, after you've clicked through from one of your emails and browsed a couple of products.</li><li><strong>Look at the activity feed.</strong> Check that the event the flow uses, like Viewed Product, appears there with the products you looked at.</li><li><strong>Match the metric.</strong> Open the flow's trigger and make sure it uses that same metric, not a different one with the same name.</li></ul>
+<p data-block="13">If you can't see the event in the profile's activity feed, your flow can't see it either.</p>
+<h2 data-block="14">Check every trigger, not just browse</h2>
+<p data-block="15">But don't stop at browse. The same check applies to every flow that runs on an event, so cart abandonment, checkout abandonment and post-purchase flows included. A checkout flow built on the wrong Started Checkout metric fails just as quietly as a browse flow.</p>
+<p data-block="16">The worrying part is how long this can go on. A flow with a dead trigger doesn't drop to zero one day and get noticed. It was never sending in the first place, so there's no drop to spot, and it can sit in the account looking finished until someone opens a real profile and checks.</p>
+<h2 data-block="17">Why I check the data before the design</h2>
+<p data-block="18">I'm a data analyst by background, so I check the data before the design. It's tempting to open a flow that isn't making money and start rewriting subject lines, swapping images or adding discounts. But if the trigger isn't firing, none of those changes will make any difference, because nobody is entering the flow to see them.</p>
+<p data-block="19">So now, when a flow makes nothing, I check the trigger before I touch the copy. Because a flow that never starts can't send anything.</p>
+<h2 data-block="20">Want us to check your flows?</h2>
+<p data-block="21">This is one of the first things we look at when we take on a new Klaviyo account. If your flows are live but quiet and you'd like a second pair of eyes, you can <a href="/book-a-call">book a call</a> or read more about <a href="/associates/matthew">our background in data</a>. There's more on judging your emails by what they actually do in <a href="/blog/open-rate-isnt-a-result">Open rate isn't a result</a>.</p>
+<section class="author"><h2>About the author</h2><p>Matthew Morris is the founder of Remora Associates. A data analyst turned email and SMS strategist, he builds Klaviyo flows, campaigns and SMS for DTC brands on their own customer data instead of guesswork.</p></section>
+</article>
+<script>addEventListener('message',e=>{if(e.data&&e.data.hl!=null){document.querySelectorAll('.hl').forEach(x=>x.classList.remove('hl'));const el=document.querySelector('[data-block="'+e.data.hl+'"]');if(el){el.classList.add('hl');el.scrollIntoView({block:'center',behavior:'smooth'})}}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-block]');if(b&&parent!==window){e.preventDefault();parent.postMessage({block:+b.dataset.block,text:b.textContent.slice(0,80)},'*')}});</script>
+</body></html>

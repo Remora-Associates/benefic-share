@@ -1,0 +1,376 @@
+{
+  "style": "kallaway",
+  "ref": "ref-3",
+  "src": "presets/kallaway/reference/ref-3.mp4",
+  "duration": 99.97,
+  "fps": 23.976,
+  "crop": [
+    0,
+    0,
+    1,
+    0.63
+  ],
+  "key": "12388899-1796332603075-{\"crop\":[0,0,1,0.63],\"hold\":0.4,\"diff\":7,\"stable\":2.2,\"every\":2.5,\"minGap\":0.5,\"_about\":\"M64 scene stills: the area measured for scene changes = title + graphics canvas, above the captions (y ~0.66) and the speaker panel.\"}",
+  "scenes": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "t": 0.209,
+      "word": "are",
+      "why": "first",
+      "diff": 0
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "t": 2.377,
+      "word": "businesses.",
+      "why": "new look",
+      "diff": 22.7
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "t": 4.88,
+      "word": "drive",
+      "why": "moving",
+      "diff": 41
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "t": 6.465,
+      "word": "is",
+      "why": "new look",
+      "diff": 34.8
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "t": 8.967,
+      "word": "you",
+      "why": "moving",
+      "diff": 21.8
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "t": 11.47,
+      "word": "project",
+      "why": "moving",
+      "diff": 34.7
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "t": 13.305,
+      "word": "build,",
+      "why": "new look",
+      "diff": 30.8
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "t": 13.931,
+      "word": "landscaping,",
+      "why": "new look",
+      "diff": 14.2
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "t": 14.64,
+      "word": "home",
+      "why": "new look",
+      "diff": 22
+    },
+    {
+      "n": 10,
+      "file": "10.png",
+      "t": 17.601,
+      "word": "and",
+      "why": "moving",
+      "diff": 15.3
+    },
+    {
+      "n": 11,
+      "file": "11.png",
+      "t": 18.685,
+      "word": "will",
+      "why": "new look",
+      "diff": 13.7
+    },
+    {
+      "n": 12,
+      "file": "12.png",
+      "t": 20.354,
+      "word": "is",
+      "why": "new look",
+      "diff": 27.1
+    },
+    {
+      "n": 13,
+      "file": "13.png",
+      "t": 22.856,
+      "word": "just",
+      "why": "moving",
+      "diff": 25.6
+    },
+    {
+      "n": 14,
+      "file": "14.png",
+      "t": 25.359,
+      "word": "doing",
+      "why": "moving",
+      "diff": 26.3
+    },
+    {
+      "n": 15,
+      "file": "15.png",
+      "t": 27.861,
+      "word": "something",
+      "why": "moving",
+      "diff": 38.1
+    },
+    {
+      "n": 16,
+      "file": "16.png",
+      "t": 30.739,
+      "word": "Format",
+      "why": "moving",
+      "diff": 39.2
+    },
+    {
+      "n": 17,
+      "file": "17.png",
+      "t": 31.74,
+      "word": "scenario",
+      "why": "new look",
+      "diff": 9
+    },
+    {
+      "n": 18,
+      "file": "18.png",
+      "t": 34.243,
+      "word": "through",
+      "why": "moving",
+      "diff": 25.8
+    },
+    {
+      "n": 19,
+      "file": "19.png",
+      "t": 36.745,
+      "word": "in",
+      "why": "moving",
+      "diff": 42.2
+    },
+    {
+      "n": 20,
+      "file": "20.png",
+      "t": 38.58,
+      "word": "architectural",
+      "why": "new look",
+      "diff": 45.4
+    },
+    {
+      "n": 21,
+      "file": "21.png",
+      "t": 40.999,
+      "word": "blueprints,",
+      "why": "new look",
+      "diff": 14.4
+    },
+    {
+      "n": 22,
+      "file": "22.png",
+      "t": 43.502,
+      "word": "prospective",
+      "why": "moving",
+      "diff": 39.7
+    },
+    {
+      "n": 23,
+      "file": "23.png",
+      "t": 46.421,
+      "word": "Format",
+      "why": "moving",
+      "diff": 33
+    },
+    {
+      "n": 24,
+      "file": "24.png",
+      "t": 47.548,
+      "word": "show",
+      "why": "new look",
+      "diff": 10.1
+    },
+    {
+      "n": 25,
+      "file": "25.png",
+      "t": 50.05,
+      "word": "videos,",
+      "why": "moving",
+      "diff": 21.2
+    },
+    {
+      "n": 26,
+      "file": "26.png",
+      "t": 52.553,
+      "word": "scenes",
+      "why": "moving",
+      "diff": 23.2
+    },
+    {
+      "n": 27,
+      "file": "27.png",
+      "t": 55.055,
+      "word": "these",
+      "why": "moving",
+      "diff": 14.2
+    },
+    {
+      "n": 28,
+      "file": "28.png",
+      "t": 57.558,
+      "word": "perspective",
+      "why": "moving",
+      "diff": 34.2
+    },
+    {
+      "n": 29,
+      "file": "29.png",
+      "t": 60.06,
+      "word": "five",
+      "why": "moving",
+      "diff": 38
+    },
+    {
+      "n": 30,
+      "file": "30.png",
+      "t": 62.563,
+      "word": "project",
+      "why": "moving",
+      "diff": 19.6
+    },
+    {
+      "n": 31,
+      "file": "31.png",
+      "t": 63.146,
+      "word": "case",
+      "why": "new look",
+      "diff": 7.9
+    },
+    {
+      "n": 32,
+      "file": "32.png",
+      "t": 65.649,
+      "word": "you",
+      "why": "moving",
+      "diff": 42.3
+    },
+    {
+      "n": 33,
+      "file": "33.png",
+      "t": 67.484,
+      "word": "dirtiest",
+      "why": "new look",
+      "diff": 53.2
+    },
+    {
+      "n": 34,
+      "file": "34.png",
+      "t": 69.987,
+      "word": "most",
+      "why": "moving",
+      "diff": 25.7
+    },
+    {
+      "n": 35,
+      "file": "35.png",
+      "t": 70.946,
+      "word": "for",
+      "why": "new look",
+      "diff": 7
+    },
+    {
+      "n": 36,
+      "file": "36.png",
+      "t": 72.948,
+      "word": "way",
+      "why": "new look",
+      "diff": 22.6
+    },
+    {
+      "n": 37,
+      "file": "37.png",
+      "t": 75.45,
+      "word": "30",
+      "why": "moving",
+      "diff": 39
+    },
+    {
+      "n": 38,
+      "file": "38.png",
+      "t": 77.953,
+      "word": "number",
+      "why": "moving",
+      "diff": 37.9
+    },
+    {
+      "n": 39,
+      "file": "39.png",
+      "t": 80.455,
+      "word": "specifically",
+      "why": "moving",
+      "diff": 17.7
+    },
+    {
+      "n": 40,
+      "file": "40.png",
+      "t": 81.29,
+      "word": "deals,",
+      "why": "new look",
+      "diff": 11.7
+    },
+    {
+      "n": 41,
+      "file": "41.png",
+      "t": 84.626,
+      "word": "not",
+      "why": "new look",
+      "diff": 8.8
+    },
+    {
+      "n": 42,
+      "file": "42.png",
+      "t": 89.173,
+      "word": "when",
+      "why": "moving",
+      "diff": 39.9
+    },
+    {
+      "n": 43,
+      "file": "43.png",
+      "t": 92.968,
+      "word": "Comment",
+      "why": "moving",
+      "diff": 37.9
+    },
+    {
+      "n": 44,
+      "file": "44.png",
+      "t": 95.47,
+      "word": "video",
+      "why": "moving",
+      "diff": 54.1
+    },
+    {
+      "n": 45,
+      "file": "45.png",
+      "t": 96.93,
+      "word": "these",
+      "why": "new look",
+      "diff": 7.5
+    }
+  ]
+}

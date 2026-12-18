@@ -1,0 +1,684 @@
+{
+  "duration": 117.75,
+  "cutsPerMin": 10.2,
+  "medianShot": 4.5,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 5.458,
+      "dur": 5.46,
+      "transition": "start",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "medium-soft, frontal, neutral",
+      "textOnScreen": [
+        "Thisishow",
+        "write your",
+        "write your script",
+        "waymore",
+        "11",
+        "reason"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "The reason your videos aren't attracting the right type of viewer is because you're missing these special phrases.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.54,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 5.458,
+      "end": 6.75,
+      "dur": 1.29,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "MEWTON",
+        "called",
+        "Word Triggers."
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "They're called word triggers.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.66,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 6.75,
+      "end": 25,
+      "dur": 18.25,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Script",
+        "Hook",
+        "Body",
+        "@Kallawaymarketing",
+        "20K followers",
+        "Claude"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "And if you struggle with storytelling, adding these in is the easiest way to make sure your content actually converts. For every viewer, there are certain phrases and terms that have a positive charge loaded in their brains. You can think of these like power words. Most of the time, people aren't paying attention, but as soon as they hear one of these word triggers, they immediately lock in.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.41,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 25,
+      "end": 29.458,
+      "dur": 4.46,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "your",
+        "goal",
+        "creator",
+        "try and",
+        "figure"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "Now your goal as a creator is to try and figure out what the word triggers are that",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 29.458,
+      "end": 31.917,
+      "dur": 2.46,
+      "transition": "jump",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "AEWTOEA",
+        "MEWYORA",
+        "MEW YORA",
+        "resonate",
+        "most"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "resonate most for your ideal viewer.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.67,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 31.917,
+      "end": 36.417,
+      "dur": 4.5,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "@Kallawaymarketing",
+        "37",
+        "240K",
+        "12",
+        "posts",
+        "followers"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "For example, I make content for business owners to help them grow their business using social media.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.23,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 36.417,
+      "end": 39.083,
+      "dur": 2.67,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIMELEON DORE",
+        "like",
+        "high",
+        "conversion",
+        "storytelling,",
+        "you"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "So if I say something like high conversion storytelling,",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 39.083,
+      "end": 43.792,
+      "dur": 4.71,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "medium-soft, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "AIME LEON ORE",
+        "asw roex",
+        "exactly",
+        "that",
+        "but"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "you might not know exactly what that means, but something about it makes you curious and lean forward.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 43.792,
+      "end": 49.167,
+      "dur": 5.38,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "High Conversion",
+        "Storytelling",
+        "High Conversion.",
+        "because",
+        "know",
+        "word"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "That's because I know that is a word trigger that activates the psychology in your brain. Now to figure out",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.39,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 49.167,
+      "end": 57.792,
+      "dur": 8.63,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Hook",
+        "Long Form Videos",
+        "Body",
+        "01",
+        "Deeply Define Your",
+        "Exact Ideal Viewers"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "which word triggers matter for your viewer, you wanna run this three-step process. Step one is to deeply define exactly who your ideal viewer actually is.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.41,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 57.792,
+      "end": 61.458,
+      "dur": 3.67,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "AIMELEON DORE",
+        "MEWTORE",
+        "AME LEON DORE",
+        "people",
+        "have"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "Most people think they have this dialed, but they actually don't. And without knowing this, it'll",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 61.458,
+      "end": 64.917,
+      "dur": 3.46,
+      "transition": "jump",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "impossible",
+        "figure",
+        "what",
+        "actually",
+        "resonates"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "be impossible to figure out what actually resonates for your viewer.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.69,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 64.917,
+      "end": 83.792,
+      "dur": 18.88,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Benefits Of",
+        "Long Form Videos",
+        "02",
+        "Make A List Of The Common",
+        "Frustrations And Pain Points",
+        "Deeply Define Your"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Step two is to then make a list of most common frustrations and pain points that that core viewer typically has. These are basically the buckets or ponds that you want to look in to find these word triggers. Now, step three is the hardest part. Within those buckets, you want to find other top performing content or comment engagement that's talking about those topics",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.41,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 83.792,
+      "end": 86.917,
+      "dur": 3.13,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "SEWYORK",
+        "VEW YORX",
+        "can",
+        "mine",
+        "words"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "so that you can mine for the words and phrases that are being used.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    },
+    {
+      "n": 15,
+      "start": 86.917,
+      "end": 93.333,
+      "dur": 6.42,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Hook",
+        "People",
+        "People Have",
+        "PeopleHave",
+        "Heard Before",
+        "Body"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Most word triggers are terms that people have heard before, can accept matter, but don't fully understand what they mean.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.4,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_015.jpg"
+    },
+    {
+      "n": 16,
+      "start": 93.333,
+      "end": 100,
+      "dur": 6.67,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DO",
+        "AIME LEON DORE",
+        "MEW YORI",
+        "SEWTORE",
+        "news",
+        "Claude"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "The good news is, Claude is actually amazing at hunting for these if you feed in a bunch of social media scripts and then train it on what to look for.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_016.jpg"
+    },
+    {
+      "n": 17,
+      "start": 100,
+      "end": 101.875,
+      "dur": 1.88,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "hard light, frame left, warm",
+      "textOnScreen": [
+        "AMERICAN BIKER",
+        "withanother",
+        "Insta360-",
+        "there's",
+        "that",
+        "separates"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "If there's one thing that separates good from",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.68,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_017.jpg"
+    },
+    {
+      "n": 18,
+      "start": 101.875,
+      "end": 103.042,
+      "dur": 1.17,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AG",
+        "ACTION",
+        "great",
+        "storytellers,",
+        "that",
+        "You were out somewhere,"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "great storytellers, it's",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.63,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_018.jpg"
+    },
+    {
+      "n": 19,
+      "start": 103.042,
+      "end": 109.25,
+      "dur": 6.21,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "You were out somewhere,",
+        "CTA",
+        "ones",
+        "consistently",
+        "these",
+        "triggers"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "that the great ones consistently use these word triggers or loaded terms to get their viewers to lock in faster.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.43,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_019.jpg"
+    },
+    {
+      "n": 20,
+      "start": 109.25,
+      "end": 110.125,
+      "dur": 0.88,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "good at",
+        "Comment\"Word\""
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "If you're not good at this,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.67,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_020.jpg"
+    },
+    {
+      "n": 21,
+      "start": 110.125,
+      "end": 117.75,
+      "dur": 7.63,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Comment\"Word\"",
+        "send you",
+        "whole",
+        "Al system",
+        "ingest",
+        "the"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "comment word and I'll send you my whole AI system that can ingest the top performing videos and hunt for these words so that you can use them in your scripts.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.42,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_021.jpg"
+    }
+  ],
+  "transcript": "DgIW1cmMIIe.transcript.json"
+}

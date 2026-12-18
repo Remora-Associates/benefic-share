@@ -31,11 +31,12 @@ import { measureCaptions, scrimFor, hexRgb as rgbOfHex, framesAt, letterContrast
 import { imageDiff, decodePng } from './png.mjs';
 import { matteWindows, computeMattes, matteFrame, coverage, backgroundGraph, behindGraph, presenterGraph, kallawayGraph, reelMatte, reelMatteSync, behindLayer } from './matte.mjs';
 import { wideInfo, kallawayFrame, widePlate, wideMattes, PANEL_DEFAULTS } from './wide.mjs';
-import { joinsOf, snapToCut, brollPlan, conformInsert, brollGraph, movesFilter, checkMoves } from './moves.mjs';
+import { joinsOf, snapToCut, brollPlan, conformInsert, brollGraph, movesFilter, checkMoves, cropAt } from './moves.mjs';
 import { slotsFor, slotRects, captionHits, slotGraph, formatSlots } from './slots.mjs';
 import { headSync } from './head.mjs';
 import { KIT_KINDS, KIT_TEMPLATES, kitResolve } from './cardkit.mjs';
 import { lookFor, lookVariant } from './looks.mjs';
+import { splitOf, splitGraph } from './split.mjs';   // M63
 
 const GFX = path.join(ROOT, 'engine', 'gfx');
 export const DESIGN_DEFAULTS = {
@@ -157,6 +158,16 @@ function faceCentre(F, s, e) {
   return { x: fr.reduce((a, b) => a + b.face.x + b.face.w / 2, 0) / fr.length, y: fr.reduce((a, b) => a + b.face.y + b.face.h / 2, 0) / fr.length };
 }
 
+/** BE1 #36: an item's times are relative to the graphic's on; when the on moves (snapped to a cut, trimmed by a chapter) the
+ *  kit-card word times (wt) and verdict time (vt) move with the item's own t. */
+function shiftItem(it, d) {
+  const s = (v) => +Math.max(0, v - d).toFixed(3);
+  it.t = s(it.t);
+  if (it.vt != null) it.vt = s(it.vt);
+  if (Array.isArray(it.wt)) it.wt = it.wt.map(s);
+  return it;
+}
+
 // ---------- suggest ----------
 export async function gfxSuggest(job, { replan = false } = {}) {
   const C = await loadJob(job);
@@ -172,7 +183,7 @@ export async function gfxSuggest(job, { replan = false } = {}) {
     if (cfg.graphics[b.id]) continue;
     const picked = b.options?.find((o) => o.id === b.pick);
     const look = (picked?.look || '').toLowerCase();
-    const e = { template: TEMPLATE_BY_KIND[b.kind] || (b.items.length > 1 ? 'cards' : 'tag') };
+    const e = { template: TEMPLATE_BY_KIND[b.kind] || ((b.items?.length || 0) > 1 ? 'cards' : 'tag') };
     if (e.template === 'word' && /tag/.test(look)) e.variant = 'tag';
     if (e.template === 'cards' && /column/.test(look)) e.variant = 'columns';
     if (e.template === 'tag' && (/name/.test(look) || b.kind === 'name')) e.variant = 'name';
@@ -235,7 +246,9 @@ function resolve(C, cfg, F, D = {}) {
       const bh = 0.22, by = hd?.ok && top != null ? Math.max(safe.y / H, top + 0.1 - bh) : null;
       if (w > 0.3) r = [+(cx - w / 2).toFixed(4), by != null ? +by.toFixed(4) : r[1], +w.toFixed(4), by != null ? bh : r[3]];
     }
-    const items = b.items.map((it, i) => ({ text: Array.isArray(e.text) && e.text[i] != null ? String(e.text[i]) : it.text, t: +Math.max(0, it.t - on).toFixed(3) }));
+    // BE1 #35: a beat with no items crashed the whole stage in the page with a bare TypeError; now it is named (a title stands in)
+    if (!b.items?.length && !e.title) throw new BeneficError(`Graphic ${b.id} (${b.kind || 'beat'}) has no items: nothing to draw`, `Give it words in plan/beatmap.json, or a "title" in gfx/gfx.json graphics.${b.id}, or skip it there ("skip": ["${b.id}"])`);
+    const items = b.items?.length ? b.items.map((it, i) => ({ text: Array.isArray(e.text) && e.text[i] != null ? String(e.text[i]) : it.text, t: +Math.max(0, it.t - on).toFixed(3) })) : [{ text: String(e.title), t: 0 }];
     const g = {
       id: b.id, treatment: b.treatment, kind: b.kind, template: e.template || TEMPLATE_BY_KIND[b.kind] || 'cards', variant: e.variant || lookVariant(C.look, e.template || TEMPLATE_BY_KIND[b.kind]) || null, layout, panel,
       on: +on.toFixed(3), off: +off.toFixed(3), dur: +(off - on).toFixed(3), items, count: e.count === false ? null : (b.count || null),
@@ -258,7 +271,12 @@ function resolve(C, cfg, F, D = {}) {
     }
     if (panel && layout === 'split') {   // the face moves into the other half for the length of the graphic
       const fc = faceCentre(F, on, off);
-      g.reframe = format === '9:16' ? { y0: +Math.min(0.5, Math.max(0, fc.y - 0.22)).toFixed(4) } : { x0: +Math.min(0.5, Math.max(0, fc.x - 0.25)).toFixed(4) };
+      if (format === '9:16') {   // M63: a style's split (design.json "split": top = the graphic's share, face = where the face centre sits in the head panel, region "full" = the graphic may draw over the head panel too)
+        const SP = splitOf(D), y0 = Math.min(SP.top, Math.max(0, fc.y - SP.face * (1 - SP.top)));
+        g.reframe = { y0: +y0.toFixed(4), ...(SP.top !== 0.5 ? { top: SP.top } : {}) };
+        if (SP.region === 'full') g.region = { x: 0, y: 0, w: W, h: H };
+        else if (SP.top !== 0.5) g.region = { x: 0, y: 0, w: W, h: Math.round(SP.top * H) };
+      } else g.reframe = { x0: +Math.min(0.5, Math.max(0, fc.x - 0.25)).toFixed(4) };
     }
     return kitResolve(g, b, e, C, F);   // M30: cards fill the frame; a board is sized and placed by the layout tester
   }
@@ -277,7 +295,7 @@ function resolve(C, cfg, F, D = {}) {
   for (const ch of out.filter((x) => x.kind === 'chapter')) for (const g of out.filter((x) => x.kind !== 'chapter' && x.on < ch.off && x.off > ch.on)) {
     const before = ch.on - g.on, after = g.off - ch.off;
     if (before >= 0.5 && before >= after) { g.off = ch.on; g.trimmedBy = ch.id; }
-    else if (after >= 0.5) { const shift = ch.off - g.on; g.on = ch.off; g.trimmedBy = ch.id; g.items = g.items.map((it) => ({ ...it, t: +Math.max(0, it.t - shift).toFixed(3) })); }
+    else if (after >= 0.5) { const shift = ch.off - g.on; g.on = ch.off; g.trimmedBy = ch.id; g.items = g.items.map((it) => shiftItem({ ...it }, shift)); }
     else g.drop = ch.id;
     g.dur = +(g.off - g.on).toFixed(3);
   }
@@ -325,7 +343,7 @@ const hexRgb = (h) => { const x = h.replace('#', ''); const v = x.length === 3 ?
 const unThousand = (s) => String(s).replace(/(\d),(?=\d{3}(?!\d))/g, '$1');
 function spokenNumbers(said) {
   const set = new Set();
-  for (const w of unThousand(said).toLowerCase().split(/[\s,.;:!?"“”()]+/)) {
+  for (const w of unThousand(said).toLowerCase().split(/[\s,;:!?"“”()]+|\.(?!\d)/)) {   // 2026-12-14: a dot splits only when no digit follows, so a spoken "0.1" stays one number
     const d = w.match(/\d+(?:[.,]\d+)?/g); if (d) d.forEach((x) => set.add(x.replace(',', '.')));
     const n = NUM[w.replace(/[^a-z]/g, '')]; if (n != null) set.add(String(n));
   }
@@ -378,8 +396,9 @@ function scanScript(file, D) {
 
 // ---------- render helpers ----------
 const sha = (...xs) => crypto.createHash('sha1').update(xs.map((x) => (typeof x === 'string' ? x : JSON.stringify(x))).join('\u0000')).digest('hex').slice(0, 16);
-function encoder(out, fps, W, H) {
-  const p = spawn(FFMPEG, ['-v', 'error', '-nostdin', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'png', '-i', '-',
+function encoder(out, fps, W, H, blur = 1) {   // blur > 1 (M63b motion blur): `blur` sub-frames arrive per output frame and are averaged, premultiplied (no dark fringes on the alpha)
+  const mb = blur > 1 ? ['-vf', `format=rgba,premultiply=inplace=1,tmix=frames=${blur},unpremultiply=inplace=1,select='eq(mod(n\,${blur})\,${blur - 1})',setpts=N/(${fps})/TB`, '-r', String(fps)] : [];
+  const p = spawn(FFMPEG, ['-v', 'error', '-nostdin', '-y', '-f', 'image2pipe', '-framerate', blur > 1 ? `(${fps})*${blur}` : String(fps), '-c:v', 'png', '-i', '-', ...mb,
     '-c:v', 'prores_ks', '-profile:v', '4444', '-pix_fmt', 'yuva444p10le', '-vendor', 'apl0', '-s', `${W}x${H}`, out], { windowsHide: true, env: { ...process.env, ...STORAGE_ENV } });
   let err = '';
   p.stderr.on('data', (d) => (err += d));
@@ -413,9 +432,11 @@ export async function gfxBuild(job, { only = null, noRender = false, noComposite
     const a = snapToCut(g.on, joins, C.fps), b = snapToCut(g.off, joins, C.fps);
     if (!a.snapped && !b.snapped) continue;
     const d = a.t - g.on;
-    for (const x of [g, ...Object.values(g.altSpecs || {})]) { x.on = a.t; x.off = b.t; x.dur = +(x.off - x.on).toFixed(3); x.items.forEach((it) => { it.t = +Math.max(0, it.t - d).toFixed(3); }); if (x.items[0] && x.items[0].t > 0.15 && x.items[0].t <= 0.45) x.items[0].t = 0.08; }
+    for (const x of [g, ...Object.values(g.altSpecs || {})]) { x.on = a.t; x.off = b.t; x.dur = +(x.off - x.on).toFixed(3); x.items.forEach((it) => shiftItem(it, d)); if (x.items[0] && x.items[0].t > 0.15 && x.items[0].t <= 0.45) x.items[0].t = 0.08; }
     snappedIds.push(g.id);   // a full-screen card never opens empty: snapped back to a cut, its first line shows from the start (QA: black picture)
   }
+  // K8 (2026-12-17): kw-scene recipes -> params.scene on the snapped word times; a style with recipes never uses the auto layout
+  if (graphics.some((g) => g.template === 'kw-scene')) await (await import('./kwscenes.mjs')).expandRecipes(C.pDir, graphics);
   if (cfg.hook?.lines?.length) {
     const firstStop = (C.words || []).find((w) => /[.?!]["')]*$/.test(String(w.text)))?.end;   // M31: until "sentence" = to the end of the first sentence
     const until = Math.min(C.duration, cfg.hook.until === 'sentence' ? firstStop || 3 : +cfg.hook.until || 3), rr0 = REGION[C.format].top || REGION[C.format].float, { platform: _pp, ...sf } = safeArea(C.format, C.W, C.H, D.safe?.platform || 'all');
@@ -437,7 +458,7 @@ export async function gfxBuild(job, { only = null, noRender = false, noComposite
   // M20 engines: a switched-off tool stops the graphic that needs it (benefic engines --enable <tool>)
   { const { needTool } = await import('./engines.mjs');
     for (const g of graphics) {
-      const t = String(g.template || ''), src = g.script && exists(g.script) ? fs.readFileSync(g.script, 'utf8') : '';
+      const t = String(g.template || ''), sp = g.script ? path.resolve(C.pDir, g.script) : null, src = sp && exists(sp) ? fs.readFileSync(sp, 'utf8') : '';   // BE1 low: the script path is job-relative (was read from the working folder, so never)
       if (/^3d-/.test(t) || src.includes('MG.tpl3d(')) await needTool('three', `graphic ${g.id} (${t})`);
       if (/^(hf-|hw-)/.test(t) || src.includes('MG.tplGsap(')) await needTool('gsap', `graphic ${g.id} (${t})`);
       if (g.behind) await needTool('matte', `graphic ${g.id} ("behind": true)`);
@@ -483,6 +504,8 @@ export async function gfxBuild(job, { only = null, noRender = false, noComposite
       const ins = (await page.eval('MG.inspect()')).find((x) => x.id === g.id);
       textsOf[g.id] = (ins?.texts || []).filter((t) => t.text.trim());
       await fsp.writeFile(path.join(stillDir, `${g.id}.png`), await page.png());
+      for (const [suf, fr] of [['-a', 0.3], ['-b', 0.65]]) { await page.eval(`MG.seek(${g.on + g.holdT * fr})`); await fsp.writeFile(path.join(stillDir, `${g.id}${suf}.png`), await page.png()); }   // M69: two build frames for the batch strips
+      await page.eval(`MG.seek(${g.on + g.holdT})`);
       const r = checkGraphic(g, ins, D, C, F);
       if (g.script) r.errs.push(...scanScript(path.join(C.pDir, g.script), D));
       if (g.behind && (mattes[g.id] || reel)) {   // M19 visual check: how much of each word the speaker covers at the hold frame (M30: or the whole-reel matte)
@@ -526,9 +549,9 @@ export async function gfxBuild(job, { only = null, noRender = false, noComposite
       if (!capCov.ok) errors.push({ check: 'coverage', msg: capCov.line });
       for (const s of phrases.staleEdits || []) warnings.push({ check: 'captions', msg: `typed caption edit on ${s.id} ("${String(s.text).slice(0, 40)}") was made on words ${s.was.join('-')}; that phrase now covers ${s.now.join('-')} (look change or recut), so the spoken words are shown: retype it in the Studio` });   // audit 2026-12-03
       const head = capOpts.position === 'chin' || capOpts.position === 'hair' || capOpts.look === 'ear-to-ear' ? await (await import('./head.mjs')).headMetrics(job).catch((e) => ({ ok: false, why: e.message })) : null;
-      const rects = graphics.map((g) => ({ on: g.on, off: g.off, treatment: g.treatment, layout: g.layout, presenter: g.presenter || null, rect: g.placed ? { x: g.placed.x, y: g.placed.y, w: g.placed.w, h: g.placed.h } : null })).concat(slotRects(slots, C.W, C.H));   // M30: captions keep off the picture boxes
+      const rects = graphics.map((g) => ({ on: g.on, off: g.off, treatment: g.treatment, layout: g.layout, presenter: g.presenter || null, reframe: g.reframe || null, params: g.params?.capY != null ? { capY: g.params.capY } : null, rect: g.placed ? { x: g.placed.x, y: g.placed.y, w: g.placed.w, h: g.placed.h } : null })).concat(slotRects(slots, C.W, C.H));   // M30: captions keep off the picture boxes
       for (const g of graphics) for (const t of textsOf[g.id] || []) rects.push({ on: g.on, off: g.off, treatment: 'overlay', layout: 'text', rect: { x: t.x, y: t.y, w: t.w, h: t.h } });   // M30: and off every measured graphic word (a tall caption block reaches further than a graphic's placed box)
-      const pl = placePhrases(phrases, capOpts, C.format, C.W, C.H, (s, e) => faceBox(F, s, e, C.W, C.H, { x: 0.15, top: 0.35, bottom: 0.06 }), rects, { head });
+      const pl = placePhrases(phrases, capOpts, C.format, C.W, C.H, (s, e) => faceBox(F, s, e, C.W, C.H, { x: 0.15, top: 0.35, bottom: 0.06 }), rects, { head, crop: moves.length ? (t) => cropAt(moves, t, C.W, C.H) : null });   // 2026-12-14: punch-ins move the face, captions follow
       captions = { on: true, look: capOpts.look === 'word' ? 'pop' : capOpts.look, size: pl.size, maxW: pl.maxW, phrases: pl.phrases, style: capStyle(capOpts), scale: capOpts.scale || 1, y: capOpts.y ?? null };
       if (capOpts.scrim !== 'off') {   // M23: scrims measured last build (same phrase, same place) start on, so a rebuild renders captions once
         const prev = ((await readJSON(path.join(dir, 'render.json'))) || {}).scrims || {};
@@ -562,6 +585,10 @@ export async function gfxBuild(job, { only = null, noRender = false, noComposite
     const state = (await readJSON(stateFile)) || { graphics: {}, captions: null };
     const rendered = [], reused = [];
     let renderCaps = null;
+    // M69: batch still previews; with the style's batch gate on, nothing moving is rendered until every batch is approved
+    let gateHeld = null;
+    if (!errors.length && !only) { try { const BT = await import('./batches.mjs'); await BT.makeBatches(job, { graphics }, { base: cutVideo(C.pDir) }); const gs = await BT.gateState(job); if (gs.on && !gs.open && !noRender) { gateHeld = gs.waiting.map((b) => b.id); warnings.push({ check: 'batches', msg: `batch gate: waiting for ${gateHeld.join(', ')} (approve in the Studio Line plan page, or benefic gfx ${job} --batches ok all)` }); } } catch (e) { warnings.push({ check: 'batches', msg: `batch previews: ${e.message}` }); } }
+    if (gateHeld) noRender = true;
     if (!noRender && !errors.length) {
       const todo = [];
       for (const g of graphics) {
@@ -584,9 +611,19 @@ export async function gfxBuild(job, { only = null, noRender = false, noComposite
           await pg.eval(`MG.load(${JSON.stringify(bundle())}, { mode: 'beat', beat: ${JSON.stringify(g.id)} })`);
           const n = Math.max(1, Math.round(g.dur * C.fps));
           const tmp = path.join(dir, `${g.id}.part.mov`);
-          const enc = encoder(tmp, C.fpsStr, C.W, C.H);
+          const MB = Math.max(1, Math.min(12, Math.round(+(g.params?.motionBlur ?? D.motionBlur?.samples ?? 1)))), shutter = +(D.motionBlur?.shutter ?? 0.5);   // M63b: opt-in motion blur (graphic params.motionBlur or design.json motionBlur.samples)
+          const enc = encoder(tmp, C.fpsStr, C.W, C.H, MB);
           const dump = process.env.BENEFIC_GFX_DUMP ? await ensureDir(path.join(process.env.BENEFIC_GFX_DUMP, g.id)) : null;   // debug: the exact frames sent to the encoder
-          for (let k = 0; k < n; k++) { await pg.eval(`MG.seek(${k / C.fps})`); const png = await pg.png(); if (dump) await fsp.writeFile(path.join(dump, `${String(k).padStart(4, "0")}.png`), png); await enc.write(png); }
+          for (let k = 0; k < n; k++) {
+            if (MB > 1) {   // sub-frames across the shutter, centred on the frame; a still frame is captured once and repeated
+              const at = (i) => Math.max(0, (k + (i - (MB - 1) / 2) * (shutter / MB)) / C.fps);
+              await pg.eval(`MG.seek(${at(0)})`); const a = await pg.png(); await pg.eval(`MG.seek(${at(MB - 1)})`); const z = await pg.png();
+              if (a.equals(z)) { for (let i = 0; i < MB; i++) await enc.write(a); }
+              else { await enc.write(a); for (let i = 1; i < MB - 1; i++) { await pg.eval(`MG.seek(${at(i)})`); await enc.write(await pg.png()); } await enc.write(z); }
+              continue;
+            }
+            await pg.eval(`MG.seek(${k / C.fps})`); const png = await pg.png(); if (dump) await fsp.writeFile(path.join(dump, `${String(k).padStart(4, "0")}.png`), png); await enc.write(png);
+          }
           await enc.end();
           await renameRetry(tmp, path.join(dir, `${g.id}.mov`));
           state.graphics[g.id] = { hash: g.hash, frames: n, at: new Date().toISOString(), seconds: +((Date.now() - ts) / 1000).toFixed(1) };
@@ -644,9 +681,10 @@ export async function gfxBuild(job, { only = null, noRender = false, noComposite
     let legib = null;
     if (composite && captions.on && renderCaps) {
       const capDir = path.join(dir, 'captions'), fillRgb = rgbOfHex(D.colors?.[capOpts.color || 'ink']) || [255, 255, 255], minC = +(capOpts.minContrast || 3);
-      const measure = () => measureCaptions({ caps: captions, capDir, video: composite, W: C.W, H: C.H, fps: C.fps, fillRgb, composite: true });
+      const emphRgb = rgbOfHex(D.colors?.[capOpts.emphColor || 'accent2']) || null, emphMin = 4.5;   // accent words: a box under 4.5:1 (user, 2026-12-14: purple must pop)
+      const measure = () => measureCaptions({ caps: captions, capDir, video: composite, W: C.W, H: C.H, fps: C.fps, fillRgb, emphRgb, composite: true });
       let m = await measure(); const first = m;
-      const low = capOpts.scrim === 'off' ? [] : m.filter((x) => x.ratio < minC + 0.5 && !(captions.phrases[x.i].scrim?.a >= 0.88));
+      const low = capOpts.scrim === 'off' ? [] : m.filter((x) => x.ratio < (x.emph ? emphMin : minC + 0.5) && !(captions.phrases[x.i].scrim?.a >= 0.88));
       if (low.length) {
         for (const x of low) {
           const p = captions.phrases[x.i], tok = x.light ? 'paper' : 'ink';
@@ -738,7 +776,7 @@ async function compositeCut(C, graphics, captions, dir, { mattes = {}, backgroun
   if (splits.length) { f.push(`${cur}split=${splits.length + 1}[b0]${splits.map((_, i) => `[r${i}]`).join('')}`); cur = '[b0]'; }
   splits.forEach((g, i) => {
     const en = `enable='between(t,${g.on},${g.off - 0.001})'`;
-    if (C.format === '9:16') f.push(`[r${i}]crop=iw:ih/2:0:ih*${g.reframe.y0}[c${i}]`, `${cur}[c${i}]overlay=0:main_h/2:${en}[s${i}]`);
+    if (C.format === '9:16') f.push(...splitGraph(g.reframe, `[r${i}]`, cur, `s${i}`, en));
     else f.push(`[r${i}]crop=iw/2:ih:iw*${g.reframe.x0}:0[c${i}]`, `${cur}[c${i}]overlay=0:0:${en}[s${i}]`);
     cur = `[s${i}]`;
   });
@@ -819,7 +857,7 @@ async function gfxSheet(C, graphics, dir, composite = null) {
       await runOk(FFMPEG, ['-v', 'error', '-nostdin', '-y', '-ss', t.toFixed(3), '-i', composite, '-frames:v', '1', '-vf', `scale=${w}:${h}`, '-q:v', '3', path.join(sq, `${String(++i).padStart(3, '0')}.jpg`)], `sheet ${g.id}`);
       continue;
     }
-    const pre = g.reframe ? (C.format === '9:16' ? `split[a][b];[b]crop=iw:ih/2:0:ih*${g.reframe.y0}[c];[a][c]overlay=0:main_h/2,` : `split[a][b];[b]crop=iw/2:ih:iw*${g.reframe.x0}:0[c];[a][c]overlay=0:0,`) : '';
+    const pre = g.reframe ? (C.format === '9:16' ? `split[a][b];${splitGraph(g.reframe, '[b]', '[a]', 'sq').join(';')};[sq]` : `split[a][b];[b]crop=iw/2:ih:iw*${g.reframe.x0}:0[c];[a][c]overlay=0:0,`) : '';
     await runOk(FFMPEG, ['-v', 'error', '-nostdin', '-y', '-ss', t.toFixed(3), '-i', base, '-i', still, '-frames:v', '1',
       '-filter_complex', `[0:v]${pre}scale=${w}:${h}[v];[1:v]scale=${w}:${h}[o];[v][o]overlay=0:0`, '-q:v', '3', path.join(sq, `${String(++i).padStart(3, '0')}.jpg`)], `sheet ${g.id}`);
   }

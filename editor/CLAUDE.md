@@ -43,6 +43,8 @@ do each judgement step with its stage's skill, wait in the Studio (`studio_wait`
 
 ## Hard rules
 1. **Never modify or delete anything in `inbox/`.** Source media is read-only; fixes are new files, after the user's yes.
+   One exception (user's rule 2026-12-14): `benefic sort --apply` / `sort tidy` MOVE sorted files out of `inbox/_drop`
+   into `inbox/_sorted/<job|session>/`, so `_drop` only ever holds raw, unsorted files.
 2. **Gates:** never start a stage before the previous one is done/approved (`project.json`; PLAN.md is generated).
 3. **Verify by measuring**, not by trusting a script's own numbers. Look at the sheets yourself and read the report.
 4. **Every note becomes a rule:** fix it, then rewrite the rule (style: `presets/<style>/…`; every style:

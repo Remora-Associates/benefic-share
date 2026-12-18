@@ -19,8 +19,9 @@ export async function framesAt(file, ks, W, H, fps) {
   if (!want.length) return out;
   for (let i = 0; i < want.length; i += 60) {   // the select expression stays short
     const part = want.slice(i, i + 60), ch = []; let tot = 0;
-    const t0 = Math.max(0, part[0] / fps - 1);
-    await runOk(FFMPEG, ['-v', 'error', '-nostdin', '-ss', t0.toFixed(3), '-i', file, '-an', '-vf', `select='${part.map((k) => `eq(n\\,${k - Math.round(t0 * fps)})`).join('+')}',scale=${W}:${H}:flags=area,format=rgb24`, '-fps_mode', 'passthrough', '-f', 'rawvideo', '-'],
+    // BE1 low: seek half a frame before a whole frame f0, so the first frame out is exactly f0 (a rounded t0 * fps was one off)
+    const f0 = Math.max(0, part[0] - Math.round(fps)), t0 = f0 > 0 ? (f0 - 0.5) / fps : 0;
+    await runOk(FFMPEG, ['-v', 'error', '-nostdin', '-ss', t0.toFixed(4), '-i', file, '-an', '-vf', `select='${part.map((k) => `eq(n\\,${k - f0})`).join('+')}',scale=${W}:${H}:flags=area,format=rgb24`, '-fps_mode', 'passthrough', '-f', 'rawvideo', '-'],
       'frames for legibility', { stdoutStream: (d) => { ch.push(d); tot += d.length; } });
     const b = Buffer.concat(ch, tot), n = W * H * 3;
     part.forEach((k, j) => { if ((j + 1) * n <= b.length) out.set(k, b.subarray(j * n, (j + 1) * n)); });
@@ -33,7 +34,7 @@ export async function framesAt(file, ks, W, H, fps) {
  * composite = true: the frame already has the overlay burnt in (the finished picture); false: blend the PNG over it here.
  * fill = [r,g,b] of the letters, or null = the commonest opaque colour in the rect.
  */
-export function letterContrast(png, frame, rect, fill, em, { composite = false } = {}) {
+export function letterContrast(png, frame, rect, fill, em, { composite = false, skipOpaque = false } = {}) {
   const W = png.w, H = png.h, A = png.data, ch = png.ch;
   const x0 = Math.max(0, Math.floor(rect.x)), y0 = Math.max(0, Math.floor(rect.y)), x1 = Math.min(W, Math.ceil(rect.x + rect.w)), y1 = Math.min(H, Math.ceil(rect.y + rect.h));
   if (x1 - x0 < 4 || y1 - y0 < 4) return null;
@@ -56,6 +57,7 @@ export function letterContrast(png, frame, rect, fill, em, { composite = false }
   const Lf = relLum(...fill), light = Lf > 0.18, lum = [];
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
     const k = y * w + x; if (!ring[k] || isFill[k]) continue;
+    if (skipOpaque && ch === 4 && A[((y + y0) * W + (x + x0)) * ch + 3] >= 250) continue;   // other caption letters (a white word beside an accent one) are not the background
     const gi = ((y + y0) * W + (x + x0)), i = gi * ch, fi = gi * 3;
     let r = frame[fi], g = frame[fi + 1], b = frame[fi + 2];
     if (!composite && ch === 4) { const a = A[i + 3] / 255; r = A[i] * a + r * (1 - a); g = A[i + 1] * a + g * (1 - a); b = A[i + 2] * a + b * (1 - a); }
@@ -99,7 +101,7 @@ export function phraseFrame(p, fps) {
  * Measure every shown caption phrase against a video (the picture under the captions, or the finished composite).
  * caps = spec.captions; capDir has the PNG states + captions.ffconcat; W/H = caption PNG size.
  */
-export async function measureCaptions({ caps, capDir, video, W, H, fps, fillRgb, composite = false }) {
+export async function measureCaptions({ caps, capDir, video, W, H, fps, fillRgb, emphRgb = null, composite = false }) {
   const states = await captionStates(path.join(capDir, 'captions.ffconcat'), fps);
   const shown = caps.phrases.map((p, i) => ({ p, i })).filter((x) => x.p.y != null);
   const ks = shown.map((x) => phraseFrame(x.p, fps));
@@ -111,7 +113,10 @@ export async function measureCaptions({ caps, capDir, video, W, H, fps, fillRgb,
     let png = cache.get(st.file); if (!png) { png = decodePng(await fsp.readFile(path.join(capDir, st.file))); cache.set(st.file, png); if (cache.size > 8) cache.delete(cache.keys().next().value); }
     const big = caps.look === 'stacked' ? 2.4 : 1;
     const hgt = (p.lines || 1) * caps.size * 1.12 * big + caps.size * 0.6, rect = p.box ? { x: p.box.x - caps.size * 0.4, y: p.box.y - caps.size * 0.25, w: p.box.w + caps.size * 0.8, h: p.box.h + caps.size * 0.5 } : { x: (W - caps.maxW) / 2 - caps.size * 0.4, y: p.y * H - hgt / 2, w: caps.maxW + caps.size * 0.8, h: hgt };   // M30: the placed box when there is one
-    const m = letterContrast(png, fr, rect, fillRgb, caps.size, { composite });
+    let m = letterContrast(png, fr, rect, fillRgb, caps.size, { composite });
+    // 2026-12-14 (rt-spam-complaints n4/n5/n8, take-open-rate n2): accent (purple) words were measured as if white, and a phrase of
+    // only accent words matched no white pixel at all, so it was never measured and never got a box: measure them in their own colour
+    if (emphRgb && p.words.some((w) => w.emph)) { const e = letterContrast(png, fr, rect, emphRgb, caps.size, { composite, skipOpaque: true }); if (e && (!m || e.ratio < m.ratio)) m = { ...e, emph: true }; }
     if (m) res.push({ i, t: +(k / fps).toFixed(2), text: p.words.map((w) => w.text).join(' '), ...m });
   }
   return res;

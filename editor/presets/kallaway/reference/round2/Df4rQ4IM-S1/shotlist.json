@@ -1,0 +1,549 @@
+{
+  "duration": 91.64,
+  "cutsPerMin": 10.5,
+  "medianShot": 3.28,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 3.28,
+      "dur": 3.28,
+      "transition": "start",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "60Days Of C",
+        "60 Days Of Content Strategy",
+        "Su",
+        "Mo",
+        "Tu We Th",
+        "Fr"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Here's how to plan your next 60 days of content as a business owner. This",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.56,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 3.28,
+      "end": 5.56,
+      "dur": 2.28,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "called the",
+        "321 Content Strategy",
+        "it's",
+        "32l Con t"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "is called the 3-2-1 content strategy,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.48,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 5.56,
+      "end": 7.84,
+      "dur": 2.28,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "@kallawaymarketing",
+        "8k followers",
+        "41k followers",
+        "D",
+        "oCinMediaBrar",
+        "both"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "and it's designed to both grow your followers",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.43,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 7.84,
+      "end": 14.96,
+      "dur": 7.12,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "and",
+        "drive",
+        "leads",
+        "sales.",
+        "Step-1",
+        "your"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "and drive tons of leads and sales. Step one is to build your three content buckets. For each of these, you're gonna make two videos per week. One",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.44,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 14.96,
+      "end": 19.24,
+      "dur": 4.28,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "One of these",
+        "more",
+        "broadly",
+        "positioned,",
+        "the other",
+        "2"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "of these should be more broadly positioned, and the other two should be more narrowly positioned. If I'm",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.45,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 19.24,
+      "end": 34.12,
+      "dur": 14.88,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Oral Surgeon",
+        "Narrow",
+        "Narow",
+        "Bucket",
+        "oral",
+        "making"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "an oral surgeon making content, maybe my broadly positioned bucket would be, like, celebrity veneer breakdowns. And then the other two narrower buckets might be something like dental question breakdowns for 45 plus year old men and medical conditions that come from geriatric dental issues. The",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.55,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 34.12,
+      "end": 38.6,
+      "dur": 4.48,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Retention",
+        "O",
+        "Oral Surgeon",
+        "breakdowns",
+        "meant",
+        "more virald"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "celebrity breakdowns are meant to go more viral but still infuse your expertise. The",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.35,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 38.6,
+      "end": 44.52,
+      "dur": 5.92,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Narrow",
+        "Dental question breakdowns",
+        "Bucket",
+        "for45+year old men",
+        "Medical conditions that come",
+        "from poor geriatric dental issue"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "other two are specifically chosen to map exactly to pain points or outcomes that your core customer has. The",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.56,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 44.52,
+      "end": 45.16,
+      "dur": 0.64,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "beauty of this is that all",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.53,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 45.16,
+      "end": 67.44,
+      "dur": 22.28,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Bronet",
+        "Narrow",
+        "Bucket",
+        "Broad",
+        "Narket",
+        "Trust oAuthority"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "three buckets are still accruing trust and authority to you as an oral surgeon. For the seventh video, you have permission to either triple down on one of these three buckets or come up with something super random based on what you've seen. This framework creates a batch of seven weekly videos that you can run. Now, every two weeks, you want to reevaluate the performance data, and if a bucket is significantly underperforming, you cut it and promote a new bucket from one of those random tests. This",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.5,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 67.44,
+      "end": 74.96,
+      "dur": 7.52,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "This is the",
+        "easiest",
+        "build",
+        "a content",
+        "strategy",
+        "that allows"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "is the easiest way to build a content strategy that allows you to compound what the data shows but still have flexibility to grow big and deep. Now",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 74.96,
+      "end": 77.96,
+      "dur": 3,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Broad",
+        "Bucket",
+        "Topic",
+        "Narrow",
+        "Buckets",
+        "64,232"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "the easiest way to come up with those topic buckets in the first place is to",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 77.96,
+      "end": 80.12,
+      "dur": 2.16,
+      "transition": "blur",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "64,232",
+        "+5,712",
+        "419K",
+        "12",
+        "by da",
+        "80.2%"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "use a dashboard like this. This will",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.42,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 80.12,
+      "end": 82.68,
+      "dur": 2.56,
+      "transition": "wipe",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "weeklyd",
+        "analysis",
+        "latest",
+        "videos,",
+        "readjust",
+        "Performance bye"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "run a weekly analysis on all your latest videos and readjust",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    },
+    {
+      "n": 15,
+      "start": 82.68,
+      "end": 85.24,
+      "dur": 2.56,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Performance bye",
+        "Topicse",
+        "Claude/Sandcastles Al Workflow Tutorials",
+        "6.56",
+        "Hook Writing Frameworks",
+        "5.75"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "those topic buckets for you automatically.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.34,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_015.jpg"
+    },
+    {
+      "n": 16,
+      "start": 85.24,
+      "end": 85.52,
+      "dur": 0.28,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "54,020",
+        "+5,212",
+        "384K",
+        "321",
+        "Comment\"321'To Get",
+        "The Dashboard Setup Video"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Comment",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.39,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_016.jpg"
+    },
+    {
+      "n": 17,
+      "start": 85.52,
+      "end": 91.64,
+      "dur": 6.12,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "54,020",
+        "+5,212",
+        "384K",
+        "+14,963",
+        "1.2M",
+        "G:"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "321 and I'll send you a link for exactly how to set up this dashboard so that you can optimize your content strategy way faster.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.58,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_017.jpg"
+    }
+  ],
+  "transcript": "Df4rQ4IM-S1.transcript.json"
+}

@@ -1,0 +1,99 @@
+{
+  "_about": "bhairoo (M63, 2026-12-16): measured on full-size frames of the 4 reels (FRAME-STUDY.md). His look, not the Remora kit. Geometry at 1080x1920.",
+  "_locked": true,
+  "colors": {
+    "ink": "#FFFFFF",
+    "paper": "#141414",
+    "accent": "#E0334F",
+    "accent2": "#2D8CF0",
+    "muted": "#A9A9A9",
+    "stroke": "#000000",
+    "dimmer": "#121212",
+    "select": "#2D8CF0",
+    "tagText": "#E8603C",
+    "tagStrategy": "#2D8CF0",
+    "tagImages": "#22A55A",
+    "win": "#9BE37A",
+    "winAlt": "#FFE600",
+    "curtain": "#4A1A12",
+    "curtainDeep": "#160806",
+    "shadowTok": "#000000",
+    "slate": "#262626"
+  },
+  "_colorRoles": "slate = the top panel's ground; accent = the coral claim box only; select / accent2 = selection boxes and the caret; tag* = the cursor role tags (Text orange, Strategy blue, Images green); dimmer = the spotlight's dim; win = the AFTER label (green, glow), winAlt = the yellow italic AFTER of the pop-up reels; curtain* = the finale ground.",
+  "css": {
+    "shadow": "rgba(0,0,0,0.55)"
+  },
+  "fonts": {
+    "display": {
+      "family": "Inter",
+      "weight": 800,
+      "tracking": "-0.02em",
+      "fallback": "Arial, sans-serif"
+    },
+    "text": {
+      "family": "Inter",
+      "weight": 700,
+      "tracking": "-0.01em",
+      "fallback": "Arial, sans-serif"
+    },
+    "caption": {
+      "family": "Inter",
+      "weight": 700,
+      "tracking": "-0.025em",
+      "fallback": "Arial, sans-serif"
+    }
+  },
+  "fontFiles": [
+    {
+      "family": "Inter",
+      "file": "Inter-Variable.ttf",
+      "weight": "100 900"
+    }
+  ],
+  "split": {
+    "_about": "M63: the top panel is 56 % of the frame (seam y 1075; 2 of the 4 reels; the others 50 % and 40 %), a hard edge. The head panel is a crop of the same take (no scaling), the face centre ~40 % down it. region full: the graphic also draws over the head panel (claim box) and the finale covers it.",
+    "top": 0.56,
+    "face": 0.4,
+    "region": "full"
+  },
+  "captions": {
+    "on": true,
+    "look": "plain-3-5",
+    "enter": "none",
+    "reveal": "phrase",
+    "size": {
+      "9:16": 46
+    },
+    "maxWords": 5,
+    "maxLines": 1,
+    "position": "auto",
+    "seam": "below",
+    "case": "asis",
+    "stroke": 0,
+    "shadow": 6,
+    "box": "none",
+    "color": "ink",
+    "nowColor": "ink",
+    "emphColor": "ink",
+    "_measured": "white bold grotesque, sentence case, punctuation kept, one line of 2-5 words (avg ~23 frames a phrase), centred ~45 px under the seam, a soft dark shadow, no box, no word highlight, hard swap per phrase.",
+    "maxLinesStrict": true,
+    "modeChars": {
+      "9:16": 26
+    }
+  },
+  "motionBlur": {
+    "_about": "M63b: his panel moves read smooth because fast frames are motion-blurred (screen recording / shutter). Each graphic frame is 6 sub-frames over half a frame, averaged; still frames are captured once.",
+    "samples": 6,
+    "shutter": 0.5
+  },
+  "boards": {
+    "_about": "M64 scene stills: the area measured for scene changes = the top panel (56 %), above the seam captions.",
+    "crop": [
+      0,
+      0,
+      1,
+      0.555
+    ]
+  }
+}

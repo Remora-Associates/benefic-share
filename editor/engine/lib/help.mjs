@@ -4,7 +4,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './util.mjs';
 
-const ALIAS = { 'resolve-check': 'export', logo: 'capture', 'add-mic': 'add-mic', approve: 'approve' };
+const ALIAS = { 'resolve-check': 'export', posted: 'social',   // B13: posted lives in the social section (keeps the index under its budget)
+  logo: 'capture', 'add-mic': 'add-mic', approve: 'approve', replica: 'motion', blog: 'social' };   // M54 blog lives in the social section   // M50 replica lives in the motion section
 
 function sections() {
   const t = fs.readFileSync(path.join(ROOT, 'docs', 'COMMANDS.md'), 'utf8').split(/\r?\n/);

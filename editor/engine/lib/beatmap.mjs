@@ -26,7 +26,7 @@ import { ROOT, FFMPEG, BeneficError, log, runOk, exists, readJSON, writeJSON, wr
 import { stageSettings } from './preset.mjs';
 import { projectDir, inboxDir, loadProject, saveProject } from './project.mjs';
 import { timestampFont } from './visuals.mjs';
-import { beatGrid } from './musicbeats.mjs';
+import { beatGrid, gridStale, strongHits } from './musicbeats.mjs';
 import { assetRefs } from './assetref.mjs';
 import { FILLERS } from './detect.mjs';
 import { checkPictureBeat, timeSlot, ensureHead, slotGeometry, pictureWord } from './slots.mjs';
@@ -54,7 +54,9 @@ const ORDINALS = /^(first(ly)?|second(ly)?|third(ly)?|fourth|fifth|lastly|finall
 const clean = (t) => String(t).toLowerCase().replace(/[’]/g, "'").replace(/[^\p{L}\p{N}'%$£€.]/gu, '').replace(/\.$/, '');
 
 async function limits(pDir) {
-  return stageSettings('beatmap', { pDir, defaults: BEAT_DEFAULTS, about: 'Benefic beat-map ceilings (M6). Change on purpose; Claude never edits these to make a plan pass. profile.json "beatmap" and the job style preset (presets/<style>/beatmap.json) override.' });
+  // 2026-12-13: a deliberate per-job change (like plan/audit-rules.json) = plan/beatmap-limits.json, only with the user's OK, said in the report
+  const job = pDir ? await readJSON(path.join(pDir, 'plan', 'beatmap-limits.json')) : null;
+  return stageSettings('beatmap', { pDir, job, defaults: BEAT_DEFAULTS, about: 'Benefic beat-map ceilings (M6). Change on purpose; Claude never edits these to make a plan pass. profile.json "beatmap" and the job style preset (presets/<style>/beatmap.json) override.' });
 }
 
 async function loadCut(job) {
@@ -89,9 +91,22 @@ export async function planSuggest(job, { replan = false } = {}) {
   for (const a of (media?.assets || []).filter((x) => x.role === 'music' && x.probe?.ok && x.probe.audio?.length)) {
     const out = path.join(pDir, 'analysis', 'music', `${a.id}.beats.json`);
     let g = await readJSON(out);
-    if (!g || g.fingerprint !== a.fingerprint) { log(`  music ${a.id}: finding the beat grid…`); g = { fingerprint: a.fingerprint, ...(await beatGrid(a.path)) }; await writeJSON(out, g); }
+    if (!g || g.fingerprint !== a.fingerprint || gridStale(g)) { log(`  music ${a.id}: finding the beat grid…`); g = { fingerprint: a.fingerprint, ...(await beatGrid(a.path)) }; await writeJSON(out, g); }
     music[a.id] = g;
   }
+  // M52: strong hits in VIDEO time (video = track + the plan's offset; 0 until the plan sets one), for the candidates below
+  const oldPlan = await readJSON(path.join(planDir, 'beatmap.json'));
+  const firstId = Object.keys(music)[0], mOff = firstId && oldPlan?.music?.asset === firstId ? oldPlan.music.offset || 0 : 0;
+  const hitsV = firstId ? strongHits(music[firstId]).map((h) => ({ t: +(h.t + mOff).toFixed(3), s: h.s })).filter((h) => h.t >= 0 && h.t <= C.duration) : [];
+  const dropsV = firstId ? music[firstId].drops.map((i) => ({ bar: i, t: +(music[firstId].bars[i] + mOff).toFixed(3) })).filter((d) => d.t >= 0 && d.t <= C.duration) : [];
+  const nearHits = (t0, t1) => {
+    const hs = hitsV.filter((h) => h.t >= t0 - 0.3 && h.t <= t1 + 0.3).sort((a, b) => b.s - a.s).slice(0, 3).sort((a, b) => a.t - b.t);
+    const ds = dropsV.filter((d) => d.t >= t0 - 1 && d.t <= t1 + 1);
+    return [...(hs.length ? [`hits ${hs.map((h) => `${fmtTime(h.t)} (${h.s})`).join(', ')}`] : []), ...ds.map((d) => `DROP bar ${d.bar} ${fmtTime(d.t)}`)];
+  };
+  // M52 (closes the M44c open item): a linked reference reel's measured music (benefic breakdown <reel> --job <job>)
+  const refMaps = [];
+  try { for (const f of (await fsp.readdir(path.join(pDir, 'breakdowns'))).filter((x) => x.endsWith('.md'))) { const id = f.slice(0, -3), m = await readJSON(path.join(ROOT, '.cache', 'breakdowns', id, 'benefic-map.json')); if (m) refMaps.push({ id, ...m }); } } catch {}
   const brolls = (media?.assets || []).filter((x) => x.role === 'broll');
   const brTokens = brolls.map((b) => ({ id: b.id, name: b.name, toks: new Set(b.name.toLowerCase().replace(/\.[a-z0-9]+$/, '').split(/[^a-z0-9]+/).filter((t) => t.length > 2).map((t) => t.replace(/s$/, ''))) }));
   const vocab = new Set(); try { for (const l of (await fsp.readFile(path.join(inboxDir(job), 'vocab.txt'), 'utf8')).split(/\r?\n/)) for (const t of l.split(/\s+/)) if (t) vocab.add(clean(t)); } catch {}
@@ -101,8 +116,13 @@ export async function planSuggest(job, { replan = false } = {}) {
   const sents = sentencesOf(words);
   const md = [`# Beat map words: ${job}`, '', `Cut: ${fmtTime(C.duration)}, ${words.length} words, ${sents.length} sentences, format ${C.format}. Word numbers are the cut's (\`conform/words.json\`).`,
     'Candidates are things a graphic could land on; most sentences should stay a clean face.', ''];
-  for (const [g, m] of Object.entries(music)) md.push(`Music ${g}: ${m.bpm} BPM, bar ${(m.beat * 4).toFixed(2)} s, first downbeat ${m.firstDownbeat}s, confidence ${m.confidence}${m.solid ? '' : ' (weak lock)'}, drops at bars ${m.drops.join(', ') || 'none'}`);
-  if (Object.keys(music).length) md.push('');
+  for (const [g, m] of Object.entries(music)) {
+    const lt = (m.plp?.bpm || []).filter((v) => v > 0), drift = lt.length > 4 ? [Math.min(...lt), Math.max(...lt)] : null;
+    md.push(`Music ${g}: ${m.bpm} BPM, bar ${(m.beat * 4).toFixed(2)} s, first downbeat ${m.firstDownbeat}s, confidence ${m.confidence}${m.solid ? '' : ' (weak lock)'}, drops at bars ${m.drops.join(', ') || 'none'}, ${strongHits(m).length} strong hits${m.finder ? ` (finder: ${typeof m.finder === 'object' ? [...new Set(Object.values(m.finder))].join('+') : m.finder}${m.fallback ? ', librosa missing: JS fallback' : ''})` : ''}${drift && drift[1] / drift[0] > 1.06 && drift[1] / drift[0] < 1.8 ? `, local tempo ${drift[0]}–${drift[1]} BPM (drifts)` : ''}`);
+  }
+  for (const r of refMaps) if (r.music) md.push(`Reference reel ${r.id} (benefic-map): ${r.music.present ? `music ${r.music.bpm ?? '?'} BPM${r.music.beatSyncedEdit != null ? `, beat-synced edit ${r.music.beatSyncedEdit ? 'yes' : 'no'}` : ''}${r.music.cutsOnOnset != null ? `, ${Math.round(r.music.cutsOnOnset * 100)} % of cuts on an onset` : ''}` : 'no music bed'}${r.sfxPerMin != null ? `, ${r.sfxPerMin} SFX hits/min` : ''}${firstId && r.music.bpm ? ` · your track ${music[firstId].bpm} BPM (×${(music[firstId].bpm / r.music.bpm).toFixed(2)})` : ''}`);
+  if (hitsV.length) md.push(`Music hits (strong onsets of ${firstId}, video time at offset ${mOff} s; \`"music": {"snap": "onset"}\` lands an entrance on the nearest one within ${BEAT_DEFAULTS.snapToBeat} s): ${hitsV.slice(0, 60).map((h) => `${fmtTime(h.t)} (${h.s})`).join(' · ')}${hitsV.length > 60 ? ` … +${hitsV.length - 60}` : ''}`);
+  if (Object.keys(music).length || refMaps.length) md.push('');
   const cands = [];
   sents.forEach(([a, b], si) => {
     const tags = [];
@@ -116,6 +136,7 @@ export async function planSuggest(job, { replan = false } = {}) {
     const st = new Set(); for (let i = a; i <= b; i++) st.add(clean(words[i].text).replace(/s$/, ''));
     for (const w of cover) if (w.t1 > words[a].start && w.t0 < words[b].end) tags.push(`look-away ${fmtTime(w.t0)}-${fmtTime(w.t1)} (${w.why}): cover it (B-roll, punch-in or a graphic)`);
     for (const br of brTokens) { const hit = [...br.toks].filter((t) => st.has(t)); if (hit.length) tags.push(`b-roll ${br.id} (${hit.join(', ')})`); }
+    if (tags.length) tags.push(...nearHits(words[a].start, words[b].end));   // M52: music hits + drops near a candidate
     md.push(`**S${String(si + 1).padStart(2, '0')}** \`${fmtTime(words[a].start)}\` #${a}-${b}${tags.length ? `  ·  ${[...new Set(tags)].join(' · ')}` : ''}`);
     md.push(words.slice(a, b + 1).map((w) => `${w.i}:${w.text}`).join(' '), '');
     if (tags.length) cands.push({ sentence: si + 1, first: a, last: b, tags: [...new Set(tags)] });
@@ -136,6 +157,13 @@ export async function planSuggest(job, { replan = false } = {}) {
     if (BD.comments.length) md.push('', 'Open board comments:', ...BD.comments.map((c) => `- on ${c.panel}: ${c.text}`));
     md.push('');
   }
+  // M68: Matthew's line-by-line plan (Studio #/plan/<job>): his notes win over the auto plan; each planned line goes on its beat(s)
+  let LP = null; try { LP = await (await import('./lineplan.mjs')).placePlan(job, words); } catch (e) { log(`  line plan: ${e.message}`); }
+  if (LP) {
+    md.push(`## Line plan (Matthew, plan/lineplan.json: ${LP.planned.length} of ${LP.lines.length} lines planned)`, 'Build each planned line as written (his notes win over the auto plan); put its id on the beat that builds it: `"lineplan": ["L03"]`. References are images in the job (`plan/refs/…`) or the style\'s scene library (`presets/<style>/scenes/<scene>/`: read its breakdown.md). A-roll + text = keep the face (title text allowed).', '');
+    for (const l of LP.planned) md.push(`- **${l.id}** #${l.first}-${l.last} \`${fmtTime(l.t0)}\` "${l.text}" → ${l.aroll ? 'A-roll + text' : l.reuse ? `reuse the scene from ${l.reuse}${l.note ? `: ${l.note}` : ''}` : l.note || 'build it like the reference(s)'}${l.refs.length ? ` · refs: ${l.refs.map((r) => (r.scene ? `scene ${r.scene}` : r.file)).join(', ')}` : ''}`);
+    md.push('');
+  }
   if (brolls.length) md.push('## B-roll in this job', ...brolls.map((b) => `- ${b.id}: ${b.name} (${b.probe?.kind}${b.probe?.duration ? `, ${fmtTime(b.probe.duration)}` : ''})`), '');
   await writeFileAtomic(path.join(planDir, 'beatmap-words.md'), md.join('\n') + '\n');
   // draft: one face beat per sentence (Claude turns the earned ones into graphics)
@@ -143,9 +171,11 @@ export async function planSuggest(job, { replan = false } = {}) {
   const draft = { format: C.format, created: new Date().toISOString(), beats: sents.map(([a, b], k) => {
     const cs = (SC?.cues || []).filter((c) => c.placed && c.anchor >= a && c.anchor <= b);   // M35: the sentence a script cue sits on says so
     const bs = (BD?.shots || []).filter((s) => s.anchor >= a && s.anchor <= b);                // M36: …and a planned board shot
+    const lp = (LP?.planned || []).filter((l) => l.first <= b && l.last >= a);                   // M68: …and Matthew's line plan
     const notes = [...(cs.length ? [`Script cue ${cs.map((c) => `${c.id} ${c.kind === 'show' ? `[SHOW: ${c.text}]` : `source "${c.onscreen}"`}`).join('; ')}: give it a visual (or cueSkip with why).`] : []),
-      ...(bs.length ? [`Board shot ${bs.map((s) => `${s.id} "${s.title}"${s.still ? ` (${s.still})` : ''}`).join('; ')}: the planned visual.`] : [])];
-    return { id: `B${String(k + 1).padStart(2, '0')}`, first: a, last: b, treatment: 'face', ...(cs.length ? { cues: cs.map((c) => c.id) } : {}), ...(bs.length ? { boardHint: bs.map((s) => s.id) } : {}),
+      ...(bs.length ? [`Board shot ${bs.map((s) => `${s.id} "${s.title}"${s.still ? ` (${s.still})` : ''}`).join('; ')}: the planned visual.`] : []),
+      ...lp.map((l) => `Line plan ${l.id}: ${l.aroll ? 'A-roll + text (keep the face)' : l.reuse ? `reuse the scene from ${l.reuse}${l.note ? `: ${l.note}` : ''}` : l.note || 'build it like the reference(s)'}${l.refs.length ? ` (refs: ${l.refs.map((r) => (r.scene ? `scene ${r.scene}` : r.file)).join(', ')})` : ''}.`)];
+    return { id: `B${String(k + 1).padStart(2, '0')}`, first: a, last: b, treatment: 'face', ...(cs.length ? { cues: cs.map((c) => c.id) } : {}), ...(bs.length ? { boardHint: bs.map((s) => s.id) } : {}), ...(lp.length ? { lineplan: lp.map((l) => l.id) } : {}),
       why: notes.length ? notes.join(' ') : 'Draft: clean face until a graphic is earned.' };
   }) };
   const firstMusic = Object.keys(music)[0];
@@ -243,7 +273,8 @@ export function validatePlan(plan, words, duration, L, format, brollIds = new Se
       lastT = words[w].start;
     }
     const spoken = [...new Set(words.slice(b.first, b.last + 1).map((w) => NUMBER_WORDS[clean(w.text)]).filter(Boolean))].sort((x, y) => x - y);
-    if (spoken.length && b.count == null && t !== 'broll' && !board) bad('count', `${i}: the words say ${spoken.join('/')} but the plan has no count: show that many items`);
+    if (b.countWaived != null && (typeof b.countWaived !== 'string' || b.countWaived.trim().length < 12)) bad('count', `${i}: countWaived needs the reason in words (why the spoken number is not a count of things)`);
+    if (spoken.length && b.count == null && !b.countWaived && t !== 'broll' && !board) bad('count', `${i}: the words say ${spoken.join('/')} but the plan has no count: show that many items`);
     if (b.count != null) { if (spoken.length && !spoken.includes(b.count)) bad('count', `${i}: the words say ${spoken.join('/')} but the plan shows ${b.count}`); if (items.length !== b.count) bad('count', `${i}: count is ${b.count} but ${items.length} items are listed`); }
   }
   for (let k = 1; k < beats.length; k++) if (beats[k - 1].treatment !== 'face' && beats[k].treatment !== 'face' && beats[k - 1].treatment && beats[k].treatment) bad('consecutive', `${beats[k - 1].id} and ${beats[k].id} both carry a graphic, back to back`);
@@ -267,11 +298,15 @@ export function validatePlan(plan, words, duration, L, format, brollIds = new Se
 
 // ---------- timing ----------
 export function timeBeats(plan, words, duration, L, music) {   // exported for the M26 audit (engine/lib/editorial.mjs)
+  // snap: true / "beat" = the nearest beat; "onset" (M52) = the nearest strong music hit, else the nearest beat
+  const hits = music && plan.music?.snap === 'onset' ? strongHits(music).map((h) => h.t) : null;
   const snap = (t) => {
     if (!music || !plan.music?.snap) return { t, snapped: false };
-    const mt = t - (plan.music.offset || 0); let best = null;
-    for (const b of music.beats) if (best == null || Math.abs(b - mt) < Math.abs(best - mt)) best = b;
-    return best != null && Math.abs(best - mt) <= L.snapToBeat ? { t: best + (plan.music.offset || 0), snapped: true } : { t, snapped: false };
+    const mt = t - (plan.music.offset || 0), near = (list) => { let best = null; for (const b of list || []) if (best == null || Math.abs(b - mt) < Math.abs(best - mt)) best = b; return best != null && Math.abs(best - mt) <= L.snapToBeat ? best : null; };
+    const h = hits ? near(hits) : null;
+    if (h != null) return { t: h + (plan.music.offset || 0), snapped: true, to: 'onset' };
+    const best = near(music.beats);
+    return best != null ? { t: best + (plan.music.offset || 0), snapped: true, to: 'beat' } : { t, snapped: false };
   };
   return plan.beats.map((b) => {
     const base = { id: b.id, treatment: b.treatment, first: b.first, last: b.last, start: +words[b.first].start.toFixed(3), end: +words[b.last].end.toFixed(3), said: words.slice(b.first, b.last + 1).map((w) => w.text).join(' ') };
@@ -284,7 +319,7 @@ export function timeBeats(plan, words, duration, L, music) {   // exported for t
     const s0 = Math.max(0, words[b.anchor].start - L.lead), sn = snap(s0);
     const opt = b.options?.find((o) => o.id === b.pick) || b.options?.[0] || { layout: b.layout };
     return { ...base, kind: b.kind, layout: opt.layout, pick: b.options?.length ? (b.pick || b.options[0].id) : null, options: b.options || null,
-      on: +sn.t.toFixed(3), off: +Math.min(duration, words[b.last].end + L.tail).toFixed(3), snappedToBeat: sn.snapped,
+      on: +sn.t.toFixed(3), off: +Math.min(duration, words[b.last].end + L.tail).toFixed(3), snappedToBeat: sn.snapped, ...(sn.snapped ? { snappedTo: sn.to } : {}),
       anchor: { word: b.anchor, t: +words[b.anchor].start.toFixed(3), text: words[b.anchor].text, source: `${words[b.anchor].clip}#${words[b.anchor].src}` },
       items: (b.items || []).map((it) => ({ text: it.text, t: Number.isInteger(it.word) ? +words[it.word].start.toFixed(3) : null, ...kitItemExtras(b, it, words) })), count: b.count ?? null, broll: b.broll || null };
   });
@@ -407,12 +442,16 @@ export async function planCheck(job, { noStills = false } = {}) {
     ctx = { head, capOpts: { ...(D.captions || {}), ...((await readJSON(path.join(pDir, 'gfx', 'gfx.json')))?.captions || {}) }, size: [C.tl?.width, C.tl?.height] };   // size: the cut's shape for the slot check (BE8)
   }
   const v = validatePlan(work, words, duration, L, fmt, brollIds, ctx);
-  const music = plan.music?.asset ? await readJSON(path.join(pDir, 'analysis', 'music', `${plan.music.asset}.beats.json`)) : null;
+  let music = plan.music?.asset ? await readJSON(path.join(pDir, 'analysis', 'music', `${plan.music.asset}.beats.json`)) : null;
+  if (music && plan.music.snap === 'onset' && !Array.isArray(music.onsets)) {   // M52: a grid cached before onsets existed
+    const a = ((await readJSON(path.join(pDir, 'analysis', 'media.json')))?.assets || []).find((x) => x.id === plan.music.asset);
+    if (a?.path && exists(a.path)) { log(`  music ${a.id}: finding the hits…`); music = { fingerprint: a.fingerprint, ...(await beatGrid(a.path)) }; await writeJSON(path.join(pDir, 'analysis', 'music', `${a.id}.beats.json`), music); }
+  }
   const pass = !v.errors.length;
   const timed = pass || !v.errors.some((e) => ['coverage', 'indices', 'anchor', 'treatment'].includes(e.check)) ? timeBeats(work, words, duration, L, music) : null;
   let sb = { stills: [], sheet: null };
   if (timed && !noStills) { log('  storyboard stills over real frames…'); sb = await stills(job, { ...C, format: fmt, slotCtx: ctx }, timed, work); }
-  const out = { job, at: new Date().toISOString(), format: fmt, pass, errors: v.errors, stats: v.stats, limits: L, rebased, music: music ? { asset: plan.music.asset, bpm: music.bpm, confidence: music.confidence, offset: plan.music.offset || 0, snap: !!plan.music.snap } : null, beats: timed, stills: sb.stills, storyboard: sb.sheet };
+  const out = { job, at: new Date().toISOString(), format: fmt, pass, errors: v.errors, stats: v.stats, limits: L, rebased, music: music ? { asset: plan.music.asset, bpm: music.bpm, confidence: music.confidence, offset: plan.music.offset || 0, snap: plan.music.snap === 'onset' ? 'onset' : !!plan.music.snap } : null, beats: timed, stills: sb.stills, storyboard: sb.sheet };
   await writeJSON(path.join(pDir, 'plan', 'beatmap.timed.json'), out);
   if (pass) await writeJSON(snapFile, { key, refs });
   // review file
@@ -428,10 +467,11 @@ export async function planCheck(job, { noStills = false } = {}) {
   try { const CU = await import('./cues.mjs'), SC = await CU.placeCues(job, words); cueChecks = CU.checkCues(work, SC); } catch (e) { cueChecks = [`script cues could not be read: ${e.message}`]; }
   // M36: the pitch board's shots, re-placed on the current cut
   try { const SBm = await import('./storyboards.mjs'), BD = await SBm.placeBoard(job, words, duration); cueChecks.push(...SBm.checkBoard(work, BD)); } catch (e) { cueChecks.push(`the storyboard could not be read: ${e.message}`); }
+  try { const LPm = await import('./lineplan.mjs'), LP = await LPm.placePlan(job, words); cueChecks.push(...LPm.checkPlan(work, LP)); } catch (e) { cueChecks.push(`the line plan could not be read: ${e.message}`); }   // M68
   for (const c of cueChecks) md.push(`CHECK ${c}`);
   if (g.length) {
     md.push('| Beat | On | Treatment / layout | Kind | Anchor | Items | Options |', '|---|---|---|---|---|---|---|');
-    for (const b of g) md.push(`| ${b.id} | ${fmtTime(b.on)}–${fmtTime(b.off)}${b.snappedToBeat ? ' ♪' : ''} | ${b.treatment} / ${b.layout} | ${b.kind || ''} | #${b.anchor.word} "${b.anchor.text}" | ${b.items.map((x) => x.text).join(', ')} | ${b.options ? b.options.map((o) => `${o.id === b.pick ? '**' : ''}${o.id}: ${o.layout}${o.look ? ` (${o.look})` : ''}${o.id === b.pick ? '**' : ''}`).join('; ') : ''} |`);
+    for (const b of g) md.push(`| ${b.id} | ${fmtTime(b.on)}–${fmtTime(b.off)}${b.snappedToBeat ? (b.snappedTo === 'onset' ? ' ♪hit' : ' ♪') : ''} | ${b.treatment} / ${b.layout} | ${b.kind || ''} | #${b.anchor.word} "${b.anchor.text}" | ${b.items.map((x) => x.text).join(', ')} | ${b.options ? b.options.map((o) => `${o.id === b.pick ? '**' : ''}${o.id}: ${o.layout}${o.look ? ` (${o.look})` : ''}${o.id === b.pick ? '**' : ''}`).join('; ') : ''} |`);
   }
   if (sb.sheet) md.push('', `Storyboard: \`${sb.sheet}\` (one still per graphic option, over the real frame 0.6 s after the anchor, with the words being said). Approve it in the Studio (Plan tab).`);
   await writeFileAtomic(path.join(pDir, 'beatmap-review.md'), md.filter((x) => x !== '').join('\n').replace(/\n(\| Beat)/, '\n\n$1') + '\n');

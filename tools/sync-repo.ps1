@@ -9,7 +9,7 @@ $os   = 'Z:\Remora Associates\CLAUDE CODE\OS SYSTEM'
 $media = @('*.mp4','*.mov','*.mkv','*.webm','*.avi','*.mxf','*.m4v','*.wav','*.mp3','*.m4a','*.aac','*.flac','*.ogg',
            '*.safetensors','*.onnx','*.pt','*.pth','*.bin','*.ckpt','*.exr','*.blend1','*.zip','*.7z')
 $secrets = @('env.local','.env','.env.*','*.key','*.pem','credentials*.json','*API*KEY*.txt')
-$common  = @('.git','node_modules','__pycache__','.venv','venv','.pytest_cache')
+$common  = @('.git','node_modules','__pycache__','.venv','.venv-*','venv','.pytest_cache')   # .venv-* = engine\py\.venv-audio (M51), .venv-rea (M44)
 
 function Sync-Folder($src, $dst, [string[]]$xd = @(), [string[]]$xf = @()) {
   # $common names match at any depth; $xd entries are folders under $src only (so 'retro' never hits .claude\skills\retro)

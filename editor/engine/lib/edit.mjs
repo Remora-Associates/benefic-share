@@ -129,9 +129,10 @@ function steps(job, s, project, pDir) {
   } else add(skip('review', 'layer off'));
   // export
   const ex = [...new Set(s.exports || [])];
-  const expDone = () => ok('export') && mt(f('export-report.md')) >= Math.max(mt(f('conform/cut-mix.mp4')), mt(f('conform/cut-gfx.mp4')), mt(f('conform/cut-graded.mp4')), mt(f('conform/cut.mp4')));
+  const layersAt = () => Math.max(mt(f('conform/cut-mix.mp4')), mt(f('conform/cut-gfx.mp4')), mt(f('conform/cut-graded.mp4')), mt(f('conform/cut.mp4')));
+  const expDone = () => ok('export') && mt(f('export-report.md')) >= layersAt();
   add({ id: 'export', stage: 'export', kind: 'run', cmd: ['export', job, ...(ex[0] ? ['--preset', ex[0]] : []), ...(s.resolve ? [] : ['--no-resolve'])], done: expDone, text: `final MP4 from the camera originals${s.resolve ? ' + DaVinci Resolve timeline' : ''}, verified` });
-  for (const e of ex.slice(1)) add({ id: `export-${e}`, stage: 'export', kind: 'run', cmd: ['export', job, '--preset', e, '--no-resolve'], done: () => marked(`export-${e}`) && expDone(), text: `also ${e}`, mark: true });
+  for (const e of ex.slice(1)) add({ id: `export-${e}`, stage: 'export', kind: 'run', cmd: ['export', job, '--preset', e, '--no-resolve'], done: () => marked(`export-${e}`) && Date.parse(s.steps[`export-${e}`].at) >= layersAt() - 1 && expDone(), text: `also ${e}`, mark: true });
   if (mstyles.length) motusSteps(job, s, project, pDir, mstyles, true, { add, skip, ok, marked, f });
   return L2;
 }

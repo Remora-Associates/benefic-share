@@ -1,0 +1,130 @@
+{
+  "_about": "kallaway audit settings. sfaOff sfa-split: the ~73 % lower speaker panel is the style's deliberate look, so the brain's ~50 % split-share warning [editing §7] is switched off for this style only (Matthew's yes, 2026-12-13). Every other sfa-* warning still runs.",
+  "sfaOff": [
+    "sfa-split"
+  ],
+  "batchGate": true,
+  "_batchGate": "M69 (Matthew 2026-12-16: on for new styles only): the moving render waits until every batch of still previews looks right (Studio Line plan page or benefic gfx <job> --batches ok all).",
+  "pace": {
+    "_about": "M71 (2026-12-16): measured from 12 reference reels (benefic boards kallaway --pace). arollShare = share shown as the speaker alone (benefic audit WARNs outside the band); eventsPerMin = M47 moving events a minute on the graphics area (also written to motion.eventsPerMin for the M48 gate).",
+    "arollShare": [
+      0.16,
+      0.37
+    ],
+    "eventsPerMin": [
+      12.23,
+      48
+    ],
+    "medians": {
+      "arollShare": 0.271,
+      "eventsPerMin": 24.4
+    },
+    "reels": [
+      {
+        "ref": "ref-1",
+        "duration": 69.16,
+        "arollShare": 0.198,
+        "heldSceneGap": 6.6,
+        "eventsPerMin": 29.51
+      },
+      {
+        "ref": "ref-2",
+        "duration": 68.99,
+        "arollShare": 0.337,
+        "heldSceneGap": 3.04,
+        "eventsPerMin": 21.76
+      },
+      {
+        "ref": "ref-3",
+        "duration": 99.97,
+        "arollShare": 0.205,
+        "heldSceneGap": 4.07,
+        "eventsPerMin": 31.82
+      },
+      {
+        "ref": "ref-4",
+        "duration": 120.32,
+        "arollShare": 0.232,
+        "heldSceneGap": 4.1,
+        "eventsPerMin": 15.96
+      },
+      {
+        "ref": "ref-5",
+        "duration": 91.21,
+        "arollShare": 0.309,
+        "heldSceneGap": 8.79,
+        "eventsPerMin": 26.33
+      },
+      {
+        "ref": "ref-6",
+        "duration": 102.37,
+        "arollShare": 0.184,
+        "heldSceneGap": 3.8,
+        "eventsPerMin": 68.01
+      },
+      {
+        "ref": "ref-7",
+        "duration": 87.75,
+        "arollShare": 0.2,
+        "heldSceneGap": 3.67,
+        "eventsPerMin": 44.46
+      },
+      {
+        "ref": "ref-8",
+        "duration": 89.13,
+        "arollShare": 0.26,
+        "heldSceneGap": 5.26,
+        "eventsPerMin": 25.59
+      },
+      {
+        "ref": "ref-9",
+        "duration": 122,
+        "arollShare": 0.318,
+        "heldSceneGap": 6.54,
+        "eventsPerMin": 23.12
+      },
+      {
+        "ref": "ref-10",
+        "duration": 82.34,
+        "arollShare": 0.281,
+        "heldSceneGap": 3.25,
+        "eventsPerMin": 21.87
+      },
+      {
+        "ref": "ref-11",
+        "duration": 119.33,
+        "arollShare": 0.315,
+        "heldSceneGap": 9.47,
+        "eventsPerMin": 16.6
+      },
+      {
+        "ref": "ref-12",
+        "duration": 62.55,
+        "arollShare": 0.364,
+        "heldSceneGap": 7.15,
+        "eventsPerMin": 19.2
+      }
+    ]
+  },
+  "scenes": {
+    "_about": "K11 (2026-12-17): kw-scene rules in benefic audit / qa (engine/lib/kwscenes.mjs). eventsFail/eventsTarget = scene events a minute measured on each rendered panel (M47), from K7's 13 standard reels (median 24.4, p25-p75 18.3-27.3); this supersedes BUILD-PLAN's first guess of 25-35. autoRecipe: a panel with no scene and no recipe gets one picked from its words (never auto layout).",
+    "on": true,
+    "autoRecipe": true,
+    "eventsFail": 18,
+    "eventsTarget": [22, 30],
+    "cameraOver": 4,
+    "cameraMin": 1,
+    "elements": [3, 10],
+    "elementsFail": 2,
+    "sameRecipe": true,
+    "noAuto": true,
+    "noOvershoot": true
+  },
+  "motion": {
+    "eventsPerMin": [
+      12.23,
+      48
+    ],
+    "_eventsPerMin": "M71: measured on the references (benefic boards <style> --pace); checked per graphic by the M48 motion gates (benefic audit --style-gates)"
+  }
+}

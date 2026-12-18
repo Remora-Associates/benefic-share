@@ -10,12 +10,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { AsyncLocalStorage } from 'node:async_hooks';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const LOCK_DIR = path.join(process.env.BENEFIC_STORAGE || ROOT, '.cache', 'locks');
 export const SETTINGS_FILE = path.join(ROOT, 'settings.json');
 const DEFAULT_SLOTS = { gpu: 1, render: 2 };
-const held = new Map();   // name -> { file, depth }
+const held = new Map();   // file -> name (what this process holds; released on exit)
+// BE1 low: re-entrant only for a call made INSIDE the holder (its async context), not for a parallel call in the same process
+// (two Promise.all model runs both walked in on one GPU slot); a parallel call now waits for a slot like any other process
+const inside = new AsyncLocalStorage();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export function lockSlots(name) {
@@ -29,6 +33,23 @@ function readLock(file) { try { return JSON.parse(fs.readFileSync(file, 'utf8'))
 export function lockStatus() {
   let files = []; try { files = fs.readdirSync(LOCK_DIR).filter((f) => f.endsWith('.lock')); } catch {}
   return files.map((f) => { const m = /^(.+)-(\d+)\.lock$/.exec(f), L = readLock(path.join(LOCK_DIR, f)) || {}; return { name: m?.[1] || f, slot: Number(m?.[2] || 0), ...L, stale: !alive(L.pid) }; });
+}
+
+/** Remove a dead holder's lock. BE1 #25: two waiters could both see it dead; the slower one then deleted the faster one's
+ *  fresh lock and both ran. Now only the holder of `<lock>.takeover` (exclusive create) removes it, after reading it again. */
+function takeOver(file) {
+  const g = `${file}.takeover`;
+  let fd;
+  try { fd = fs.openSync(g, 'wx'); } catch (e) {
+    if (e.code !== 'EEXIST') return;
+    try { if (Date.now() - fs.statSync(g).mtimeMs > 5000) fs.rmSync(g, { force: true }); } catch {}   // a guard left by a crash
+    return;
+  }
+  try {
+    fs.closeSync(fd);
+    const L = readLock(file);
+    if (L ? !alive(L.pid) : (() => { try { return Date.now() - fs.statSync(file).mtimeMs >= 3000; } catch { return false; } })()) fs.rmSync(file, { force: true });
+  } catch {} finally { try { fs.rmSync(g, { force: true }); } catch {} }
 }
 
 function tryTake(name, info) {
@@ -47,7 +68,7 @@ function tryTake(name, info) {
         const L = readLock(file);
         if (L && alive(L.pid)) break;   // taken: next slot
         if (!L) { try { if (Date.now() - fs.statSync(file).mtimeMs < 3000) break; } catch { continue; } }   // being written right now
-        try { fs.rmSync(file, { force: true }); } catch {}   // the holder died: take it over
+        takeOver(file);   // the holder died: take it over (BE1 #25: one process at a time, re-checked under a guard)
       }
     }
   }
@@ -57,20 +78,20 @@ function tryTake(name, info) {
 /** Run fn holding one slot of `name`. info = { job, what }. onWait(holders) is called once if it has to wait. */
 export async function withLock(name, info, fn, { onWait } = {}) {
   if (process.env.BENEFIC_LOCKS === 'off') return fn();
-  const h = held.get(name);
-  if (h) { h.depth++; try { return await fn(); } finally { h.depth--; } }
+  const mine = inside.getStore();
+  if (mine?.has(name)) return fn();
   let file = tryTake(name, info), told = false, delay = 400;
   while (!file) {
     if (!told && onWait) { told = true; onWait(lockStatus().filter((x) => x.name === name && !x.stale)); }
     await sleep(delay); delay = Math.min(2000, delay * 1.5);
     file = tryTake(name, info);
   }
-  held.set(name, { file, depth: 1 });
-  try { return await fn(); }
-  finally { held.delete(name); try { fs.rmSync(file, { force: true }); } catch {} }
+  held.set(file, name);
+  try { return await inside.run(new Set([...(mine || []), name]), fn); }
+  finally { held.delete(file); try { fs.rmSync(file, { force: true }); } catch {} }
 }
 
 // a process that exits (Ctrl+C, an error) gives its locks back
-const releaseAll = () => { for (const { file } of held.values()) { try { fs.rmSync(file, { force: true }); } catch {} } held.clear(); };
+const releaseAll = () => { for (const file of held.keys()) { try { fs.rmSync(file, { force: true }); } catch {} } held.clear(); };
 process.once('exit', releaseAll);
 for (const sig of ['SIGINT', 'SIGTERM', 'SIGBREAK']) { try { process.once(sig, () => { releaseAll(); process.exit(130); }); } catch {} }

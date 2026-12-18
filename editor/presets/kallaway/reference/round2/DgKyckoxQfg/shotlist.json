@@ -1,0 +1,459 @@
+{
+  "duration": 89.79,
+  "cutsPerMin": 8.7,
+  "medianShot": 5.38,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 3.292,
+      "dur": 3.29,
+      "transition": "start",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "This",
+        "best",
+        "storytellingd",
+        "for",
+        "educational",
+        "content."
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "This is the best storytelling hack for educational content.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 3.292,
+      "end": 5.167,
+      "dur": 1.88,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "called",
+        "Comprehension",
+        "Comprehension Maxing.",
+        "The"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "It's called comprehension maxing.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.62,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 5.167,
+      "end": 10.417,
+      "dur": 5.25,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Your Videos",
+        "Level",
+        " Retention Graph",
+        "RetentionGraphe",
+        "Retention Graphe",
+        "RetentionGraph"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "The reason your retention chart looks like this is because viewers are losing understanding at a rapid rate.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.37,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 10.417,
+      "end": 13.083,
+      "dur": 2.67,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "need",
+        "way",
+        "keep",
+        "comprehension",
+        "high.",
+        "here"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "What you need is a way to keep their comprehension high. So",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.5,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 13.083,
+      "end": 23.208,
+      "dur": 10.13,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "2",
+        "easiest",
+        "for",
+        "comprehension",
+        "maxing.",
+        "first"
+      ],
+      "textKinds": [
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "here are the two easiest hacks for comprehension maxing. The first is visual alignment. It sounds obvious, but if the visuals on the screen don't pair perfectly with the words being said,",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.42,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 23.208,
+      "end": 30.417,
+      "dur": 7.21,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "comprehension",
+        "to",
+        "super",
+        "fast.",
+        "Look at",
+        "from"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "the comprehension is gonna decay super fast. Look at this example from a Mr. Beast video. I don't care",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.45,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 30.417,
+      "end": 39.5,
+      "dur": 9.08,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "unclear, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "people",
+        "of",
+        "if",
+        "weeks,",
+        "months,",
+        "even"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "if this takes weeks, months, or even a year. The last one of you to leave your circle wins that $500.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.57,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 39.5,
+      "end": 43.042,
+      "dur": 3.54,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "500.0",
+        "HOURT",
+        "500.00",
+        "Every",
+        "visual",
+        "perfectly"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Every single visual matched perfectly to exactly what Jimmy is saying. And",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 43.042,
+      "end": 49.625,
+      "dur": 6.58,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "accident.",
+        "team",
+        "spends",
+        "months",
+        "meticulously",
+        "planning"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "this isn't by accident. His team spends months meticulously planning the visual match so that he can maximize comprehension. And",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 49.625,
+      "end": 70.083,
+      "dur": 20.46,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "2",
+        "Hawk Eye Narratives",
+        "for",
+        "comprehension",
+        "maxing",
+        "use"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "the second tip for comprehension maxing is to use hawk-eye narratives. When you storytell, you want it to feel like a hawk is hunting for food. You start super high, broad in the sky, and then you dive down narrow once you have a focus point. The best storytelling is delivered in the exact same way. Broad and high to deep and narrow. First, establishing the setup context before diving deeper into the point.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 70.083,
+      "end": 75.458,
+      "dur": 5.38,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "jump",
+        "way",
+        "deep",
+        "soon,",
+        "lacks",
+        "context"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "Too many people jump way too deep too soon, which lacks context and causes comprehension loss.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.68,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 75.458,
+      "end": 77.833,
+      "dur": 2.38,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "STYPES",
+        "you",
+        "improve",
+        "storytelling",
+        "content,",
+        "comment"
+      ],
+      "textKinds": [
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Now, if you want to improve your storytelling and content, comment",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 77.833,
+      "end": 82.083,
+      "dur": 4.25,
+      "transition": "wipe",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "and",
+        "you",
+        "doc",
+        "the",
+        "most",
+        "important"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "story and I'll send you my doc with the eight most important storytelling principles.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.41,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 82.083,
+      "end": 89.792,
+      "dur": 7.71,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "foundational",
+        "building",
+        "blocks",
+        "winning",
+        "on",
+        "media,"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "These are the foundational building blocks for winning content on social media and you can just take this doc and feed it into AI and it will instantly level up your stories.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.68,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    }
+  ],
+  "transcript": "DgKyckoxQfg.transcript.json"
+}

@@ -353,7 +353,7 @@ function scriptTxt(S, hookId, session) {
   return lines.join('\n') + '\n';
 }
 
-export async function sortApply(session, { only = null, prep = false, noMark = false } = {}) {
+export async function sortApply(session, { only = null, prep = false, noMark = false, keepDrop = false } = {}) {
   checkJobName(session);
   const pDir = projectDir(session);
   const O = await readJSON(path.join(pDir, 'sort', 'sort.json'));
@@ -412,5 +412,55 @@ export async function sortApply(session, { only = null, prep = false, noMark = f
   await writeJSON(path.join(pDir, 'sort', 'sort.json'), O);
   await writeFileAtomic(path.join(pDir, 'sort-report.md'), sortReport(O));
   if (prep) { const { spawn } = await import('node:child_process'); for (const j of jobs) spawn(process.execPath, [path.join(ROOT, 'engine', 'bin', 'benefic.mjs'), 'prep', j.job], { detached: true, stdio: 'ignore', windowsHide: true }).unref(); }
-  return { session, jobs, marked: mark };
+  const tidy = keepDrop ? null : await sortTidy({ only: session });
+  return { session, jobs, marked: mark, tidy };
+}
+
+// ---------- tidy (2026-12-14, the user's rule) ----------
+// inbox/_drop holds only raw files nobody has started on. Once a session is applied, each dropped file (with its sidecars:
+// Sony M01.XML / .modd, the Audacity .aup3 project) MOVES out of _drop to where its work lives:
+//   inbox/_sorted/<job>/            when it fed one job
+//   inbox/_sorted/<session>/        when it fed several (one long take), with WHERE.txt naming the jobs
+// Not into inbox/<job>/ itself: intake scans every sub-folder there and would take the original for a new clip.
+// Moving is a rename on the same drive: the session's hard links and the jobs' pieces are untouched, nothing is copied.
+const SORTED = () => process.env.BENEFIC_SORT_SORTED || path.join(ROOT, 'inbox', '_sorted');
+const SIDE = (f) => { const dir = path.dirname(f), stem = path.parse(f).name, base = path.basename(f);
+  return [`${stem}M01.XML`, `${stem}M01.xml`, `${base}.modd`, `${stem}.aup3`, `${stem}.aup3-wal`, `${stem}.aup3-shm`, `${stem}.aup`].map((n) => path.join(dir, n)); };
+
+export async function sortTidy({ only = null, dryRun = false } = {}) {
+  const drop = DROP(), ledger = (await readJSON(LEDGER())) || { files: {} };
+  const moves = [], left = [], claimed = new Set();
+  const sessCache = new Map();
+  const sessInfo = async (s) => {
+    if (sessCache.has(s)) return sessCache.get(s);
+    const pDir = projectDir(s), O = await readJSON(path.join(pDir, 'sort', 'sort.json')), media = await readJSON(path.join(pDir, 'analysis', 'media.json'));
+    const v = O?.applied && media ? { O, media } : null; sessCache.set(s, v); return v;
+  };
+  for (const f of await walkFiles(drop)) {
+    if (/\.xml$/i.test(f)) continue;
+    const L = ledger.files[await fingerprint(f)]; if (!L) continue;          // not sorted yet: stays
+    if (only && L.session !== only) continue;
+    const I = await sessInfo(L.session); if (!I) { left.push(`${path.relative(drop, f)} (session ${L.session} not applied)`); continue; }
+    const rel = path.relative(drop, f).toLowerCase();
+    const asset = I.media.assets.find((a) => String(a.rel || '').toLowerCase().replace(/^(raw|audio)[\\/]/, '') === rel) || I.media.assets.find((a) => a.name.toLowerCase() === path.basename(rel));
+    const jobOf = new Map(I.O.applied.jobs.map((j) => [j.script, j.job]));
+    const jobs = asset ? [...new Set(I.O.rows.filter((r) => r.script && r.include !== false && (r.timeline === asset.id || (r.clips || []).includes(asset.id))).map((r) => jobOf.get(r.script)).filter(Boolean))] : [];
+    const dest = path.join(SORTED(), jobs.length === 1 ? jobs[0] : L.session);
+    for (const src of [f, ...SIDE(f)]) {
+      if (src !== f && !exists(src)) continue;
+      if (claimed.has(src.toLowerCase())) continue; claimed.add(src.toLowerCase());   // a .aup3 shared by the MP4 and WAV of one name
+      const to = path.join(dest, path.basename(src));
+      if (exists(to)) { left.push(`${path.relative(drop, src)} (${path.relative(ROOT, to)} exists)`); continue; }
+      moves.push({ from: path.relative(drop, src), to: path.relative(ROOT, to), jobs, session: L.session });
+      if (!dryRun) { await ensureDir(dest); await fsp.rename(src, to); }
+    }
+    if (!dryRun && jobs.length !== 1) await fsp.appendFile(path.join(dest, 'WHERE.txt'), `${path.basename(f)} (sorted ${L.session}) fed: ${jobs.join(', ') || 'no job'}\n`);
+    L.movedTo = path.relative(ROOT, path.join(dest, path.basename(f)));
+  }
+  if (!dryRun && moves.length) {
+    await writeJSON(LEDGER(), ledger);
+    // empty card-date folders left behind go too (only if truly empty)
+    for (const e of await fsp.readdir(drop, { withFileTypes: true })) if (e.isDirectory()) { const p = path.join(drop, e.name); if (!(await fsp.readdir(p)).length) await fsp.rmdir(p); }
+  }
+  return { moves, left, dryRun };
 }

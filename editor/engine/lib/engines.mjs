@@ -7,7 +7,7 @@
 // A new reel (the first `benefic edit <job>`) takes its engines from: --engines flag > the queue (one use) > default.
 import path from 'node:path';
 import fsp from 'node:fs/promises';
-import { ROOT, BeneficError, readJSON, writeJSON, exists } from './util.mjs';
+import { ROOT, BeneficError, readJSON, readJSONStrict, writeJSON, exists } from './util.mjs';
 
 export const ENGINES_FILE = path.join(ROOT, 'engines.json');
 export const TOOLS = {
@@ -28,7 +28,7 @@ async function motusIds() {
 export async function engineIds() { return ['benefic', ...(await motusIds()).map((s) => `motus:${s}`)]; }
 
 export async function loadEngines() {
-  const s = (await readJSON(ENGINES_FILE)) || {};
+  const s = (await readJSONStrict(ENGINES_FILE)) || {};   // BE1 #39
   return { ...DEFAULTS, ...s, tools: { ...DEFAULTS.tools, ...(s.tools || {}) }, queue: s.queue || [], log: s.log || [] };
 }
 async function save(s) { await writeJSON(ENGINES_FILE, { _about: 'Which engines/tools Benefic uses: benefic engines (see .claude/skills/edit). default = engines for a new reel; queue = the next reels; tools = on/off.', ...s, log: s.log.slice(-50) }); }

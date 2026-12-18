@@ -42,7 +42,7 @@ dev = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 dtype = torch.float16 if dev.type == 'cuda' else torch.float32
 
 def probe_size(f, concat=False):
-    r = subprocess.run([ffmpeg.replace('ffmpeg', 'ffprobe'), '-v', 'error', *(['-f', 'concat', '-safe', '0'] if concat else []), '-select_streams', 'v:0',
+    r = subprocess.run([os.path.join(os.path.dirname(ffmpeg), os.path.basename(ffmpeg).replace('ffmpeg', 'ffprobe')), '-v', 'error', *(['-f', 'concat', '-safe', '0'] if concat else []), '-select_streams', 'v:0',
                         '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout.strip().splitlines()[0].split(',')
     return int(r[0]), int(r[1])
 
@@ -63,7 +63,12 @@ def frames(a, b):
     """Frames a..b (inclusive) of the video, RGB uint8 HxWx3. Decoded on a thread a few frames ahead (M30: the GPU never waits on ffmpeg)."""
     import queue, threading
     n = b - a + 1
-    p = subprocess.Popen([ffmpeg, '-v', 'error', '-nostdin', *INP, '-ss', f'{max(0.0, (a - 0.25) / FPS):.6f}', '-i', video, '-frames:v', str(n), '-an',
+    ss = ['-ss', f'{max(0.0, (a - 0.25) / FPS):.6f}']
+    # 2026-12-14: an input seek into an ffconcat list (the export's camera-original parts) is NOT frame-exact: the concat demuxer
+    # lands on a keyframe (B01 of mm-sale-borrowed came out 16 frames late, so the cut-out was where the head would be 0.64 s
+    # later). For a concat input, seek on the output side (decode from the start, drop by timestamp): frame-exact.
+    pre, post = (ss, []) if not INP else ([], ss)
+    p = subprocess.Popen([ffmpeg, '-v', 'error', '-nostdin', *INP, *pre, '-i', video, *post, '-frames:v', str(n), '-an',
                           '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
     q = queue.Queue(maxsize=8)
     def reader():

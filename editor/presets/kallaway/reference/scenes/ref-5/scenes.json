@@ -1,0 +1,336 @@
+{
+  "style": "kallaway",
+  "ref": "ref-5",
+  "src": "presets/kallaway/reference/ref-5.mp4",
+  "duration": 91.21,
+  "fps": 24,
+  "crop": [
+    0,
+    0,
+    1,
+    0.63
+  ],
+  "key": "11962629-1796332639706-{\"crop\":[0,0,1,0.63],\"hold\":0.4,\"diff\":7,\"stable\":2.2,\"every\":2.5,\"minGap\":0.5,\"_about\":\"M64 scene stills: the area measured for scene changes = title + graphics canvas, above the captions (y ~0.66) and the speaker panel.\"}",
+  "scenes": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "t": 0.208,
+      "word": "These",
+      "why": "first",
+      "diff": 0
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "t": 2.708,
+      "word": "grow",
+      "why": "moving",
+      "diff": 19.6
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "t": 5.208,
+      "word": "shows",
+      "why": "moving",
+      "diff": 53.3
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "t": 8.25,
+      "word": "almost",
+      "why": "moving",
+      "diff": 14.2
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "t": 10.75,
+      "word": "videos.",
+      "why": "moving",
+      "diff": 49.2
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "t": 13.083,
+      "word": "to",
+      "why": "new look",
+      "diff": 19.9
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "t": 15.583,
+      "word": "time.",
+      "why": "moving",
+      "diff": 18.8
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "t": 18.083,
+      "word": "subconsciously",
+      "why": "moving",
+      "diff": 45.1
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "t": 20.583,
+      "word": "Number",
+      "why": "moving",
+      "diff": 16.5
+    },
+    {
+      "n": 10,
+      "file": "10.png",
+      "t": 21.875,
+      "word": "scenarios",
+      "why": "new look",
+      "diff": 51.3
+    },
+    {
+      "n": 11,
+      "file": "11.png",
+      "t": 24.375,
+      "word": "frames",
+      "why": "moving",
+      "diff": 22.4
+    },
+    {
+      "n": 12,
+      "file": "12.png",
+      "t": 26.875,
+      "word": "exactly",
+      "why": "moving",
+      "diff": 36.8
+    },
+    {
+      "n": 13,
+      "file": "13.png",
+      "t": 27.375,
+      "word": "exactly",
+      "why": "new look",
+      "diff": 16.2
+    },
+    {
+      "n": 14,
+      "file": "14.png",
+      "t": 29.875,
+      "word": "forward-looking,",
+      "why": "moving",
+      "diff": 48.9
+    },
+    {
+      "n": 15,
+      "file": "15.png",
+      "t": 32.375,
+      "word": "authority.",
+      "why": "moving",
+      "diff": 18.5
+    },
+    {
+      "n": 16,
+      "file": "16.png",
+      "t": 34.875,
+      "word": "a",
+      "why": "moving",
+      "diff": 46.4
+    },
+    {
+      "n": 17,
+      "file": "17.png",
+      "t": 36.333,
+      "word": "desired",
+      "why": "new look",
+      "diff": 20.3
+    },
+    {
+      "n": 18,
+      "file": "18.png",
+      "t": 38.833,
+      "word": "pain,",
+      "why": "moving",
+      "diff": 16.3
+    },
+    {
+      "n": 19,
+      "file": "19.png",
+      "t": 40.333,
+      "word": "novel",
+      "why": "new look",
+      "diff": 13.4
+    },
+    {
+      "n": 20,
+      "file": "20.png",
+      "t": 42.833,
+      "word": "same",
+      "why": "moving",
+      "diff": 53.5
+    },
+    {
+      "n": 21,
+      "file": "21.png",
+      "t": 45.833,
+      "word": "leads.",
+      "why": "moving",
+      "diff": 14.2
+    },
+    {
+      "n": 22,
+      "file": "22.png",
+      "t": 47.958,
+      "word": "breakdown",
+      "why": "new look",
+      "diff": 49.3
+    },
+    {
+      "n": 23,
+      "file": "23.png",
+      "t": 50.5,
+      "word": "We're",
+      "why": "moving",
+      "diff": 15.8
+    },
+    {
+      "n": 24,
+      "file": "24.png",
+      "t": 53,
+      "word": "Hormozy",
+      "why": "moving",
+      "diff": 28.6
+    },
+    {
+      "n": 25,
+      "file": "25.png",
+      "t": 55.5,
+      "word": "native",
+      "why": "moving",
+      "diff": 30.1
+    },
+    {
+      "n": 26,
+      "file": "26.png",
+      "t": 58,
+      "word": "five",
+      "why": "moving",
+      "diff": 25.2
+    },
+    {
+      "n": 27,
+      "file": "27.png",
+      "t": 59.125,
+      "word": "learning",
+      "why": "new look",
+      "diff": 13.5
+    },
+    {
+      "n": 28,
+      "file": "28.png",
+      "t": 61.625,
+      "word": "a",
+      "why": "moving",
+      "diff": 23.2
+    },
+    {
+      "n": 29,
+      "file": "29.png",
+      "t": 62.417,
+      "word": "problem",
+      "why": "new look",
+      "diff": 7.1
+    },
+    {
+      "n": 30,
+      "file": "30.png",
+      "t": 65.25,
+      "word": "discovered.",
+      "why": "moving",
+      "diff": 14.7
+    },
+    {
+      "n": 31,
+      "file": "31.png",
+      "t": 67.75,
+      "word": "extremely",
+      "why": "moving",
+      "diff": 46.3
+    },
+    {
+      "n": 32,
+      "file": "32.png",
+      "t": 70.25,
+      "word": "six",
+      "why": "moving",
+      "diff": 49.9
+    },
+    {
+      "n": 33,
+      "file": "33.png",
+      "t": 73.458,
+      "word": "episodic",
+      "why": "moving",
+      "diff": 20.3
+    },
+    {
+      "n": 34,
+      "file": "34.png",
+      "t": 75.542,
+      "word": "episodes",
+      "why": "new look",
+      "diff": 23.9
+    },
+    {
+      "n": 35,
+      "file": "35.png",
+      "t": 78.042,
+      "word": "an",
+      "why": "moving",
+      "diff": 22.3
+    },
+    {
+      "n": 36,
+      "file": "36.png",
+      "t": 80.542,
+      "word": "there",
+      "why": "moving",
+      "diff": 44.2
+    },
+    {
+      "n": 37,
+      "file": "37.png",
+      "t": 83.042,
+      "word": "fandom",
+      "why": "moving",
+      "diff": 15.7
+    },
+    {
+      "n": 38,
+      "file": "38.png",
+      "t": 85.542,
+      "word": "the",
+      "why": "moving",
+      "diff": 14.9
+    },
+    {
+      "n": 39,
+      "file": "39.png",
+      "t": 88.042,
+      "word": "types",
+      "why": "moving",
+      "diff": 74.4
+    },
+    {
+      "n": 40,
+      "file": "40.png",
+      "t": 90.542,
+      "word": "for",
+      "why": "moving",
+      "diff": 49.7
+    }
+  ]
+}

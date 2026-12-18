@@ -16,6 +16,9 @@ with alpha) that the user composites in their editor.
 - `storyboards/tristanjones-lineart/style.md`: Tristan Jones's flat line-art (3.5 px white, green #00B951 states, red X,
   sequential ease-out draw-on, NO boil / motion blur / perspective) for Benefic's `tristanjones` preset; transparent
   1080x710 at 25 fps. Its no-motion-blur, stepped look overrides rule 6 for that style.
+- `docs/VISUAL-HOOK-MAP.md`: which template serves which of the brain's 46 visual hooks, and the ranked gap list (B12,
+  2026-12-12). Every brief names its beat role (visual hook / key visual / re-hook punch / signature moment) with a brain
+  tag; see `storyboards/_TEMPLATE/brief.md` and the blender-storyboard skill's beat-role checklist.
 - `renders/<slug>/`: exports. `docs/LOG.md`: dated session log; **add an entry at the end of each working session.**
 - `vendor/`: the official Blender Lab MCP source (add-on + server); its add-on is installed in Blender. Leave as is.
 

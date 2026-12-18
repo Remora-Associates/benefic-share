@@ -115,3 +115,36 @@
   Calendar, No. 35, 25%, ~1.3 min + a 50% hero check frame), `renders/guess-less/_test-150f/` (frames=150 + Impact title
   font), `renders/guess-less/_test-wrapper/` (wrapper smoke test). All looked right on the contact sheets.
 - Not done: no full-quality render of either template (not needed for the swap; storyboard rule unchanged).
+
+## 2026-12-12: B12, the Short Form Academy brain in the storyboard skill (approved by Matthew, "run everything now")
+- `blender-storyboard` skill: reads the brain's `brain/` only (editing §5, §6, §9, §11; hooks §2, §6). New required **Beat role**
+  section in briefs (new `storyboards/_TEMPLATE/brief.md`) and a beat-role checklist at step 3: motion every 2-3 s, hook image
+  inside 10 s, 1-2 s switches in the hook, 9:16 safe box x 60-930 / y 220-1440 (Benefic M42 SAFE_ZONES union, read from
+  `Benefic/engine/lib/gfx.mjs`, not edited).
+- `docs/VISUAL-HOOK-MAP.md`: 6 built templates + 1 spec + saas-animation mapped to the 46 visual hooks: built 5, partial 5,
+  Blender-buildable gaps 14 (ranked; #1 A vs B Comparison, #2 Text/Arrow Pointer, #3 Screen Recording w/ Motion), not a
+  Blender job 22. Pattern Interrupt has no template. Finding: the Tristan Jones field (y 940-1650) runs under the app's bottom zone.
+- Example brief + beats (no stills, no build): `storyboards/ab-compare-example/`, marked example, not approved.
+- No renders.
+
+## 2026-12-13: B12 decisions applied (Matthew: "all recommended")
+- **Queue: NEXT template = A vs B Comparison** (gap rank 1), at the **storyboard stage only**. Start from
+  `storyboards/ab-compare-example/` (brief + beats, now marked "next template, beats not approved"). Next step: Matthew
+  approves the beats, then preview stills, then build. Nothing built or rendered.
+- **Comparison hooks hide the winner by default**, winner = separate payoff export: written into
+  `docs/VISUAL-HOOK-MAP.md` §4 and the A vs B brief + storyboard.
+- **Image from frame 1** is now a rule: blender-storyboard skill checklist + `storyboards/_TEMPLATE/brief.md` ("Frame 1
+  shows"); the A vs B beats now open with both cards part-way in. Audit (alpha of existing renders' first frames, no new
+  renders), table in VISUAL-HOOK-MAP §4: book-turntable, guess-less, doodle already fine; arc-throw blank f1-5,
+  flap-reveal blank f1-6, hot-take blank f1-3.
+  - Parameter edit made: arc-throw `title.in_start_s` 0.05 → -0.15 (`template.json`) and 0.10 → -0.2 (`template.8s.json`),
+    with an `in_start_comment`; checked by running `title.py --frames 1` into the scratchpad (Pillow title layer only,
+    2 % opaque on f1). The book itself still enters from off-screen.
+  - Later builds (each a motion or code change, so storyboard gate): arc-throw book start inside frame; flap-reveal path
+    start keys inside frame; hot-take reveal radius > 0 on f1 (`hottake_lib.py` `key_radius`).
+- **Tristan Jones field:** spec fixed (`storyboards/tristanjones-lineart/style.md`): content at rest inside field px
+  x 60-930, y 0-500 (= frame x 60-930, y 940-1440), `safe_rect_px`, preview draws the safe box; render size and Benefic's
+  design.json unchanged. A first test render must confirm: nothing at rest below y 1440 / right of x 930, labels readable
+  above the caption band, left 60 px clear, and the layout doesn't look top-heavy (fallback: move the field up in
+  Benefic, needs Matthew's yes).
+- No renders, no .blend changes.

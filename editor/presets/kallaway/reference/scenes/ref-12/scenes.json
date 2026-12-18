@@ -1,0 +1,224 @@
+{
+  "style": "kallaway",
+  "ref": "ref-12",
+  "src": "presets/kallaway/reference/ref-12.mp4",
+  "duration": 62.55,
+  "fps": 24,
+  "crop": [
+    0,
+    0,
+    1,
+    0.63
+  ],
+  "key": "9093206-1796331932727-{\"crop\":[0,0,1,0.63],\"hold\":0.4,\"diff\":7,\"stable\":2.2,\"every\":2.5,\"minGap\":0.5,\"_about\":\"M64 scene stills: the area measured for scene changes = title + graphics canvas, above the captions (y ~0.66) and the speaker panel.\"}",
+  "scenes": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "t": 0.208,
+      "word": "This",
+      "why": "first",
+      "diff": 0
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "t": 2.708,
+      "word": "machine.",
+      "why": "moving",
+      "diff": 36.3
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "t": 4.833,
+      "word": "backslash",
+      "why": "new look",
+      "diff": 42.1
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "t": 8.5,
+      "word": "get",
+      "why": "moving",
+      "diff": 172.9
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "t": 11,
+      "word": "format,",
+      "why": "moving",
+      "diff": 170.9
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "t": 14.667,
+      "word": "visual",
+      "why": "new look",
+      "diff": 7.2
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "t": 17.167,
+      "word": "for",
+      "why": "moving",
+      "diff": 175.7
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "t": 19.667,
+      "word": "social",
+      "why": "moving",
+      "diff": 144.1
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "t": 21.083,
+      "word": "video",
+      "why": "new look",
+      "diff": 25.3
+    },
+    {
+      "n": 10,
+      "file": "10.png",
+      "t": 23.583,
+      "word": "paste",
+      "why": "moving",
+      "diff": 52.4
+    },
+    {
+      "n": 11,
+      "file": "11.png",
+      "t": 26.083,
+      "word": "the",
+      "why": "moving",
+      "diff": 170.2
+    },
+    {
+      "n": 12,
+      "file": "12.png",
+      "t": 28.583,
+      "word": "breakdowns,",
+      "why": "moving",
+      "diff": 17.4
+    },
+    {
+      "n": 13,
+      "file": "13.png",
+      "t": 31.083,
+      "word": "entire",
+      "why": "moving",
+      "diff": 125.5
+    },
+    {
+      "n": 14,
+      "file": "14.png",
+      "t": 33.583,
+      "word": "this",
+      "why": "moving",
+      "diff": 51.2
+    },
+    {
+      "n": 15,
+      "file": "15.png",
+      "t": 36,
+      "word": "patterns",
+      "why": "new look",
+      "diff": 23.9
+    },
+    {
+      "n": 16,
+      "file": "16.png",
+      "t": 38.5,
+      "word": "this,",
+      "why": "moving",
+      "diff": 167.9
+    },
+    {
+      "n": 17,
+      "file": "17.png",
+      "t": 40.875,
+      "word": "sandcastles.ai",
+      "why": "new look",
+      "diff": 165.9
+    },
+    {
+      "n": 18,
+      "file": "18.png",
+      "t": 43.375,
+      "word": "give",
+      "why": "moving",
+      "diff": 164.6
+    },
+    {
+      "n": 19,
+      "file": "19.png",
+      "t": 45.25,
+      "word": "social",
+      "why": "new look",
+      "diff": 183.5
+    },
+    {
+      "n": 20,
+      "file": "20.png",
+      "t": 48.5,
+      "word": "plugin",
+      "why": "moving",
+      "diff": 182.7
+    },
+    {
+      "n": 21,
+      "file": "21.png",
+      "t": 51,
+      "word": "content",
+      "why": "moving",
+      "diff": 20.7
+    },
+    {
+      "n": 22,
+      "file": "22.png",
+      "t": 53.125,
+      "word": "much",
+      "why": "new look",
+      "diff": 155.1
+    },
+    {
+      "n": 23,
+      "file": "23.png",
+      "t": 55.625,
+      "word": "up",
+      "why": "moving",
+      "diff": 27.9
+    },
+    {
+      "n": 24,
+      "file": "24.png",
+      "t": 58.125,
+      "word": "set",
+      "why": "moving",
+      "diff": 164
+    },
+    {
+      "n": 25,
+      "file": "25.png",
+      "t": 60.625,
+      "word": "skills,",
+      "why": "moving",
+      "diff": 18.8
+    },
+    {
+      "n": 26,
+      "file": "26.png",
+      "t": 62,
+      "word": "I'll",
+      "why": "new look",
+      "diff": 163.3
+    }
+  ]
+}

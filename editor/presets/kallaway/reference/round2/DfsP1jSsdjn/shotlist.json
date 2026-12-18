@@ -1,0 +1,1373 @@
+{
+  "duration": 136.13,
+  "cutsPerMin": 18.1,
+  "medianShot": 2.71,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 3.708,
+      "dur": 3.71,
+      "transition": "start",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITHE",
+        "to grow",
+        "apersonal brand",
+        "a personal brandd",
+        "so fast",
+        "feels unfair.."
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Here's how to grow a personal brand so fast, it feels unfair.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 3.708,
+      "end": 6.917,
+      "dur": 3.21,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "called",
+        "Internet Echo Strategy.",
+        "And",
+        "exactly what",
+        "people like"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "This is called the internet echo strategy. And this is exactly what",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 6.917,
+      "end": 11.125,
+      "dur": 4.21,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "Top Creators Use",
+        "hormozi",
+        "Alex Hormozi",
+        "4,211 posts4.8M followers587 following",
+        "Entrepreneur"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "people like Hormozy, Cody Sanchez, and even Greg Lav from Bloom are running.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.52,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 11.125,
+      "end": 12.417,
+      "dur": 1.29,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "To speed run",
+        "a personal brand,"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "To speed run a personal brand,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.56,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 12.417,
+      "end": 15.417,
+      "dur": 3,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "to create",
+        "an echo",
+        "the internet.",
+        "You want",
+        "like"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "you need to create an echo across the internet. You want it to feel",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.44,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 15.417,
+      "end": 25.292,
+      "dur": 9.88,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "O",
+        "X",
+        "BETTER VIDEOS",
+        "PLAN",
+        "30daysof"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "like viewers are seeing you everywhere, especially across Instagram and TikTok. Because it turns out, the more times someone sees you in a compressed period, the deeper their associated memory gets built.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.46,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 25.292,
+      "end": 29.958,
+      "dur": 4.67,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "seeing you",
+        "in 1 day",
+        "is actually",
+        "worth 25x,",
+        "not just"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "So seeing you 10 times in one day is actually worth 25x, not just 10x.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.56,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 29.958,
+      "end": 32.375,
+      "dur": 2.42,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "medium-soft, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "@hormo,",
+        "4.6M",
+        "@hormozi",
+        "4.6M follower",
+        "4.6M followers"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "This is what Hormozy realized that most people didn't. So here's",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 32.375,
+      "end": 36.958,
+      "dur": 4.58,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "PLAN",
+        "Internet",
+        "Echo",
+        "Effect",
+        "Echo Effect"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "how to actually engineer the internet echo effect. Step one is that you need a",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.49,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 36.958,
+      "end": 38.708,
+      "dur": 1.75,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "Kallaway",
+        "Join",
+        "Subscribe",
+        "425k Subscribers",
+        "cc"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "long-form content source.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.57,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 38.708,
+      "end": 41.583,
+      "dur": 2.88,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "KITHE",
+        "is the",
+        "engine",
+        "entire strategy.",
+        "For Hormozi,"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "And this really is the engine of the entire strategy.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 41.583,
+      "end": 44.042,
+      "dur": 2.46,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "MSITION",
+        "Information shared here is for education",
+        "ses onty individuals and business owners",
+        "02:00:37",
+        "The i"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "For Hormozy, it's his two-hour live streams and event Q&As.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.5,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 44.042,
+      "end": 47.833,
+      "dur": 3.79,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "completely insane??",
+        "DOYOU",
+        "WHAT",
+        "-WHA",
+        "BIGDEAL"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "For Cody Sanchez, it's her long-form YouTube and podcasts.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 47.833,
+      "end": 55.75,
+      "dur": 7.92,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITHE",
+        "KITH",
+        "make these",
+        "yourself",
+        "goon",
+        "a bunch of"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Now you can either make these yourself or go on a bunch of podcasts as guests, but you want to have as many high-value content minutes in the bank as possible.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    },
+    {
+      "n": 15,
+      "start": 55.75,
+      "end": 57.083,
+      "dur": 1.33,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "people don't",
+        "realize,"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "Now here's the thing people don't realize.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.53,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_015.jpg"
+    },
+    {
+      "n": 16,
+      "start": 57.083,
+      "end": 59.167,
+      "dur": 2.08,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "OTH",
+        "KITH",
+        "Premium personal brand",
+        "Following that just won't",
+        "with real durability",
+        "hold up in the Al world"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "The long-form views are a bonus,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_016.jpg"
+    },
+    {
+      "n": 17,
+      "start": 59.167,
+      "end": 60.75,
+      "dur": 1.58,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "real value",
+        "is creating",
+        "ews",
+        "huge supplyd",
+        "Following that just won't"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "but the real value is creating",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_017.jpg"
+    },
+    {
+      "n": 18,
+      "start": 60.75,
+      "end": 63.542,
+      "dur": 2.79,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KIT",
+        "KITH",
+        "Following that just won't",
+        "hold up in the Al world",
+        "How do I know if",
+        "I'm building..."
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "the huge supply of content minutes to use.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.62,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_018.jpg"
+    },
+    {
+      "n": 19,
+      "start": 63.542,
+      "end": 64.167,
+      "dur": 0.63,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "to make",
+        "Great"
+      ],
+      "textKinds": [
+        "label@middle",
+        "title@top"
+      ],
+      "said": "And a pro tip, to",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.41,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_019.jpg"
+    },
+    {
+      "n": 20,
+      "start": 64.167,
+      "end": 67.708,
+      "dur": 3.54,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "MW",
+        "1W",
+        "long-form",
+        "as useful.",
+        "as possible,",
+        "make the"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "make these long-form videos as useful as possible, make the sets dope, as many",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_020.jpg"
+    },
+    {
+      "n": 21,
+      "start": 67.708,
+      "end": 69.167,
+      "dur": 1.46,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KIT",
+        "Dope Set Design",
+        "Multiple Camera Angles",
+        " Multiple Camera Angles",
+        "cameraangles",
+        "youcan"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "camera angles as you can, and make",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.55,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_021.jpg"
+    },
+    {
+      "n": 22,
+      "start": 69.167,
+      "end": 70.042,
+      "dur": 0.88,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Dope Set Design",
+        " Multiple Camera Angles",
+        "Clean, Crisp Audio",
+        "sure",
+        "clean audio.",
+        "Great Sets Create"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "sure to have clean",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.44,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_022.jpg"
+    },
+    {
+      "n": 23,
+      "start": 70.042,
+      "end": 70.5,
+      "dur": 0.46,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Build a Long-Form",
+        "01",
+        "Content Source",
+        "02",
+        "03",
+        "Now,"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "audio.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.44,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_023.jpg"
+    },
+    {
+      "n": 24,
+      "start": 70.5,
+      "end": 73.208,
+      "dur": 2.71,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "Build a Long-Form",
+        "01",
+        "ContentSource",
+        "Builda Long-Form",
+        "Content Source"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Now step two is the short-form dissemination strategy,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.48,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_024.jpg"
+    },
+    {
+      "n": 25,
+      "start": 73.208,
+      "end": 74.75,
+      "dur": 1.54,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "can do this",
+        "in 2 ways."
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "and you can do this in two ways. The",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.55,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_025.jpg"
+    },
+    {
+      "n": 26,
+      "start": 74.75,
+      "end": 76.667,
+      "dur": 1.92,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, neutral",
+      "textOnScreen": [
+        "KITH",
+        "The only person.",
+        "I think one of.",
+        "1 think the",
+        "The Uncommon Path",
+        "Is Lonely"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "easiest, of course, is clipping.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_026.jpg"
+    },
+    {
+      "n": 27,
+      "start": 76.667,
+      "end": 79.292,
+      "dur": 2.63,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "marketing",
+        "clipping",
+        "is a",
+        "vertical,"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "Now anyone in marketing knows clipping is a huge vertical,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.5,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_027.jpg"
+    },
+    {
+      "n": 28,
+      "start": 79.292,
+      "end": 83.75,
+      "dur": 4.46,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "few people",
+        " really understand",
+        "how much",
+        "explode",
+        "clip volumevo"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "but few people really understand how much clip volume these guys are pumping out.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.65,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_028.jpg"
+    },
+    {
+      "n": 29,
+      "start": 83.75,
+      "end": 85.792,
+      "dur": 2.04,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "talking",
+        "a day",
+        "3 summers.",
+        "5 posts"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "We're talking five beats a day for three summers.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.62,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_029.jpg"
+    },
+    {
+      "n": 30,
+      "start": 85.792,
+      "end": 89.792,
+      "dur": 4,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "5 posts",
+        "per channel,",
+        "dozens",
+        "of channels",
+        "PerDay"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Five posts per day, per channel, dozens of channels, full army activated,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_030.jpg"
+    },
+    {
+      "n": 31,
+      "start": 89.792,
+      "end": 90.917,
+      "dur": 1.13,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "the feeds.",
+        "5",
+        "Q",
+        "The",
+        "676"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "swarming the feeds.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.57,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_031.jpg"
+    },
+    {
+      "n": 32,
+      "start": 90.917,
+      "end": 95.958,
+      "dur": 5.04,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "1in3",
+        "American",
+        "676",
+        " Take me as proof that you can",
+        "build an online following without:"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "The algos are so targeted now that when you do this, the algos feed all the channels to the same viewers,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_032.jpg"
+    },
+    {
+      "n": 33,
+      "start": 95.958,
+      "end": 98.167,
+      "dur": 2.21,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "KITHE",
+        "creates",
+        "Internet Echo Effect.",
+        "Now the",
+        "01"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "and it creates the internet echo effect.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.63,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_033.jpg"
+    },
+    {
+      "n": 34,
+      "start": 98.167,
+      "end": 99.917,
+      "dur": 1.75,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "01",
+        "Build a Long-Form",
+        "ContentSource",
+        "Content Source",
+        "@hormozi",
+        "4.6M followers"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Now the third step, and this is really important,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_034.jpg"
+    },
+    {
+      "n": 35,
+      "start": 99.917,
+      "end": 105.083,
+      "dur": 5.17,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "KITHE",
+        "hormozi",
+        "I followers",
+        "3HOUR",
+        "3 HOUR"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "you want to have a low ticket offer or somewhere to ramp all the traffic that you can actually capture.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.49,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_035.jpg"
+    },
+    {
+      "n": 36,
+      "start": 105.083,
+      "end": 107.667,
+      "dur": 2.58,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Personal Brand",
+        "326.1K",
+        "387.1K",
+        "400.2K",
+        "of machine",
+        "takes"
+      ],
+      "textKinds": [
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "To run this type of machine takes a decent sized team,",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.4,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_036.jpg"
+    },
+    {
+      "n": 37,
+      "start": 107.667,
+      "end": 108.708,
+      "dur": 1.04,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "$20 to $40K",
+        "a month."
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "20 to 40K a month.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.54,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_037.jpg"
+    },
+    {
+      "n": 38,
+      "start": 108.708,
+      "end": 120.375,
+      "dur": 11.67,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "Personal Brand",
+        "400.2K",
+        "@hormozi",
+        "350.1K",
+        "393.9K"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "So ideally, you're taking that top of funnel, converting on a low ticket offer to feed the engine. Hermosi has the books in the content scale map. Greg Lab has Bloom. These are examples of how you feed the funnel at the bottom to reinvest in the top.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.43,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_038.jpg"
+    },
+    {
+      "n": 39,
+      "start": 120.375,
+      "end": 123.25,
+      "dur": 2.88,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "not easy",
+        "but once",
+        "you have it",
+        "thisis",
+        "100"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "Now this is not easy to run, but once you have it set up,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_039.jpg"
+    },
+    {
+      "n": 40,
+      "start": 123.25,
+      "end": 126.5,
+      "dur": 3.25,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "KTH",
+        "100",
+        "50",
+        "@brand1",
+        "@you"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "label@bottom",
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "this is the superior strategy for scaling any personal brand.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.39,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_040.jpg"
+    },
+    {
+      "n": 41,
+      "start": 126.5,
+      "end": 128.458,
+      "dur": 1.96,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "left of centre",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "about this",
+        "Comment",
+        "and I'll",
+        "2y26",
+        "The most valuable thing"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "If you want to learn more about this, comment speedrun",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.5,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_041.jpg"
+    },
+    {
+      "n": 42,
+      "start": 128.458,
+      "end": 136.125,
+      "dur": 7.67,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "Kallaway",
+        "Join",
+        "Subscribe",
+        "425k subscribers",
+        "Subscribee"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "and I'll send you a deeper dive breaking down the exact components that personal brands need to have if they want this content to cut through in this era.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.53,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_042.jpg"
+    }
+  ],
+  "transcript": "DfsP1jSsdjn.transcript.json"
+}

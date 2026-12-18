@@ -5,6 +5,8 @@
 // M16: a template may return `ready` (a promise: fonts, images, a WebGL scene) that MG.load awaits before measuring it, and
 // MG.tplGsap(name, spec) runs a GSAP timeline (vendor/gsap.min.js) seeked to t: an imported HyperFrames block (engine/lib/hfimport.mjs)
 // or a hand-written GSAP template (spec.build).
+// M46: MG.ease also holds 12 measured eases ported (changed) from motionmaxxing (Apache-2.0; licence text LICENSES/Apache-2.0.txt;
+// NOTICE in docs/CREDITS.md; see the block below).
 (() => {
   const MG = (window.MG = { templates: {}, version: 3, graphics: [], caps: null, mode: 'all' });
   const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -16,6 +18,24 @@
     back: (p) => { const c1 = 1.5, c3 = c1 + 1; return 1 + c3 * (p - 1) ** 3 + c1 * (p - 1) ** 2; },
     expo: (p) => (p >= 1 ? 1 : 1 - 2 ** (-10 * p)),
   };
+  // M46: the 12 measured eases. Curve formulas and constants ported from motionmaxxing runtime/motion.js (Apache-2.0,
+  // © Tejas Makwana; NOTICE in docs/CREDITS.md) and CHANGED: our own helper names, plain functions (no GSAP), clamped to
+  // 0..1 outside the move. Each f(0) = 0, f(1) = 1 (the overshooting three pass 1 in between). Default lengths in frames @30.
+  const lift = (f) => (p) => (p <= 0 ? 0 : p >= 1 ? 1 : f(p));
+  const powOut = (k) => (p) => 1 - (1 - p) ** k, powIn = (k) => (p) => p ** k;
+  const expOut = (k) => { const n = 1 - Math.exp(-k); return (p) => (1 - Math.exp(-k * p)) / n; };
+  const snapTail = (w, tau) => { const n = w * (1 - Math.exp(-1 / tau)) + 1 - w; return (p) => (w * (1 - Math.exp(-p / tau)) + (1 - w) * p) / n; };
+  const slam = (a, rise, decay) => { const f = (p) => (1 + a * Math.exp(-p / decay)) * (1 - Math.exp(-p / rise)); const n = f(1); return (p) => f(p) / n; };
+  const damped = (c, w) => { const f = (p) => 1 - Math.exp(-c * p) * (Math.cos(w * p) + (c / w) * Math.sin(w * p)); const n = f(1); return (p) => f(p) / n; };
+  // house (2026-12-17): the bhairoo camera curve, fitted to 37 measured moves (docs/studies/richard-bhairoo.md): cubic-bezier(.4,0,.2,1)
+  const bez = (x1, y1, x2, y2) => { const B = (a, b, t) => 3 * (1 - t) * (1 - t) * t * a + 3 * (1 - t) * t * t * b + t * t * t; return (p) => { let lo = 0, hi = 1; for (let i = 0; i < 40; i++) { const m = (lo + hi) / 2; if (B(x1, x2, m) < p) lo = m; else hi = m; } return B(y1, y2, (lo + hi) / 2); }; };
+  const sCurve = (k) => (p) => { const a = p ** k, b = (1 - p) ** k; return a / (a + b); };
+  Object.assign(ease, {
+    cruise: lift((p) => p), glide: lift(powOut(1.7)), softInOut: lift(sCurve(1.42)), softLand: lift(expOut(3.41)),
+    gentleIn: lift(powIn(2.07)), snapSettle: lift(snapTail(0.942, 0.118)), whip: lift(powOut(2.52)), accelExit: lift(powIn(2.6)),
+    crashOut: lift(powIn(3.97)), popOver: lift(damped(2.67, 4.36)), crashIn: lift(slam(2.0, 0.19, 0.218)), bounceHard: lift(damped(1.34, 5.07)), house: lift(bez(0.4, 0, 0.2, 1)),
+  });
+  MG.easeFrames = { crashIn: 10, popOver: 15, bounceHard: 22, snapSettle: 11, softLand: 12, whip: 7, glide: 10, cruise: 9, softInOut: 9, gentleIn: 9, accelExit: 13, crashOut: 17, house: 30 };
   const prog = (t, a, d) => clamp((t - a) / Math.max(1e-6, d));
   const mix = (a, b, p) => a + (b - a) * p;
   MG.clamp = clamp; MG.ease = ease; MG.prog = prog; MG.mix = mix;
@@ -506,7 +526,7 @@
       layer,
       seek(T) {
         const i = find(T);
-        if (i < 0 || P[i].y == null) { if (block) { block.remove(); block = null; cur = -1; } key = ''; return key; }
+        if (i < 0 || P[i].y == null || (P[i].v0 != null && T < P[i].v0) || (P[i].v1 != null && T >= P[i].v1)) { if (block) { block.remove(); block = null; cur = -1; } key = ''; return key; }
         if (i !== cur) { build(i); cur = i; }
         const p = P[i]; const parts = [i];
         if (v2) { seekV2(T, p, parts); key = parts.join('|'); return key; }

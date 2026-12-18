@@ -1,0 +1,1246 @@
+{
+  "duration": 87,
+  "cutsPerMin": 26.2,
+  "medianShot": 1.71,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 0.876,
+      "dur": 0.88,
+      "transition": "start",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame right, three-quarter front, warm",
+      "textOnScreen": [
+        "Words on screen",
+        "2 words at a time",
+        "\"This ts gonna\"",
+        "Case",
+        "lowercase",
+        "Position"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "This is the best tool",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 0.876,
+      "end": 3.837,
+      "dur": 2.96,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Stvle",
+        "has25 degrees",
+        "04 CHARACTER",
+        "and that me",
+        "THE VISUA",
+        "STYLEBUILD"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "in the world for improving the look of your content.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.53,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 3.837,
+      "end": 4.463,
+      "dur": 0.63,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "It's called"
+      ],
+      "textKinds": [
+        "label@middle"
+      ],
+      "said": "It's called",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.64,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 4.463,
+      "end": 6.173,
+      "dur": 1.71,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "The Visual Style Builder.",
+        "Drop a short-form video",
+        "MP4 or M0V the first 6e secon",
+        "OR PASTE A LINK",
+        "Instagram, TikTok or YouTube link",
+        "Get video"
+      ],
+      "textKinds": [
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "the Visual Style Builder.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 6.173,
+      "end": 8.509,
+      "dur": 2.34,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRE",
+        "REPRESENT",
+        "low-kay (dart)",
+        "6) seqoo fyound",
+        "natural (27%)",
+        "neutral white balance"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "And this solves a huge pain point creators have,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 8.509,
+      "end": 9.259,
+      "dur": 0.75,
+      "transition": "cut",
+      "shotSize": null,
+      "subject": null,
+      "position": null,
+      "camera": null,
+      "light": null,
+      "textOnScreen": [
+        "ChatGPT Work",
+        "low-key (dak)",
+        "punchy contrast (98)",
+        "neutral white balance",
+        "leplag scan",
+        "Sound of"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "label@bottom",
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "developing their",
+      "made": {
+        "guess": "screen_capture",
+        "as": "screen rec",
+        "p": 0.44,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 9.259,
+      "end": 10.677,
+      "dur": 1.42,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "right of centre",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "NEXT LEVEL",
+        "CHINESE DARK",
+        "AI ASSISTED",
+        "STORYTELLIN",
+        "FACTORIES",
+        "LUCID DREAMING"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "signature visual style.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.37,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 10.677,
+      "end": 13.013,
+      "dur": 2.34,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "made",
+        "completely",
+        "using",
+        "Codex",
+        "All you have to do"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "Now this tool was made completely using codecs.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 13.013,
+      "end": 15.14,
+      "dur": 2.13,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "OR PASTE",
+        "OR PAST",
+        "We can now",
+        "Instagram, TIkTok or YouTube link.",
+        "Instagram, TIkTok or YouTube link",
+        "https://wwwlinstagram.com/reels/DbGJPUkOyi"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "All you have to do is paste in a video link. The",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.63,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 15.14,
+      "end": 18.143,
+      "dur": 3,
+      "transition": "jump",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "B-ROLL",
+        "split 42%",
+        "speaker 30%B-roll 28%",
+        "SPEAKERBOTTOM",
+        "program",
+        "SPEAKER"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Style Builder will run a deep analysis on the visual style",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 18.143,
+      "end": 27.528,
+      "dur": 9.38,
+      "transition": "jump",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "The technology",
+        "05",
+        "Motion&pa",
+        "Hard cuts,2 p",
+        "06",
+        "Color grade"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "and extract out the key visual language. Things like typography, layouts, motion and pacing, B-roll, color grading, and the creator character, all as separate pieces. But",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 27.528,
+      "end": 28.612,
+      "dur": 1.08,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "coolest",
+        "the probicm",
+        "Person",
+        "Close-up,centred,eyes 32% from the top",
+        "Motion & pace *",
+        "Hard cuts,1 punch-ins,captions cut on"
+      ],
+      "textKinds": [
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "then here's the coolest part. You",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.67,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 28.612,
+      "end": 35.16,
+      "dur": 6.55,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Saos tygpographg style",
+        "Save typography style",
+        "Saved typography",
+        "every1.2 s",
+        "akallaway",
+        "@kallaway"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "can then save the styling for each component and mix and match across multiple video references to create your own recipe. And",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.57,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 35.16,
+      "end": 36.912,
+      "dur": 1.75,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "highlights",
+        "theChatGPT",
+        "moment for",
+        "MIDS",
+        "theChalGPT",
+        "omentfor"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "this is extremely helpful for creators that",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    },
+    {
+      "n": 15,
+      "start": 36.912,
+      "end": 39.164,
+      "dur": 2.25,
+      "transition": "jump",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "@kallaway",
+        "kallaway Dandi6MuwKD",
+        "SUBTITLES",
+        "Thisis",
+        "2 words at a time, lowercase, ..",
+        "Words on screen"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "are trying to find their perfect visual brand.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_015.jpg"
+    },
+    {
+      "n": 16,
+      "start": 39.164,
+      "end": 41.375,
+      "dur": 2.21,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "save your",
+        "favorite styles",
+        "in each area,"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "After you save your favorite styles in each area,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.64,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_016.jpg"
+    },
+    {
+      "n": 17,
+      "start": 41.375,
+      "end": 47.84,
+      "dur": 6.46,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed, pull-out",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "E",
+        "@storieswithkiki",
+        "@diewithoutregretss",
+        "Obsessive Ambition&",
+        "Playfulness is Rare",
+        "@dresdistrict"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "you can then print out that custom recipe and download your style kit. This can either give visual references to a human editor",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.62,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_017.jpg"
+    },
+    {
+      "n": 18,
+      "start": 47.84,
+      "end": 52.678,
+      "dur": 4.84,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "do not copy the reference's content.",
+        "## How to use this",
+        "parameters.",
+        "##01 Layout & format",
+        "**Stacked split: B-roll on top, speaker below (42%)**",
+        "- Split screen:42%"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "or super specific instructions that you can use to tailor an Now",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.56,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_018.jpg"
+    },
+    {
+      "n": 19,
+      "start": 52.678,
+      "end": 53.47,
+      "dur": 0.79,
+      "transition": "wipe",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "ASTRA",
+        "in Astra.",
+        "INTRODUCING GPT-6"
+      ],
+      "textKinds": [
+        "label@middle",
+        "title@top"
+      ],
+      "said": "",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.57,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_019.jpg"
+    },
+    {
+      "n": 20,
+      "start": 53.47,
+      "end": 54.429,
+      "dur": 0.96,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "I want to be",
+        "super clear."
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "I want to be super clear.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.55,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_020.jpg"
+    },
+    {
+      "n": 21,
+      "start": 54.429,
+      "end": 56.139,
+      "dur": 1.71,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "newagen",
+        "Medium shot,",
+        "Hard cuts, 17",
+        "05 Color grade",
+        "Low-key (dark",
+        "highlights"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "If you want to cut through with content,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_021.jpg"
+    },
+    {
+      "n": 22,
+      "start": 56.139,
+      "end": 57.099,
+      "dur": 0.96,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "SPEAKER:.BOTTOM",
+        "CUTSFOUND",
+        "1.8SASHOT",
+        "6249",
+        "the goal is.",
+        "malicious activity,"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "the goal is not",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.42,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_022.jpg"
+    },
+    {
+      "n": 23,
+      "start": 57.099,
+      "end": 59.768,
+      "dur": 2.67,
+      "transition": "jump",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "091",
+        "1b1b",
+        "lala",
+        "1617",
+        "483118140",
+        "1b1"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "to copy someone else's signature style.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.25,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_023.jpg"
+    },
+    {
+      "n": 24,
+      "start": 59.768,
+      "end": 60.894,
+      "dur": 1.13,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "The real sauce",
+        "comes from"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "The real sauce comes from",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_024.jpg"
+    },
+    {
+      "n": 25,
+      "start": 60.894,
+      "end": 64.106,
+      "dur": 3.21,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "left of centre",
+      "camera": "moving, pull-out",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "MATMRTION",
+        "MATTER",
+        "IN MOTION",
+        "MMATERON",
+        "3LAY",
+        "SON"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "combining your favorite references across categories",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_025.jpg"
+    },
+    {
+      "n": 26,
+      "start": 64.106,
+      "end": 64.815,
+      "dur": 0.71,
+      "transition": "jump",
+      "shotSize": null,
+      "subject": null,
+      "position": null,
+      "camera": null,
+      "light": null,
+      "textOnScreen": [
+        "GPT-6Astra",
+        "GPT-5.6 Sol",
+        "Claude Fable 5",
+        "AClaude Opus 5",
+        "Score only",
+        "10"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "to make your own",
+      "made": {
+        "guess": "code_render",
+        "as": "graphic/card",
+        "p": 0.62,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_026.jpg"
+    },
+    {
+      "n": 27,
+      "start": 64.815,
+      "end": 65.941,
+      "dur": 1.13,
+      "transition": "dissolve",
+      "shotSize": null,
+      "subject": null,
+      "position": null,
+      "camera": null,
+      "light": null,
+      "textOnScreen": [
+        "Claude Fable 5",
+        "Claude Opus 5",
+        "Score only",
+        "15",
+        "CUTSEOUND",
+        "already"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "unique combination. The",
+      "made": {
+        "guess": "code_render",
+        "as": "graphic/card",
+        "p": 0.57,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_027.jpg"
+    },
+    {
+      "n": 28,
+      "start": 65.941,
+      "end": 67.192,
+      "dur": 1.25,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "this tool is",
+        "so powerful",
+        "ition",
+        "O",
+        "ght",
+        "Video by rowancheung"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "reason this tool is so powerful",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.65,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_028.jpg"
+    },
+    {
+      "n": 29,
+      "start": 67.192,
+      "end": 70.779,
+      "dur": 3.59,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "ition",
+        "tion",
+        "remu",
+        "ftdft",
+        "su",
+        "ne-nardest"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "is that the constraint with content Usually isn't human creativity. The",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.55,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_029.jpg"
+    },
+    {
+      "n": 30,
+      "start": 70.779,
+      "end": 71.405,
+      "dur": 0.63,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "The real constraint"
+      ],
+      "textKinds": [
+        "label@middle"
+      ],
+      "said": "real constraint",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.5,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_030.jpg"
+    },
+    {
+      "n": 31,
+      "start": 71.405,
+      "end": 73.699,
+      "dur": 2.29,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "akallaway",
+        "kallaway DTxn9Dkjr9W",
+        "Split screen",
+        "53%",
+        "SPEAKER BOTTOM",
+        "@kallawaykallaway DTxn9Dkjr9W"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "is lacking the language to articulate",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_031.jpg"
+    },
+    {
+      "n": 32,
+      "start": 73.699,
+      "end": 75.117,
+      "dur": 1.42,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Ask Al to do 3 thing",
+        "A SHOT",
+        "0.5",
+        "0.5-1",
+        "1-2",
+        "SHOT LENGTHS (S"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "what you like visually",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.68,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_032.jpg"
+    },
+    {
+      "n": 33,
+      "start": 75.117,
+      "end": 77.661,
+      "dur": 2.54,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "do not copy the reference's content.",
+        "## How to use this",
+        "##How to use this",
+        "- A human editor: follow each section's rules.",
+        "-An Al editor (ChatGPT,Codex,an agent):treat the rules",
+        "parameters."
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "into instructions and prompts that can recreate it.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.53,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_033.jpg"
+    },
+    {
+      "n": 34,
+      "start": 77.661,
+      "end": 79.371,
+      "dur": 1.71,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Now I was blown",
+        "we were able",
+        "to build"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "Now I was blown away we were able to build",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_034.jpg"
+    },
+    {
+      "n": 35,
+      "start": 79.371,
+      "end": 80.289,
+      "dur": 0.92,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "fully",
+        "@storieswithkiki",
+        "nend",
+        "TEARING DOWN",
+        "TYPE",
+        ".COLOR"
+      ],
+      "textKinds": [
+        "label@middle",
+        "title@top"
+      ],
+      "said": "this fully",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.67,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_035.jpg"
+    },
+    {
+      "n": 36,
+      "start": 80.289,
+      "end": 81.039,
+      "dur": 0.75,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "#FCFBFB",
+        "Main text",
+        "Titles",
+        "here",
+        "Outline",
+        "In Style"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "in Codex with",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.4,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_036.jpg"
+    },
+    {
+      "n": 37,
+      "start": 81.039,
+      "end": 82.291,
+      "dur": 1.25,
+      "transition": "jump",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "here",
+        "SPEAKERFULL FRAME",
+        "a couple prompts.",
+        "ORBIT",
+        "CLICK A LAVER TO SAVE IT",
+        "scan"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "just a couple prompts.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_037.jpg"
+    },
+    {
+      "n": 38,
+      "start": 82.291,
+      "end": 84.168,
+      "dur": 1.88,
+      "transition": "cut",
+      "shotSize": "medium close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "to access",
+        "the Visual Style Builder",
+        "Drop a short-form video",
+        "MP4 or M0v  the first 6e seconds are read",
+        "OR PASTE A LINK",
+        "Instagram, TikTok or YouTube link"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "If you wanna access the visual style builder,",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_038.jpg"
+    },
+    {
+      "n": 39,
+      "start": 84.168,
+      "end": 87.004,
+      "dur": 2.84,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "JEPRES",
+        "\"Style",
+        "I'll",
+        "instructions",
+        "it"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "comment style and I'll send you instructions for how to set it up.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_039.jpg"
+    }
+  ],
+  "transcript": "DgQbZrvB9fn.transcript.json"
+}

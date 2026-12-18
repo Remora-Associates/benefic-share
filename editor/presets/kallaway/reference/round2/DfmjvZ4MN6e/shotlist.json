@@ -1,0 +1,732 @@
+{
+  "duration": 100.64,
+  "cutsPerMin": 12.5,
+  "medianShot": 4.42,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 4.421,
+      "dur": 4.42,
+      "transition": "start",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "are",
+        "three",
+        "you",
+        "your",
+        "more",
+        "sales."
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "These are the only three things you need in your hook if you want your videos to drive more sales.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 4.421,
+      "end": 8.008,
+      "dur": 3.59,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEOM OORE",
+        "AIMELEON",
+        "AIME LEON DORE",
+        "AIME LEON DO",
+        "is",
+        "Desire Hook Method."
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "This is called the desire hook method. And this might be the easiest way to",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.69,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 8.008,
+      "end": 10.928,
+      "dur": 2.92,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AlWorkflow",
+        "fore",
+        "After",
+        "Don'tKnow",
+        "They Can Quickly Analy",
+        "Video Works"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "increase the conversion rate on your videos.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.27,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 10.928,
+      "end": 16.558,
+      "dur": 5.63,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DGRE",
+        "convertingd",
+        "hook",
+        "elements",
+        "Identity Callout,.",
+        "the"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "A high converting hook has three elements. The identity callout, the desire frame, and the proof anchor.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.48,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 16.558,
+      "end": 19.061,
+      "dur": 2.5,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "three",
+        "the leads",
+        "flow",
+        "crazy.",
+        "Firstd"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "If you nail all three of these, the leads will flow like crazy.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 19.061,
+      "end": 25.4,
+      "dur": 6.34,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Identity Callout",
+        "Desire Frame",
+        "DesireFrame",
+        "Proof Anchor",
+        "The Identity Of The Person",
+        "Identity Callout."
+      ],
+      "textKinds": [
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "First is the identity callout. Very simply, you need to directly reference the identity of the person you want to buy.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.67,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 25.4,
+      "end": 27.569,
+      "dur": 2.17,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON",
+        "AIME LEON DOR",
+        "AIME LEON DORE",
+        "either",
+        "literally",
+        "demographics,"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Now, this can either be literally from their demographics,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.56,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 27.569,
+      "end": 29.071,
+      "dur": 1.5,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "390",
+        "ELEON",
+        "DEMOGRAPHIC",
+        "\"A Millenial Mom\"",
+        "\"A Millenial Mom\"'",
+        "millennial"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "like a millennial mom,",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 29.071,
+      "end": 31.198,
+      "dur": 2.13,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "AIME LEON DIRE",
+        "be",
+        "psychographics,",
+        "like",
+        "DEMOGRAPHIC"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "or it can be from their psychographics,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.58,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 31.198,
+      "end": 33.325,
+      "dur": 2.13,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "DEMOGRAPHIC",
+        "\"A Millenial Mom\"",
+        "\"A Millenial Mom'\"",
+        "PSYCOGRAPHIC",
+        "\"A Trendy Mom",
+        "In Her 40s\""
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "like a trendy mom in her 40s.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 33.325,
+      "end": 37.955,
+      "dur": 4.63,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "bEW YGRI",
+        "AIME LEON ORE",
+        "MEWYORA",
+        "the identity",
+        "frame"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "Either way, the identity frame must immediately resonate with how the viewer sees themselves.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 37.955,
+      "end": 50.717,
+      "dur": 12.76,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "Identity Calloutd",
+        "Identity Callout",
+        "The",
+        "Viewer",
+        " Hook"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Now, second is the desire frame. This is where you tee up the desire they want or the pain point that's in the way preventing them from getting it. Your goal is to connect the identity call out to the desire frame so the viewer knows the video is exactly for them.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.54,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 50.717,
+      "end": 55.931,
+      "dur": 5.21,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "AIME LEON",
+        "ME LEON 0O",
+        "selling",
+        "management",
+        "services"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "If you're selling wealth management services to high income earners, a great hook might be something like this.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.58,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 55.931,
+      "end": 64.356,
+      "dur": 8.43,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Video Script",
+        "-Hook",
+        "This Is How to Teach Your",
+        "- Hook",
+        "This Is How to Teach Your Kids",
+        "How To Deal W"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "This is how you teach your kids how to deal with money if you're a rich parent. Teaching your kids how to deal with money is the desire frame, and being a rich parent is the identity call out.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    },
+    {
+      "n": 15,
+      "start": 64.356,
+      "end": 67.276,
+      "dur": 2.92,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "the third",
+        "of this",
+        "really",
+        "the leads",
+        "come"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "Now the third part of this is what really makes the leads come in,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_015.jpg"
+    },
+    {
+      "n": 16,
+      "start": 67.276,
+      "end": 68.944,
+      "dur": 1.67,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Identity Callout",
+        "Desire Frame",
+        "Proof Anchor",
+        "proof",
+        "anchor.",
+        "3 Elements Of A Hook"
+      ],
+      "textKinds": [
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "and that is the proof anchor.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.62,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_016.jpg"
+    },
+    {
+      "n": 17,
+      "start": 68.944,
+      "end": 70.362,
+      "dur": 1.42,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, neutral",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "AIME LEON",
+        "you set",
+        "first",
+        "things,"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "After you set up those first two things,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_017.jpg"
+    },
+    {
+      "n": 18,
+      "start": 70.362,
+      "end": 78.287,
+      "dur": 7.92,
+      "transition": "cut",
+      "shotSize": null,
+      "subject": null,
+      "position": null,
+      "camera": null,
+      "light": null,
+      "textOnScreen": [
+        "Proof",
+        "I have Achieved 2l0K Followers",
+        "In Just 6 Months.",
+        "In Just 6 Months",
+        "3Ways to Grow Faster",
+        "On Social Media"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "you then need to provide proof to validate what comes next is actually true. This could be your own proof, a client's proof, a third party case study,",
+      "made": {
+        "guess": "code_render",
+        "as": "graphic/card",
+        "p": 0.36,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_018.jpg"
+    },
+    {
+      "n": 19,
+      "start": 78.287,
+      "end": 83.959,
+      "dur": 5.67,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "AME LEON DORE",
+        "AIME LEON DOR",
+        "AIME LEON",
+        "AIMELEON DO",
+        "that"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "anything that credentializes the claim you're about to make. Without proof, you're just a yapper with low trust. But",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_019.jpg"
+    },
+    {
+      "n": 20,
+      "start": 83.959,
+      "end": 88.463,
+      "dur": 4.5,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "3 Ways to",
+        "Grow",
+        "Better The Proof And",
+        "kallawaymarketing",
+        "253",
+        "More Specific The Identi"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "the better the proof and the more specific the identity call out, the better the lead flow will be. If",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.43,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_020.jpg"
+    },
+    {
+      "n": 21,
+      "start": 88.463,
+      "end": 91.842,
+      "dur": 3.38,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "AIME LEON DORE",
+        "to get",
+        "making",
+        "content",
+        "actually",
+        "drives"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "you want to get better at making content that actually drives leads and sales,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_021.jpg"
+    },
+    {
+      "n": 22,
+      "start": 91.842,
+      "end": 100.642,
+      "dur": 8.8,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "E",
+        "comment",
+        "and1",
+        "you",
+        "lead",
+        "machined"
+      ],
+      "textKinds": [
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "comment lead and I will send you my lead machine playbook. These are the 10 principles for content, like this one, that actually help turn views into dollars.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_022.jpg"
+    }
+  ],
+  "transcript": "DfmjvZ4MN6e.transcript.json"
+}

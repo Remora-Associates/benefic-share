@@ -198,7 +198,7 @@ async function removeRange(pDir, a, b, id) {
   if (!tl || !plan) throw new Error('no timeline.json / plan/cut-plan.json');
   const fps = fpsOf(tl), segs = [], gone = [];
   for (const v of tl.tracks.V1) {
-    const rA = v.recIn / fps, rB = v.recOut / fps, sIn = v.srcIn / fps, sOut = v.srcOut / fps, why = v.why || '';
+    const rA = v.recIn / fps, rB = v.recOut / fps, sIn = v.srcInSec ?? v.srcIn / fps, sOut = v.srcOutSec ?? v.srcOut / fps, why = v.why || '';
     const x = Math.max(a, rA), y = Math.min(b, rB);
     if (y - x <= 1e-3) { segs.push({ clip: v.clip, in: +sIn.toFixed(3), out: +sOut.toFixed(3), why }); continue; }
     const ca = sIn + (x - rA), cb = sIn + (y - rA);

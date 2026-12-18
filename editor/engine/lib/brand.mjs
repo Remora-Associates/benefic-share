@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import fsp from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { ROOT, PATHS, BeneficError, readJSON, writeJSON, exists, ensureDir, slug, log } from './util.mjs';
+import { ROOT, PATHS, BeneficError, readJSON, readJSONStrict, writeJSON, exists, ensureDir, slug, log } from './util.mjs';
 import { loadProject, saveProject } from './project.mjs';
 
 export const PROFILE = path.join(ROOT, 'profile.json');
@@ -37,7 +37,7 @@ export const QUESTIONS = [
 const getPath = (o, p) => p.split('.').reduce((a, k) => (a == null ? a : a[k]), o);
 function setPath(o, p, v) { const ks = p.split('.'); let a = o; for (const k of ks.slice(0, -1)) a = a[k] = (a[k] && typeof a[k] === 'object') ? a[k] : {}; a[ks.at(-1)] = v; }
 
-export async function readProfile() { return (await readJSON(PROFILE)) || {}; }
+export async function readProfile() { return (await readJSONStrict(PROFILE)) || {}; }   // BE1 #39: a damaged file is an error, never saved over
 const kitFile = (id) => path.join(KITS_DIR, slug(id), 'kit.json');
 export async function readKit(id) { const k = await readJSON(kitFile(id)); if (!k) throw new BeneficError(`No brand kit "${id}"`, 'benefic kit (lists them) · benefic kit new <id> --name "Client" [--site https://…]'); return k; }
 /** The target an answer is written to: the profile, or a client kit (same shape: brand + design). */

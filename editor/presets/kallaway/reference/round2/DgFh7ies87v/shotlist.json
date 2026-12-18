@@ -1,0 +1,566 @@
+{
+  "duration": 91.21,
+  "cutsPerMin": 10.5,
+  "medianShot": 4.08,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 3.042,
+      "dur": 3.04,
+      "transition": "start",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITHE",
+        "KITH",
+        "CAN",
+        "62K",
+        "87K",
+        "content"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "There's a new type of content that is starting to crush on social media.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 3.042,
+      "end": 4.625,
+      "dur": 1.58,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, push-in",
+      "light": "hard light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "Application",
+        "From",
+        "2021",
+        "20",
+        "This Is"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "It's called application content.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.5,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 4.625,
+      "end": 11.375,
+      "dur": 6.75,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Y",
+        "KITH",
+        "2021",
+        "2022",
+        "023",
+        "2024"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "From 2021 to 2024, social media roughly looked like this. Entertainment content on one side and education content on the other.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.39,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 11.375,
+      "end": 15.75,
+      "dur": 4.38,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "pretty",
+        "any",
+        "of",
+        "categories",
+        "and"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "You could pretty much make any type of video in either of these categories and it would work in every niche.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.58,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 15.75,
+      "end": 28.417,
+      "dur": 12.67,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "OTH",
+        "2023",
+        "2024",
+        "023",
+        "202"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "In 2024, we got our third content type that really started working. Storytelling content. And this was a perfect blend of the original two. Entertaining stories wrapped around educational lessons or takeaways. Storytelling content is amazing at building authority,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.42,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 28.417,
+      "end": 28.917,
+      "dur": 0.5,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "Amazing at",
+        "building authority",
+        "Tough",
+        "@omgadrian",
+        "1.3M Followers"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "but it's very",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.62,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 28.917,
+      "end": 29.833,
+      "dur": 0.92,
+      "transition": "jump",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "Amazing at",
+        "building authority",
+        "Tough to scale",
+        "@omgadrian",
+        "1.3M Followers",
+        "tough"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "tough to scale,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.48,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 29.833,
+      "end": 31.75,
+      "dur": 1.92,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "personal",
+        "brands",
+        "education."
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "so most personal brands stick to education.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.63,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 31.75,
+      "end": 47.375,
+      "dur": 15.63,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "KITHE",
+        "ITH",
+        "2026,",
+        "as",
+        "content"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Well, in 2026, as AI content and copy culture has emerged, education content has now split again. There's three different categories, application content, tactical education, and edu-slop. Edu-slop is where the creator just says words, but doesn't add any opinion or insight on top.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.39,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 47.375,
+      "end": 51.042,
+      "dur": 3.67,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "KIT",
+        "is",
+        "junk",
+        "that",
+        "largely"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "This is complete junk food that has largely stopped working in most categories.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 51.042,
+      "end": 55.5,
+      "dur": 4.46,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "your",
+        "next",
+        "12",
+        "20",
+        "26"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Tactical education is where creators share how to do something in a breakdown or tutorial.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.43,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 55.5,
+      "end": 59.583,
+      "dur": 4.08,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "are",
+        "effective,",
+        "but",
+        "topics",
+        "be"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "These are still very effective, but the topics need to be novel or they won't break through.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 59.583,
+      "end": 63.167,
+      "dur": 3.58,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "Application",
+        "Tactical Ed",
+        "Tac",
+        "content",
+        "category"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "But application content is the newest category where there is massive opportunity.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.51,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 63.167,
+      "end": 67.375,
+      "dur": 4.21,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "Application",
+        "creator",
+        "shows",
+        "demonstrates",
+        "their"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "Application is when the creator shows or demonstrates their expertise in the video.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    },
+    {
+      "n": 15,
+      "start": 67.375,
+      "end": 71.375,
+      "dur": 4,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "Application",
+        "things",
+        "scenarios,",
+        "studies,",
+        "hypotheticals,"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "These are things like scenarios, case studies, hypotheticals, live builds,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_015.jpg"
+    },
+    {
+      "n": 16,
+      "start": 71.375,
+      "end": 78.833,
+      "dur": 7.46,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "KITH",
+        "format",
+        "creator",
+        "prove",
+        "their",
+        "are"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "any format where the creator can prove their skills are legit in the video itself. If you're a business owner trying to build authority and drive leads for your business,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_016.jpg"
+    },
+    {
+      "n": 17,
+      "start": 78.833,
+      "end": 91.208,
+      "dur": 12.38,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "KITH",
+        "Entertainment",
+        "Storytelling",
+        "Tactical Edu.",
+        "Edustop",
+        "Application"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "you want to make content across these three buckets. Do not waste your time with entertainment or eduslop. Comment formats and I'll send you a list of the top formats in all three of those hero buckets so that you know exactly which types of videos to make.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.38,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_017.jpg"
+    }
+  ],
+  "transcript": "DgFh7ies87v.transcript.json"
+}

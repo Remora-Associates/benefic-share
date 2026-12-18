@@ -1,0 +1,1138 @@
+{
+ "engine": "whisperx",
+ "model": "large-v3",
+ "language": "en",
+ "device": "cuda",
+ "compute": "float16",
+ "prompt": "Umm, so, uh, I mean, like, you know. Okay so, I-I think, hmm, let me, let me start again.",
+ "duration": 38.776,
+ "seconds": 19.8,
+ "words": [
+  {
+   "text": "This",
+   "start": 0.031,
+   "end": 0.111,
+   "p": 0.057,
+   "i": 0
+  },
+  {
+   "text": "is",
+   "start": 0.131,
+   "end": 0.171,
+   "p": 0.0,
+   "i": 1
+  },
+  {
+   "text": "the",
+   "start": 0.191,
+   "end": 0.251,
+   "p": 0.294,
+   "i": 2
+  },
+  {
+   "text": "ultimate",
+   "start": 0.291,
+   "end": 0.591,
+   "p": 0.855,
+   "i": 3
+  },
+  {
+   "text": "script",
+   "start": 0.671,
+   "end": 0.971,
+   "p": 0.872,
+   "i": 4
+  },
+  {
+   "text": "writing",
+   "start": 1.011,
+   "end": 1.271,
+   "p": 0.718,
+   "i": 5
+  },
+  {
+   "text": "format",
+   "start": 1.431,
+   "end": 1.891,
+   "p": 0.846,
+   "i": 6
+  },
+  {
+   "text": "for",
+   "start": 1.972,
+   "end": 2.112,
+   "p": 0.866,
+   "i": 7
+  },
+  {
+   "text": "short",
+   "start": 2.172,
+   "end": 2.392,
+   "p": 0.802,
+   "i": 8
+  },
+  {
+   "text": "form",
+   "start": 2.432,
+   "end": 2.632,
+   "p": 0.862,
+   "i": 9
+  },
+  {
+   "text": "video.",
+   "start": 2.652,
+   "end": 2.952,
+   "p": 0.866,
+   "i": 10
+  },
+  {
+   "text": "First",
+   "start": 3.032,
+   "end": 3.212,
+   "p": 0.644,
+   "i": 11
+  },
+  {
+   "text": "you",
+   "start": 3.232,
+   "end": 3.312,
+   "p": 0.583,
+   "i": 12
+  },
+  {
+   "text": "start",
+   "start": 3.332,
+   "end": 3.452,
+   "p": 0.692,
+   "i": 13
+  },
+  {
+   "text": "with",
+   "start": 3.472,
+   "end": 3.572,
+   "p": 0.744,
+   "i": 14
+  },
+  {
+   "text": "the",
+   "start": 3.592,
+   "end": 3.672,
+   "p": 0.652,
+   "i": 15
+  },
+  {
+   "text": "hook,",
+   "start": 3.692,
+   "end": 3.892,
+   "p": 0.902,
+   "i": 16
+  },
+  {
+   "text": "then",
+   "start": 4.112,
+   "end": 4.292,
+   "p": 0.778,
+   "i": 17
+  },
+  {
+   "text": "you",
+   "start": 4.312,
+   "end": 4.432,
+   "p": 0.913,
+   "i": 18
+  },
+  {
+   "text": "go",
+   "start": 4.472,
+   "end": 4.552,
+   "p": 0.832,
+   "i": 19
+  },
+  {
+   "text": "into",
+   "start": 4.572,
+   "end": 4.752,
+   "p": 0.788,
+   "i": 20
+  },
+  {
+   "text": "the",
+   "start": 4.772,
+   "end": 4.852,
+   "p": 0.808,
+   "i": 21
+  },
+  {
+   "text": "lock-in",
+   "start": 4.932,
+   "end": 5.352,
+   "p": 0.757,
+   "i": 22
+  },
+  {
+   "text": "zone.",
+   "start": 5.392,
+   "end": 5.632,
+   "p": 0.855,
+   "i": 23
+  },
+  {
+   "text": "Very",
+   "start": 5.732,
+   "end": 5.973,
+   "p": 0.841,
+   "i": 24
+  },
+  {
+   "text": "underrated",
+   "start": 6.013,
+   "end": 6.393,
+   "p": 0.784,
+   "i": 25
+  },
+  {
+   "text": "two",
+   "start": 6.473,
+   "end": 6.593,
+   "p": 0.865,
+   "i": 26
+  },
+  {
+   "text": "to",
+   "start": 6.613,
+   "end": 6.673,
+   "p": 0.072,
+   "i": 27
+  },
+  {
+   "text": "three",
+   "start": 6.693,
+   "end": 6.853,
+   "p": 0.9,
+   "i": 28
+  },
+  {
+   "text": "sentences",
+   "start": 6.893,
+   "end": 7.213,
+   "p": 0.722,
+   "i": 29
+  },
+  {
+   "text": "that",
+   "start": 7.253,
+   "end": 7.353,
+   "p": 0.999,
+   "i": 30
+  },
+  {
+   "text": "come",
+   "start": 7.393,
+   "end": 7.553,
+   "p": 0.854,
+   "i": 31
+  },
+  {
+   "text": "right",
+   "start": 7.673,
+   "end": 7.893,
+   "p": 0.676,
+   "i": 32
+  },
+  {
+   "text": "after",
+   "start": 8.033,
+   "end": 8.213,
+   "p": 0.709,
+   "i": 33
+  },
+  {
+   "text": "the",
+   "start": 8.253,
+   "end": 8.333,
+   "p": 0.833,
+   "i": 34
+  },
+  {
+   "text": "hook",
+   "start": 8.373,
+   "end": 8.553,
+   "p": 0.846,
+   "i": 35
+  },
+  {
+   "text": "that",
+   "start": 8.573,
+   "end": 8.693,
+   "p": 0.764,
+   "i": 36
+  },
+  {
+   "text": "nobody",
+   "start": 8.733,
+   "end": 8.993,
+   "p": 0.957,
+   "i": 37
+  },
+  {
+   "text": "talks",
+   "start": 9.053,
+   "end": 9.293,
+   "p": 0.828,
+   "i": 38
+  },
+  {
+   "text": "about.",
+   "start": 9.353,
+   "end": 9.533,
+   "p": 0.943,
+   "i": 39
+  },
+  {
+   "text": "Then",
+   "start": 9.673,
+   "end": 9.774,
+   "p": 0.993,
+   "i": 40
+  },
+  {
+   "text": "you've",
+   "start": 9.794,
+   "end": 9.934,
+   "p": 0.445,
+   "i": 41
+  },
+  {
+   "text": "got",
+   "start": 9.954,
+   "end": 10.114,
+   "p": 0.65,
+   "i": 42
+  },
+  {
+   "text": "body",
+   "start": 10.174,
+   "end": 10.434,
+   "p": 0.966,
+   "i": 43
+  },
+  {
+   "text": "block",
+   "start": 10.454,
+   "end": 10.714,
+   "p": 0.872,
+   "i": 44
+  },
+  {
+   "text": "one,",
+   "start": 10.854,
+   "end": 10.994,
+   "p": 0.737,
+   "i": 45
+  },
+  {
+   "text": "re-hook",
+   "start": 11.334,
+   "end": 11.754,
+   "p": 0.823,
+   "i": 46
+  },
+  {
+   "text": "one,",
+   "start": 11.914,
+   "end": 12.054,
+   "p": 0.794,
+   "i": 47
+  },
+  {
+   "text": "body",
+   "start": 12.394,
+   "end": 12.654,
+   "p": 0.948,
+   "i": 48
+  },
+  {
+   "text": "block",
+   "start": 12.674,
+   "end": 12.934,
+   "p": 0.838,
+   "i": 49
+  },
+  {
+   "text": "two,",
+   "start": 12.994,
+   "end": 13.254,
+   "p": 0.822,
+   "i": 50
+  },
+  {
+   "text": "re-hook",
+   "start": 13.514,
+   "end": 13.915,
+   "p": 0.803,
+   "i": 51
+  },
+  {
+   "text": "two,",
+   "start": 13.955,
+   "end": 14.155,
+   "p": 0.906,
+   "i": 52
+  },
+  {
+   "text": "optional",
+   "start": 14.655,
+   "end": 15.035,
+   "p": 0.83,
+   "i": 53
+  },
+  {
+   "text": "body",
+   "start": 15.075,
+   "end": 15.315,
+   "p": 0.918,
+   "i": 54
+  },
+  {
+   "text": "block",
+   "start": 15.335,
+   "end": 15.575,
+   "p": 0.99,
+   "i": 55
+  },
+  {
+   "text": "three,",
+   "start": 15.615,
+   "end": 15.855,
+   "p": 0.86,
+   "i": 56
+  },
+  {
+   "text": "optional",
+   "start": 16.155,
+   "end": 16.535,
+   "p": 0.853,
+   "i": 57
+  },
+  {
+   "text": "closing,",
+   "start": 16.575,
+   "end": 17.015,
+   "p": 0.924,
+   "i": 58
+  },
+  {
+   "text": "and",
+   "start": 17.255,
+   "end": 17.355,
+   "p": 0.81,
+   "i": 59
+  },
+  {
+   "text": "a",
+   "start": 17.395,
+   "end": 17.416,
+   "p": 0.974,
+   "i": 60
+  },
+  {
+   "text": "CTA",
+   "start": 17.496,
+   "end": 17.976,
+   "p": 0.715,
+   "i": 61
+  },
+  {
+   "text": "with",
+   "start": 18.016,
+   "end": 18.136,
+   "p": 0.833,
+   "i": 62
+  },
+  {
+   "text": "an",
+   "start": 18.176,
+   "end": 18.236,
+   "p": 0.696,
+   "i": 63
+  },
+  {
+   "text": "aligned",
+   "start": 18.276,
+   "end": 18.696,
+   "p": 0.707,
+   "i": 64
+  },
+  {
+   "text": "lead",
+   "start": 18.736,
+   "end": 18.936,
+   "p": 0.892,
+   "i": 65
+  },
+  {
+   "text": "magnet.",
+   "start": 18.976,
+   "end": 19.276,
+   "p": 0.96,
+   "i": 66
+  },
+  {
+   "text": "If",
+   "start": 19.436,
+   "end": 19.496,
+   "p": 0.957,
+   "i": 67
+  },
+  {
+   "text": "you",
+   "start": 19.536,
+   "end": 19.637,
+   "p": 0.874,
+   "i": 68
+  },
+  {
+   "text": "don't",
+   "start": 19.677,
+   "end": 19.797,
+   "p": 0.928,
+   "i": 69
+  },
+  {
+   "text": "know",
+   "start": 19.817,
+   "end": 19.897,
+   "p": 0.807,
+   "i": 70
+  },
+  {
+   "text": "how",
+   "start": 19.917,
+   "end": 19.977,
+   "p": 0.331,
+   "i": 71
+  },
+  {
+   "text": "to",
+   "start": 19.997,
+   "end": 20.037,
+   "p": 0.998,
+   "i": 72
+  },
+  {
+   "text": "write",
+   "start": 20.057,
+   "end": 20.198,
+   "p": 0.856,
+   "i": 73
+  },
+  {
+   "text": "scripts,",
+   "start": 20.238,
+   "end": 20.518,
+   "p": 0.887,
+   "i": 74
+  },
+  {
+   "text": "just",
+   "start": 20.699,
+   "end": 20.859,
+   "p": 0.972,
+   "i": 75
+  },
+  {
+   "text": "follow",
+   "start": 20.899,
+   "end": 21.18,
+   "p": 0.804,
+   "i": 76
+  },
+  {
+   "text": "this.",
+   "start": 21.22,
+   "end": 21.4,
+   "p": 0.95,
+   "i": 77
+  },
+  {
+   "text": "It",
+   "start": 21.64,
+   "end": 21.7,
+   "p": 0.757,
+   "i": 78
+  },
+  {
+   "text": "works",
+   "start": 21.721,
+   "end": 21.901,
+   "p": 0.9,
+   "i": 79
+  },
+  {
+   "text": "for",
+   "start": 21.921,
+   "end": 22.021,
+   "p": 0.836,
+   "i": 80
+  },
+  {
+   "text": "every",
+   "start": 22.081,
+   "end": 22.302,
+   "p": 0.84,
+   "i": 81
+  },
+  {
+   "text": "niche,",
+   "start": 22.362,
+   "end": 22.602,
+   "p": 0.648,
+   "i": 82
+  },
+  {
+   "text": "every",
+   "start": 22.722,
+   "end": 22.903,
+   "p": 0.752,
+   "i": 83
+  },
+  {
+   "text": "type",
+   "start": 22.943,
+   "end": 23.083,
+   "p": 0.965,
+   "i": 84
+  },
+  {
+   "text": "of",
+   "start": 23.123,
+   "end": 23.163,
+   "p": 0.973,
+   "i": 85
+  },
+  {
+   "text": "content.",
+   "start": 23.203,
+   "end": 23.584,
+   "p": 0.966,
+   "i": 86
+  },
+  {
+   "text": "It'll",
+   "start": 23.624,
+   "end": 23.784,
+   "p": 0.892,
+   "i": 87
+  },
+  {
+   "text": "get",
+   "start": 23.804,
+   "end": 23.885,
+   "p": 0.842,
+   "i": 88
+  },
+  {
+   "text": "you",
+   "start": 23.925,
+   "end": 24.045,
+   "p": 0.725,
+   "i": 89
+  },
+  {
+   "text": "views,",
+   "start": 24.085,
+   "end": 24.366,
+   "p": 0.902,
+   "i": 90
+  },
+  {
+   "text": "followers,",
+   "start": 24.426,
+   "end": 24.846,
+   "p": 0.863,
+   "i": 91
+  },
+  {
+   "text": "and",
+   "start": 24.987,
+   "end": 25.107,
+   "p": 0.825,
+   "i": 92
+  },
+  {
+   "text": "leads.",
+   "start": 25.187,
+   "end": 25.428,
+   "p": 0.91,
+   "i": 93
+  },
+  {
+   "text": "I've",
+   "start": 25.608,
+   "end": 25.748,
+   "p": 0.911,
+   "i": 94
+  },
+  {
+   "text": "literally",
+   "start": 25.788,
+   "end": 26.029,
+   "p": 0.925,
+   "i": 95
+  },
+  {
+   "text": "done",
+   "start": 26.069,
+   "end": 26.229,
+   "p": 0.784,
+   "i": 96
+  },
+  {
+   "text": "billions",
+   "start": 26.329,
+   "end": 26.75,
+   "p": 0.839,
+   "i": 97
+  },
+  {
+   "text": "of",
+   "start": 26.79,
+   "end": 26.83,
+   "p": 0.996,
+   "i": 98
+  },
+  {
+   "text": "views",
+   "start": 26.89,
+   "end": 27.131,
+   "p": 0.787,
+   "i": 99
+  },
+  {
+   "text": "myself",
+   "start": 27.171,
+   "end": 27.572,
+   "p": 0.845,
+   "i": 100
+  },
+  {
+   "text": "on",
+   "start": 27.712,
+   "end": 27.792,
+   "p": 0.836,
+   "i": 101
+  },
+  {
+   "text": "this",
+   "start": 27.852,
+   "end": 28.033,
+   "p": 0.761,
+   "i": 102
+  },
+  {
+   "text": "one",
+   "start": 28.253,
+   "end": 28.393,
+   "p": 0.66,
+   "i": 103
+  },
+  {
+   "text": "script",
+   "start": 28.453,
+   "end": 28.674,
+   "p": 0.808,
+   "i": 104
+  },
+  {
+   "text": "writing",
+   "start": 28.694,
+   "end": 28.914,
+   "p": 0.835,
+   "i": 105
+  },
+  {
+   "text": "structure",
+   "start": 28.934,
+   "end": 29.315,
+   "p": 0.854,
+   "i": 106
+  },
+  {
+   "text": "alone.",
+   "start": 29.375,
+   "end": 29.596,
+   "p": 0.927,
+   "i": 107
+  },
+  {
+   "text": "Now",
+   "start": 29.636,
+   "end": 29.696,
+   "p": 0.003,
+   "i": 108
+  },
+  {
+   "text": "to",
+   "start": 29.716,
+   "end": 29.756,
+   "p": 0.006,
+   "i": 109
+  },
+  {
+   "text": "help",
+   "start": 29.776,
+   "end": 29.856,
+   "p": 0.79,
+   "i": 110
+  },
+  {
+   "text": "you",
+   "start": 29.876,
+   "end": 29.936,
+   "p": 0.045,
+   "i": 111
+  },
+  {
+   "text": "with",
+   "start": 29.956,
+   "end": 30.036,
+   "p": 0.464,
+   "i": 112
+  },
+  {
+   "text": "this",
+   "start": 30.056,
+   "end": 30.137,
+   "p": 0.004,
+   "i": 113
+  },
+  {
+   "text": "even",
+   "start": 30.157,
+   "end": 30.297,
+   "p": 0.885,
+   "i": 114
+  },
+  {
+   "text": "more,",
+   "start": 30.337,
+   "end": 30.557,
+   "p": 0.784,
+   "i": 115
+  },
+  {
+   "text": "comment",
+   "start": 30.698,
+   "end": 31.078,
+   "p": 0.923,
+   "i": 116
+  },
+  {
+   "text": "scripts",
+   "start": 31.158,
+   "end": 31.499,
+   "p": 0.744,
+   "i": 117
+  },
+  {
+   "text": "and",
+   "start": 31.579,
+   "end": 31.659,
+   "p": 0.846,
+   "i": 118
+  },
+  {
+   "text": "I",
+   "start": 31.679,
+   "end": 31.7,
+   "p": 0.993,
+   "i": 119
+  },
+  {
+   "text": "will",
+   "start": 31.72,
+   "end": 31.86,
+   "p": 0.952,
+   "i": 120
+  },
+  {
+   "text": "send",
+   "start": 31.9,
+   "end": 32.06,
+   "p": 0.886,
+   "i": 121
+  },
+  {
+   "text": "you",
+   "start": 32.08,
+   "end": 32.18,
+   "p": 0.733,
+   "i": 122
+  },
+  {
+   "text": "a",
+   "start": 32.261,
+   "end": 32.381,
+   "p": 0.578,
+   "i": 123
+  },
+  {
+   "text": "tactical",
+   "start": 32.441,
+   "end": 32.982,
+   "p": 0.919,
+   "i": 124
+  },
+  {
+   "text": "doc",
+   "start": 33.022,
+   "end": 33.283,
+   "p": 0.899,
+   "i": 125
+  },
+  {
+   "text": "breaking",
+   "start": 33.343,
+   "end": 33.603,
+   "p": 0.863,
+   "i": 126
+  },
+  {
+   "text": "down",
+   "start": 33.643,
+   "end": 33.763,
+   "p": 0.91,
+   "i": 127
+  },
+  {
+   "text": "the",
+   "start": 33.804,
+   "end": 33.884,
+   "p": 0.831,
+   "i": 128
+  },
+  {
+   "text": "three",
+   "start": 33.924,
+   "end": 34.124,
+   "p": 0.652,
+   "i": 129
+  },
+  {
+   "text": "to",
+   "start": 34.144,
+   "end": 34.204,
+   "p": 0.98,
+   "i": 130
+  },
+  {
+   "text": "five",
+   "start": 34.244,
+   "end": 34.465,
+   "p": 0.848,
+   "i": 131
+  },
+  {
+   "text": "things",
+   "start": 34.525,
+   "end": 34.785,
+   "p": 0.885,
+   "i": 132
+  },
+  {
+   "text": "for",
+   "start": 34.845,
+   "end": 34.986,
+   "p": 0.769,
+   "i": 133
+  },
+  {
+   "text": "each",
+   "start": 35.126,
+   "end": 35.266,
+   "p": 0.876,
+   "i": 134
+  },
+  {
+   "text": "of",
+   "start": 35.286,
+   "end": 35.346,
+   "p": 0.758,
+   "i": 135
+  },
+  {
+   "text": "those",
+   "start": 35.387,
+   "end": 35.527,
+   "p": 0.972,
+   "i": 136
+  },
+  {
+   "text": "sections",
+   "start": 35.587,
+   "end": 36.008,
+   "p": 0.811,
+   "i": 137
+  },
+  {
+   "text": "you",
+   "start": 36.308,
+   "end": 36.449,
+   "p": 0.726,
+   "i": 138
+  },
+  {
+   "text": "must",
+   "start": 36.549,
+   "end": 36.749,
+   "p": 0.781,
+   "i": 139
+  },
+  {
+   "text": "do",
+   "start": 36.809,
+   "end": 36.929,
+   "p": 0.886,
+   "i": 140
+  },
+  {
+   "text": "in",
+   "start": 36.97,
+   "end": 37.01,
+   "p": 0.999,
+   "i": 141
+  },
+  {
+   "text": "your",
+   "start": 37.05,
+   "end": 37.17,
+   "p": 0.767,
+   "i": 142
+  },
+  {
+   "text": "scripts",
+   "start": 37.21,
+   "end": 37.511,
+   "p": 0.8,
+   "i": 143
+  },
+  {
+   "text": "to",
+   "start": 37.551,
+   "end": 37.651,
+   "p": 0.828,
+   "i": 144
+  },
+  {
+   "text": "hold",
+   "start": 37.691,
+   "end": 37.871,
+   "p": 0.656,
+   "i": 145
+  },
+  {
+   "text": "attention",
+   "start": 37.911,
+   "end": 38.312,
+   "p": 0.891,
+   "i": 146
+  },
+  {
+   "text": "way",
+   "start": 38.372,
+   "end": 38.553,
+   "p": 0.907,
+   "i": 147
+  },
+  {
+   "text": "better.",
+   "start": 38.573,
+   "end": 38.773,
+   "p": 0.991,
+   "i": 148
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.031,
+   "end": 2.952,
+   "text": "This is the ultimate script writing format for short form video.",
+   "words": [
+    0,
+    10
+   ]
+  },
+  {
+   "start": 3.032,
+   "end": 5.632,
+   "text": "First you start with the hook, then you go into the lock-in zone.",
+   "words": [
+    11,
+    23
+   ]
+  },
+  {
+   "start": 5.732,
+   "end": 9.533,
+   "text": "Very underrated two to three sentences that come right after the hook that nobody talks about.",
+   "words": [
+    24,
+    39
+   ]
+  },
+  {
+   "start": 9.673,
+   "end": 19.276,
+   "text": "Then you've got body block one, re-hook one, body block two, re-hook two, optional body block three, optional closing, and a CTA with an aligned lead magnet.",
+   "words": [
+    40,
+    66
+   ]
+  },
+  {
+   "start": 19.436,
+   "end": 21.4,
+   "text": "If you don't know how to write scripts, just follow this.",
+   "words": [
+    67,
+    77
+   ]
+  },
+  {
+   "start": 21.64,
+   "end": 23.584,
+   "text": "It works for every niche, every type of content.",
+   "words": [
+    78,
+    86
+   ]
+  },
+  {
+   "start": 23.624,
+   "end": 25.428,
+   "text": "It'll get you views, followers, and leads.",
+   "words": [
+    87,
+    93
+   ]
+  },
+  {
+   "start": 25.608,
+   "end": 29.596,
+   "text": "I've literally done billions of views myself on this one script writing structure alone.",
+   "words": [
+    94,
+    107
+   ]
+  },
+  {
+   "start": 29.636,
+   "end": 38.773,
+   "text": "Now to help you with this even more, comment scripts and I will send you a tactical doc breaking down the three to five things for each of those sections you must do in your scripts to hold attention way better.",
+   "words": [
+    108,
+    148
+   ]
+  }
+ ]
+}

@@ -142,7 +142,8 @@ function hear(open) {
   const c = G.live.bundle().clips[open.clip]; if (!c?.proxy && !c?.voice) return toast('No proxy for that clip');
   if (!G.audio) { G.audio = document.createElement('video'); G.audio.style.display = 'none'; document.body.append(G.audio); }
   const v = G.audio; v.src = G.live.media(c.voice || c.proxy); v.currentTime = open.in; v.play().catch(() => {});
-  const stop = () => { if (v.currentTime >= open.out) { v.pause(); v.removeEventListener('timeupdate', stop); } }; v.addEventListener('timeupdate', stop);
+  if (G.hearStop) v.removeEventListener('timeupdate', G.hearStop);   // BE1 low: an earlier hear's stop no longer stacks up / cuts this one short
+  const stop = () => { if (v.currentTime >= open.out) { v.pause(); v.removeEventListener('timeupdate', stop); G.hearStop = null; } }; G.hearStop = stop; v.addEventListener('timeupdate', stop);
 }
 
 // ---------- 4. Look ----------
@@ -325,6 +326,7 @@ function drawExport(B) {
 // ---------- Next ----------
 async function next() {
   const job = encodeURIComponent(G.job);
+  let offers = null;   // BE1 #31: shown after the re-render below (it rebuilt #guide and wiped the offer at once)
   try {
     if (G.step === 'cut' && G.data.cut && !G.data.cut.error) {
       const S = G.live.S(), changed = segKey(S.segs) !== segKey(G.data.cut.claude);
@@ -335,7 +337,7 @@ async function next() {
       if (r.changed) toast(G.hook.front ? 'Hook saved; its line moves to the start (rendering).' : 'Hook saved.');
     } else if (G.step === 'look' && G.look) {
       const r = await api('POST', `/api/job/${job}/guide/look`, { look: G.look, note: $('#lkNote')?.value || '' });
-      if (r.offers?.length) offerRules(r.offers);
+      if (r.offers?.length) offers = r.offers;
       if (r.changed.length) toast(`Look saved (${r.changed.length} change${r.changed.length > 1 ? 's' : ''}).`);
     } else if (G.step === 'visuals' || G.step === 'preview') {
       await api('POST', `/api/job/${job}/guide/build`, {});
@@ -345,6 +347,7 @@ async function next() {
   const i = STEPS.findIndex(([k]) => k === G.step);
   G.step = STEPS[Math.min(STEPS.length - 1, i + 1)][0];
   await renderGuide(G.job, { keepStep: true });
+  if (offers) offerRules(offers);
 }
 async function restClaude() {
   const job = encodeURIComponent(G.job), ch = G.data.choices?.user || {};

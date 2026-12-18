@@ -24,7 +24,7 @@ MODEL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'models', 'face
 S = 640
 spec = json.load(open(framesf))
 ranges = [(int(a), int(b)) for a, b in spec['ranges']]
-probe = subprocess.run([ffmpeg.replace('ffmpeg', 'ffprobe'), '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height',
+probe = subprocess.run([os.path.join(os.path.dirname(ffmpeg), os.path.basename(ffmpeg).replace('ffmpeg', 'ffprobe')), '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height',
                         '-of', 'csv=p=0', video], capture_output=True, text=True).stdout.strip().split(',')
 W, H = int(probe[0]), int(probe[1])
 VF = spec.get('vf', '')                      # the clip's rotation (plan "clips": {id: {rotate}}), e.g. "transpose=2"

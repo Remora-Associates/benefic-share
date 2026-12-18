@@ -9,6 +9,8 @@ import { settingsPage } from './settings.js';
 import { brandPage } from './brand.js';
 import { stylesPage, newEditPage } from './styles.js';
 import { blenderPage } from './blender.js';
+import { blogPage } from './blog.js';
+import { planPage } from './lineplan.js';   // M68
 
 const ST = { page: null, job: null, ov: null, queue: [], parallel: 1, locks: [], filter: 'all', q: '', sort: 'updated', tests: false };
 try { Object.assign(ST, JSON.parse(localStorage.getItem('ms-films') || '{}')); } catch {}
@@ -32,12 +34,12 @@ const fmtDur = (d) => (d == null ? '' : `${Math.floor(d / 60)}:${String(Math.rou
 const posterUrl = (j) => `/api/poster/${encodeURIComponent(j.job)}?v=${encodeURIComponent(j.updated || '')}`;
 
 // ---------- data ----------
-async function refresh() {
+async function refresh(bg = false) {   // bg: a background refresh (server events): see putPage
   try { const r = await api('GET', '/api/overview'); ST.ov = r.jobs; ST.queue = r.queue; ST.parallel = r.parallel; ST.locks = r.locks || []; }
   catch (e) { toast(`Could not load the videos: ${e.message}`, null, { err: true }); return; }
-  badges(); if (ST.page && ST.page !== 'review') render();
+  badges(); if (ST.page && ST.page !== 'review') { tick = bg; try { render(); } finally { tick = false; } }
 }
-let refreshT = null; const soon = (ms = 400) => { clearTimeout(refreshT); refreshT = setTimeout(refresh, ms); };
+let refreshT = null; const soon = (ms = 400) => { clearTimeout(refreshT); refreshT = setTimeout(() => refresh(true), ms); };
 
 function badges() {
   const J = ST.ov || [], run = ST.queue.filter((x) => x.state === 'running').length, qd = ST.queue.filter((x) => x.state === 'queued').length;
@@ -61,13 +63,15 @@ function route() {
   if ((m = /^#\/new(?:\/(.+))?$/.exec(h))) return show('new', m[1] ? decodeURIComponent(m[1]) : null);
   if ((m = /^#\/tutorials(?:\/(.+))?$/.exec(h))) return show('tutorials', m[1] ? decodeURIComponent(m[1]) : null);
   if (h === '#/blender') return show('blender');
+  if ((m = /^#\/blog(?:\/(.+))?$/.exec(h))) return show('blog', m[1] ? decodeURIComponent(m[1]) : null);
+  if ((m = /^#\/plan(?:\/(.+))?$/.exec(h))) return show('plan', m[1] ? decodeURIComponent(m[1]) : null);   // M68
   if ((m = /^#\/(scripts|storyboard)(?:\/(.+))?$/.exec(h))) return show(m[1], m[2] ? decodeURIComponent(m[2]) : null);
   if (/^#[^/]/.test(h)) { location.replace(`#/review/${h.slice(1)}`); return; }   // old links: #<job>
   show('films');
 }
 async function show(page, job) {
   const was = ST.page; ST.page = page;
-  for (const p of ['films', 'now', 'renders', 'effects', 'tutorials', 'settings', 'brand', 'styles', 'new', 'review', 'scripts', 'storyboard', 'blender']) $(`#page-${p}`).hidden = p !== page;
+  for (const p of ['films', 'now', 'renders', 'effects', 'tutorials', 'settings', 'brand', 'styles', 'new', 'review', 'scripts', 'storyboard', 'blender', 'blog', 'plan']) $(`#page-${p}`).hidden = p !== page;
   if (page !== 'effects' && page !== 'styles' && page !== 'new') closeEffect();
   $('#mainArea').classList.toggle('editor', page === 'review' || page === 'scripts' || page === 'storyboard');
   $$('.rail-btn[data-page]').forEach((b) => b.classList.toggle('on', b.dataset.page === page && (page !== 'review' || b.id === 'railFilm')));
@@ -78,9 +82,11 @@ async function show(page, job) {
     requestAnimationFrame(() => { fits(); app.layout(); });
   } else {
     if (was === 'review') app.leaveReview();
-    $('#tbLeft').className = 'tb-page'; $('#tbLeft').textContent = { films: 'Films', now: 'Now', renders: 'Renders', effects: 'Effects', tutorials: 'Tutorials', settings: 'Settings', brand: 'Brand', styles: 'Styles', new: 'New edit', scripts: 'Benefic Scripts', storyboard: 'Benefic Storyboard', blender: 'Benefic Blender' }[page];
+    $('#tbLeft').className = 'tb-page'; $('#tbLeft').textContent = { films: 'Films', now: 'Now', renders: 'Renders', effects: 'Effects', tutorials: 'Tutorials', settings: 'Settings', brand: 'Brand', styles: 'Styles', new: 'New edit', scripts: 'Benefic Scripts', storyboard: 'Benefic Storyboard', blender: 'Benefic Blender', blog: 'Benefic Blog', plan: 'Line plan' }[page];
     if (page === 'scripts' || page === 'storyboard') return appPage(page, job);
     if (page === 'blender') return blenderPage($('#page-blender'));
+    if (page === 'blog') return blogPage($('#page-blog'), job);
+    if (page === 'plan') return planPage($('#page-plan'), job || (() => { try { return localStorage.getItem('ms-last'); } catch { return null; } })());
     if (page === 'effects') return effectsPage($('#page-effects'));
     if (page === 'tutorials') return tutorialsPage($('#page-tutorials'), job);
     if (page === 'settings') return settingsPage($('#page-settings'));
@@ -113,13 +119,15 @@ const APP_INFO = {
   scripts: { name: 'Benefic Scripts', sub: 'Write and pick the scripts (RUBRIC Scripts)', href: '#/scripts' },
   storyboard: { name: 'Benefic Storyboard', sub: 'Boards and review (RUBRIC Storyboards)', href: '#/storyboard' },
   blender: { name: 'Benefic Blender', sub: 'Latest renders + what the boards need', href: '#/blender', local: true },
+  blog: { name: 'Benefic Blog', sub: 'Scripts turned into website posts', href: '#/blog', local: true },
 };
 const appFrames = {};   // page -> { src } so switching back keeps the app where it was
 async function appPage(page, sub) {
   const P = $(`#page-${page}`), info = APP_INFO[page];
   const wait = (msg, err) => { P.innerHTML = `<div class="app-wait">${icon(err ? 'warn' : 'spin').outerHTML}<div>${esc(msg)}</div>${err ? '<button id="appRetry">Try again</button>' : ''}</div>`; if (err) $('#appRetry').onclick = () => appPage(page, sub); };
   let st = null;
-  try { st = (await api('GET', '/api/apps')).apps.find((a) => a.id === page); } catch (e) { return wait(`Could not ask the Studio: ${e.message}`, true); }
+  try { st = (await api('GET', '/api/apps')).apps?.find((a) => a.id === page); } catch (e) { return wait(`Could not ask the Studio: ${e.message}`, true); }
+  if (!st) return wait(`The Studio does not know the app "${page}" (settings.json "apps")`, true);   // BE1 low: was a TypeError
   if (!st.up) {
     if (!st.installed) return wait(`${info.name} is not installed where settings.json says (${st.url}).`, true);
     wait(`Starting ${info.name}…`);
@@ -134,7 +142,7 @@ async function appPage(page, sub) {
   appFrames[page] = src;
 }
 function appMenu(anchor) {
-  const cur = ['scripts', 'storyboard', 'blender'].includes(ST.page) ? ST.page : 'editor';
+  const cur = ['scripts', 'storyboard', 'blender', 'blog'].includes(ST.page) ? ST.page : 'editor';
   popover(anchor, async (p) => {
     p.innerHTML = Object.entries(APP_INFO).map(([id, a]) => `<a href="${a.href}" data-app="${id}" class="${id === cur ? 'on' : ''}"><div><b>${esc(a.name)}</b><small>${esc(a.sub)}</small></div>${id === 'editor' || a.local ? '' : `<i class="dot" data-dot="${id}" title="checking…"></i>`}</a>`).join('');
     p.querySelectorAll('a').forEach((a) => (a.onclick = () => p.remove()));
@@ -143,6 +151,18 @@ function appMenu(anchor) {
 }
 
 // ---------- pages ----------
+/** BE1 low: the Films / Now / Renders pages were rebuilt every 2 s under the user (a click or a typed search was lost). The same
+ *  HTML = nothing to do; while a field there is being typed in or the pointer is pressed on the page, it waits for the next tick. */
+let pointerDown = false, tick = false;
+document.addEventListener('pointerdown', () => { pointerDown = true; }, true);
+document.addEventListener('pointerup', () => { pointerDown = false; }, true);
+function putPage(P, html) {
+  if (!tick) { P.innerHTML = html; P._html = html; return true; }   // a render the user asked for (typed, clicked) always goes
+  if (P._html === html) return false;
+  const a = document.activeElement;
+  if (P._html != null && ((a && P.contains(a) && a.matches('input, textarea, select')) || (pointerDown && P.matches(':hover')))) return false;
+  P.innerHTML = html; P._html = html; return true;
+}
 function render() { if (ST.page === 'films') films(); else if (ST.page === 'now') now(); else if (ST.page === 'renders') renders(); }
 
 function films() {
@@ -156,14 +176,14 @@ function films() {
   };
   const parents = new Set(ALL.map((j) => j.job)), inTrial = (j) => j.trial?.of && parents.has(j.trial.of);   // M40: a trial version shows inside its parent's card
   const list = (ST.filter === 'posted' ? POSTED : J).filter((j) => !inTrial(j)).filter(want).sort((a, b) => (ST.sort === 'name' ? a.job.localeCompare(b.job) : ST.filter === 'posted' ? String(b.posted.at).localeCompare(String(a.posted.at)) : String(b.updated).localeCompare(String(a.updated))));
-  P.innerHTML = `<div class="page-head"><div><h1>Films</h1><div class="sub">${J.length} video${J.length === 1 ? '' : 's'} in progress${POSTED.length ? ` · ${POSTED.length} posted` : ''} · ${open} open note${open === 1 ? '' : 's'} · ${run ? `${run} rendering` : 'nothing rendering'}</div></div><div class="spacer"></div>
+  if (!putPage(P, `<div class="page-head"><div><h1>Films</h1><div class="sub">${J.length} video${J.length === 1 ? '' : 's'} in progress${POSTED.length ? ` · ${POSTED.length} posted` : ''} · ${open} open note${open === 1 ? '' : 's'} · ${run ? `${run} rendering` : 'nothing rendering'}</div></div><div class="spacer"></div>
       <label class="search">${icon('search').outerHTML}<input type="search" id="fq" placeholder="Search videos" value="${esc(ST.q)}"></label><button id="fRe" data-icon="refresh">Rescan</button></div>
     <div class="tiles"><div class="tile"><span class="v">${J.length}</span><span class="k">videos</span></div><div class="tile"><span class="v">${J.filter((j) => statusOf(j).cls === 'wait').length}</span><span class="k">need you</span></div><div class="tile"><span class="v">${open}</span><span class="k">open notes</span></div><div class="tile"><span class="v">${run}</span><span class="k">rendering</span></div><div class="tile"><span class="v">${exp}</span><span class="k">exports</span></div><div class="tile"><span class="v">${POSTED.length}</span><span class="k">posted</span></div></div>
     <h2>${ST.filter === 'posted' ? 'Posted' : 'Working on'}</h2>
     <div class="filters"><select id="fFilter"><option value="all">All videos</option><option value="you">Needs you</option><option value="claude">Claude's turn</option><option value="render">Rendering / ready to run</option><option value="done">Finished</option><option value="posted">Posted (${POSTED.length})</option></select>
       <label class="small muted"><input type="checkbox" id="fTests" ${ST.tests ? 'checked' : ''}> show test jobs (_name)</label><span class="spacer"></span>
       <select id="fSort"><option value="updated">Recently updated</option><option value="name">Name</option></select></div>
-    ${list.length ? `<div class="grid">${list.map(card).join('')}</div>` : `<div class="empty">${ST.filter === 'posted' ? 'Nothing marked posted yet. Use “Mark posted” on a finished video.' : J.length ? 'No video matches.' : 'No videos yet. Drop footage into inbox/&lt;job&gt;/ and tell Claude "edit &lt;job&gt;".'}</div>`}`;
+    ${list.length ? `<div class="grid">${list.map(card).join('')}</div>` : `<div class="empty">${ST.filter === 'posted' ? 'Nothing marked posted yet. Use “Mark posted” on a finished video.' : J.length ? 'No video matches.' : 'No videos yet. Drop footage into inbox/&lt;job&gt;/ and tell Claude "edit &lt;job&gt;".'}</div>`}`)) return;
   decorate(P);
   $('#fFilter').value = ST.filter; $('#fSort').value = ST.sort;
   $('#fFilter').onchange = (e) => { ST.filter = e.target.value; saveFilters(); films(); };
@@ -209,12 +229,12 @@ function now() {
   const working = S.filter(([j, s]) => s.cls === 'work' || j.listening), waiting = S.filter(([j, s]) => s.cls === 'wait' && !working.some(([k]) => k === j)), claude = S.filter(([j, s]) => s.cls === 'claude' && !working.some(([k]) => k === j));
   const fin = S.filter(([, s]) => s.cls === 'ok').slice(0, 6);
   const sec = (title, arr, empty) => `<h2>${title} · ${arr.length}</h2>${arr.length ? `<div class="now-grid">${arr.map(([j, s]) => nowCard(j, s)).join('')}</div>` : `<div class="empty">${empty}</div>`}`;
-  P.innerHTML = `<div class="page-head"><div><h1>Now</h1><div class="sub">Several videos can be in progress at once: each card is one.</div></div></div>
+  if (!putPage(P, `<div class="page-head"><div><h1>Now</h1><div class="sub">Several videos can be in progress at once: each card is one.</div></div></div>
     ${sec('Working', working, 'Nothing rendering and Claude is not listening on any video.')}
     ${sec('Waiting for you', waiting, 'Nothing waits for you.')}
     ${sec("Claude's turn", claude, 'No judgement step is waiting for Claude.')}
     <h2>Renders</h2>${queueBox(ST.queue.filter((x) => x.state === 'running' || x.state === 'queued'), 'No render running.')}
-    ${fin.length ? sec('Finished recently', fin, '') : ''}`;
+    ${fin.length ? sec('Finished recently', fin, '') : ''}`)) return;
   decorate(P); wireQueue(P);
   $$('.now-card', P).forEach((c) => (c.onclick = () => { location.hash = `#/review/${encodeURIComponent(c.dataset.job)}`; }));
 }
@@ -237,14 +257,14 @@ async function renders() {
   const P = $('#page-renders'), live = ST.queue.filter((x) => x.state === 'running' || x.state === 'queued'), hist = ST.queue.filter((x) => !(x.state === 'running' || x.state === 'queued')).reverse().slice(0, 40);
   let slots = { gpu: 1, render: 2 }; try { const r = await api('GET', '/api/queue'); slots = { gpu: 1, render: 2, ...(r.slotsCfg || {}) }; ST.locks = r.locks || ST.locks; } catch {}
   const held = ST.locks.filter((x) => !x.stale);
-  P.innerHTML = `<div class="page-head"><div><h1>Renders</h1><div class="sub">One queue for every video. The command line takes the same machine slots, so two videos at once never fight over the GPU.</div></div></div>
+  if (!putPage(P, `<div class="page-head"><div><h1>Renders</h1><div class="sub">One queue for every video. The command line takes the same machine slots, so two videos at once never fight over the GPU.</div></div></div>
     <div class="tiles big"><div class="tile"><span class="k">rendering</span><span class="v">${live.filter((x) => x.state === 'running').length}</span></div><div class="tile"><span class="k">queued</span><span class="v">${live.filter((x) => x.state === 'queued').length}</span></div>
       <div class="tile"><span class="k">Studio renders side by side</span><span class="v"><select id="parSel">${[1, 2, 3, 4].map((n) => `<option ${n === ST.parallel ? 'selected' : ''}>${n}</option>`).join('')}</select></span></div>
       <div class="tile"><span class="k">machine slots held (GPU · render)</span><span class="v">${held.filter((x) => x.name === 'gpu').length} · ${held.filter((x) => x.name === 'render').length}</span></div></div>
     <h2>Now</h2>${queueBox(live, 'Nothing rendering. Renders start from the Studio (Apply &amp; render, a saved grade or mix) or from the command line.')}
     <h2>Machine slots</h2><div class="panel">${held.length ? `<table class="t"><tr><th>slot</th><th>video</th><th>doing</th><th>since</th><th>pid</th></tr>${held.map((x) => `<tr><td class="mono">${x.name}#${x.slot}</td><td>${esc(x.job || '?')}</td><td>${esc(x.what)}</td><td class="mono">${String(x.since).slice(11, 19)}</td><td class="mono">${x.pid}</td></tr>`).join('')}</table>` : '<span class="dim">Nothing holds the GPU or a render slot.</span>'}
       <div class="dim small" style="margin-top:8px">Slots: GPU ${slots.gpu} · render ${slots.render} (change: <span class="mono">benefic locks --slots gpu=1,render=2</span>; an 8 GB card holds one model at a time).</div></div>
-    <h2>History</h2>${queueBox(hist, 'No renders yet.')}`;
+    <h2>History</h2>${queueBox(hist, 'No renders yet.')}`)) return;
   decorate(P); wireQueue(P);
   $('#parSel').onchange = async (e) => { try { await api('POST', '/api/settings', { parallel: Number(e.target.value) }); toast(`Up to ${e.target.value} render(s) at once.`); } catch (er) { toast(er.message, null, { err: true }); } };
 }
@@ -329,16 +349,26 @@ addEventListener('hashchange', route);
 app.init({ claudeState, onBundle: (B) => { if (ST.page === 'review') { topFilm(ST.job); if ($('#drawer').classList.contains('open')) drawDrawer(); } }, fits });
 
 // one stream for every page: queue / render / notes / version of any job keep the badges and pages current
-let down = null;
-function stream() {
-  const es = new EventSource('/api/events');
+let down = null, ES = null, focusJob = null; const jobSubs = new Set();
+// 2026-12-13: ONE stream per page (the review page used to open a second one). Chrome allows 6 connections per host across
+// all tabs; two streams a tab plus the video proxies starved the media requests, so videos never loaded and play broke.
+function stream(focus = focusJob) {
+  if (ES && focus === focusJob && ES.readyState !== 2) return ES;
+  focusJob = focus; if (ES) ES.close();
+  const es = ES = new EventSource('/api/events' + (focus ? `?focus=${encodeURIComponent(focus)}` : ''));
+  for (const t of ['version', 'notes', 'listening', 'render', 'ask']) es.addEventListener(t, (e) => { for (const s of jobSubs) s(t, e); });
   es.addEventListener('queue', (e) => { const d = JSON.parse(e.data); ST.queue = d.items; ST.parallel = d.parallel || ST.parallel; badges(); soon(600); });
   for (const t of ['version', 'notes', 'listening']) es.addEventListener(t, () => soon(800));
   es.onopen = () => { if (down) { clearTimeout(down); down = null; } $$('.downbar').forEach((x) => x.remove()); };
   es.onerror = () => { if (!down) down = setTimeout(() => { if (!$('.downbar')) document.body.insertAdjacentHTML('beforeend', '<div class="downbar">The Studio server is not answering. Start it again: benefic studio</div>'); }, 4000); };
 }
 stream();
+window.__studioEvents = { open(job, on) {
+  stream(job);
+  const f = (t, e) => { let d = {}; try { d = JSON.parse(e.data) || {}; } catch {} if (!d.job || d.job === job) on(t, e); };
+  jobSubs.add(f); return { close() { jobSubs.delete(f); } };
+} };
 $('#railLogo').addEventListener('click', (e) => { e.preventDefault(); appMenu(e.currentTarget); });   // the turtle: Editor / Scripts / Storyboard
 refresh().then(() => { if (!location.hash || location.hash === '#/' ) { /* stay on Films */ } route(); });
-setInterval(() => { if (ST.page === 'renders' || ST.page === 'now') render(); }, 2000);
+setInterval(() => { if (ST.page === 'renders' || ST.page === 'now') { tick = true; try { render(); } finally { tick = false; } } }, 2000);
 window.__shell = { ST, route, refresh, drawer, statusOf, fits };

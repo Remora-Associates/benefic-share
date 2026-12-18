@@ -1,0 +1,992 @@
+{
+  "style": "bhairoo",
+  "note": "Layout and text-layer types (01-05, 25-29) are overlays: examples are representative, stills can also show a panel style. Catalogue \"Talking-head close\" appears in both Layouts and Endings; one entry (05).",
+  "types": [
+    {
+      "id": "01",
+      "name": "Split teardown",
+      "examples": [
+        {
+          "ref": "ref-3",
+          "n": 1
+        },
+        {
+          "ref": "ref-3",
+          "n": 4
+        },
+        {
+          "ref": "ref-3",
+          "n": 10
+        },
+        {
+          "ref": "ref-4",
+          "n": 5
+        }
+      ],
+      "hero": {
+        "ref": "ref-3",
+        "n": 1
+      },
+      "design": [
+        "Top 56 % is the work on flat charcoal (#262626-#2a2a2a)",
+        "Bottom 44 % is the uncut talking head, hard seam, no border",
+        "One white caption line sits just under the seam"
+      ],
+      "animations": [
+        "The panel is the only thing that moves; the head is one take",
+        "Something changes in the panel every 0.5-2 s"
+      ],
+      "where": "when he is walking through an email or pop-up while talking",
+      "why": "the viewer gets pace from the panel while the face keeps trust",
+      "timing": "whole reel; seam y ~1075",
+      "kit": "teardown: the default (design.json \"split\": top 0.56). Overlay type: examples are representative, a still also shows its panel style."
+    },
+    {
+      "id": "02",
+      "name": "Card stage",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 1
+        },
+        {
+          "ref": "ref-1",
+          "n": 6
+        },
+        {
+          "ref": "ref-1",
+          "n": 9
+        }
+      ],
+      "hero": {
+        "ref": "ref-1",
+        "n": 1
+      },
+      "design": [
+        "50/50 split; one tall rounded email card with a shadow",
+        "Dark maroon curtain behind the card, fairy-lit head below"
+      ],
+      "animations": [
+        "Card content is rebuilt in place (image, headline, button swaps)",
+        "Card edges stay put while sections change"
+      ],
+      "where": "in the welcome-email button reel (R1)",
+      "why": "the viewer reads one clean email as a single object being edited",
+      "timing": "whole reel",
+      "kit": "teardown: partial. shots[].frame: \"card\", radius; split 0.50 set in that job gfx.json / design; curtain ground is not built for the panel"
+    },
+    {
+      "id": "03",
+      "name": "Mockup row",
+      "examples": [
+        {
+          "ref": "ref-2",
+          "n": 1
+        },
+        {
+          "ref": "ref-2",
+          "n": 3
+        },
+        {
+          "ref": "ref-2",
+          "n": 4
+        }
+      ],
+      "hero": {
+        "ref": "ref-2",
+        "n": 1
+      },
+      "design": [
+        "40/60 split with a coral title bar on top",
+        "Phone mockup left, desktop pop-up right, side by side",
+        "Content swaps inside both at once"
+      ],
+      "animations": [
+        "Pop-up on the desktop changes (image removed, step moved, buttons added)",
+        "Phone mirrors the same change"
+      ],
+      "where": "when he explains pop-up changes that apply to mobile and desktop",
+      "why": "the viewer sees both devices change together",
+      "timing": "whole reel (R2)",
+      "kit": "teardown: partial. One shot can be a pre-made phone + desktop image; the side-by-side pair is not built as two live mockups"
+    },
+    {
+      "id": "04",
+      "name": "Full-frame opener",
+      "examples": [
+        {
+          "ref": "ref-4",
+          "n": 1
+        }
+      ],
+      "hero": {
+        "ref": "ref-4",
+        "n": 1
+      },
+      "design": [
+        "Head fills the whole 9:16 frame, no panel",
+        "Caption sits mid-chest (\"So this eight-figure brand\")",
+        "Teal hoodie, warm practical-lit room"
+      ],
+      "animations": [
+        "Head holds still 0-2.5 s",
+        "Panel then pushes up from the bottom (about 10 f, see Push-up)"
+      ],
+      "where": "when he names the brand he is redesigning before showing it",
+      "why": "the viewer meets the person first, then the work",
+      "timing": "0-2.5 s (0-80 f)",
+      "kit": "teardown: partial. Start the split beat ~2.5 s in, first shot enter: \"push\""
+    },
+    {
+      "id": "05",
+      "name": "Talking-head close",
+      "examples": [
+        {
+          "ref": "ref-2",
+          "n": 8
+        },
+        {
+          "ref": "ref-2",
+          "n": 9
+        }
+      ],
+      "hero": {
+        "ref": "ref-2",
+        "n": 8
+      },
+      "design": [
+        "Panel is gone; tighter full-frame head",
+        "Hands in shot, one caption line up top (\"I feel like AI there,\")",
+        "He points at the lens"
+      ],
+      "animations": [
+        "The panel dissolves away before the end",
+        "Head takes a slight punch-in"
+      ],
+      "where": "when he ends the R2 reel with a spoken opinion instead of before/after",
+      "why": "the viewer gets a personal sign-off",
+      "timing": "last ~3 s",
+      "kit": "teardown: partial. End the split beat early; benefic moves for the punch-in"
+    },
+    {
+      "id": "06",
+      "name": "Email builder",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 6
+        },
+        {
+          "ref": "ref-4",
+          "n": 13
+        }
+      ],
+      "hero": {
+        "ref": "ref-1",
+        "n": 6
+      },
+      "design": [
+        "A full email assembled section by section",
+        "Product block, images and button visible mid-build",
+        "Cursor tags (Images, Strategy) near the new pieces"
+      ],
+      "animations": [
+        "Headlines type in, buttons stack in, images slide from the edge",
+        "Shots swap per section while he names each one"
+      ],
+      "where": "when he rebuilds the email while saying what each part should do",
+      "why": "the viewer sees the redesign happen live",
+      "timing": "a build runs ~10-15 s of the reel",
+      "kit": "teardown: type + paste (staggered at, from) + cursor, with shots swapping per section"
+    },
+    {
+      "id": "07",
+      "name": "Section drag",
+      "examples": [
+        {
+          "ref": "ref-3",
+          "n": 2
+        },
+        {
+          "ref": "ref-3",
+          "n": 3
+        }
+      ],
+      "hero": {
+        "ref": "ref-3",
+        "n": 3
+      },
+      "design": [
+        "One section (comparison table) selected with a blue outline",
+        "Email reflowing around the lifted section",
+        "Text and Strategy cursors beside it"
+      ],
+      "animations": [
+        "Section lifts (slight scale + shadow) and drags up toward the hero",
+        "Camera follows it (f160-179, about 0.6 s)"
+      ],
+      "where": "when he says \"move the comparison table up into the hero\"",
+      "why": "the viewer sees the layout decision, not just hears it",
+      "timing": "f160-179 (~0.6 s), ease-out",
+      "kit": "teardown: a sections / cuts shot + op move (after), camera follow"
+    },
+    {
+      "id": "08",
+      "name": "Squash away",
+      "examples": [
+        {
+          "ref": "ref-3",
+          "n": 4
+        }
+      ],
+      "hero": {
+        "ref": "ref-3",
+        "n": 4
+      },
+      "design": [
+        "Only the kept comparison table remains, full width",
+        "Everything else gone from the panel",
+        "Pink/white table on charcoal"
+      ],
+      "animations": [
+        "Gaps open between every section (0.22 s spread)",
+        "All but one squash flat to thin lines and vanish (0.3 s), kept section grows to full width (f250-290)"
+      ],
+      "where": "when he says \"remove anything else that is distracting\"",
+      "why": "the viewer sees focus created by deleting noise",
+      "timing": "~1.3 s total (f250-290)",
+      "kit": "teardown: op remove keep: [...] (spread 0.22 s, squash 0.3 s) + camera w: \"width\", follow"
+    },
+    {
+      "id": "09",
+      "name": "Row delete",
+      "examples": [],
+      "hero": null,
+      "design": [
+        "Not caught in the 4 reels' scene stills (fast; f299-327 in R3, about 1 s)",
+        "Red outline on a table row",
+        "Rows below close up"
+      ],
+      "animations": [
+        "A red outline lands on a row (f299-327)",
+        "Row fades out, rows below close up, next row"
+      ],
+      "where": "when he removes rows of a comparison table one by one",
+      "why": "the viewer sees each cut item go",
+      "timing": "~0.9 s (f299-327)",
+      "kit": "teardown: rows as sections + select tone: \"red\" sec + op remove style: \"fade\". No example still: cut happens between scene stills."
+    },
+    {
+      "id": "10",
+      "name": "Piece-by-piece build",
+      "examples": [
+        {
+          "ref": "ref-3",
+          "n": 5
+        },
+        {
+          "ref": "ref-3",
+          "n": 6
+        },
+        {
+          "ref": "ref-3",
+          "n": 12
+        },
+        {
+          "ref": "ref-3",
+          "n": 14
+        },
+        {
+          "ref": "ref-3",
+          "n": 16
+        },
+        {
+          "ref": "ref-3",
+          "n": 18
+        },
+        {
+          "ref": "ref-4",
+          "n": 12
+        }
+      ],
+      "hero": {
+        "ref": "ref-3",
+        "n": 6
+      },
+      "design": [
+        "A new layout mostly empty at first (pink panel, grey block)",
+        "Pieces present one at a time: headline, logo, photos, sticker",
+        "Green Images cursor next to the newest piece"
+      ],
+      "animations": [
+        "Pieces fade in one by one, flat (no slide)",
+        "Cursor moves to each new piece as he names it (R3 f346-414, ~2.3 s)"
+      ],
+      "where": "when he builds the new hero / footer from scratch",
+      "why": "the viewer follows the new design growing",
+      "timing": "f346-414 (~2.3 s)",
+      "kit": "teardown: a shot + paste pieces enter: \"fade\" (flat) + cursor path"
+    },
+    {
+      "id": "11",
+      "name": "Scroll tour",
+      "examples": [
+        {
+          "ref": "ref-3",
+          "n": 1
+        },
+        {
+          "ref": "ref-3",
+          "n": 7
+        },
+        {
+          "ref": "ref-3",
+          "n": 10
+        },
+        {
+          "ref": "ref-3",
+          "n": 15
+        },
+        {
+          "ref": "ref-3",
+          "n": 17
+        },
+        {
+          "ref": "ref-1",
+          "n": 5
+        }
+      ],
+      "hero": {
+        "ref": "ref-3",
+        "n": 10
+      },
+      "design": [
+        "A long email as a thin strip or zoomed to the section being discussed",
+        "Section fills the panel width when zoomed",
+        "Cursor tags (Text, Strategy, Images) around the edges"
+      ],
+      "animations": [
+        "Email scrolls up",
+        "Zooms in until the section fills the width, then pulls back to the thin strip",
+        "15-25 f per move"
+      ],
+      "where": "when he moves section to section down the email",
+      "why": "the viewer keeps the place in the whole email while reading detail",
+      "timing": "15-25 f, softInOut",
+      "kit": "teardown: camera w: \"fit\" <-> w: \"width\", y per section, 15-25 f, softInOut"
+    },
+    {
+      "id": "12",
+      "name": "Spotlight",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 4
+        },
+        {
+          "ref": "ref-3",
+          "n": 9
+        },
+        {
+          "ref": "ref-3",
+          "n": 11
+        }
+      ],
+      "hero": {
+        "ref": "ref-1",
+        "n": 4
+      },
+      "design": [
+        "Everything dimmed to grey except the one element he names",
+        "Button stays bright (3D \"GRAB MY 10% OFF\")",
+        "Cursor tag parked near it"
+      ],
+      "animations": [
+        "Grey dim fades in about 10 f",
+        "Holds 1-1.5 s then lifts"
+      ],
+      "where": "when he says \"attention goes here\"",
+      "why": "the viewer looks where he points",
+      "timing": "10 f fade, hold 1-1.5 s",
+      "kit": "teardown: spotlight rect, at / out (10 f fade)"
+    },
+    {
+      "id": "13",
+      "name": "Selection box",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 7
+        },
+        {
+          "ref": "ref-1",
+          "n": 9
+        }
+      ],
+      "hero": {
+        "ref": "ref-1",
+        "n": 9
+      },
+      "design": [
+        "Thin blue outline with corner handles",
+        "Box on an empty footer area or the bottom of the email",
+        "Tag chip (Strategy) at the corner"
+      ],
+      "animations": [
+        "Outline snaps in (about 5 f)",
+        "Handles drag to size it while he says what goes there"
+      ],
+      "where": "when he says \"add a custom footer\" or \"across the entire email\"",
+      "why": "the viewer sees which part he is changing",
+      "timing": "5 f in",
+      "kit": "teardown: select rect (5 f in)"
+    },
+    {
+      "id": "14",
+      "name": "Multiplayer cursors",
+      "examples": [
+        {
+          "ref": "ref-3",
+          "n": 8
+        },
+        {
+          "ref": "ref-4",
+          "n": 4
+        }
+      ],
+      "hero": {
+        "ref": "ref-3",
+        "n": 8
+      },
+      "design": [
+        "Arrow cursors with coloured role tags",
+        "Text = orange, Strategy = blue, Images/Designer = green",
+        "Cursors sit at edges of the design"
+      ],
+      "animations": [
+        "Cursors drift to whatever he names, arriving on the word",
+        "Idle ones keep a slow drift"
+      ],
+      "where": "in all four reels, always on",
+      "why": "the viewer feels a team working on the design",
+      "timing": "arrive on the word",
+      "kit": "teardown: cursor label, tone, path (arrive on the word)"
+    },
+    {
+      "id": "15",
+      "name": "Type-in headline",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 3
+        },
+        {
+          "ref": "ref-4",
+          "n": 8
+        },
+        {
+          "ref": "ref-4",
+          "n": 13
+        }
+      ],
+      "hero": {
+        "ref": "ref-4",
+        "n": 8
+      },
+      "design": [
+        "Big new headline over the old copy",
+        "Caret visible at the end of the text",
+        "Yellow-on-black or large black-on-white type"
+      ],
+      "animations": [
+        "Letters type in left to right with a caret",
+        "Covers the old copy with a matching background"
+      ],
+      "where": "when he rewrites the headline (\"YOU'VE GOT A MYSTERY DISCOUNT\")",
+      "why": "the viewer reads the new copy as it appears",
+      "timing": "~0.1 s per word",
+      "kit": "teardown: type text, rect, size, bg (covers the old copy)"
+    },
+    {
+      "id": "16",
+      "name": "Button stack",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 10
+        },
+        {
+          "ref": "ref-3",
+          "n": 19
+        },
+        {
+          "ref": "ref-4",
+          "n": 9
+        }
+      ],
+      "hero": {
+        "ref": "ref-4",
+        "n": 9
+      },
+      "design": [
+        "Several buttons one under another",
+        "Pop-up: yellow pill buttons on black (POOL TABLE, ARCADE, BAR, SAUNA)",
+        "Email footer: 3 pill buttons (shop, apparel, story)"
+      ],
+      "animations": [
+        "Buttons drop in from the bottom ~4 f apart",
+        "Each lands soft, no overshoot"
+      ],
+      "where": "when he lists answer options or footer links",
+      "why": "the viewer sees choices pile up",
+      "timing": "4 f apart",
+      "kit": "teardown: several paste with from: \"bottom\", at 0.13 s apart"
+    },
+    {
+      "id": "17",
+      "name": "Circle flip",
+      "examples": [
+        {
+          "ref": "ref-4",
+          "n": 6
+        },
+        {
+          "ref": "ref-4",
+          "n": 7
+        }
+      ],
+      "hero": {
+        "ref": "ref-4",
+        "n": 6
+      },
+      "design": [
+        "Dark version of the pop-up taking over",
+        "Yellow curve at the top edge, the circle edge",
+        "Cursor on the button that triggered it"
+      ],
+      "animations": [
+        "Circle grows from the button and floods the design",
+        "New dark design is revealed inside it"
+      ],
+      "where": "when he moves from the scratch card to the next question",
+      "why": "the viewer gets a clean change of step",
+      "timing": "about 10-15 f",
+      "kit": "teardown: next shot enter: \"circle\", from: [x, y] of the button"
+    },
+    {
+      "id": "18",
+      "name": "Crossfade swap",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 2
+        },
+        {
+          "ref": "ref-2",
+          "n": 2
+        },
+        {
+          "ref": "ref-2",
+          "n": 3
+        },
+        {
+          "ref": "ref-2",
+          "n": 4
+        },
+        {
+          "ref": "ref-2",
+          "n": 6
+        },
+        {
+          "ref": "ref-4",
+          "n": 5
+        },
+        {
+          "ref": "ref-4",
+          "n": 14
+        }
+      ],
+      "hero": {
+        "ref": "ref-2",
+        "n": 3
+      },
+      "design": [
+        "Same layout, one thing changed (image gone, copy changed, new step)",
+        "Pop-up on desktop plus phone in R2",
+        "Coral title bar stays fixed on top"
+      ],
+      "animations": [
+        "Design fades to its next version in 4-9 f",
+        "No movement, no slide"
+      ],
+      "where": "when he describes a copy change or an element removed (\"remove the image\")",
+      "why": "the viewer sees the before/after of one edit",
+      "timing": "4-9 f; dur 0.15-0.3 s",
+      "kit": "teardown: next shot enter: \"fade\", dur: 0.15-0.3"
+    },
+    {
+      "id": "19",
+      "name": "Paste-in",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 1
+        },
+        {
+          "ref": "ref-1",
+          "n": 8
+        }
+      ],
+      "hero": {
+        "ref": "ref-1",
+        "n": 8
+      },
+      "design": [
+        "New element (small image, calendar, coupon) landing at the panel edge",
+        "Calendar widget with Strategy tag",
+        "Rest of the email unchanged"
+      ],
+      "animations": [
+        "Slides in from the right and settles (10 f, softLand)",
+        "Cursor follows it"
+      ],
+      "where": "when he adds a widget (\"cutoff date\", a new image)",
+      "why": "the viewer sees something new being added to the email",
+      "timing": "10 f, softLand",
+      "kit": "teardown: paste enter: \"slide\", from: \"right\" (10 f, softLand)"
+    },
+    {
+      "id": "20",
+      "name": "Fly-in screenshot",
+      "examples": [],
+      "hero": null,
+      "design": [
+        "First screenshot lands in the panel",
+        "Motion blurred in flight",
+        "Not separate in these stills (R4 first panel is caught mid push-up at 2.7 s)"
+      ],
+      "animations": [
+        "Flies in from the top left (5 f)",
+        "Settles"
+      ],
+      "where": "first screenshot of R4",
+      "why": "the viewer gets a fast \"here is the page\" hit",
+      "timing": "5 f",
+      "kit": "teardown: first shot enter: \"fly\". No example still: frame is blurred mid-move and not captured."
+    },
+    {
+      "id": "21",
+      "name": "Push-up",
+      "examples": [
+        {
+          "ref": "ref-4",
+          "n": 2
+        }
+      ],
+      "hero": {
+        "ref": "ref-4",
+        "n": 2
+      },
+      "design": [
+        "Site screenshot and pop-up thumbnails rising from the bottom",
+        "Head still partly full-frame below",
+        "Dark charcoal panel taking shape"
+      ],
+      "animations": [
+        "The next screen rises from the bottom into the panel (about 10 f)",
+        "Head shrinks to the lower half"
+      ],
+      "where": "when he says \"so let's redesign\"",
+      "why": "the viewer sees the work arrive",
+      "timing": "about 10 f",
+      "kit": "teardown: shot enter: \"push\""
+    },
+    {
+      "id": "22",
+      "name": "Flow chart",
+      "examples": [
+        {
+          "ref": "ref-4",
+          "n": 10
+        },
+        {
+          "ref": "ref-4",
+          "n": 11
+        }
+      ],
+      "hero": {
+        "ref": "ref-4",
+        "n": 11
+      },
+      "design": [
+        "Buttons on the left, white email cards on the right",
+        "Lines connecting each answer to a \"Welcome\" email",
+        "Strategy and Images cursors by the cards"
+      ],
+      "animations": [
+        "A line draws out of each answer button",
+        "Welcome card pops in at the end of each line"
+      ],
+      "where": "when he says \"into these categories?\" and explains segmentation by answer",
+      "why": "the viewer sees the answer-to-email flow",
+      "timing": "one line per answer, ~0.3 s",
+      "kit": "GAP: not built yet"
+    },
+    {
+      "id": "23",
+      "name": "VS compare",
+      "examples": [
+        {
+          "ref": "ref-2",
+          "n": 7
+        }
+      ],
+      "hero": {
+        "ref": "ref-2",
+        "n": 7
+      },
+      "design": [
+        "Two phones side by side",
+        "\"VS\" badge between them",
+        "Labels under each (\"Flat discount\" / \"Mystery discount\")"
+      ],
+      "animations": [
+        "VS badge pops in with an overshoot",
+        "Labels fade in under each phone"
+      ],
+      "where": "when he says \"A/B test a flat discount\"",
+      "why": "the viewer sees the two variants head to head",
+      "timing": "badge pop ~8 f",
+      "kit": "GAP: not built yet (a pre-made image as a paste stands in)"
+    },
+    {
+      "id": "24",
+      "name": "Ribbon / confetti",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 11
+        }
+      ],
+      "hero": {
+        "ref": "ref-1",
+        "n": 11
+      },
+      "design": [
+        "Gift ribbon wrapped across the footer",
+        "Footer area with a cream bow",
+        "Rare, decorative"
+      ],
+      "animations": [
+        "Ribbon draws on",
+        "Confetti bursts in R4 (not in stills)"
+      ],
+      "where": "when he adds a gift touch to the footer",
+      "why": "the viewer gets a small reward moment",
+      "timing": "about 10 f",
+      "kit": "GAP: not built (rare; skip)"
+    },
+    {
+      "id": "25",
+      "name": "Seam captions",
+      "examples": [
+        {
+          "ref": "ref-3",
+          "n": 1
+        },
+        {
+          "ref": "ref-3",
+          "n": 3
+        },
+        {
+          "ref": "ref-2",
+          "n": 3
+        }
+      ],
+      "hero": {
+        "ref": "ref-3",
+        "n": 3
+      },
+      "design": [
+        "One white bold line of 2-5 words",
+        "Just under the seam, sentence case",
+        "No box, no highlight"
+      ],
+      "animations": [
+        "Hard swap per phrase (12-60 f, avg ~23 f)"
+      ],
+      "where": "all four reels, always on",
+      "why": "the viewer reads along without looking away from the face",
+      "timing": "12-60 f per phrase",
+      "kit": "teardown: design.json captions (seam: \"below\")"
+    },
+    {
+      "id": "26",
+      "name": "Claim box",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 1
+        },
+        {
+          "ref": "ref-1",
+          "n": 4
+        },
+        {
+          "ref": "ref-1",
+          "n": 9
+        }
+      ],
+      "hero": {
+        "ref": "ref-1",
+        "n": 1
+      },
+      "design": [
+        "Coral rounded boxes, one per line",
+        "White bold: \"Agencies charge thousands for this. / I'll do it in 28 seconds.\"",
+        "Sits over the head panel"
+      ],
+      "animations": [
+        "Static the whole body",
+        "Fades out ~4-5 f before the finale"
+      ],
+      "where": "in R1 (and R2 as Title bar)",
+      "why": "the viewer gets the promise on screen the whole time",
+      "timing": "whole body; fade 4-5 f",
+      "kit": "teardown: scene.claim { lines, out }"
+    },
+    {
+      "id": "27",
+      "name": "Title bar",
+      "examples": [
+        {
+          "ref": "ref-2",
+          "n": 1
+        },
+        {
+          "ref": "ref-2",
+          "n": 2
+        },
+        {
+          "ref": "ref-2",
+          "n": 3
+        },
+        {
+          "ref": "ref-2",
+          "n": 4
+        },
+        {
+          "ref": "ref-2",
+          "n": 5
+        },
+        {
+          "ref": "ref-2",
+          "n": 6
+        }
+      ],
+      "hero": {
+        "ref": "ref-2",
+        "n": 1
+      },
+      "design": [
+        "Same coral two-line boxes but at the top of the panel",
+        "\"The pop-up changes that took / a client from 3% to 20%\"",
+        "Above the mockup row"
+      ],
+      "animations": [
+        "Static the whole body"
+      ],
+      "where": "in R2, across the whole body",
+      "why": "the viewer knows the stakes at a glance",
+      "timing": "whole body",
+      "kit": "teardown: scene.claim with y: 0.1 (numbers shown must be said in that beat)"
+    },
+    {
+      "id": "28",
+      "name": "BEFORE / AFTER labels",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 13
+        },
+        {
+          "ref": "ref-3",
+          "n": 20
+        },
+        {
+          "ref": "ref-4",
+          "n": 3
+        }
+      ],
+      "hero": {
+        "ref": "ref-4",
+        "n": 3
+      },
+      "design": [
+        "BEFORE grey extended bold",
+        "AFTER green with glow (email) or yellow italic (pop-up)",
+        "Above the strips"
+      ],
+      "animations": [
+        "Labels fade in about 5 f; AFTER pops with a small overshoot"
+      ],
+      "where": "at the start (R4 stills 3) and at the finale",
+      "why": "the viewer knows which side is the old design",
+      "timing": "fade in 5 f",
+      "kit": "teardown-end afterTone: \"green\" | \"yellow\""
+    },
+    {
+      "id": "29",
+      "name": "Before / after finale",
+      "examples": [
+        {
+          "ref": "ref-1",
+          "n": 12
+        },
+        {
+          "ref": "ref-1",
+          "n": 13
+        },
+        {
+          "ref": "ref-3",
+          "n": 20
+        },
+        {
+          "ref": "ref-4",
+          "n": 17
+        }
+      ],
+      "hero": {
+        "ref": "ref-1",
+        "n": 13
+      },
+      "design": [
+        "Dark maroon curtain ground",
+        "BEFORE and AFTER strips side by side",
+        "Question caption under the pair"
+      ],
+      "animations": [
+        "Head fades out in about 5 f",
+        "Strips slide in from the sides, labels land (AFTER pops)",
+        "Holds 1.4-2 s, no end card"
+      ],
+      "where": "in all four reels, last 2.5-3.5 s",
+      "why": "the viewer sees the transformation in one frame",
+      "timing": "head out 5 f; hold ~2 s",
+      "kit": "teardown-end: its own beat, layout \"full\", capY ~0.83"
+    }
+  ],
+  "unassigned": [
+    {
+      "ref": "ref-4",
+      "n": 15,
+      "note": "Two pop-up steps side by side with a yellow arrow between (\"WHERE SHOULD WE SEND...\" -> \"WANT FREE DELIVERY TOO?\"): a step-to-step compare, not in the catalogue"
+    },
+    {
+      "ref": "ref-4",
+      "n": 16,
+      "note": "Same two-step arrow compare as ref-4 #15, panel only; candidate for a new type \"Step arrow\""
+    }
+  ],
+  "pulled": "2026-12-16T20:06:07.631Z"
+}

@@ -6,7 +6,7 @@ import fsp from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {
-  ROOT, FFMPEG, PATHS, BeneficError, log, run, runOk, exists, readJSON, writeJSON, writeFileAtomic, ensureDir, fmtTime,
+  ROOT, FFMPEG, PATHS, BeneficError, log, run, runOk, exists, readJSON, writeJSON, writeFileAtomic, ensureDir, fmtTime, whisperLang,
 } from './util.mjs';
 import { decodeMono } from './audio.mjs';
 import { timeMap } from './sync.mjs';
@@ -22,7 +22,7 @@ const VERBATIM_EN = 'Keep every filler word, repeat, false start and restart exa
 export async function whisperx(wav, out, { model, language, prompt, device, batch, verbatim }) {
   if (!exists(PY)) throw new BeneficError('WhisperX Python environment not found', 'Run the M2 setup: see engine/py/README.md, or set BENEFIC_PYTHON.');
   const args = [path.join(ROOT, 'engine', 'py', 'transcribe.py'), wav, out, '--model', model, '--device', device || 'auto', '--batch', String(batch || 8)];
-  if (language) args.push('--language', language);
+  if (whisperLang(language)) args.push('--language', whisperLang(language));   // BE1 #21: "eng" from ElevenLabs â†’ "en"
   if (prompt) args.push('--prompt', prompt);
   if (!verbatim) args.push('--no-verbatim');
   await ensureDir(PATHS.models);
@@ -61,9 +61,11 @@ async function assemblyai(wav, out, { language, vocab, verbatim }) {
   if (!cr.ok) throw new BeneficError(`AssemblyAI request failed (${cr.status}): ${await cr.text()}`, 'Check the key/plan.');
   const { id } = await cr.json();
   let t;
+  const MAX_MIN = 30, until = Date.now() + MAX_MIN * 60e3;   // BE1 low: the poll had no end (a stuck job hung forever)
   for (;;) {
     await new Promise((r) => setTimeout(r, 2000));
-    t = await (await fetch(`https://api.assemblyai.com/v2/transcript/${id}`, { headers: { authorization: key } })).json();
+    if (Date.now() > until) { await fsp.rm(mp3, { force: true }); throw new BeneficError(`AssemblyAI did not finish transcript ${id} in ${MAX_MIN} min`, 'Try again later or use --engine whisperx. Its result may still arrive in your AssemblyAI dashboard under that id: re-running uploads (and charges) again.'); }
+    t = await (await fetch(`https://api.assemblyai.com/v2/transcript/${id}`, { headers: { authorization: key }, signal: AbortSignal.timeout(30e3) })).json();
     if (t.status === 'completed') break;
     if (t.status === 'error') throw new BeneficError(`AssemblyAI error: ${t.error}`, 'Try again or use --engine whisperx.');
   }

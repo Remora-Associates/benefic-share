@@ -244,5 +244,14 @@
       "file": "Inter-Variable.ttf",
       "weight": "100 900"
     }
-  ]
+  ],
+  "boards": {
+    "_about": "M64 scene stills: the area measured for scene changes = title + graphics canvas, above the captions (y ~0.66) and the speaker panel.",
+    "crop": [
+      0,
+      0,
+      1,
+      0.63
+    ]
+  }
 }

@@ -43,6 +43,8 @@ Checked from the written files: loudness of both masters, same length, phone siz
 ## Social copy (the user's rule, 2026-12-02)
 Every export also writes `exports/<job>-<preset>-social.mp4` beside the master: the Instagram/TikTok upload copy (1080x1920 H.264 RF 22, the export's fps made constant, AAC 160k stereo, web optimized; checked in export-report.md). Tell the user both files. Older exports: `benefic social <job>`. Skip only when they say so (`--no-social`).
 
+**Post kit (B13, 2026-12-12):** beside every `-social.mp4` the export also writes `<job>-<preset>-post.md` (caption draft per platform, the suggested cover frame, the posting checklist from docs/POST-KIT.md, brain growth.md §1) and `<job>-<preset>-cover.jpg`. Read the caption draft before telling the user: fill nothing in yourself that is not in the script or transcript (hashtags and CTA stay placeholders unless the script has them). After posting, the user pastes the numbers: `benefic posted <job> --views N --hold3 % --ret50 % --shares N --saves N` proposes one rule change in review/rule-proposals.md; apply it only on their yes, through bake.
+
 ## Instagram safe zones (M42)
 Every 9:16 export checks what gets uploaded (the `-social.mp4`): `exports/<name>-social-safezone.jpg` shows the app's top bar (220 px), bottom caption + buttons (420 px) and right-hand buttons in red; a caption or on-picture graphic inside one is a FAIL in export-report.md (the export is NEEDS A LOOK). Look at the sheet for text inside full-frame cards and B-roll (not measured). On its own: `benefic safezone <job> [--file …]`. QA runs the same box check.
 

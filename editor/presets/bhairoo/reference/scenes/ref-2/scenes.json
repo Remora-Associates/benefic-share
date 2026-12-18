@@ -1,0 +1,88 @@
+{
+  "style": "bhairoo",
+  "ref": "ref-2",
+  "src": "presets/bhairoo/reference/ref-2.mp4",
+  "duration": 22.41,
+  "fps": 30,
+  "crop": [
+    0,
+    0,
+    1,
+    0.555
+  ],
+  "key": "3064695-1797449793802-{\"crop\":[0,0,1,0.555],\"hold\":0.4,\"diff\":7,\"stable\":2.2,\"every\":2.5,\"minGap\":0.5,\"_about\":\"M64 scene stills: the area measured for scene changes = the top panel (56 %), above the seam captions.\"}",
+  "scenes": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "t": 0.2,
+      "word": null,
+      "why": "first",
+      "diff": 0
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "t": 1.833,
+      "word": null,
+      "why": "new look",
+      "diff": 25.7
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "t": 4,
+      "word": null,
+      "why": "new look",
+      "diff": 28.7
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "t": 8.7,
+      "word": null,
+      "why": "new look",
+      "diff": 7
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "t": 13.8,
+      "word": null,
+      "why": "new look",
+      "diff": 8.4
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "t": 16.4,
+      "word": null,
+      "why": "new look",
+      "diff": 7
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "t": 18.167,
+      "word": null,
+      "why": "new look",
+      "diff": 53.3
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "t": 20.667,
+      "word": null,
+      "why": "moving",
+      "diff": 74.3
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "t": 21.267,
+      "word": null,
+      "why": "new look",
+      "diff": 12.7
+    }
+  ]
+}

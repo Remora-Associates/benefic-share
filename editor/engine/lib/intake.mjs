@@ -58,17 +58,25 @@ async function scanInbox(dir) {
   return { found, skipped, sidecars };
 }
 
-function assignIds(files) {
+/** Ids are R01-name, A01-nameâ€¦ by sort order. BE1 #19: a file the last intake already had keeps its id (a plan refers to
+ *  clips by id), and a file added later gets the next free number, so adding a file never renumbers the others. */
+export function assignIds(files, prev = []) {
   const byRole = {};
   for (const f of files) (byRole[f.role] ||= []).push(f);
   const used = new Set();
+  const had = new Map(prev.filter((a) => a?.rel && a?.id).map((a) => [a.rel.toLowerCase(), a]));
+  for (const f of files) { const p = had.get(f.rel.toLowerCase()); if (p && p.role === f.role && !used.has(p.id)) { f.id = p.id; used.add(p.id); } }
   for (const [role, list] of Object.entries(byRole)) {
     list.sort((a, b) => naturalCompare(a.rel, b.rel));
-    list.forEach((f, i) => {
-      let id = `${ROLE_SHORT[role]}${String(i + 1).padStart(2, '0')}-${slug(path.parse(f.name).name)}`;
+    const pre = ROLE_SHORT[role], taken = new Set([...used].map((id) => (id.startsWith(pre) ? parseInt(id.slice(pre.length), 10) : NaN)).filter((n) => n > 0));
+    let n = 0;
+    for (const f of list) {
+      if (f.id) continue;
+      do n++; while (taken.has(n));
+      let id = `${pre}${String(n).padStart(2, '0')}-${slug(path.parse(f.name).name)}`;
       while (used.has(id)) id += 'x';
       used.add(id); f.id = id;
-    });
+    }
   }
   return files;
 }
@@ -115,7 +123,7 @@ export async function intake(job, opts = {}) {
   const skipped = [...scanned.skipped, ...scanned.found.filter((f) => excluded.has(f.rel.toLowerCase())).map((f) => `${f.rel} (set aside: project.json "excluded")`)];
   const sidecars = scanned.sidecars;
   if (!found.length) throw new BeneficError('No media files found in the inbox', `Put video in inbox\\${job}\\raw (audio in audio/, b-roll in broll/, music in music/).`);
-  assignIds(found);
+  assignIds(found, ((await readJSON(path.join(projectDir(job), 'analysis', 'media.json'))) || {}).assets || []);   // BE1 #19: ids stay put (even with --force)
 
   const project = await loadProject(job);
   project.stages.intake = { status: 'running', at: new Date().toISOString() };

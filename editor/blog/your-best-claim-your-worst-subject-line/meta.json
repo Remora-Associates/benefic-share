@@ -1,0 +1,162 @@
+{
+  "slug": "your-best-claim-your-worst-subject-line",
+  "script": "book-strongest-claim",
+  "title": "Old Books, New Inbox: your best claim, your worst subject line",
+  "job": "Old Books, New Inbox your best claim your worst subject line",
+  "exported": true,
+  "pictures": [
+    {
+      "name": "B04",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\Old Books, New Inbox your best claim your worst subject line\\gfx\\stills\\B04.png"
+    },
+    {
+      "name": "B06",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\Old Books, New Inbox your best claim your worst subject line\\gfx\\stills\\B06.png"
+    },
+    {
+      "name": "B08",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\Old Books, New Inbox your best claim your worst subject line\\gfx\\stills\\B08.png"
+    },
+    {
+      "name": "B10",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\Old Books, New Inbox your best claim your worst subject line\\gfx\\stills\\B10.png"
+    },
+    {
+      "name": "B12",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\Old Books, New Inbox your best claim your worst subject line\\gfx\\stills\\B12.png"
+    },
+    {
+      "name": "B14",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\Old Books, New Inbox your best claim your worst subject line\\gfx\\stills\\B14.png"
+    },
+    {
+      "name": "HOOK",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\Old Books, New Inbox your best claim your worst subject line\\gfx\\stills\\HOOK.png"
+    },
+    {
+      "name": "B02",
+      "kind": "storyboard",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\Old Books, New Inbox your best claim your worst subject line\\plan\\stills\\B02.jpg"
+    },
+    {
+      "name": "frame@2.8",
+      "kind": "export frame, graphic B01 panel (\"This is how an ad from 1951 could rewrite your subject lines.…\"); frame@2.8full = with the speaker"
+    },
+    {
+      "name": "frame@6.8",
+      "kind": "export frame, graphic B02 panel (\"This is Old Book's New Inboxes on today's episode.…\"); frame@6.8full = with the speaker"
+    },
+    {
+      "name": "frame@16.4",
+      "kind": "export frame, graphic B03 panel (\"It's Eugene Swartz, Breakthrough Advertising, Chapter 9, titled Gradua…\"); frame@16.4full = with the speaker"
+    },
+    {
+      "name": "frame@22.1",
+      "kind": "export frame, graphic B04 panel (\"Save up to a hundred dollars a year on your TV repairs.…\"); frame@22.1full = with the speaker"
+    },
+    {
+      "name": "frame@28.1",
+      "kind": "export frame, graphic B05 panel (\"They tested it and according to the book, the ad did not make a profit…\"); frame@28.1full = with the speaker"
+    },
+    {
+      "name": "frame@31.9",
+      "kind": "export frame, graphic B06 panel (\"believe that they could fix a set themselves.…\"); frame@31.9full = with the speaker"
+    },
+    {
+      "name": "frame@37.3",
+      "kind": "export frame, graphic B07 panel (\"So while the claim was true, they just didn't believe that it applied …\"); frame@37.3full = with the speaker"
+    },
+    {
+      "name": "frame@42.2",
+      "kind": "export frame, graphic B08 panel (\"And the headline just asked, why haven't TV owners been told these fac…\"); frame@42.2full = with the speaker"
+    },
+    {
+      "name": "frame@53.3",
+      "kind": "export frame, graphic B09 panel (\"and for this to make sense, you just need to know what owning a TV was…\"); frame@53.3full = with the speaker"
+    },
+    {
+      "name": "frame@61.2",
+      "kind": "export frame, graphic B10 panel (\"somebody has been keeping something from you and most TV owners at the…\"); frame@61.2full = with the speaker"
+    },
+    {
+      "name": "frame@70.5",
+      "kind": "export frame, graphic B11 panel (\"The next line asks if their set was bought after 1947, which basically…\"); frame@70.5full = with the speaker"
+    },
+    {
+      "name": "frame@77",
+      "kind": "export frame, graphic B12 panel (\"So what your customer actually believes can matter more than just a bi…\"); frame@77full = with the speaker"
+    },
+    {
+      "name": "frame@84.1",
+      "kind": "export frame, graphic B13 panel (\"And then emails is your subject line. Something like clear your skin i…\"); frame@84.1full = with the speaker"
+    },
+    {
+      "name": "frame@91",
+      "kind": "export frame, graphic B14 panel (\"So what I would do is set up an A-B test using your largest claim vers…\"); frame@91full = with the speaker"
+    },
+    {
+      "name": "frame@93.5",
+      "kind": "export frame, graphic B15 panel (\"And that's about it.…\"); frame@93.5full = with the speaker"
+    }
+  ],
+  "state": "live",
+  "created": "2026-12-16T21:03:28.381Z",
+  "pr": "https://github.com/Remora-Associates/remora-associates-website/pull/2",
+  "updated": "2026-12-16T22:01:55.265Z",
+  "keyword": "subject line biggest claim",
+  "cover": "frame@22.1",
+  "words": 774,
+  "check": {
+    "ok": true,
+    "fails": 0,
+    "warns": 4
+  },
+  "bodyImages": [
+    "frame@22.1",
+    "frame@43",
+    "frame@77"
+  ],
+  "images": [
+    "frame@22.1",
+    "frame@43",
+    "frame@77"
+  ],
+  "imagesMade": [
+    {
+      "f": "card.jpg",
+      "kb": 42
+    },
+    {
+      "f": "hero.jpg",
+      "kb": 66
+    },
+    {
+      "f": "frame_22_1.jpg",
+      "kb": 61
+    },
+    {
+      "f": "frame_43.jpg",
+      "kb": 62
+    },
+    {
+      "f": "frame_77.jpg",
+      "kb": 76
+    }
+  ],
+  "stamps": {
+    "live": "2026-12-16T21:17:18.309Z"
+  },
+  "video": {
+    "mb": 9.8,
+    "crf": 26,
+    "posterKb": 73,
+    "from": "projects\\Old Books, New Inbox your best claim your worst subject line\\exports\\Old Books, New Inbox your best claim your worst subject line-shorts.mp4"
+  }
+}

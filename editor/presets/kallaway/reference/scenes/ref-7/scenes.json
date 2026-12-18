@@ -1,0 +1,320 @@
+{
+  "style": "kallaway",
+  "ref": "ref-7",
+  "src": "presets/kallaway/reference/ref-7.mp4",
+  "duration": 87.75,
+  "fps": 23.976,
+  "crop": [
+    0,
+    0,
+    1,
+    0.63
+  ],
+  "key": "10386171-1796332626803-{\"crop\":[0,0,1,0.63],\"hold\":0.4,\"diff\":7,\"stable\":2.2,\"every\":2.5,\"minGap\":0.5,\"_about\":\"M64 scene stills: the area measured for scene changes = title + graphics canvas, above the captions (y ~0.66) and the speaker panel.\"}",
+  "scenes": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "t": 0.209,
+      "word": "your",
+      "why": "first",
+      "diff": 0
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "t": 2.711,
+      "word": "much",
+      "why": "moving",
+      "diff": 169
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "t": 5.214,
+      "word": "of",
+      "why": "moving",
+      "diff": 47.2
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "t": 7.716,
+      "word": "problem",
+      "why": "moving",
+      "diff": 47
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "t": 10.093,
+      "word": "authority",
+      "why": "new look",
+      "diff": 43.7
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "t": 14.973,
+      "word": "authority.",
+      "why": "new look",
+      "diff": 7
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "t": 16.725,
+      "word": "this",
+      "why": "new look",
+      "diff": 11.3
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "t": 20.562,
+      "word": "authority",
+      "why": "moving",
+      "diff": 14.4
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "t": 23.065,
+      "word": "gotten",
+      "why": "moving",
+      "diff": 23.9
+    },
+    {
+      "n": 10,
+      "file": "10.png",
+      "t": 25.567,
+      "word": "of",
+      "why": "moving",
+      "diff": 22.1
+    },
+    {
+      "n": 11,
+      "file": "11.png",
+      "t": 26.944,
+      "word": "yourself.",
+      "why": "new look",
+      "diff": 11.9
+    },
+    {
+      "n": 12,
+      "file": "12.png",
+      "t": 29.154,
+      "word": "claim",
+      "why": "new look",
+      "diff": 40.4
+    },
+    {
+      "n": 13,
+      "file": "13.png",
+      "t": 31.657,
+      "word": "imagine",
+      "why": "moving",
+      "diff": 38.3
+    },
+    {
+      "n": 14,
+      "file": "14.png",
+      "t": 32.157,
+      "word": "was",
+      "why": "new look",
+      "diff": 22.8
+    },
+    {
+      "n": 15,
+      "file": "15.png",
+      "t": 34.743,
+      "word": "framework",
+      "why": "moving",
+      "diff": 14.1
+    },
+    {
+      "n": 16,
+      "file": "16.png",
+      "t": 35.869,
+      "word": "million",
+      "why": "new look",
+      "diff": 7.1
+    },
+    {
+      "n": 17,
+      "file": "17.png",
+      "t": 38.372,
+      "word": "proof",
+      "why": "moving",
+      "diff": 42
+    },
+    {
+      "n": 18,
+      "file": "18.png",
+      "t": 40.874,
+      "word": "Demonstrated",
+      "why": "moving",
+      "diff": 41.1
+    },
+    {
+      "n": 19,
+      "file": "19.png",
+      "t": 41.625,
+      "word": "using",
+      "why": "new look",
+      "diff": 18.6
+    },
+    {
+      "n": 20,
+      "file": "20.png",
+      "t": 45.254,
+      "word": "view",
+      "why": "new look",
+      "diff": 7.2
+    },
+    {
+      "n": 21,
+      "file": "21.png",
+      "t": 48.34,
+      "word": "like,",
+      "why": "moving",
+      "diff": 14.6
+    },
+    {
+      "n": 22,
+      "file": "22.png",
+      "t": 50.008,
+      "word": "got",
+      "why": "new look",
+      "diff": 7.1
+    },
+    {
+      "n": 23,
+      "file": "23.png",
+      "t": 51.802,
+      "word": "the",
+      "why": "new look",
+      "diff": 7.1
+    },
+    {
+      "n": 24,
+      "file": "24.png",
+      "t": 53.637,
+      "word": "authority",
+      "why": "new look",
+      "diff": 9.7
+    },
+    {
+      "n": 25,
+      "file": "25.png",
+      "t": 56.765,
+      "word": "million",
+      "why": "new look",
+      "diff": 7
+    },
+    {
+      "n": 26,
+      "file": "26.png",
+      "t": 59.268,
+      "word": "no",
+      "why": "moving",
+      "diff": 44.9
+    },
+    {
+      "n": 27,
+      "file": "27.png",
+      "t": 61.77,
+      "word": "borrowing",
+      "why": "moving",
+      "diff": 153.1
+    },
+    {
+      "n": 28,
+      "file": "28.png",
+      "t": 63.355,
+      "word": "rather",
+      "why": "new look",
+      "diff": 64.3
+    },
+    {
+      "n": 29,
+      "file": "29.png",
+      "t": 64.273,
+      "word": "derivative",
+      "why": "new look",
+      "diff": 7.3
+    },
+    {
+      "n": 30,
+      "file": "30.png",
+      "t": 66.775,
+      "word": "borrowing",
+      "why": "moving",
+      "diff": 64.4
+    },
+    {
+      "n": 31,
+      "file": "31.png",
+      "t": 67.568,
+      "word": "first",
+      "why": "new look",
+      "diff": 7
+    },
+    {
+      "n": 32,
+      "file": "32.png",
+      "t": 70.07,
+      "word": "okay",
+      "why": "moving",
+      "diff": 128.2
+    },
+    {
+      "n": 33,
+      "file": "33.png",
+      "t": 72.698,
+      "word": "building",
+      "why": "moving",
+      "diff": 45.8
+    },
+    {
+      "n": 34,
+      "file": "34.png",
+      "t": 75.284,
+      "word": "to",
+      "why": "moving",
+      "diff": 49.3
+    },
+    {
+      "n": 35,
+      "file": "35.png",
+      "t": 77.786,
+      "word": "all",
+      "why": "moving",
+      "diff": 48.7
+    },
+    {
+      "n": 36,
+      "file": "36.png",
+      "t": 80.289,
+      "word": "else's",
+      "why": "new look",
+      "diff": 27.6
+    },
+    {
+      "n": 37,
+      "file": "37.png",
+      "t": 82.791,
+      "word": "doc",
+      "why": "moving",
+      "diff": 42.5
+    },
+    {
+      "n": 38,
+      "file": "38.png",
+      "t": 84.96,
+      "word": "proof",
+      "why": "new look",
+      "diff": 41.3
+    }
+  ]
+}

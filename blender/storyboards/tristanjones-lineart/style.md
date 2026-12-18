@@ -13,6 +13,21 @@ stills approved before any full render.
 - Benefic composites the speaker (y 0-768), the title box and the captions. **Blender renders only the graphics field.**
 - Render: **1080 x 710 px** (the field y 940-1650 of a 1080x1920 frame), transparent (ProRes 4444 / PNG sequence), so Benefic
   can drop it on #080808. A 1080x1920 preview on #080808 for storyboards.
+- **Content-safe area inside the field (fix 2026-12-13, Matthew's yes).** The field's lowest 210 px (frame y 1440-1650) sit
+  under the apps' bottom bar (caption, buttons). Every stroke, label, pictogram and prop **at rest** stays inside the 9:16
+  safe box x 60-930 / y 220-1440 (Benefic M42 SAFE_ZONES union), which in field pixels (1080x710) is
+  **x 60-930, y 0-500**. Keep the render size (1080x710 at field y 940) so Benefic's `presets/tristanjones/design.json`
+  `graphics: {top: 940, bottom: 1650}` needs no change; just leave field y 500-710 empty.
+  - Layout parameters: `safe_rect_px = [60, 0, 930, 500]` (field px, x0 y0 x1 y1); ground line at field y ≤ 470;
+    pictogram grids, offer boxes and big glyphs scale to fit 870 x 500 (centre x 495, not 540: the right edge is 930).
+  - Motion may cross the edges only in transit: the scene-swap slide (±1080 px), envelopes flying off, coins falling
+    out of a wallet. Anything that **stops** must stop inside the rect; falling coins fade out by field y 500.
+  - The 1080x1920 storyboard preview draws the safe box as a thin grey outline so stills are checked against it.
+- **What the first test render must confirm (not run yet: storyboard gate):** composited at field y 940 in a 1080x1920
+  frame with Benefic's safe-zone overlay, (1) no resting pixel below frame y 1440 or right of x 930, (2) the ground
+  line and labels are readable above the caption band, (3) nothing important is cropped at the left 60 px, (4) the
+  composition still reads as Tristan's "lower field" with the bottom ~30 % of the field empty (if it looks top-heavy,
+  the fallback is moving the field up in Benefic's design.json, which needs Matthew's yes).
 - **Animate at 25 fps** (his edits step every 2-3 frames in a 60 fps file); deliver at 25 and let Benefic conform.
 - Orthographic camera, flat-on. **No perspective, no 3D tilt, no camera moves, no glow, no motion blur, no grain.**
 

@@ -25,11 +25,13 @@ export const MOTUS = path.join(ROOT, 'engine', 'vendor', 'motus');
 export const MOTUS_STYLES = path.join(MOTUS, 'styles');
 const OUT_W = 1080, OUT_H = 1920, WIDE_H = OUT_H / 2, WIDE_MAX_W = 1706;
 const even = (v) => Math.round(v / 2) * 2;
-const projectDir = (job) => path.join(ROOT, 'projects', job);
-export const motusDir = (job, style) => path.join(projectDir(job), `motus-${style}`);
+// BE1 #42: job and style names are checked before they become paths (a "..\" name could write or delete outside the job)
+const projectDir = (job) => path.join(ROOT, 'projects', checkJobName(job));
+const checkStyle = (s) => { if (!/^[a-z0-9][a-z0-9_-]{0,60}$/i.test(String(s))) throw new BeneficError(`Bad motus style "${s}"`, 'A style is a plain id, e.g. ribbon-depth (benefic motus --list)'); return String(s); };
+export const motusDir = (job, style) => path.join(projectDir(job), `motus-${checkStyle(style)}`);
 /** The style of a job's motus project: given, or the only motus-* folder, or the first motus engine in edit.json. */
 export async function resolveStyle(job, style) {
-  if (style && style !== true) return String(style).replace(/^motus:/, '');
+  if (style && style !== true) return checkStyle(String(style).replace(/^motus:/, ''));
   let dirs = []; try { dirs = fs.readdirSync(projectDir(job)).filter((d) => d.startsWith('motus-') && exists(path.join(projectDir(job), d, 'project.json'))).map((d) => d.slice(6)); } catch { /* none */ }
   if (dirs.length === 1) return dirs[0];
   const eng = ((await readJSON(path.join(projectDir(job), 'edit.json'))) || {}).engines || [];

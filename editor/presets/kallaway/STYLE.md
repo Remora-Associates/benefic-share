@@ -93,9 +93,19 @@ graphics kit"). What it reproduces from the 12 reels:
   phone profile mockups, clip cards with a 1 px white border + glow, card grids with a green flash, orbiting rings, crowds of
   person icons turning red, typed doc cards, the grey `Comment "Keyword"` CTA card with pages dropping in, green/red scanners.
 - **Auto layout** when the planner writes no scene: counter / chip list / chain of boxes from the beat's items.
-- **Not yet like the reels**: real thumbnails, profile screenshots and playing clips (placeholders unless the job gives files);
-  ghost letters before the type-on (ref-3); the shine sweep on list rows; implode/depth-swap camera moves; the ring of
-  real thumbnails rotating in 3D perspective.
+- **K8-K10 (2026-12-17)**: every panel is a named recipe (`recipes/index.mjs`: phone-inbox, doc-build, flow-tree, live-counter,
+  ring-3d, grid-flood, funnel, meters, bar-compare, node-network, versus, story-chain, chapter-list, before-after, zero-stamp,
+  crowd-percent, calendar-fill, popup-discount, coupon-stamp, ab-split, revenue-chart), never the auto layout. Built since K7: ghost
+  letters, shine sweep, depth fly-through + motion blur on entrances, 3D settle, tilted 3D ring, two-stage push-in, drift / grid
+  parallax / marching dashes / turning rings / orbits, live counters riding moving objects, crowd fill tied to a % counter, meters /
+  gauges / donuts, bar charts, line charts, funnels with drops and a loop, calendar fills, neon line art, dot fields, lens, hand-drawn
+  arrows / brackets / circles, phones that fill, scroll, tap and open; the Remora email kit (flow steps, email cards, inbox, pop-up,
+  coupon + stamp, A/B cards).
+- **Not yet like the reels** (what is still missing, 2026-12-17): real thumbnails, profile screenshots, playing clips and real UI in
+  a device frame (placeholders unless the job gives files); the recurring chapter map that returns with the next spoke lit (R04: no
+  saved map state between panels); card push-through to full frame (R15); implode / depth-swap of a whole group (only per-element
+  depth entrances + camera zoom blur); 3D glyphs that change state (R26); lanes / guardrails (R32); timeline axis and decision tree
+  as recipes (R07, R42: buildable by hand from lines + boxes); platform logos (R35: no brand logos by rule).
 
 <!-- study:start (benefic style: rewritten on every study) -->
 ## Study of 12 reels (2026-12-03)

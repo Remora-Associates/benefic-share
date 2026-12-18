@@ -7,7 +7,7 @@
 //   choices.json       { claude: {part: value}, user: {part: value} } (benefic brief prints what differs)
 import path from 'node:path';
 import fsp from 'node:fs/promises';
-import { ROOT, readJSON, writeJSON, exists, ensureDir, BeneficError } from './util.mjs';
+import { ROOT, readJSON, readJSONStrict, writeJSON, exists, ensureDir, BeneficError } from './util.mjs';
 import { projectDir } from './project.mjs';
 
 export const SPEEDS = { keep: 0.45, short: 0.25, tight: 0.12, tightest: 0.06 };   // the longest pause left between words (s)
@@ -22,7 +22,7 @@ async function claudeSegments(pDir) {
   const tl = await readJSON(path.join(pDir, 'timeline.json'));
   if (!tl?.tracks?.V1?.length) throw new BeneficError('No cut yet', 'Run the cut first (benefic cut <job>).');
   const [n, d] = String(tl.fps).split('/').map(Number), fps = n / (d || 1);
-  return { fps, segs: tl.tracks.V1.map((v) => ({ clip: v.clip, in: r3(v.srcIn / fps), out: r3(v.srcOut / fps), why: v.why || '' })) };
+  return { fps, segs: tl.tracks.V1.map((v) => ({ clip: v.clip, in: r3(v.srcInSec ?? v.srcIn / fps), out: r3(v.srcOutSec ?? v.srcOut / fps), why: v.why || '' })) };
 }
 
 /** Tighten one segment: keep its words, leave at most `gap` s between them, drop fillers when asked. */
@@ -190,12 +190,12 @@ const PROFILE = path.join(ROOT, 'profile.json');
 export async function savedLooks() { return (await readJSON(PROFILE))?.looks || {}; }
 export async function saveLook(name, look) {
   const n = String(name || '').trim().slice(0, 40); if (!n) throw new BeneficError('Give the look a name', 'e.g. "my reels"');
-  const p = (await readJSON(PROFILE)) || {}; p.looks = { ...(p.looks || {}), [n]: { ...look, at: new Date().toISOString() } }; await writeJSON(PROFILE, p);
+  const p = (await readJSONStrict(PROFILE)) || {}; p.looks = { ...(p.looks || {}), [n]: { ...look, at: new Date().toISOString() } }; await writeJSON(PROFILE, p);
   return p.looks;
 }
 /** Remember a change the user made; return the ones they made the same way on another video (→ "save as my rule?"). */
 export async function noteLookChanges(job, changed) {
-  const p = (await readJSON(PROFILE)) || {};
+  const p = (await readJSONStrict(PROFILE)) || {};
   const H = p.lookHistory || {}, offers = [];
   for (const [k, v] of changed) {
     const key = `${k}=${JSON.stringify(v)}`;
@@ -210,7 +210,7 @@ const RULE_PATH = { 'captions.look': ['design', 'captions', 'look'], 'captions.p
 /** Make a repeated change a rule for every video: profile.json (the settings layer's user level) + a line in presets/RULES.md. */
 export async function lookRule(field, value) {
   const at = RULE_PATH[field]; if (!at) throw new BeneficError(`"${field}" can't be a rule yet`, `One of: ${Object.keys(RULE_PATH).join(', ')}`);
-  const p = (await readJSON(PROFILE)) || {};
+  const p = (await readJSONStrict(PROFILE)) || {};
   let o = p; for (const k of at.slice(0, -1)) o = o[k] = o[k] || {};
   o[at.at(-1)] = value;
   p.lookRules = { ...(p.lookRules || {}), [field]: { value, at: new Date().toISOString() } };

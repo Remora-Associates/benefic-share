@@ -129,11 +129,11 @@ function rulesOf(o, fmt) {
     const mw = o.maxWords > 0 ? o.maxWords : 99;
     return { words: [1, mw], target: 0, rows: [1, Math.max(1, o.maxLines || 2)], rowWords: [1, 99], chars: () => maxC, sentence: 'soft' };
   }
-  const base = M.chars ? (typeof M.chars === 'object' ? M.chars[fmt] : M.chars) : perPx();
+  const base = (o.modeChars && o.modeChars[fmt]) || (M.chars ? (typeof M.chars === 'object' ? M.chars[fmt] : M.chars) : perPx());   // M63: a style's modeChars beats the mode's (maxChars is in CAPTION_DEFAULTS, so it can't be the switch); maxLinesStrict caps the mode's rows at maxLines (opt-in: this-versus-that / top-five set maxLines 1 without it)
   let chars = () => base;
   if (o.look === 'two-size') chars = (r, n) => (n === 2 && r === 1 ? perPx(M.big) : base);
   if (o.look === 'ear-to-ear') chars = () => Math.floor(perPx() * 0.42);   // each side gets about 30 % of the frame width
-  return { words: [M.words[0], o.maxWords > 0 ? Math.min(o.maxWords, M.words[1]) : M.words[1]], target: M.target, rows: M.rows, rowWords: M.rowWords || [1, 99], chars, sentence: M.sentence || 'soft', soft: 1.25 };
+  return { words: [M.words[0], o.maxWords > 0 ? Math.min(o.maxWords, M.words[1]) : M.words[1]], target: M.target, rows: o.maxLinesStrict && o.maxLines > 0 ? [M.rows[0], Math.max(M.rows[0], Math.min(M.rows[1], o.maxLines))] : M.rows, rowWords: M.rowWords || [1, 99], chars, sentence: M.sentence || 'soft', soft: 1.25 };
 }
 
 // ---------- the DP grouper ----------
@@ -394,7 +394,19 @@ function heightOf(p, o, size) {
  * faceAt(s, e) → padded face box (px) over that time or null; graphics: [{ on, off, treatment, layout, rect (px, placed) }]
  * extra.head = analysis/head.json (position "chin", ear-to-ear). Each placed phrase gets box (px) = the block's estimated rect.
  */
-export function placePhrases(phrases, o0, fmt, W, H, faceAt, graphics, { head = null } = {}) {
+export function placePhrases(phrases, o0, fmt, W, H, faceAt0, graphics, { head = null, crop = null } = {}) {
+  // 2026-12-14 (rt-spam-complaints n7, take-open-rate n1/n3): a punch-in scales the picture, so the face (and the chin) sit lower
+  // and bigger than the source says. crop(t) = the renderer's own { z, X, Y } (moves.mjs cropAt); a face box or a level is mapped
+  // through it at the phrase's start, middle and end, and the widest result is the one captions keep off.
+  const zooms = (s, e) => (crop ? [s, (s + e) / 2, Math.max(s, e - 0.001)].map(crop).filter((c) => c && c.z > 1.001) : []);
+  const faceAt = (s, e) => {
+    const f = faceAt0(s, e), zs = zooms(s, e);
+    if (!f || !zs.length) return f;
+    let x0 = f.x, y0 = f.y, x1 = f.x + f.w, y1 = f.y + f.h;
+    for (const c of zs) { x0 = Math.min(x0, f.x * c.z - c.X); y0 = Math.min(y0, f.y * c.z - c.Y); x1 = Math.max(x1, (f.x + f.w) * c.z - c.X); y1 = Math.max(y1, (f.y + f.h) * c.z - c.Y); }
+    return { ...f, x: Math.max(0, x0), y: Math.max(0, y0), w: Math.min(W, x1) - Math.max(0, x0), h: Math.min(H, y1) - Math.max(0, y0) };
+  };
+  const chinAt = (lvl, s, e) => zooms(s, e).reduce((m, c) => Math.max(m, (lvl * H * c.z - c.Y) / H), lvl);
   const o = captionOptions(o0, fmt);
   const u = Math.min(W, H) / 1080, size = sizeOf(o, fmt) * u, gap = 26 * u;
   // M42: 9:16 captions stay above Instagram's bottom 420 px (its caption + buttons; gfx.mjs SAFE_ZONES), with an 8 px gap
@@ -413,16 +425,27 @@ export function placePhrases(phrases, o0, fmt, W, H, faceAt, graphics, { head = 
   if (o.fallback) stats.notes.push(o.fallback);
   for (const p of phrases) {
     let hgt = heightOf(p, o, size);
-    const live = graphics.filter((g) => g.on < p.e && g.off > p.s);
+    delete p.top; delete p.box; delete p.ex; delete p.fit; delete p.v0; delete p.v1;
+    let live = graphics.filter((g) => g.on < p.e && g.off > p.s);
     const full = live.find((g) => g.treatment !== 'overlay' && g.layout === 'full');
-    const split = live.find((g) => g.treatment !== 'overlay' && (g.layout === 'split' || g.presenter));   // night-class presenter: above the head
+    let split = live.find((g) => g.treatment !== 'overlay' && (g.layout === 'split' || g.presenter));   // night-class presenter: above the head
+    // 2026-12-14 (mm-sale-borrowed n3-n8): a phrase straddling a split-screen switch is placed for the layout it spends most of its
+    // time in and is hidden on the other side of the switch (v0/v1 = its visible window), so a seam caption never runs onto the
+    // full-frame face and a chin caption never sits inside the panel
+    if (split && (split.on > p.s || split.off < p.e)) {
+      const inSplit = (Math.min(p.e, split.off) - Math.max(p.s, split.on)) / Math.max(0.001, p.e - p.s);
+      if (inSplit >= 0.5) { if (split.on > p.s) p.v0 = +split.on.toFixed(3); if (split.off < p.e) p.v1 = +split.off.toFixed(3); }
+      else { if (split.on <= p.s) p.v0 = +split.off.toFixed(3); else p.v1 = +split.on.toFixed(3); live = live.filter((g) => g !== split); split = null; }
+    }
     const why = (r) => { p.y = null; p.why = r; stats.hidden++; stats.reasons[r] = (stats.reasons[r] || 0) + 1; };
     const boxes = live.filter((g) => g.rect).map((g) => g.rect);
-    delete p.top; delete p.box; delete p.ex; delete p.fit;
+    if (full && full.params?.capY != null) { p.y = +full.params.capY; p.where = 'full'; p.box = { x, y: Math.round(p.y * H - hgt / 2), w: maxW, h: Math.round(hgt) }; continue; }   // M63: a full graphic that leaves a caption spot (bhairoo finale)
     if (full && o.hideDuringFull) { why('full-screen graphic'); continue; }
     if (split) {   // 9:16: just above the seam, in the panel's free bottom (the re-framed head is right under the seam); 16:9: bottom of the face half
       if (fmt === '9:16') {   // M30: a tall block (stacks, two sizes) must not climb into the panel's own words: shrink it to the free room, or hide it
-        const bottom = (split.presenter ? split.presenter.capBottom : 0.5 * H) - gap, roof = Math.max(0, ...live.filter((g) => g.rect && g.layout !== 'split' && g.layout !== 'full' && !g.presenter).map((g) => g.rect).filter((r) => r.y < bottom && r.y + r.h > bottom - hgt && r.x < x + maxW && r.x + r.w > x).map((r) => r.y + r.h + gap * 0.5));
+        const seamY = (split.reframe?.top ?? 0.5) * H;   // M63: the style's split height
+        if (o.seam === 'below' && !split.presenter) { p.y = +((seamY + gap * 1.2 + hgt / 2) / H).toFixed(4); p.where = 'seam'; p.box = { x, y: Math.round(p.y * H - hgt / 2), w: maxW, h: Math.round(hgt) }; continue; }   // M63: just under the seam, over the head panel's headroom
+        const bottom = (split.presenter ? split.presenter.capBottom : seamY) - gap, roof = Math.max(0, ...live.filter((g) => g.rect && g.layout !== 'split' && g.layout !== 'full' && !g.presenter).map((g) => g.rect).filter((r) => r.y < bottom && r.y + r.h > bottom - hgt && r.x < x + maxW && r.x + r.w > x).map((r) => r.y + r.h + gap * 0.5));
         const room = bottom - roof;
         if (room < hgt * 0.55) { why('no room above the split-screen seam'); continue; }
         if (room < hgt) { p.fit = +(room / hgt).toFixed(3); hgt = room; }
@@ -439,12 +462,12 @@ export function placePhrases(phrases, o0, fmt, W, H, faceAt, graphics, { head = 
     }
     const ok = (cy, h = hgt) => { const r = { x, y: cy - h / 2, w: maxW, h }; return r.y >= safe.y0 && r.y + r.h <= safe.y1 && !(face && overlaps(r, face)) && !boxes.some((b) => overlaps(r, b)); };
     if (chin != null) {   // M30 chin line: the block's top at one level for the whole reel
-      const top = chin * H, floor = fmt === '9:16' ? safe.y1 : 0.97 * H;
+      const pc = chinAt(chin, p.s, p.e), top = pc * H, floor = fmt === '9:16' ? safe.y1 : 0.97 * H;
       let fit = 1;
       if (top + hgt > floor && floor - top >= 0.6 * hgt) fit = +((floor - top) / hgt).toFixed(3);
       const r = { x, y: top, w: maxW, h: hgt * fit };
       if (r.y + r.h <= floor + 1 && !boxes.some((b) => overlaps(r, b))) {
-        p.top = +chin.toFixed(4); p.y = +((top + (hgt * fit) / 2) / H).toFixed(4); p.where = 'chin'; if (fit < 1) p.fit = fit;
+        p.top = +pc.toFixed(4); if (pc > chin + 0.002) p.zoomed = true; p.y = +((top + (hgt * fit) / 2) / H).toFixed(4); p.where = 'chin'; if (fit < 1) p.fit = fit;
         p.box = { x, y: Math.round(top), w: maxW, h: Math.round(hgt * fit) }; continue;
       }
       p.moved = boxes.some((b) => overlaps(r, b)) ? 'a graphic sits on the chin line' : 'no room under the chin'; stats.moved++;
@@ -508,7 +531,7 @@ export async function checkCaptionPage(page, caps, { D, W, H, faceAt = null, dur
   const fams = new Set(Object.values(D.fonts || {}).map((f) => f.family));
   const u = Math.min(W, H) / 1080;
   const shown = caps.phrases.map((p, i) => ({ p, i })).filter((x) => x.p.y != null);
-  const tAll = (p) => { const last = Math.max(...p.words.map((w) => w.s)); return +Math.max(p.s, Math.min(p.e - 0.01, last + 0.34)).toFixed(3); };
+  const tAll = (p) => { const last = Math.max(...p.words.map((w) => w.s)); const a = p.v0 ?? p.s, b = p.v1 ?? p.e; return +Math.max(a, Math.min(b - 0.01, last + 0.34)).toFixed(3); };
   const seen = new Set(); let checked = 0;
   const push = (arr, check, msg) => { if (!seen.has(msg)) { seen.add(msg); arr.push({ check, msg }); } };
   for (const { p } of shown) {

@@ -46,8 +46,8 @@ async function fetchRef(src, dir, i, section) {
   if (path.resolve(out).toLowerCase() === path.resolve(src).toLowerCase()) throw new BeneficError('The reference is already the style\'s own copy', 'Give the original file, not presets/<style>/reference/ref-N');
   await fsp.rm(out, { force: true });
   if (section) {
-    const [a, b] = section.split('-').map(Number);
-    await runOk(FFMPEG, ['-v', 'error', '-nostdin', '-y', '-ss', String(a), '-to', String(b), '-i', src, '-c', 'copy', out], 'cut the reference section');
+    const sc = parseSection(section), a = sc.from, b = sc.to;   // BE1 low: "1:02-1:10" was Number("1:02") = NaN; same parser as fetch
+    await runOk(FFMPEG, ['-v', 'error', '-nostdin', '-y', '-ss', String(a), ...(b != null ? ['-to', String(b)] : []), '-i', src, '-c', 'copy', out], 'cut the reference section');
   } else { try { await fsp.link(src, out); } catch { await fsp.copyFile(src, out); } }
   const keep = { file: src, title: path.basename(src), section: section || null };
   await writeJSON(`${base}.json`, keep);

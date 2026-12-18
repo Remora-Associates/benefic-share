@@ -6,6 +6,7 @@ description: Benefic stage 6 (M7), graphics & captions. Builds every graphic of 
 # Graphics & captions (M7)
 
 **Method brain (B7):** Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\EDITOR\BRAINS\short-form-academy\brain\editing.md §8-§9 and hooks.md §7: title text from frame 1, ~3 words, not the spoken line (a RUBRIC hook carries it as [SHOW: text "..."]); phrase captions 2-3 words, <= 18 chars, neckline or just below the split, switching on the B-roll frame; red arrows early only. User rules and the style win (docs/SFA-BRAIN.md).
+**B10 (2026-12-12), signature style (editing.md §11):** 2-3 colours (1-2 main + 1 accent), 3 fonts (bold primary for title text, plain caption font, one accent font used sparingly), tight glow; text motion graphics vs captions per editing.md §2 components 5-6. `benefic audit` warns `sfa-colours` (more than 3 caption colours) and `sfa-fonts` (more than 3 families). The style's kit wins (docs/SFA-BRAIN.md).
 
 Gate: the beat map must be **approved** (Studio Plan tab or `benefic approve <job> beatmap`). Times always come from the timed beat map; if the cut changed, run `benefic plan <job>` and get it approved again.
 
@@ -120,6 +121,11 @@ Both are built in (`engine/gfx/cards.js`, `boards.js`); the beat kind picks the 
 - **M31 long-form styles** (ear-to-ear, minimal-youtube, tips-breakdown; templates in `engine/gfx/youtube.js`): `blackout` = text on black (the words as said, `sub` = attribution); `chapmark` params `{ n, of }` (this point, how many); `sidetext` (head line + ≤ 3 lines); `impact` (one or two words). In tips-breakdown leave `variant` out of those three: the video's look (`benefic look <job>`, plan/look.json) picks them and the punch level, avoiding the last two videos. minimal-youtube's held punches and slow zoom come from `benefic moves <job> --suggest --replace` (loud passages in analysis/energy.json: drop a passage that isn't emphasis with gfx.json `"held": { "drop": [k] }`).
 - **M31 board styles** (top-five, pack-ranking, this-versus-that, rapid-list): the gfx.json entry for the list is `{ "template": "board", "variant": "top5" | "tier" | "tchart" | "rapid", "title": <words said> }` (tchart: `params.columns` = the speaker's two verdict words). `rapid` = numbers from the start, names hard-pop (no card), a 9:16 example card swapping per item (its `image` or its number + name), two columns at 20+ items, and the ending from the item with `"slot": "cta"` (the card grows into a blurred "full list", a comment pill types that item's word). top5 badges read the style's `--gold/--silver/--bronze/--grey1/--grey2` tokens; rapid's send button `--send`.
 
+**M67 scene library (read it first):** for a style that has `presets/<style>/scenes/` (kallaway, bhairoo), read `rules/design-rules.md` + `rules/animation-rules.md` and the matching `scenes/NN-*/breakdown.md` (design, keyframes, timing, which template builds it; look at `keyframes.png`) before writing any scene. Types marked GAP in `scenes/INDEX.md` cannot be built yet: pick another type or say so.
+
+## M63 bhairoo kit (split teardown: `teardown` + `teardown-end`)
+`presets/bhairoo/templates/`. A `fullscreen` beat with `layout: "split"` = the top panel (56 % via design.json "split"; region full so the claim box can sit over the head panel); the head panel below is the uncut take. `params.scene` = shots (long screenshots in gfx/assets, swaps cut / fade / circle / push / fly), camera (`w` px | "fit" | "width", `x`/`y` shares of the shot), elements (cursor, select, spotlight, type, paste; positions are shares of the shot), claim, drift. The finale is its own `layout: "full"` beat with `teardown-end` (`before`, `after`, `capY`). **Matthew asks for the animation styles by name** (email builder, scroll tour, spotlight, circle flip, crossfade swap, button stack…): the catalogue and how each is built is `presets/bhairoo/STYLE.md`. Test: `node engine/test/m63-bhairoo-test.mjs`.
+
 ## K3 graphics kit (kallaway style: `kw-scene`)
 `presets/kallaway/templates/kw-scene.js` (usable by name in a kallaway job). One graphic = the whole graphics field of one
 **panel** beat, drawn over the full 1080×1920 frame (`treatment: fullscreen`, `layout: full`); K2 composites the speaker panel
@@ -147,5 +153,36 @@ over the bottom, so keep content above canvas y ~1250 (caption baseline ~1305). 
 - **Rules**: text ≥ 30 px at zoom 1 (a pull-back to zoom z shows it at 30·z: size the elements up, as the ref-1 replica does);
   numbers on screen must be said (decimals like "611.8M" never pass the number check: say/show "611M"); text half out of frame
   during a pan is not counted by check-page. Images/videos = job files (`gfx/assets/…`), never URLs.
+- **Motion timing (M45/M46)**: default durations and eases per move, every K8 recipe and K9 move, camera sizes, cadence, holds:
+  `reference/motion-defaults.md` (launch-film numbers; its "Kallaway override" column wins when filled). A scene can name a
+  measured ease: element `ease: "softLand"` (+ `enterDur` s), camera keyframe `ease: "whip"` (no `dur` → the ease's default frames).
+- **Measure the motion (M47-M50)**: `benefic motion <job>` (per panel: still %, dead holds, events/min, camera moves + a strip to
+  look at); the qa/audit readout per graphic layer and, with the style's `"motionGates"` (or `benefic audit --style-gates`), dead
+  holds > 0.5 s and pops on counting numbers FAIL; `benefic motion <ref> --track x,y,w,h --range a-b` fits a reference move to the
+  eases; `benefic replica <ref> --range a-b --crop 0,0,1080,1250 --job <job> --beat <id>` gives a timing error per move against
+  the reference (limit 80 ms) + a side-by-side sheet. `benefic help motion` / `help replica`.
 - Test: `node engine/test/k3-kallaway-kit-test.mjs` (every kind, sample scene, auto layout, light; ref-1 replica side by side →
   `.cache/tmp/k3/replica-ref1.jpg`).
+
+## K8 scene recipes + K9/K10 kit (kallaway, 2026-12-17)
+- **Plan every panel with a recipe, never auto layout.** gfx.json `graphics.<id> = { "template": "kw-scene", "title": "…", "params":
+  { "recipe": "<name>" } }` or with args `{ "recipe": { "name": "meters", "look": "gauge" } }`. The graphics stage expands it on the
+  beat's own word times (`engine/lib/kwscenes.mjs` → `presets/kallaway/recipes/index.mjs`). A panel with neither scene nor recipe
+  gets one picked from its words (never the previous panel's recipe); pick yourself when the words mislead the keywords.
+- **Recipes** (K7 move in brackets): phone-inbox (R14) · doc-build (R08, email draft + tags) · flow-tree (R06, Klaviyo flow, camera
+  follows) · live-counter (R09) · ring-3d (R16) · grid-flood (R17) · funnel (R22) · meters (R11, gauge / bars) · bar-compare (R12) ·
+  node-network (R05) · versus (R24, myth vs truth) · story-chain (R18/R19, whips) · chapter-list (R02/R03) · before-after ·
+  zero-stamp · crowd-percent (R10) · calendar-fill (R23) · popup-discount · coupon-stamp · ab-split · revenue-chart (R13).
+  Each file entry says what it does and its args. Two panels in a row never share a recipe (K11 FAILs it).
+- **K9 motion** (hand-written scenes too): scene `enter: "snap"` (0.1 s, no overshoot: use it, not the old pop), `depth` (0.37 s
+  fly-in from depth), `streak` (0.17 s horizontal blur), `tilt` (0.75 s 3D settle); scene `drift` (zoom/s, ~0.012), `parallax`,
+  `tiltIn`, `titleMask`; camera `move: "push2"` (0.42 s + `slow` glide); title `ghost: true|"all"`; any element `shine`, `strike`,
+  `dim`, `move`, `attach` {to, dx, dy}, `float`; line `march`, `glow`; ring `tilt` + `item: "email"`; grid `counts`/`countAt`,
+  `flood`; kinds `halo neon particles lens arrow meter bars chart funnel calendar crowdfill stamp`.
+- **K10 Remora email kit**: `fnode` (trigger/delay/email/sms/split), `email` (build, tags, highlight, cross, mini), `inbox`, phone
+  `screen: {kind: "inbox", rows, scrollAt, tap, tapAt, openAt}`, `popup` (counting discount + ticking timer), `site`, `coupon` (+
+  `stamp`), `abtest`. Remora tokens only (design.json).
+- **K11 rules** (audit.json `scenes`, run by `benefic audit` and `benefic qa`): auto-layout panel, < 1 camera move on a panel over
+  4 s, same recipe twice in a row, < 2 named things = FAIL; measured scene events/min (rendered layer) < 18 = FAIL, outside 22-30 =
+  WARN; overshoot entrances = WARN.
+- Test + samples: `node engine/test/k8-recipes-test.mjs` → `.cache/tmp/kw8/samples/<recipe>.mp4|.jpg`, `measure.txt`.

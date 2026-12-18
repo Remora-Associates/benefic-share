@@ -128,7 +128,7 @@ async function grabRaw(file, t, w, vf = '') {
 async function balance(C) {
   const out = {};
   const used = new Map();
-  for (const s of C.tl.tracks.V1) { if (!used.has(s.clip)) used.set(s.clip, []); used.get(s.clip).push([s.srcIn / C.fps, s.srcOut / C.fps]); }
+  for (const s of C.tl.tracks.V1) { if (!used.has(s.clip)) used.set(s.clip, []); used.get(s.clip).push([s.srcInSec ?? s.srcIn / C.fps, s.srcOutSec ?? s.srcOut / C.fps]); }
   for (const [clip, ranges] of used) {
     const a = C.media.assets.find((x) => x.id === clip);
     const src = a?.outputs?.proxy ? path.join(C.pDir, a.outputs.proxy) : a?.path;
@@ -281,7 +281,7 @@ export async function gradeApply(job, { noComposite = false } = {}) {
     if (after.skinHue > 50 && after.skinHue < 330) warns.push(`skin hue ${after.skinHue}° is outside the natural skin range (about 5–45°)`);
   }
   const finM = finishActive(fin) ? await measureFinish(base, out, times.slice(2, 6)) : null;
-  const pass = !warns.length;
+  let pass = !warns.length;
   const md = [`# Grade: ${job}`, '', `**${pass ? 'PASS' : 'NEEDS A LOOK'}** · look **${s.look}** · intensity ${s.intensity} · saturation ${s.saturation} · contrast ${s.contrast} · exposure ${s.exposure} · temperature ${s.temperature} · tint ${s.tint} · balance ${s.balance} · vignette ${vig}`, '',
     matched ? `Matched to the style preset's reference: target ${JSON.stringify(matched.target)}, footage before ${JSON.stringify(matched.before)} → graded ${JSON.stringify(matched.got)} (exposure ${s.exposure}, saturation ${s.saturation}, temperature ${s.temperature}).${matched.notes.length ? ' ' + matched.notes.join('; ') + '.' : ''}` : null, matched ? '' : null,
     ...warns.map((w) => `CHECK ${w}`), warns.length ? '' : null,
@@ -302,7 +302,12 @@ export async function gradeApply(job, { noComposite = false } = {}) {
     const { gfxBuild } = await import('./gfx.mjs');
     const r = await gfxBuild(job).catch((e) => ({ error: e.message }));
     composite = r.composite || null;
-    if (r.error) warns.push(`graphics not re-composited: ${r.error}`);
+    if (r.error) {   // BE1 low: this warning came after the report said PASS: the report and grade.applied.json now say so too
+      warns.push(`graphics not re-composited: ${r.error}`); pass = false;
+      md[2] = md[2].replace('**PASS**', '**NEEDS A LOOK**'); md.splice(3, 0, `CHECK graphics not re-composited: ${r.error}`);
+      await writeFileAtomic(path.join(C.pDir, 'grade-report.md'), md.join('\n') + '\n');
+      await writeJSON(path.join(dir, 'grade.applied.json'), { at: new Date().toISOString(), settings: s, balance: bal, before, after, pass, warns, finish: fin, finishMeasured: finM });
+    }
   }
   if (!composite && !noComposite) { const { soundAfterPicture } = await import('./sound.mjs'); await soundAfterPicture(job).catch(() => null); }   // M9: no graphics on top: re-mux the mix on the graded picture
   const project = await loadProject(job);

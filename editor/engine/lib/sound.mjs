@@ -17,7 +17,7 @@ import { ROOT, FFMPEG, BeneficError, runOk, run, log, ensureDir, readJSON, write
 import { stageSettings } from './preset.mjs';
 import { loadProject, saveProject, projectDir, staleAfter } from './project.mjs';
 import { sfxIndex, byRole, SFX_DIR } from './sfxlib.mjs';
-import { beatGrid } from './musicbeats.mjs';
+import { beatGrid, strongHits } from './musicbeats.mjs';
 import { readWav } from './audio.mjs';
 
 const SR = 48000;
@@ -27,6 +27,7 @@ export const SOUND_DEFAULTS = {
     levelDb: 0,            // every SFX up/down together
     shiftDb: -8,           // Club: measured shipped-short levels are hot; felt, not heard
     minGap: 0.15, cutGuard: 0.06, maxPerMin: 22, landOffset: 0.04,
+    onHits: 'auto',        // M52: a cue within this many s of a strong music hit moves onto it; 'auto' = 0.08 when the beat map snapped graphics to hits, else off; 0 = off
     landing: { hero_word: 'impact', tag: 'pop', count: 'swish', list: 'pop', logos: 'pop', stat: 'whoosh', diagram: 'swish', cta: 'ding', quote: 'pop', shot: 'shutter', screenshot: 'shutter', default: 'pop' },
     fullscreen: { in: 'swipe-in', out: 'swipe-out' },
     steps: { list: 'click', count: 'pop', diagram: 'click', logos: 'click', stat: 'tick', cta: 'pluck' },
@@ -181,14 +182,18 @@ async function planCues(C, S, lib) {
 }
 
 /** Resolve every cue to a file, a time and a gain (dB, before the master). */
-function resolveCues(C, S, list, lib, voiceLoud) {
+function resolveCues(C, S, list, lib, voiceLoud, hitsV = null) {
   const used = new Map(), out = [], problems = [];
   const byFile = new Map([...lib.values()].flat().map((f) => [f.file, f]));
   for (const c of list) {
     if (c.off) continue;
     const t0 = c.anchor ? anchorTime(C, c.anchor, S) : c.t;
     if (t0 == null) { problems.push(`${c.id}: its graphic ${c.anchor?.g} is gone, cue skipped`); continue; }
-    const t = +(t0 + (c.nudge || 0)).toFixed(3);
+    let t = +(t0 + (c.nudge || 0)).toFixed(3), onHit = null;
+    if (hitsV?.win > 0 && c.role !== 'riser' && !c.noHit) {   // M52: onto the strongest music hit within the window, never onto a cut
+      const h = hitsV.list.filter((x) => Math.abs(x.t - t) <= hitsV.win && !C.cuts.some((k) => Math.abs(k - x.t) < S.sfx.cutGuard)).sort((a, b) => b.s - a.s)[0];
+      if (h) { onHit = { from: t, s: h.s }; t = +h.t.toFixed(3); }
+    }
     let f = c.file ? byFile.get(c.file) : null;
     if (c.file && !f) problems.push(`${c.id}: file ${c.file} not in assets/sfx, using the role's next sound`);
     if (!f) {
@@ -199,7 +204,7 @@ function resolveCues(C, S, list, lib, voiceLoud) {
     }
     const level = (S.sfx.levels[c.role] ?? S.sfx.levels.other) + S.sfx.shiftDb + S.sfx.levelDb + S.mix.sfx + (c.trimDb || 0);
     const gainDb = +(voiceLoud + level - f.loudDb).toFixed(2);
-    out.push({ id: c.id, role: c.role, file: f.file, hit: t, start: +(t - f.hit).toFixed(3), dur: f.dur, fileHit: f.hit, gainDb, levelVsVoice: +level.toFixed(1), why: c.why || '', anchor: c.anchor || null, auto: !!c.auto });
+    out.push({ id: c.id, role: c.role, file: f.file, hit: t, start: +(t - f.hit).toFixed(3), dur: f.dur, fileHit: f.hit, gainDb, levelVsVoice: +level.toFixed(1), why: `${c.why || ''}${onHit ? ' · on a music hit' : ''}`, anchor: c.anchor || null, auto: !!c.auto, ...(onHit ? { onHit } : {}) });
   }
   return { cues: out.sort((a, b) => a.hit - b.hit), problems };
 }
@@ -257,15 +262,17 @@ async function musicSource(C, S) {
   const cache = asset ? path.join(C.pDir, 'analysis', 'music', `${asset.id}.beats.json`) : path.join(C.pDir, 'sound', `music-${path.basename(file).replace(/\W+/g, '_')}.beats.json`);
   let grid = await readJSON(cache);
   const st = fs.statSync(file), key = `${st.size}-${Math.round(st.mtimeMs)}`;
-  if (!grid || (!asset && grid.key !== key)) { log(`  music beat grid: ${path.basename(file)}…`); grid = { ...(await beatGrid(file)), key }; await ensureDir(path.dirname(cache)); await writeJSON(cache, grid); }
-  return { file, asset: asset?.id || null, grid, snapped: !!(asset && C.timed?.music?.asset === asset.id && C.timed.music.snap), baseOffset: asset && C.timed?.music?.asset === asset.id ? -(C.timed.music.offset || 0) : 0 };   // the beat map's offset is where the track starts on the video (video = track + offset); here off = track time at video 0
+  const snapMode = asset && C.timed?.music?.asset === asset.id && C.timed.music.snap ? (C.timed.music.snap === 'onset' ? 'onset' : 'beat') : null;
+  const needHits = snapMode === 'onset' || (typeof S.sfx.onHits === 'number' && S.sfx.onHits > 0);
+  if (!grid || (!asset && grid.key !== key) || (needHits && !Array.isArray(grid.onsets))) { log(`  music beat grid: ${path.basename(file)}…`); grid = { ...(await beatGrid(file)), key }; await ensureDir(path.dirname(cache)); await writeJSON(cache, grid); }
+  return { file, asset: asset?.id || null, grid, snapMode, snapped: !!(asset && C.timed?.music?.asset === asset.id && C.timed.music.snap), baseOffset: asset && C.timed?.music?.asset === asset.id ? -(C.timed.music.offset || 0) : 0 };   // the beat map's offset is where the track starts on the video (video = track + offset); here off = track time at video 0
 }
 
 /** Where to start in the track so its drop lands on the reveal, kept on the beat grid the graphics were snapped to. */
 function musicPlan(C, S, M, revealT) {
   const g = M.grid, beat = g.beat, bars = g.bars;
   let off = M.baseOffset, drop = null;
-  if (S.music.alignDrop && revealT != null && bars.length > 2) {
+  if (S.music.alignDrop && revealT != null && bars.length > 2 && M.snapMode !== 'onset') {   // M52: graphics on music hits keep the music where the beat map put it
     const cands = [];
     for (let i = 1; i < bars.length; i++) { const jump = g.barEnergy[i] - Math.max(...g.barEnergy.slice(Math.max(0, i - 2), i)); if (jump >= S.music.minDropDb) cands.push({ i, t: bars[i], jump }); }
     if (cands.length) {
@@ -369,7 +376,8 @@ export async function soundBuild(job, { noMux = false } = {}) {
   const cj = await readJSON(path.join(dir, 'cues.json'));
   // graphics that appeared since the plan get their rule cues; cues of removed graphics are reported
   const notes = [];
-  if (C.spec && cj.gfxKey !== gfxKey(C.spec)) {
+  if (C.spec && cj.fromSheet && cj.sheetKey && cj.sheetKey !== gfxKey(C.spec)) notes.push(`the graphics changed since the cue sheet was applied: run benefic sound ${job} --sheet, check it, then --sheet apply`);   // M70
+  if (C.spec && cj.gfxKey !== gfxKey(C.spec) && !cj.fromSheet) {
     const have = new Set(cj.cues.filter((c) => c.anchor).map((c) => c.anchor.g));
     const fresh = C.spec.graphics.filter((g) => !have.has(g.id));
     if (fresh.length) {
@@ -391,24 +399,42 @@ export async function soundBuild(job, { noMux = false } = {}) {
   if (Math.abs(vx.length - n) > SR * 0.2) notes.push(`voice is ${(vx.length / SR).toFixed(2)} s, cut ${C.duration.toFixed(2)} s`);
 
   // SFX stem
-  const R = S.sfx.enabled ? resolveCues(C, S, cj.cues, lib, voiceLoud) : { cues: [], problems: [] };
-  const sl = new Float32Array(n), sr = new Float32Array(n);
+  const M = await musicSource(C, S);
+  let P = null, bed = null, musicGain = null, musicPre = null;
+  if (M) { const rev = cj.reveal || revealOf(C, S)?.id; P = musicPlan(C, S, M, rev ? anchorTime(C, { g: rev, ev: 'land' }, S) : null); }
+  const hitWin = typeof S.sfx.onHits === 'number' ? S.sfx.onHits : S.sfx.onHits === 'auto' && M?.snapMode === 'onset' ? 0.08 : 0;
+  const hitsV = M && hitWin > 0 ? { win: hitWin, list: strongHits(M.grid).map((h) => ({ t: h.t - P.off, s: h.s })).filter((h) => h.t >= Math.max(0, S.music.start) && h.t <= C.duration && h.t + P.off < P.loopEnd) } : null;   // video = track - off (first pass of the track only)
+  const R = S.sfx.enabled ? resolveCues(C, S, cj.cues, lib, voiceLoud, hitsV) : { cues: [], problems: [] };
+  let sl = new Float32Array(n), sr = new Float32Array(n);
   const cache = new Map();
-  for (const c of R.cues) {
-    if (!cache.has(c.file)) cache.set(c.file, await decodeStereo(path.join(SFX_DIR, c.file)));
-    const [a, b] = cache.get(c.file), g = 10 ** (c.gainDb / 20), i0 = Math.round(c.start * SR);
-    for (let k = Math.max(0, -i0); k < a.length && i0 + k < n; k++) { sl[i0 + k] += a[k] * g; sr[i0 + k] += b[k] * g; }
+  const mixSfx = async () => {
+    sl = new Float32Array(n); sr = new Float32Array(n);
+    for (const c of R.cues) {
+      if (!cache.has(c.file)) cache.set(c.file, await decodeStereo(path.join(SFX_DIR, c.file)));
+      const [a, b] = cache.get(c.file), g = 10 ** (c.gainDb / 20), i0 = Math.round(c.start * SR);
+      for (let k = Math.max(0, -i0); k < a.length && i0 + k < n; k++) { sl[i0 + k] += a[k] * g; sr[i0 + k] += b[k] * g; }
+    }
+  };
+  await mixSfx();
+  // M52: a cue moved onto a music hit must not end up over the voice there (same measure as the 'SFX under the voice' check):
+  // such a cue keeps its hit but is turned down 1 dB under the voice's loudest 23 ms there (re-measured after each pass)
+  const overVoice = (c) => { const i = Math.round(c.hit * SR), W2 = Math.round(0.2 * SR); const cueDb = Math.max(dbRms(sl, i - 552, i + 552), dbRms(sr, i - 552, i + 552)); let vDb = -120; for (let k = i - W2; k < i + W2; k += 240) vDb = Math.max(vDb, dbRms(vx, k, k + 1104)); return vDb > -45 && c.role !== 'boom' && c.role !== 'sub-drop' ? cueDb - vDb : -99; };
+  for (let pass = 0; pass < 4; pass++) {
+    const loud = R.cues.filter((c) => c.onHit && !c.onHit.back && overVoice(c) > -0.05);
+    if (!loud.length) break;
+    // turned down 12 dB and still over: other cues make that spot loud, so the move is undone (old time, old gain): no worse than without M52
+    const undo = loud.filter((c) => (c.onHit.turnedDownDb || 0) >= 12);
+    for (const c of undo) { const d = c.onHit.from - c.hit; c.hit = +(c.hit + d).toFixed(3); c.start = +(c.start + d).toFixed(3); c.gainDb = +(c.gainDb + c.onHit.turnedDownDb).toFixed(2); c.levelVsVoice = +(c.levelVsVoice + c.onHit.turnedDownDb).toFixed(1); c.why = c.why.replace(' · on a music hit', ' · left off the music hit (too loud against the voice there)'); c.onHit = { from: c.onHit.from, s: c.onHit.s, back: true }; }
+    if (undo.length) { R.cues.sort((a, b) => a.hit - b.hit); await mixSfx(); continue; }
+    for (const c of loud) { const cut = +(overVoice(c) + 1).toFixed(2); c.gainDb = +(c.gainDb - cut).toFixed(2); c.levelVsVoice = +(c.levelVsVoice - cut).toFixed(1); c.onHit = { ...c.onHit, turnedDownDb: +((c.onHit.turnedDownDb || 0) + cut).toFixed(2) }; }
+    await mixSfx();
   }
+  for (const c of R.cues) if (c.onHit?.turnedDownDb && !c.onHit.back) c.why += ` (−${c.onHit.turnedDownDb} dB: the voice is quieter on the hit)`;
   const sfxPre = path.join(dir, 'sfx.pre.wav'); await writeWav(sfxPre, [sl, sr]);
   log(`  SFX: ${R.cues.length} cue(s) from ${new Set(R.cues.map((c) => c.file)).size} sound(s)${R.problems.length ? `, ${R.problems.length} problem(s)` : ''}`);
 
-  // music
-  const M = await musicSource(C, S);
-  let P = null, bed = null, musicGain = null, musicPre = null;
+  // music (planned above, before the SFX)
   if (M) {
-    const rev = cj.reveal || revealOf(C, S)?.id;
-    const revT = rev ? anchorTime(C, { g: rev, ev: 'land' }, S) : null;
-    P = musicPlan(C, S, M, revT);
     const raw = path.join(dir, 'bed.wav');
     bed = await buildBed(C, S, M, P, raw);
     const ducked = path.join(dir, 'bed.ducked.wav');
@@ -494,6 +520,13 @@ export async function soundBuild(job, { noMux = false } = {}) {
     if (S.music.duck > 0) checks.push({ name: 'music ducks under speech', ok: duck != null && duck >= 1.5, got: duck == null ? 'no words to measure' : `dips ${duck} dB under words (median)` });
     checks.push({ name: 'music bed level', ok: Math.abs(under - S.music.underLu) <= 1.5, got: `${under} LU under the voice (target ${S.music.underLu})` });
     if (P.drop) checks.push({ name: 'drop on the reveal', ok: Math.abs(P.drop.residual) <= P.beat / 2 + 1e-3, got: `${(P.drop.residual * 1000).toFixed(0)} ms off (bar ${P.drop.bar}, ${P.drop.jumpDb.toFixed(1)} dB jump)` });
+    if (hitsV) checks.push({ name: 'SFX on music hits', ok: true, got: `${R.cues.filter((c) => c.onHit && !c.onHit.back).length} of ${R.cues.length} cue(s) on a hit (${R.cues.filter((c) => c.onHit?.turnedDownDb).length} turned down to stay under the voice there, ${R.cues.filter((c) => c.onHit?.back).length} left off a hit) (window ${hitsV.win} s, ${hitsV.list.length} hits in the video)` });
+    if (M.snapMode === 'onset') {   // M52: every graphic the beat map put on a hit still has that hit within 1 frame in the mixed music
+      const on = (C.timed?.beats || []).filter((b) => b.snappedTo === 'onset'), hs = M.grid.onsets || [];
+      const errs = on.map((b) => { const tt = b.on + P.off; let d = Infinity; for (const o of hs) d = Math.min(d, Math.abs(o.t - tt)); return { id: b.id, ms: d * 1000 }; });
+      const bad = errs.filter((e) => e.ms > 1000 / C.fps + 0.5);
+      checks.push({ name: 'graphics still on their music hits', ok: !bad.length, got: bad.length ? bad.map((e) => `${e.id} ${e.ms.toFixed(0)} ms off`).join(', ') : `${on.length} graphic(s) on a hit (worst ${Math.max(0, ...errs.map((e) => e.ms)).toFixed(1)} ms, 1 frame = ${(1000 / C.fps).toFixed(1)} ms)` });
+    }
     if (M.snapped) checks.push({ name: 'graphics still on the beat', ok: P.onGrid, got: P.onGrid ? `music moved ${(P.off - M.baseOffset).toFixed(3)} s = whole beats` : 'offset is off the beat grid' });
   }
   const pass = checks.every((c) => c.ok);
@@ -542,6 +575,7 @@ export async function soundAfterPicture(job) {
   return { remuxed: mix };
 }
 
+export { gfxKey };   // M70: the cue sheet records which graphics it was made for
 export async function soundRoles() {
   const idx = await sfxIndex();
   const m = byRole(idx);

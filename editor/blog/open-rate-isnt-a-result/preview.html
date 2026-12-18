@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Email Open Rate Isn't a Result: What to Judge On (preview)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Manrope:wght@600;700;800&display=swap">
+<style>
+:root{--bg:oklch(0.14 0.02 320);--fg:oklch(0.96 0.01 320);--muted:oklch(0.72 0.03 320);--glow:oklch(0.68 0.17 320);--card:oklch(0.18 0.03 320);--border:oklch(1 0 0 / 9%)}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 "DM Sans",system-ui,sans-serif}
+.intro{text-align:center;padding:72px 20px 40px;background:radial-gradient(60% 50% at 50% 0%,color-mix(in oklab,var(--glow) 35%,transparent),transparent 70%)}
+.eyebrow{color:var(--glow);font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.1;max-width:900px;margin:16px auto}
+.by{color:var(--muted)}
+article{max-width:768px;margin:0 auto;padding:0 20px 96px;color:var(--muted)}
+article p,article ul,article figure{margin:0 0 24px}
+h2{color:var(--fg);font-size:30px;line-height:1.25;padding-top:24px;margin:0 0 16px}
+h3{color:var(--fg);font-size:23px;padding-top:12px;margin:0 0 12px}
+strong{color:var(--fg);font-weight:600} a{color:var(--glow)} li{margin-bottom:12px} li::marker{color:var(--glow)}
+figure img{width:100%;height:auto;border-radius:10px} figcaption{text-align:center;font-size:14px;margin-top:10px}
+.author{border-top:1px solid var(--border);margin-top:56px;padding-top:32px}
+.card{max-width:380px;margin:0 auto 48px;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--card)}
+.card img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block}.card div{padding:20px}.card b{font:700 19px/1.3 Manrope,sans-serif;color:var(--fg)}
+.card p{color:var(--muted);margin:10px 0 0;font-size:15px}
+.chk{max-width:768px;margin:0 auto 32px;padding:12px 18px;border-radius:10px;font-size:14px;background:oklch(0.3 0.06 150)}
+[data-block].hl{outline:2px dashed var(--glow);outline-offset:6px}
+</style></head><body>
+<div class="intro"><div class="eyebrow">Article</div><h1>Your Email Open Rate Isn't a Result. Here's What to Judge Your Emails On Instead</h1><div class="by">By Matthew Morris, founder of Remora Associates</div></div>
+<div class="chk">Checks pass · 962 words · 1 flag(s): WARN target &quot;email open rate&quot; has no search data yet (OpenSEO / DataForSEO not connected): a judgement call</div>
+<div class="card"><img src="images/card.jpg" alt="Two subject lines compared side by side, A picked on opens while B gets more orders" onerror="this.remove()"><div><b>Email Open Rate Isn't a Result: What to Judge On</b><p>Apple Mail can count an open that never happened. Here's why open rate is the weakest number in your Klaviyo report, and what to put at the top instead.</p></div></div>
+<article>
+<p data-block="1">Most brands still judge an email by its open rate. It's the first number in the report, it moves every time you change a subject line, and it feels like proof that people are paying attention. But if a lot of your subscribers read their email in Apple Mail, some of those opens never happened, and that can lead you to keep the subject line that actually sold less.</p>
+<p data-block="2">So in this post I'll go through why the email open rate stopped being a reliable number, how it quietly picks the wrong winner in your tests, and what I'd put at the top of your report instead.</p>
+<p data-block="3">This post started as a short video, which you can watch here or <a href="https://www.instagram.com/remorawigion/reel/Dg9-px1B0gi/">on Instagram</a>.</p>
+<figure data-block="4"><video src="video/reel.mp4" poster="video/poster.jpg" controls playsinline preload="none" style="display:block;margin:0 auto;width:100%;max-width:360px;border-radius:8px;background:#000"></video><figcaption>The original reel</figcaption></figure>
+<h2 data-block="5">Why the email open rate is inflated</h2>
+<p data-block="6">An open is tracked when a tiny image in your email loads. For years that was a decent stand-in for &quot;someone looked at this&quot;, because the image only loaded when a person opened the email.</p>
+<p data-block="7">Then Apple brought in Mail Privacy Protection. When it's switched on, Apple Mail loads the images in your email before anyone reads it. <a href="https://help.klaviyo.com/hc/en-us/articles/4416791883163-How-to-identify-iOS15-Mail-Privacy-Protection-opens">Klaviyo's own help centre</a> says this causes a false open event to be tracked in Klaviyo, and that it artificially inflates your open rates. <a href="https://support.apple.com/guide/iphone/use-mail-privacy-protection-iphf084865c7/ios">Apple describes the feature</a> from the other side: it stops senders from seeing whether you've opened the email they sent you.</p>
+<p data-block="8">So someone can count as an open without ever looking at your email. Nobody did anything wrong here, it's just that the number now measures something different from what most reports assume it does.</p>
+<figure data-block="9"><img src="images/frame_12_6.jpg" alt="The Apple Mail Privacy Protection setting loading every image before the email is read"><figcaption>Images load before anyone reads the email, so Klaviyo logs an open</figcaption></figure>
+<h2 data-block="10">Where it actually costs you</h2>
+<p data-block="11">And you might be asking, if every email gets the same inflation, why does it matter? It matters most in the one place brands lean on opens the hardest, which is subject line testing.</p>
+<p data-block="12">Say you test two subject lines. Subject line A gets more opens, so you pick A and roll it out to everyone. But subject line B got more orders. If you pick the winner by open rate, your report has just picked the loser, and you'll carry that lesson into every campaign after it.</p>
+<p data-block="13">That happens because opens and orders don't always move together. A subject line can be good at getting an open and bad at getting a sale, and when part of your opens aren't real people, the gap between the two gets harder to see.</p>
+<figure data-block="14"><img src="images/frame_27_7.jpg" alt="Two subject lines side by side, A picked on opens and B ahead on orders"><figcaption>A wins on opens, B wins on orders</figcaption></figure>
+<h2 data-block="15">Opens aren't useless, they're just the weakest signal</h2>
+<p data-block="16">That doesn't mean you should stop looking at open rates altogether. They're still useful as a rough health check, for example if opens drop off a cliff across every email at once, that's worth looking into. They're just the weakest signal you've got.</p>
+<p data-block="17">So I think of the numbers in a Klaviyo report as a ladder, from weakest to strongest:</p>
+<ul data-block="18"><li><strong>Opens:</strong> the weakest, because some of them are machines loading images.</li><li><strong>Clicks:</strong> closer to the truth, because a person had to tap something.</li><li><strong>Placed orders:</strong> closer still, because someone actually bought.</li><li><strong>Revenue per recipient:</strong> the best of the lot.</li></ul>
+<p data-block="19">Revenue per recipient is simply the money the email made, divided by the number of people you sent it to. It's useful because it takes both the size of your send and the value of the orders into account, so you can compare a small targeted email with a big one fairly.</p>
+<figure data-block="20"><img src="images/frame_41.jpg" alt="Revenue per recipient at the top, with orders, clicks and opens below it"><figcaption>Clicks are closer to the truth, revenue per recipient is the best of the lot</figcaption></figure>
+<h2 data-block="21">What I'd change in your next report</h2>
+<p data-block="22">So what I'd do is put revenue per recipient at the very top of your next report, and open rate at the very bottom. That one change shifts every conversation about your emails from &quot;did people open it&quot; to &quot;did it make money&quot;.</p>
+<p data-block="23">And I'd judge every subject line test on placed orders, not opens. If your test hasn't got enough orders yet to call a winner, that's a reason to let it run longer, not a reason to fall back on opens.</p>
+<h2 data-block="24">How to run a subject line test you can trust</h2>
+<p data-block="25">A few habits make the difference between a test that teaches you something and one that just confirms whatever the open rate says.</p>
+<ul data-block="26"><li><strong>Decide the winning metric before you send.</strong> Write down that the test will be judged on placed orders or revenue per recipient. If you pick the metric after you've seen the results, it's very easy to pick whichever one makes your favourite subject line look good.</li><li><strong>Change one thing at a time.</strong> If version B has a different subject line, a different preview text and a different send time, you won't know which of those made the difference.</li><li><strong>Give it enough orders to mean something.</strong> Orders are rarer than opens, so a test judged on orders needs a bigger send or more time. That's the trade-off for measuring something real.</li><li><strong>Keep a record of what won and why.</strong> One test is a data point. A list of twenty tests, all judged on orders, starts to tell you what your customers actually respond to.</li></ul>
+<p data-block="27">And if you want to see how much of your audience is affected, <a href="https://help.klaviyo.com/hc/en-us/articles/4416791883163-How-to-identify-iOS15-Mail-Privacy-Protection-opens">Klaviyo's guide on identifying these opens</a> walks through how to spot them in your account.</p>
+<p data-block="28">The next time an open rate looks great, just ask how many of those people bought. If the answer is &quot;not many&quot;, the open rate wasn't telling you much in the first place.</p>
+<figure data-block="29"><img src="images/frame_54_5.jpg" alt="A report reordered with revenue per recipient first and open rate last"><figcaption>Swap the order: revenue per recipient first, opens last</figcaption></figure>
+<h2 data-block="30">Want a second pair of eyes on your Klaviyo report?</h2>
+<p data-block="31">This is the kind of thing we look at first when we take over an account, because a report that ranks emails by opens will keep steering you towards the wrong ones. If you'd like us to go through yours, you can <a href="/book-a-call">book a call</a> or read more about <a href="/associates/matthew">how Matthew works</a>. There's also more on reading your numbers honestly on <a href="/blog">the blog</a>.</p>
+<section class="author"><h2>About the author</h2><p>Matthew Morris is the founder of Remora Associates. A data analyst turned email and SMS strategist, he builds Klaviyo flows, campaigns and SMS for DTC brands on their own customer data instead of guesswork.</p></section>
+</article>
+<script>addEventListener('message',e=>{if(e.data&&e.data.hl!=null){document.querySelectorAll('.hl').forEach(x=>x.classList.remove('hl'));const el=document.querySelector('[data-block="'+e.data.hl+'"]');if(el){el.classList.add('hl');el.scrollIntoView({block:'center',behavior:'smooth'})}}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-block]');if(b&&parent!==window){e.preventDefault();parent.postMessage({block:+b.dataset.block,text:b.textContent.slice(0,80)},'*')}});</script>
+</body></html>

@@ -1,0 +1,149 @@
+{
+  "slug": "the-customer-testimonial-email",
+  "script": "customer-testimonial",
+  "title": "Guess Less: the customer testimonial email",
+  "job": "customer-testimonial",
+  "exported": true,
+  "pictures": [
+    {
+      "name": "B01",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\customer-testimonial\\gfx\\stills\\B01.png"
+    },
+    {
+      "name": "B01T",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\customer-testimonial\\gfx\\stills\\B01T.png"
+    },
+    {
+      "name": "B02",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\customer-testimonial\\gfx\\stills\\B02.png"
+    },
+    {
+      "name": "B03",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\customer-testimonial\\gfx\\stills\\B03.png"
+    },
+    {
+      "name": "B04",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\customer-testimonial\\gfx\\stills\\B04.png"
+    },
+    {
+      "name": "B05",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\customer-testimonial\\gfx\\stills\\B05.png"
+    },
+    {
+      "name": "B06",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\customer-testimonial\\gfx\\stills\\B06.png"
+    },
+    {
+      "name": "B07",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\customer-testimonial\\gfx\\stills\\B07.png"
+    },
+    {
+      "name": "B08",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\customer-testimonial\\gfx\\stills\\B08.png"
+    },
+    {
+      "name": "B09",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\customer-testimonial\\gfx\\stills\\B09.png"
+    },
+    {
+      "name": "frame@3",
+      "kind": "export frame, graphic B01 panel (\"An ad man once said that customers sell your products better than any …\"); frame@3full = with the speaker"
+    },
+    {
+      "name": "frame@19.6",
+      "kind": "export frame, graphic B02 panel (\"So let's say you have a customer named Jess and she signed up to your …\"); frame@19.6full = with the speaker"
+    },
+    {
+      "name": "frame@26.4",
+      "kind": "export frame, graphic B03 panel (\"All five-star reviews, but none of them mentioned dry skin.…\"); frame@26.4full = with the speaker"
+    },
+    {
+      "name": "frame@33.7",
+      "kind": "export frame, graphic B04 panel (\"And you might be wondering, why didn't these five-star reviews work? A…\"); frame@33.7full = with the speaker"
+    },
+    {
+      "name": "frame@40.9",
+      "kind": "export frame, graphic B05 panel (\"One of the great admins wrote that readers believed actual customers a…\"); frame@40.9full = with the speaker"
+    },
+    {
+      "name": "frame@52.7",
+      "kind": "export frame, graphic B06 panel (\"so next time Jess gets three reviews from customers with dry skin.…\"); frame@52.7full = with the speaker"
+    },
+    {
+      "name": "frame@63.9",
+      "kind": "export frame, graphic B07 panel (\"One vitamin brand tackles the worries that reviews are fake in their o…\"); frame@63.9full = with the speaker"
+    },
+    {
+      "name": "frame@71.1",
+      "kind": "export frame, graphic B08 panel (\"different targeted testimonial emails based on the zero-party data tha…\"); frame@71.1full = with the speaker"
+    },
+    {
+      "name": "frame@79.7",
+      "kind": "export frame, graphic B09 panel (\"Comment, swipe, and I'll be sure to send over the fully formatted Ever…\"); frame@79.7full = with the speaker"
+    },
+    {
+      "name": "cover",
+      "kind": "reel cover",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\customer-testimonial\\exports\\customer-testimonial-shorts-cover.jpg"
+    }
+  ],
+  "state": "live",
+  "created": "2026-12-16T11:38:45.073Z",
+  "pr": "https://github.com/Remora-Associates/remora-associates-website/pull/1",
+  "updated": "2026-12-16T20:25:38.927Z",
+  "keyword": "customer testimonial email",
+  "cover": "frame@33.7",
+  "words": 860,
+  "check": {
+    "ok": true,
+    "fails": 0,
+    "warns": 2
+  },
+  "images": [
+    "frame@33.7",
+    "frame@19.6",
+    "frame@26.4",
+    "frame@52.7"
+  ],
+  "imagesMade": [
+    {
+      "f": "card.jpg",
+      "kb": 38
+    },
+    {
+      "f": "hero.jpg",
+      "kb": 58
+    },
+    {
+      "f": "frame_19_6.jpg",
+      "kb": 45
+    },
+    {
+      "f": "frame_26_4.jpg",
+      "kb": 55
+    },
+    {
+      "f": "frame_52_7.jpg",
+      "kb": 53
+    }
+  ],
+  "stamps": {
+    "pr": "2026-12-16T11:50:14.203Z",
+    "live": "2026-12-16T20:25:38.927Z"
+  },
+  "bodyImages": [
+    "frame@19.6",
+    "frame@26.4",
+    "frame@52.7"
+  ]
+}

@@ -1,0 +1,2385 @@
+{
+ "style": "kallaway",
+ "types": [
+  {
+   "id": "00",
+   "name": "A-roll + text",
+   "examples": [
+    {
+     "ref": "ref-1",
+     "n": 3
+    },
+    {
+     "ref": "ref-1",
+     "n": 12
+    },
+    {
+     "ref": "ref-1",
+     "n": 18
+    },
+    {
+     "ref": "ref-1",
+     "n": 22
+    },
+    {
+     "ref": "ref-1",
+     "n": 25
+    },
+    {
+     "ref": "ref-2",
+     "n": 8
+    },
+    {
+     "ref": "ref-2",
+     "n": 12
+    },
+    {
+     "ref": "ref-2",
+     "n": 13
+    },
+    {
+     "ref": "ref-2",
+     "n": 18
+    },
+    {
+     "ref": "ref-2",
+     "n": 21
+    },
+    {
+     "ref": "ref-2",
+     "n": 22
+    },
+    {
+     "ref": "ref-2",
+     "n": 23
+    },
+    {
+     "ref": "ref-2",
+     "n": 24
+    },
+    {
+     "ref": "ref-2",
+     "n": 29
+    },
+    {
+     "ref": "ref-3",
+     "n": 3
+    },
+    {
+     "ref": "ref-3",
+     "n": 15
+    },
+    {
+     "ref": "ref-3",
+     "n": 19
+    },
+    {
+     "ref": "ref-3",
+     "n": 22
+    },
+    {
+     "ref": "ref-3",
+     "n": 27
+    },
+    {
+     "ref": "ref-3",
+     "n": 28
+    },
+    {
+     "ref": "ref-3",
+     "n": 37
+    },
+    {
+     "ref": "ref-3",
+     "n": 42
+    },
+    {
+     "ref": "ref-4",
+     "n": 12
+    },
+    {
+     "ref": "ref-4",
+     "n": 15
+    },
+    {
+     "ref": "ref-4",
+     "n": 24
+    },
+    {
+     "ref": "ref-4",
+     "n": 25
+    },
+    {
+     "ref": "ref-4",
+     "n": 31
+    },
+    {
+     "ref": "ref-4",
+     "n": 40
+    },
+    {
+     "ref": "ref-4",
+     "n": 41
+    },
+    {
+     "ref": "ref-4",
+     "n": 42
+    },
+    {
+     "ref": "ref-4",
+     "n": 47
+    },
+    {
+     "ref": "ref-4",
+     "n": 48
+    },
+    {
+     "ref": "ref-4",
+     "n": 51
+    },
+    {
+     "ref": "ref-4",
+     "n": 54
+    },
+    {
+     "ref": "ref-5",
+     "n": 3
+    },
+    {
+     "ref": "ref-5",
+     "n": 4
+    },
+    {
+     "ref": "ref-5",
+     "n": 8
+    },
+    {
+     "ref": "ref-5",
+     "n": 14
+    },
+    {
+     "ref": "ref-5",
+     "n": 15
+    },
+    {
+     "ref": "ref-5",
+     "n": 20
+    },
+    {
+     "ref": "ref-5",
+     "n": 21
+    },
+    {
+     "ref": "ref-5",
+     "n": 31
+    },
+    {
+     "ref": "ref-5",
+     "n": 36
+    },
+    {
+     "ref": "ref-5",
+     "n": 37
+    },
+    {
+     "ref": "ref-5",
+     "n": 38
+    },
+    {
+     "ref": "ref-6",
+     "n": 4
+    },
+    {
+     "ref": "ref-6",
+     "n": 14
+    },
+    {
+     "ref": "ref-6",
+     "n": 17
+    },
+    {
+     "ref": "ref-6",
+     "n": 28
+    },
+    {
+     "ref": "ref-6",
+     "n": 33
+    },
+    {
+     "ref": "ref-6",
+     "n": 38
+    },
+    {
+     "ref": "ref-6",
+     "n": 43
+    },
+    {
+     "ref": "ref-6",
+     "n": 47
+    },
+    {
+     "ref": "ref-7",
+     "n": 2
+    },
+    {
+     "ref": "ref-7",
+     "n": 4
+    },
+    {
+     "ref": "ref-7",
+     "n": 12
+    },
+    {
+     "ref": "ref-7",
+     "n": 17
+    },
+    {
+     "ref": "ref-7",
+     "n": 26
+    },
+    {
+     "ref": "ref-7",
+     "n": 32
+    },
+    {
+     "ref": "ref-7",
+     "n": 34
+    },
+    {
+     "ref": "ref-8",
+     "n": 9
+    },
+    {
+     "ref": "ref-8",
+     "n": 16
+    },
+    {
+     "ref": "ref-8",
+     "n": 17
+    },
+    {
+     "ref": "ref-8",
+     "n": 22
+    },
+    {
+     "ref": "ref-8",
+     "n": 26
+    },
+    {
+     "ref": "ref-8",
+     "n": 33
+    },
+    {
+     "ref": "ref-9",
+     "n": 3
+    },
+    {
+     "ref": "ref-9",
+     "n": 4
+    },
+    {
+     "ref": "ref-9",
+     "n": 11
+    },
+    {
+     "ref": "ref-9",
+     "n": 14
+    },
+    {
+     "ref": "ref-9",
+     "n": 19
+    },
+    {
+     "ref": "ref-9",
+     "n": 20
+    },
+    {
+     "ref": "ref-9",
+     "n": 26
+    },
+    {
+     "ref": "ref-9",
+     "n": 29
+    },
+    {
+     "ref": "ref-9",
+     "n": 33
+    },
+    {
+     "ref": "ref-9",
+     "n": 39
+    },
+    {
+     "ref": "ref-9",
+     "n": 44
+    },
+    {
+     "ref": "ref-9",
+     "n": 48
+    },
+    {
+     "ref": "ref-9",
+     "n": 50
+    },
+    {
+     "ref": "ref-10",
+     "n": 3
+    },
+    {
+     "ref": "ref-10",
+     "n": 6
+    },
+    {
+     "ref": "ref-10",
+     "n": 7
+    },
+    {
+     "ref": "ref-10",
+     "n": 9
+    },
+    {
+     "ref": "ref-10",
+     "n": 13
+    },
+    {
+     "ref": "ref-10",
+     "n": 26
+    },
+    {
+     "ref": "ref-10",
+     "n": 30
+    },
+    {
+     "ref": "ref-10",
+     "n": 31
+    },
+    {
+     "ref": "ref-10",
+     "n": 33
+    },
+    {
+     "ref": "ref-10",
+     "n": 34
+    },
+    {
+     "ref": "ref-10",
+     "n": 35
+    },
+    {
+     "ref": "ref-11",
+     "n": 6
+    },
+    {
+     "ref": "ref-11",
+     "n": 8
+    },
+    {
+     "ref": "ref-11",
+     "n": 9
+    },
+    {
+     "ref": "ref-11",
+     "n": 12
+    },
+    {
+     "ref": "ref-11",
+     "n": 14
+    },
+    {
+     "ref": "ref-11",
+     "n": 15
+    },
+    {
+     "ref": "ref-11",
+     "n": 19
+    },
+    {
+     "ref": "ref-11",
+     "n": 20
+    },
+    {
+     "ref": "ref-11",
+     "n": 22
+    },
+    {
+     "ref": "ref-11",
+     "n": 27
+    },
+    {
+     "ref": "ref-11",
+     "n": 32
+    },
+    {
+     "ref": "ref-11",
+     "n": 36
+    },
+    {
+     "ref": "ref-11",
+     "n": 38
+    },
+    {
+     "ref": "ref-11",
+     "n": 39
+    },
+    {
+     "ref": "ref-11",
+     "n": 43
+    },
+    {
+     "ref": "ref-11",
+     "n": 44
+    },
+    {
+     "ref": "ref-12",
+     "n": 4
+    },
+    {
+     "ref": "ref-12",
+     "n": 7
+    },
+    {
+     "ref": "ref-12",
+     "n": 11
+    },
+    {
+     "ref": "ref-12",
+     "n": 12
+    },
+    {
+     "ref": "ref-12",
+     "n": 16
+    },
+    {
+     "ref": "ref-12",
+     "n": 18
+    },
+    {
+     "ref": "ref-12",
+     "n": 20
+    },
+    {
+     "ref": "ref-12",
+     "n": 21
+    },
+    {
+     "ref": "ref-12",
+     "n": 24
+    },
+    {
+     "ref": "ref-12",
+     "n": 25
+    }
+   ],
+   "hero": {
+    "ref": "ref-1",
+    "n": 12
+   },
+   "design": [
+    "Full-frame talking head, no graphic",
+    "Caption word sits mid-lower in white bold",
+    "Sometimes a serif italic phrase over the face",
+    "Dark room, cap, warm key light; face fills the 9:16"
+   ],
+   "animations": [
+    "Hard cut in from a graphic scene",
+    "Word-by-word caption pops under the face",
+    "Slight punch-in on emphasis (crop differs between consecutive stills)",
+    "Hard cut out to the next graphic"
+   ],
+   "where": "when he gives a take, a claim or an aside with no object to show, between graphic scenes (ref-1 'is', 'something', 'heres')",
+   "why": "the viewer gets a face and eye contact so the graphics don't wall off the speaker",
+   "timing": "still-to-still gap median 2.5 s, shortest 0.6 s, longest 7.5 s (113 stills; gap = time to the next still, not a measured hold)",
+   "kit": "No kw-scene needed: speaker full-frame (K2 layout full), caption only; text style serif for the italic phrase"
+  },
+  {
+   "id": "01",
+   "name": "One object showcase",
+   "examples": [
+    {
+     "ref": "ref-3",
+     "n": 6
+    },
+    {
+     "ref": "ref-3",
+     "n": 7
+    },
+    {
+     "ref": "ref-3",
+     "n": 8
+    },
+    {
+     "ref": "ref-3",
+     "n": 9
+    },
+    {
+     "ref": "ref-3",
+     "n": 14
+    },
+    {
+     "ref": "ref-3",
+     "n": 20
+    },
+    {
+     "ref": "ref-3",
+     "n": 26
+    },
+    {
+     "ref": "ref-3",
+     "n": 33
+    },
+    {
+     "ref": "ref-9",
+     "n": 46
+    },
+    {
+     "ref": "ref-10",
+     "n": 14
+    },
+    {
+     "ref": "ref-10",
+     "n": 15
+    },
+    {
+     "ref": "ref-10",
+     "n": 27
+    },
+    {
+     "ref": "ref-10",
+     "n": 28
+    },
+    {
+     "ref": "ref-10",
+     "n": 29
+    },
+    {
+     "ref": "ref-11",
+     "n": 13
+    }
+   ],
+   "hero": {
+    "ref": "ref-3",
+    "n": 6
+   },
+   "design": [
+    "One rounded-corner card/image/document centred on near-black grid ground",
+    "Small white pill tag above (chapter number + name)",
+    "Sometimes a few label boxes beside it",
+    "Subject fills about 40% of width, above the speaker panel"
+   ],
+   "animations": [
+    "Chapter pill types on first",
+    "Card pops or rises in on the word that names it",
+    "Label boxes type on beside it",
+    "Hard swap to the next object on the next noun"
+   ],
+   "where": "when he names one concrete example (a pool build, a drawing, a template doc)",
+   "why": "the viewer sees a real thing, which makes the claim credible",
+   "timing": "still-to-still gap median 2.4 s, shortest 0.6 s, longest 7.6 s (15 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: card (image) or doc + box labels, enter pop/rise, camera cut"
+  },
+  {
+   "id": "02",
+   "name": "iPhone / video showcase",
+   "examples": [
+    {
+     "ref": "ref-1",
+     "n": 9
+    },
+    {
+     "ref": "ref-3",
+     "n": 30
+    },
+    {
+     "ref": "ref-3",
+     "n": 31
+    },
+    {
+     "ref": "ref-3",
+     "n": 32
+    },
+    {
+     "ref": "ref-4",
+     "n": 1
+    },
+    {
+     "ref": "ref-4",
+     "n": 14
+    },
+    {
+     "ref": "ref-4",
+     "n": 22
+    },
+    {
+     "ref": "ref-4",
+     "n": 23
+    },
+    {
+     "ref": "ref-4",
+     "n": 30
+    },
+    {
+     "ref": "ref-4",
+     "n": 36
+    },
+    {
+     "ref": "ref-4",
+     "n": 43
+    },
+    {
+     "ref": "ref-4",
+     "n": 44
+    },
+    {
+     "ref": "ref-4",
+     "n": 45
+    },
+    {
+     "ref": "ref-4",
+     "n": 46
+    },
+    {
+     "ref": "ref-5",
+     "n": 6
+    },
+    {
+     "ref": "ref-5",
+     "n": 11
+    },
+    {
+     "ref": "ref-5",
+     "n": 12
+    },
+    {
+     "ref": "ref-5",
+     "n": 13
+    },
+    {
+     "ref": "ref-5",
+     "n": 16
+    },
+    {
+     "ref": "ref-5",
+     "n": 24
+    },
+    {
+     "ref": "ref-5",
+     "n": 25
+    },
+    {
+     "ref": "ref-5",
+     "n": 28
+    },
+    {
+     "ref": "ref-5",
+     "n": 33
+    },
+    {
+     "ref": "ref-5",
+     "n": 34
+    },
+    {
+     "ref": "ref-6",
+     "n": 23
+    },
+    {
+     "ref": "ref-6",
+     "n": 24
+    },
+    {
+     "ref": "ref-6",
+     "n": 25
+    },
+    {
+     "ref": "ref-6",
+     "n": 26
+    },
+    {
+     "ref": "ref-6",
+     "n": 27
+    },
+    {
+     "ref": "ref-6",
+     "n": 44
+    },
+    {
+     "ref": "ref-9",
+     "n": 2
+    },
+    {
+     "ref": "ref-9",
+     "n": 8
+    },
+    {
+     "ref": "ref-9",
+     "n": 12
+    },
+    {
+     "ref": "ref-9",
+     "n": 13
+    },
+    {
+     "ref": "ref-9",
+     "n": 22
+    },
+    {
+     "ref": "ref-9",
+     "n": 23
+    },
+    {
+     "ref": "ref-9",
+     "n": 27
+    },
+    {
+     "ref": "ref-9",
+     "n": 40
+    },
+    {
+     "ref": "ref-9",
+     "n": 45
+    },
+    {
+     "ref": "ref-11",
+     "n": 4
+    },
+    {
+     "ref": "ref-12",
+     "n": 8
+    },
+    {
+     "ref": "ref-12",
+     "n": 9
+    },
+    {
+     "ref": "ref-12",
+     "n": 14
+    }
+   ],
+   "hero": {
+    "ref": "ref-5",
+    "n": 12
+   },
+   "design": [
+    "Portrait video card (rounded corners) on dark grid ground",
+    "Chapter pill or red tag/label above or below",
+    "Soft glow, or a red counter/caption bar on the frame",
+    "Real reel or phone screen as the content"
+   ],
+   "animations": [
+    "Pill types on",
+    "Card scales in with a short blur-to-sharp",
+    "Caption or counter lands under it",
+    "Next card replaces it on a cut or small whip"
+   ],
+   "where": "when he points at a piece of content or a video style (ref-3 'project, case study', ref-5 'Hormozi, native')",
+   "why": "the viewer needs to see the content or style he is describing",
+   "timing": "still-to-still gap median 2.5 s, shortest 0.5 s, longest 2.8 s (43 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: phone (reel/video, counter) or card (video) + box/chip label, camera cut"
+  },
+  {
+   "id": "03",
+   "name": "Multiple videos showcase / circular previews",
+   "examples": [
+    {
+     "ref": "ref-1",
+     "n": 2
+    },
+    {
+     "ref": "ref-2",
+     "n": 9
+    },
+    {
+     "ref": "ref-2",
+     "n": 10
+    },
+    {
+     "ref": "ref-2",
+     "n": 11
+    },
+    {
+     "ref": "ref-3",
+     "n": 1
+    },
+    {
+     "ref": "ref-3",
+     "n": 5
+    },
+    {
+     "ref": "ref-3",
+     "n": 10
+    },
+    {
+     "ref": "ref-3",
+     "n": 11
+    },
+    {
+     "ref": "ref-3",
+     "n": 13
+    },
+    {
+     "ref": "ref-3",
+     "n": 18
+    },
+    {
+     "ref": "ref-3",
+     "n": 21
+    },
+    {
+     "ref": "ref-3",
+     "n": 25
+    },
+    {
+     "ref": "ref-3",
+     "n": 34
+    },
+    {
+     "ref": "ref-3",
+     "n": 35
+    },
+    {
+     "ref": "ref-4",
+     "n": 7
+    },
+    {
+     "ref": "ref-4",
+     "n": 8
+    },
+    {
+     "ref": "ref-4",
+     "n": 9
+    },
+    {
+     "ref": "ref-4",
+     "n": 10
+    },
+    {
+     "ref": "ref-4",
+     "n": 17
+    },
+    {
+     "ref": "ref-4",
+     "n": 20
+    },
+    {
+     "ref": "ref-4",
+     "n": 21
+    },
+    {
+     "ref": "ref-4",
+     "n": 26
+    },
+    {
+     "ref": "ref-4",
+     "n": 27
+    },
+    {
+     "ref": "ref-4",
+     "n": 28
+    },
+    {
+     "ref": "ref-4",
+     "n": 29
+    },
+    {
+     "ref": "ref-5",
+     "n": 1
+    },
+    {
+     "ref": "ref-6",
+     "n": 1
+    },
+    {
+     "ref": "ref-6",
+     "n": 22
+    },
+    {
+     "ref": "ref-6",
+     "n": 39
+    },
+    {
+     "ref": "ref-6",
+     "n": 40
+    },
+    {
+     "ref": "ref-7",
+     "n": 1
+    },
+    {
+     "ref": "ref-7",
+     "n": 30
+    },
+    {
+     "ref": "ref-7",
+     "n": 31
+    },
+    {
+     "ref": "ref-9",
+     "n": 42
+    },
+    {
+     "ref": "ref-11",
+     "n": 1
+    },
+    {
+     "ref": "ref-11",
+     "n": 2
+    },
+    {
+     "ref": "ref-11",
+     "n": 5
+    },
+    {
+     "ref": "ref-12",
+     "n": 13
+    }
+   ],
+   "hero": {
+    "ref": "ref-1",
+    "n": 2
+   },
+   "design": [
+    "Several portrait reel thumbnails in a ring, cluster or grid",
+    "Often a red centre label or red pills over the grid",
+    "Rows of 4 to 6 thumbs, rounded, dark ground",
+    "Light-theme ground in ref-7 and ref-11"
+   ],
+   "animations": [
+    "Thumbs pop in one by one, or rotate round a circle",
+    "Centre label or counter lands last",
+    "Grid sometimes flashes one tile red",
+    "Cut to a single card for the next point"
+   ],
+   "where": "when he talks about creators, several reels or a set of examples (ref-1 'storyteller', ref-3 'case study projects')",
+   "why": "the viewer sees volume and variety instead of one example",
+   "timing": "still-to-still gap median 2.5 s, shortest 0.7 s, longest 2.5 s (38 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: ring (item avatar, spin) or grid (n, cols, flash) + pill/box label"
+  },
+  {
+   "id": "04",
+   "name": "Listicles & chapters",
+   "examples": [
+    {
+     "ref": "ref-3",
+     "n": 4
+    },
+    {
+     "ref": "ref-3",
+     "n": 12
+    },
+    {
+     "ref": "ref-3",
+     "n": 16
+    },
+    {
+     "ref": "ref-3",
+     "n": 17
+    },
+    {
+     "ref": "ref-3",
+     "n": 23
+    },
+    {
+     "ref": "ref-3",
+     "n": 24
+    },
+    {
+     "ref": "ref-3",
+     "n": 29
+    },
+    {
+     "ref": "ref-3",
+     "n": 38
+    },
+    {
+     "ref": "ref-4",
+     "n": 3
+    },
+    {
+     "ref": "ref-4",
+     "n": 4
+    },
+    {
+     "ref": "ref-4",
+     "n": 5
+    },
+    {
+     "ref": "ref-4",
+     "n": 6
+    },
+    {
+     "ref": "ref-4",
+     "n": 16
+    },
+    {
+     "ref": "ref-4",
+     "n": 18
+    },
+    {
+     "ref": "ref-4",
+     "n": 19
+    },
+    {
+     "ref": "ref-4",
+     "n": 32
+    },
+    {
+     "ref": "ref-4",
+     "n": 33
+    },
+    {
+     "ref": "ref-4",
+     "n": 49
+    },
+    {
+     "ref": "ref-5",
+     "n": 5
+    },
+    {
+     "ref": "ref-5",
+     "n": 9
+    },
+    {
+     "ref": "ref-5",
+     "n": 10
+    },
+    {
+     "ref": "ref-5",
+     "n": 22
+    },
+    {
+     "ref": "ref-5",
+     "n": 23
+    },
+    {
+     "ref": "ref-5",
+     "n": 26
+    },
+    {
+     "ref": "ref-5",
+     "n": 27
+    },
+    {
+     "ref": "ref-5",
+     "n": 32
+    },
+    {
+     "ref": "ref-6",
+     "n": 2
+    },
+    {
+     "ref": "ref-6",
+     "n": 3
+    },
+    {
+     "ref": "ref-6",
+     "n": 6
+    },
+    {
+     "ref": "ref-6",
+     "n": 12
+    },
+    {
+     "ref": "ref-6",
+     "n": 13
+    },
+    {
+     "ref": "ref-6",
+     "n": 21
+    },
+    {
+     "ref": "ref-6",
+     "n": 31
+    },
+    {
+     "ref": "ref-6",
+     "n": 41
+    },
+    {
+     "ref": "ref-6",
+     "n": 42
+    },
+    {
+     "ref": "ref-6",
+     "n": 45
+    },
+    {
+     "ref": "ref-6",
+     "n": 46
+    },
+    {
+     "ref": "ref-7",
+     "n": 5
+    },
+    {
+     "ref": "ref-7",
+     "n": 6
+    },
+    {
+     "ref": "ref-7",
+     "n": 7
+    },
+    {
+     "ref": "ref-7",
+     "n": 8
+    },
+    {
+     "ref": "ref-9",
+     "n": 1
+    },
+    {
+     "ref": "ref-9",
+     "n": 5
+    },
+    {
+     "ref": "ref-9",
+     "n": 6
+    },
+    {
+     "ref": "ref-9",
+     "n": 7
+    },
+    {
+     "ref": "ref-9",
+     "n": 15
+    },
+    {
+     "ref": "ref-9",
+     "n": 16
+    },
+    {
+     "ref": "ref-9",
+     "n": 21
+    },
+    {
+     "ref": "ref-9",
+     "n": 34
+    },
+    {
+     "ref": "ref-9",
+     "n": 35
+    },
+    {
+     "ref": "ref-9",
+     "n": 36
+    },
+    {
+     "ref": "ref-9",
+     "n": 49
+    },
+    {
+     "ref": "ref-10",
+     "n": 20
+    },
+    {
+     "ref": "ref-10",
+     "n": 21
+    },
+    {
+     "ref": "ref-10",
+     "n": 22
+    },
+    {
+     "ref": "ref-10",
+     "n": 23
+    },
+    {
+     "ref": "ref-11",
+     "n": 17
+    },
+    {
+     "ref": "ref-11",
+     "n": 18
+    },
+    {
+     "ref": "ref-11",
+     "n": 26
+    },
+    {
+     "ref": "ref-11",
+     "n": 40
+    }
+   ],
+   "hero": {
+    "ref": "ref-7",
+    "n": 6
+   },
+   "design": [
+    "Rounded dark rows with a number chip (01, 02, 03) and a label",
+    "Active row bright with red number; the rest blurred or greyed",
+    "Title at top with a serif italic word, red bar/underline",
+    "Sometimes a vertical green-to-red meter bar (ref-7 stills 7, 8)"
+   ],
+   "animations": [
+    "Title types on word by word with red bar",
+    "Rows appear one at a time, blurred until named",
+    "Active row sharpens and flies to the header while the title fades",
+    "Content scene follows; the full list returns at the next chapter"
+   ],
+   "where": "when he opens a numbered list or moves to the next point ('Number 1', 'number 2', 'number 6')",
+   "why": "the viewer knows how many points there are and where they are",
+   "timing": "still-to-still gap median 2.5 s, shortest 0.5 s, longest 4.9 s (60 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: title + list (items blurred until said, active flies to header) + chip; vertical meter bar = GAP"
+  },
+  {
+   "id": "05",
+   "name": "Script animations",
+   "examples": [
+    {
+     "ref": "ref-1",
+     "n": 19
+    },
+    {
+     "ref": "ref-1",
+     "n": 20
+    },
+    {
+     "ref": "ref-1",
+     "n": 21
+    },
+    {
+     "ref": "ref-2",
+     "n": 25
+    },
+    {
+     "ref": "ref-7",
+     "n": 13
+    },
+    {
+     "ref": "ref-7",
+     "n": 14
+    },
+    {
+     "ref": "ref-7",
+     "n": 15
+    },
+    {
+     "ref": "ref-7",
+     "n": 16
+    },
+    {
+     "ref": "ref-7",
+     "n": 18
+    },
+    {
+     "ref": "ref-7",
+     "n": 19
+    },
+    {
+     "ref": "ref-7",
+     "n": 20
+    },
+    {
+     "ref": "ref-7",
+     "n": 21
+    },
+    {
+     "ref": "ref-7",
+     "n": 22
+    },
+    {
+     "ref": "ref-7",
+     "n": 23
+    },
+    {
+     "ref": "ref-7",
+     "n": 24
+    },
+    {
+     "ref": "ref-7",
+     "n": 25
+    },
+    {
+     "ref": "ref-9",
+     "n": 25
+    },
+    {
+     "ref": "ref-11",
+     "n": 21
+    },
+    {
+     "ref": "ref-11",
+     "n": 23
+    },
+    {
+     "ref": "ref-11",
+     "n": 24
+    },
+    {
+     "ref": "ref-11",
+     "n": 28
+    },
+    {
+     "ref": "ref-11",
+     "n": 29
+    }
+   ],
+   "hero": {
+    "ref": "ref-7",
+    "n": 24
+   },
+   "design": [
+    "Tall rounded script box with glow outline on black",
+    "Serif italic box title ('Video Script')",
+    "Lines of text, then grey bars; key words on colour bars (red hook, yellow, purple, cyan)",
+    "Box fills about 60% of the frame, centred above the speaker"
+   ],
+   "animations": [
+    "Box fades/scales in with empty grey lines",
+    "Text types on line by line",
+    "Colour bar behind a phrase lights on the word that names it",
+    "Next block types in under the last, or the camera pushes inside the box"
+   ],
+   "where": "when he reads or explains a script, structure or hook line (ref-7 'Hook / Demonstrated Authority / Owned Authority', ref-11 'Script 1/2')",
+   "why": "the viewer reads the exact words and sees how the parts line up",
+   "timing": "still-to-still gap median 2.5 s, shortest 0.5 s, longest 4.3 s (22 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: doc (title, lines typed) + text style serif; per-line colour bars = GAP (doc has no colour marks)"
+  },
+  {
+   "id": "06",
+   "name": "Graphs & numbers",
+   "examples": [
+    {
+     "ref": "ref-1",
+     "n": 24
+    },
+    {
+     "ref": "ref-2",
+     "n": 7
+    },
+    {
+     "ref": "ref-3",
+     "n": 36
+    },
+    {
+     "ref": "ref-6",
+     "n": 7
+    },
+    {
+     "ref": "ref-6",
+     "n": 8
+    },
+    {
+     "ref": "ref-6",
+     "n": 15
+    },
+    {
+     "ref": "ref-6",
+     "n": 16
+    },
+    {
+     "ref": "ref-6",
+     "n": 32
+    },
+    {
+     "ref": "ref-6",
+     "n": 34
+    },
+    {
+     "ref": "ref-6",
+     "n": 35
+    },
+    {
+     "ref": "ref-6",
+     "n": 36
+    },
+    {
+     "ref": "ref-6",
+     "n": 37
+    },
+    {
+     "ref": "ref-9",
+     "n": 17
+    },
+    {
+     "ref": "ref-9",
+     "n": 18
+    },
+    {
+     "ref": "ref-9",
+     "n": 31
+    },
+    {
+     "ref": "ref-9",
+     "n": 32
+    },
+    {
+     "ref": "ref-9",
+     "n": 37
+    },
+    {
+     "ref": "ref-9",
+     "n": 38
+    },
+    {
+     "ref": "ref-11",
+     "n": 30
+    },
+    {
+     "ref": "ref-11",
+     "n": 31
+    }
+   ],
+   "hero": {
+    "ref": "ref-9",
+    "n": 31
+   },
+   "design": [
+    "Dark card with a small green or red line chart or bare axes",
+    "Big number in a pill or on the card ($334K, 385K, ROI $118,000)",
+    "Green glow ring when the number is good",
+    "Black ground, graph and number centred"
+   ],
+   "animations": [
+    "Card appears with axes",
+    "Line draws left to right",
+    "Counter ticks up to the value, goes green on landing",
+    "Value changes on the next still ($232,97 to $258,00)"
+   ],
+   "where": "when he quotes growth, results or money ('$342,000', 'ROI', 'trust', 'more conversions')",
+   "why": "the viewer reads proof as a number he sees grow",
+   "timing": "still-to-still gap median 2.5 s, shortest 0.5 s, longest 3.6 s (20 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: counter (look card, chart, tone good) + pulse green; axes-only graph with a bar between two levels (ref-6 36-37) = GAP"
+  },
+  {
+   "id": "07",
+   "name": "Personal brand",
+   "examples": [
+    {
+     "ref": "ref-2",
+     "n": 1
+    },
+    {
+     "ref": "ref-2",
+     "n": 2
+    },
+    {
+     "ref": "ref-2",
+     "n": 3
+    },
+    {
+     "ref": "ref-2",
+     "n": 4
+    },
+    {
+     "ref": "ref-2",
+     "n": 5
+    },
+    {
+     "ref": "ref-2",
+     "n": 6
+    },
+    {
+     "ref": "ref-2",
+     "n": 14
+    },
+    {
+     "ref": "ref-2",
+     "n": 15
+    },
+    {
+     "ref": "ref-2",
+     "n": 16
+    },
+    {
+     "ref": "ref-2",
+     "n": 17
+    },
+    {
+     "ref": "ref-2",
+     "n": 19
+    },
+    {
+     "ref": "ref-2",
+     "n": 20
+    },
+    {
+     "ref": "ref-2",
+     "n": 27
+    },
+    {
+     "ref": "ref-2",
+     "n": 28
+    },
+    {
+     "ref": "ref-4",
+     "n": 2
+    },
+    {
+     "ref": "ref-5",
+     "n": 2
+    },
+    {
+     "ref": "ref-5",
+     "n": 35
+    },
+    {
+     "ref": "ref-7",
+     "n": 3
+    },
+    {
+     "ref": "ref-7",
+     "n": 9
+    },
+    {
+     "ref": "ref-7",
+     "n": 10
+    },
+    {
+     "ref": "ref-7",
+     "n": 11
+    },
+    {
+     "ref": "ref-7",
+     "n": 33
+    },
+    {
+     "ref": "ref-7",
+     "n": 35
+    },
+    {
+     "ref": "ref-7",
+     "n": 36
+    },
+    {
+     "ref": "ref-10",
+     "n": 1
+    },
+    {
+     "ref": "ref-10",
+     "n": 2
+    },
+    {
+     "ref": "ref-10",
+     "n": 4
+    },
+    {
+     "ref": "ref-10",
+     "n": 19
+    },
+    {
+     "ref": "ref-12",
+     "n": 2
+    },
+    {
+     "ref": "ref-12",
+     "n": 22
+    }
+   ],
+   "hero": {
+    "ref": "ref-2",
+    "n": 2
+   },
+   "design": [
+    "Instagram-like profile card: round avatar, handle, followers, Follow/Message buttons",
+    "Post grid underneath, on a phone or flat card",
+    "Followers count in a red pill (23K, 132K, 75K)",
+    "Dark ground; red circle spotlight on the number in some stills"
+   ],
+   "animations": [
+    "Card slides up or pops",
+    "Follower number counts up and a red pill highlights it",
+    "Camera pulls back or card scales to show the grid",
+    "Red circle blooms over the stat"
+   ],
+   "where": "when he talks about his or someone's account, followers or personal brand ('to 100,000 followers', 'I've done this before')",
+   "why": "the viewer sees whose account it is and the size of the result",
+   "timing": "still-to-still gap median 2.5 s, shortest 0.6 s, longest 3.8 s (30 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: phone (name, stats, tiles, counter) or card; red spotlight = pulse tone red, or GAP for a true spotlight circle"
+  },
+  {
+   "id": "08",
+   "name": "Claude & AI prompts",
+   "examples": [
+    {
+     "ref": "ref-8",
+     "n": 6
+    },
+    {
+     "ref": "ref-8",
+     "n": 7
+    },
+    {
+     "ref": "ref-8",
+     "n": 13
+    },
+    {
+     "ref": "ref-8",
+     "n": 14
+    },
+    {
+     "ref": "ref-8",
+     "n": 15
+    },
+    {
+     "ref": "ref-8",
+     "n": 28
+    },
+    {
+     "ref": "ref-12",
+     "n": 1
+    },
+    {
+     "ref": "ref-12",
+     "n": 3
+    },
+    {
+     "ref": "ref-12",
+     "n": 5
+    },
+    {
+     "ref": "ref-12",
+     "n": 6
+    },
+    {
+     "ref": "ref-12",
+     "n": 10
+    },
+    {
+     "ref": "ref-12",
+     "n": 15
+    },
+    {
+     "ref": "ref-12",
+     "n": 19
+    }
+   ],
+   "hero": {
+    "ref": "ref-12",
+    "n": 6
+   },
+   "design": [
+    "Claude logo and prompt box on light grid ground (ref-12)",
+    "Documents and answer cards laid out with handwritten labels",
+    "Plugin/skill list UI window on white",
+    "Orange Claude star is the colour here"
+   ],
+   "animations": [
+    "Claude star enters large then shrinks to the header",
+    "Prompt box types the command",
+    "Answer doc cards slide in under it",
+    "Handwritten labels (Trends, Insights, Patterns) draw on"
+   ],
+   "where": "when he shows an AI tool doing the work (ref-12 'machine', '/analyze', 'paste', 'plugin')",
+   "why": "the viewer sees the prompt and the output so the method feels doable",
+   "timing": "still-to-still gap median 2.5 s, shortest 0.9 s, longest 3.7 s (13 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: box (types on) + doc + node icon, theme light; Claude logo is a job asset; handwritten labels = GAP"
+  },
+  {
+   "id": "09",
+   "name": "Element pipeline",
+   "examples": [
+    {
+     "ref": "ref-1",
+     "n": 1
+    },
+    {
+     "ref": "ref-1",
+     "n": 4
+    },
+    {
+     "ref": "ref-1",
+     "n": 5
+    },
+    {
+     "ref": "ref-1",
+     "n": 6
+    },
+    {
+     "ref": "ref-1",
+     "n": 7
+    },
+    {
+     "ref": "ref-1",
+     "n": 8
+    },
+    {
+     "ref": "ref-1",
+     "n": 10
+    },
+    {
+     "ref": "ref-1",
+     "n": 15
+    },
+    {
+     "ref": "ref-1",
+     "n": 16
+    },
+    {
+     "ref": "ref-1",
+     "n": 23
+    },
+    {
+     "ref": "ref-2",
+     "n": 26
+    },
+    {
+     "ref": "ref-4",
+     "n": 50
+    },
+    {
+     "ref": "ref-5",
+     "n": 7
+    },
+    {
+     "ref": "ref-5",
+     "n": 17
+    },
+    {
+     "ref": "ref-5",
+     "n": 18
+    },
+    {
+     "ref": "ref-5",
+     "n": 19
+    },
+    {
+     "ref": "ref-5",
+     "n": 29
+    },
+    {
+     "ref": "ref-5",
+     "n": 30
+    },
+    {
+     "ref": "ref-7",
+     "n": 27
+    },
+    {
+     "ref": "ref-7",
+     "n": 28
+    },
+    {
+     "ref": "ref-7",
+     "n": 29
+    },
+    {
+     "ref": "ref-8",
+     "n": 5
+    },
+    {
+     "ref": "ref-8",
+     "n": 10
+    },
+    {
+     "ref": "ref-8",
+     "n": 11
+    },
+    {
+     "ref": "ref-8",
+     "n": 12
+    },
+    {
+     "ref": "ref-8",
+     "n": 29
+    },
+    {
+     "ref": "ref-8",
+     "n": 31
+    },
+    {
+     "ref": "ref-8",
+     "n": 32
+    },
+    {
+     "ref": "ref-9",
+     "n": 28
+    },
+    {
+     "ref": "ref-10",
+     "n": 8
+    },
+    {
+     "ref": "ref-10",
+     "n": 10
+    },
+    {
+     "ref": "ref-10",
+     "n": 11
+    },
+    {
+     "ref": "ref-10",
+     "n": 12
+    },
+    {
+     "ref": "ref-10",
+     "n": 16
+    },
+    {
+     "ref": "ref-10",
+     "n": 17
+    },
+    {
+     "ref": "ref-10",
+     "n": 18
+    },
+    {
+     "ref": "ref-11",
+     "n": 7
+    },
+    {
+     "ref": "ref-12",
+     "n": 23
+    }
+   ],
+   "hero": {
+    "ref": "ref-5",
+    "n": 19
+   },
+   "design": [
+    "Cards, logos or boxes joined by thin dotted lines",
+    "Red pill on the link ('Relating To', 'Cheat Code', 'Frames')",
+    "Nodes with small dots at the line ends; dark grid ground",
+    "Camera sits on the newest two nodes"
+   ],
+   "animations": [
+    "First node appears",
+    "Line draws to the second node, dots at ends",
+    "Label pill lands on the line",
+    "Camera eases or whips to the next node; a tree branches out"
+   ],
+   "where": "when he explains how one thing relates to another, or a system (ref-1 'relate it to', ref-5 'Frames / Blocked / Solves', ref-8 AI value)",
+   "why": "the viewer follows the connection step by step",
+   "timing": "still-to-still gap median 2.5 s, shortest 0.9 s, longest 10.1 s (38 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: node + line (dotted, curve, dots both) + pill/box, camera whip/ease"
+  },
+  {
+   "id": "10",
+   "name": "UI elements & selectors",
+   "examples": [
+    {
+     "ref": "ref-3",
+     "n": 39
+    },
+    {
+     "ref": "ref-3",
+     "n": 40
+    },
+    {
+     "ref": "ref-3",
+     "n": 41
+    },
+    {
+     "ref": "ref-6",
+     "n": 29
+    },
+    {
+     "ref": "ref-8",
+     "n": 1
+    },
+    {
+     "ref": "ref-8",
+     "n": 2
+    },
+    {
+     "ref": "ref-8",
+     "n": 3
+    },
+    {
+     "ref": "ref-8",
+     "n": 4
+    },
+    {
+     "ref": "ref-8",
+     "n": 8
+    },
+    {
+     "ref": "ref-8",
+     "n": 18
+    },
+    {
+     "ref": "ref-8",
+     "n": 19
+    },
+    {
+     "ref": "ref-8",
+     "n": 20
+    },
+    {
+     "ref": "ref-8",
+     "n": 21
+    },
+    {
+     "ref": "ref-8",
+     "n": 23
+    },
+    {
+     "ref": "ref-8",
+     "n": 24
+    },
+    {
+     "ref": "ref-8",
+     "n": 25
+    },
+    {
+     "ref": "ref-8",
+     "n": 27
+    },
+    {
+     "ref": "ref-8",
+     "n": 30
+    },
+    {
+     "ref": "ref-9",
+     "n": 10
+    },
+    {
+     "ref": "ref-9",
+     "n": 43
+    },
+    {
+     "ref": "ref-10",
+     "n": 24
+    },
+    {
+     "ref": "ref-10",
+     "n": 25
+    },
+    {
+     "ref": "ref-12",
+     "n": 17
+    }
+   ],
+   "hero": {
+    "ref": "ref-8",
+    "n": 25
+   },
+   "design": [
+    "Small rounded UI chips and cards with soft glow and blur",
+    "Icon cards numbered 01 to 04 on black",
+    "Red or white pill labels, glowing red rounded boxes",
+    "Mostly empty ground, element sits centre"
+   ],
+   "animations": [
+    "Chip fades and blurs in",
+    "Icon swaps at centre",
+    "Glow pulses red",
+    "Cards slide to a row as the next is named"
+   ],
+   "where": "when he names options or items one at a time ('Number 4', 'a Claude skill', 'ideas')",
+   "why": "the viewer holds each option as a tidy object",
+   "timing": "still-to-still gap median 2.5 s, shortest 0.8 s, longest 4.5 s (23 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: node (icon) / chip / pill / box, enter fade + blur reveal; red glow = pulse tone red"
+  },
+  {
+   "id": "11",
+   "name": "User illustrations",
+   "examples": [
+    {
+     "ref": "ref-4",
+     "n": 11
+    },
+    {
+     "ref": "ref-4",
+     "n": 13
+    },
+    {
+     "ref": "ref-4",
+     "n": 34
+    },
+    {
+     "ref": "ref-4",
+     "n": 35
+    },
+    {
+     "ref": "ref-4",
+     "n": 37
+    },
+    {
+     "ref": "ref-4",
+     "n": 38
+    },
+    {
+     "ref": "ref-4",
+     "n": 39
+    },
+    {
+     "ref": "ref-6",
+     "n": 5
+    },
+    {
+     "ref": "ref-9",
+     "n": 9
+    },
+    {
+     "ref": "ref-9",
+     "n": 30
+    },
+    {
+     "ref": "ref-9",
+     "n": 41
+    },
+    {
+     "ref": "ref-9",
+     "n": 47
+    },
+    {
+     "ref": "ref-11",
+     "n": 3
+    },
+    {
+     "ref": "ref-11",
+     "n": 10
+    },
+    {
+     "ref": "ref-11",
+     "n": 11
+    },
+    {
+     "ref": "ref-11",
+     "n": 16
+    },
+    {
+     "ref": "ref-11",
+     "n": 25
+    },
+    {
+     "ref": "ref-11",
+     "n": 33
+    },
+    {
+     "ref": "ref-11",
+     "n": 34
+    },
+    {
+     "ref": "ref-11",
+     "n": 35
+    },
+    {
+     "ref": "ref-11",
+     "n": 37
+    }
+   ],
+   "hero": {
+    "ref": "ref-4",
+    "n": 38
+   },
+   "design": [
+    "Field of person icons in rings, a funnel or rows",
+    "Some icons red or green, the rest white on black",
+    "Phone or avatar at the centre or funnel tip",
+    "Rings fill the frame width"
+   ],
+   "animations": [
+    "Rings of icons build outward from the centre",
+    "One icon flips red/green on the named word",
+    "Funnel narrows as the audience shrinks",
+    "Camera pulls back to show all icons"
+   ],
+   "where": "when he talks about the audience, the viewer, TAM, or who is watching ('viewer', 'audience', 'TAM')",
+   "why": "the viewer sees a crowd and which slice of it is meant",
+   "timing": "still-to-still gap median 2.5 s, shortest 0.9 s, longest 3.0 s (21 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: crowd (n, rings, red, redAt) + ring (avatar centre); funnel shape and row-of-icons layout = GAP"
+  },
+  {
+   "id": "12",
+   "name": "Brain animations",
+   "examples": [
+    {
+     "ref": "ref-1",
+     "n": 17
+    },
+    {
+     "ref": "ref-6",
+     "n": 18
+    },
+    {
+     "ref": "ref-6",
+     "n": 19
+    },
+    {
+     "ref": "ref-6",
+     "n": 20
+    },
+    {
+     "ref": "ref-6",
+     "n": 30
+    }
+   ],
+   "hero": {
+    "ref": "ref-6",
+    "n": 19
+   },
+   "design": [
+    "Grey/red 3D brain glowing on black",
+    "Joined by lines to two boxes (words versus numbers)",
+    "Small brain beside a phone",
+    "Green number box ($334K) or red text box under it"
+   ],
+   "animations": [
+    "Brain fades in with a soft red halo",
+    "Lines draw to the boxes under it",
+    "Number counts to its value",
+    "Boxes swap colour (red to green) on the word"
+   ],
+   "where": "when he explains how the brain or viewer attention works ('hijack', 'brain can comprehend numbers')",
+   "why": "the viewer is told it is psychology, not opinion",
+   "timing": "still-to-still gap median 1.7 s, shortest 1.0 s, longest 2.5 s (5 stills; gap = time to the next still, not a measured hold)",
+   "kit": "GAP: no 3D brain asset (kw-scene icon brain is a flat glyph); line + counter + box exist"
+  },
+  {
+   "id": "13",
+   "name": "Circular lines",
+   "examples": [
+    {
+     "ref": "ref-1",
+     "n": 14
+    },
+    {
+     "ref": "ref-3",
+     "n": 2
+    }
+   ],
+   "hero": {
+    "ref": "ref-1",
+    "n": 14
+   },
+   "design": [
+    "Circle (red ring or dotted) with items on its edge",
+    "Centre item (reel, label) linked to outer cards",
+    "Dark ground with red glow",
+    "Items small, ring fills about 60% of width"
+   ],
+   "animations": [
+    "Centre item appears first",
+    "Outer items pop on the ring one by one",
+    "Lines or a red ring draw from the centre",
+    "Slow spin possible"
+   ],
+   "where": "when he shows many things tied to one core idea (ref-3 boring-business formats, ref-1 algorithm reel inside a ring)",
+   "why": "the viewer sees that all the pieces feed one centre",
+   "timing": "still-to-still gap median 2.1 s, shortest 1.8 s, longest 2.5 s (2 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: ring (n, r, item, center, spin) + line"
+  },
+  {
+   "id": "14",
+   "name": "Line roadmap",
+   "examples": [],
+   "hero": null,
+   "design": [
+    "Not found in these 12 reels",
+    "Brief says: dots joined by a line",
+    "No still available to describe",
+    "unknown"
+   ],
+   "animations": [
+    "unknown",
+    "unknown",
+    "unknown",
+    "unknown"
+   ],
+   "where": "unknown: no still in the 12 reels matches",
+   "why": "unknown",
+   "timing": "unknown",
+   "kit": "kw-scene: line (dots start/end/both, route curve) + node dot; untested, no reference"
+  },
+  {
+   "id": "15",
+   "name": "Calendar animations",
+   "examples": [
+    {
+     "ref": "ref-6",
+     "n": 9
+    },
+    {
+     "ref": "ref-6",
+     "n": 10
+    },
+    {
+     "ref": "ref-6",
+     "n": 11
+    },
+    {
+     "ref": "ref-10",
+     "n": 5
+    }
+   ],
+   "hero": {
+    "ref": "ref-6",
+    "n": 9
+   },
+   "design": [
+    "Month-grid calendar(s) in a rounded card",
+    "Day-of-week letters in bold, lit cells in green glow",
+    "Four months at once, or one with a green row",
+    "Stopwatch/countdown ring under it (29:59) in one still"
+   ],
+   "animations": [
+    "Calendar pops in",
+    "Cells light green in sequence",
+    "Counter appears beneath (stopwatch ticks)",
+    "Cut to the next scene"
+   ],
+   "where": "when he talks about a time frame ('60 days', '30 minutes', '140 days')",
+   "why": "the viewer sees the length of time",
+   "timing": "still-to-still gap median 2.3 s, shortest 0.8 s, longest 2.5 s (4 stills; gap = time to the next still, not a measured hold)",
+   "kit": "GAP: no calendar kind (grid n/cols could fake the cells; day letters and green flash missing)"
+  },
+  {
+   "id": "16",
+   "name": "Artistic illustrations",
+   "examples": [
+    {
+     "ref": "ref-1",
+     "n": 11
+    },
+    {
+     "ref": "ref-1",
+     "n": 13
+    }
+   ],
+   "hero": {
+    "ref": "ref-1",
+    "n": 11
+   },
+   "design": [
+    "Single illustrative object in a rounded card (slot machine)",
+    "Title text above on black",
+    "Warm render, not UI",
+    "One metaphor per scene"
+   ],
+   "animations": [
+    "Card fades/pops in",
+    "Title types on above it",
+    "Camera ease in",
+    "Hard cut when the metaphor ends"
+   ],
+   "where": "when he uses a metaphor ('use something as a casino')",
+   "why": "the viewer gets a picture they know for an abstract idea",
+   "timing": "still-to-still gap median 2.5 s, shortest 2.5 s, longest 2.5 s (2 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: card (image asset) + box label; image must be a job file (gfx/assets/)"
+  },
+  {
+   "id": "17",
+   "name": "CTA end card",
+   "examples": [
+    {
+     "ref": "ref-1",
+     "n": 26
+    },
+    {
+     "ref": "ref-1",
+     "n": 27
+    },
+    {
+     "ref": "ref-2",
+     "n": 30
+    },
+    {
+     "ref": "ref-3",
+     "n": 43
+    },
+    {
+     "ref": "ref-3",
+     "n": 44
+    },
+    {
+     "ref": "ref-3",
+     "n": 45
+    },
+    {
+     "ref": "ref-4",
+     "n": 52
+    },
+    {
+     "ref": "ref-4",
+     "n": 53
+    },
+    {
+     "ref": "ref-5",
+     "n": 39
+    },
+    {
+     "ref": "ref-5",
+     "n": 40
+    },
+    {
+     "ref": "ref-6",
+     "n": 48
+    },
+    {
+     "ref": "ref-6",
+     "n": 49
+    },
+    {
+     "ref": "ref-6",
+     "n": 50
+    },
+    {
+     "ref": "ref-7",
+     "n": 37
+    },
+    {
+     "ref": "ref-7",
+     "n": 38
+    },
+    {
+     "ref": "ref-8",
+     "n": 34
+    },
+    {
+     "ref": "ref-8",
+     "n": 35
+    },
+    {
+     "ref": "ref-8",
+     "n": 36
+    },
+    {
+     "ref": "ref-9",
+     "n": 51
+    },
+    {
+     "ref": "ref-9",
+     "n": 52
+    },
+    {
+     "ref": "ref-10",
+     "n": 32
+    },
+    {
+     "ref": "ref-11",
+     "n": 41
+    },
+    {
+     "ref": "ref-11",
+     "n": 42
+    },
+    {
+     "ref": "ref-12",
+     "n": 26
+    }
+   ],
+   "hero": {
+    "ref": "ref-7",
+    "n": 38
+   },
+   "design": [
+    "Header 'Comment \"Word\" To Get This Doc' in white with the word in red/serif",
+    "Several pale document pages in a rounded dark box beneath",
+    "Light-theme version on grey grid (ref-10, ref-11, ref-12)",
+    "Always the last graphic before the end"
+   ],
+   "animations": [
+    "Title types in, word highlighted",
+    "Doc pages stack in one by one",
+    "Box glows softly",
+    "Holds to the end"
+   ],
+   "where": "in the last seconds, when he asks the viewer to comment the word (ref-1 'storytelling ... principles', ref-4 'a similar ... on any')",
+   "why": "the viewer is given one clear action and what they get",
+   "timing": "still-to-still gap median 2.3 s, shortest 1.0 s, longest 6.2 s (16 stills; gap = time to the next still, not a measured hold)",
+   "kit": "kw-scene: cta (keyword, sub, pages) + doc; light variant = theme light; video-frame variant (ref-9 51-52) = GAP"
+  }
+ ],
+ "unassigned": [
+  {
+   "ref": "ref-9",
+   "n": 24,
+   "note": "Plain serif text 'The Best Place To Put Them' on black, no object or UI; closest to 10 but not a UI element"
+  },
+  {
+   "ref": "ref-6",
+   "n": 51,
+   "note": "No 51.png on disk (ref-6 has 01-50.png; 51 is only in scenes.json, word 'better'); likely the CTA card continuing"
+  }
+ ]
+}

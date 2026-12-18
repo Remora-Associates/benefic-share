@@ -5,7 +5,7 @@
 // Paid calls over the confirm threshold need an explicit yes (--yes-spend). A failing service falls back to the local
 // default and says why; no retries (each retry would be a new charge).
 import path from 'node:path';
-import { ROOT, readJSON, writeJSON, BeneficError } from './util.mjs';
+import { ROOT, readJSON, readJSONStrict, writeJSON, BeneficError } from './util.mjs';
 
 export const PROFILE = path.join(ROOT, 'profile.json');
 
@@ -19,6 +19,11 @@ export const SERVICES = {
     gives: 'faster transcripts of reference videos', privacy: 'reference audio is sent to Groq', keyTip: 'console.groq.com/keys' },
   pexels: { label: 'Pexels / Pixabay images', env: 'PEXELS_API_KEY', uses: ['images'], local: 'your own library, then Openverse and Wikimedia (no key)', paid: false, usdPerHour: 0,
     gives: 'more stock photos and clips for beats', privacy: 'search words are sent to Pexels', keyTip: 'pexels.com/api' },
+  // M58: OpenSEO runs locally (Docker, Z:\TOOLS\open-seo, 127.0.0.1:3001; MCP "openseo" in .mcp.json). Its data comes from
+  // DataForSEO, pay per call, so it is a paid switch. OPENSEO_API_KEY = the local app's key (free); the DataForSEO
+  // credential lives only in the container's .env (DATAFORSEO_API_KEY), never here.
+  openseo: { label: 'OpenSEO (DataForSEO data)', env: 'OPENSEO_API_KEY', uses: ['blog'], local: 'no search data: the blog keyword is a judgement call', paid: true, usdPerHour: 0,
+    gives: 'keyword volume + difficulty, top-10 SERP brief, site audit, rank tracking for blog posts', privacy: 'keywords and the site URL are sent to DataForSEO', keyTip: 'local OpenSEO → Settings → API keys (already set 2026-12-16); DataForSEO top-up needs Matthew\'s yes' },
 };
 export const SERVICE_DEFAULTS = { confirmOverUsd: 0.25 };
 
@@ -46,7 +51,7 @@ export async function serviceStatus(job) {
 /** Turn a service on or off in profile.json (the Studio Settings page and `benefic services --on/--off`). */
 export async function setService(id, on) {
   if (!SERVICES[id]) throw new BeneficError(`Unknown service "${id}"`, `One of: ${Object.keys(SERVICES).join(', ')}`);
-  const p = (await readJSON(PROFILE)) || { _about: 'Your settings for every job (Benefic). "services": optional cloud services, all off by default; keys come only from environment variables.' };
+  const p = (await readJSONStrict(PROFILE)) || { _about: 'Your settings for every job (Benefic). "services": optional cloud services, all off by default; keys come only from environment variables.' };
   p.services = p.services || {};
   p.services[id] = { ...(p.services[id] || {}), on: !!on };
   await writeJSON(PROFILE, p);

@@ -12,7 +12,7 @@ ffmpeg = sys.argv[4] if len(sys.argv) > 4 else 'ffmpeg'
 MODEL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'models', 'face', 'face_detection_yunet_2023mar.onnx')
 S = 640
 
-probe = subprocess.run([ffmpeg.replace('ffmpeg', 'ffprobe'), '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height',
+probe = subprocess.run([os.path.join(os.path.dirname(ffmpeg), os.path.basename(ffmpeg).replace('ffmpeg', 'ffprobe')), '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height',
                         '-of', 'csv=p=0', video], capture_output=True, text=True).stdout.strip().split(',')
 W, H = int(probe[0]), int(probe[1])
 k = S / max(W, H); sw, sh = int(round(W * k)) // 2 * 2, int(round(H * k)) // 2 * 2

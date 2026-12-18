@@ -1,0 +1,448 @@
+{
+  "style": "kallaway",
+  "ref": "ref-4",
+  "src": "presets/kallaway/reference/ref-4.mp4",
+  "duration": 120.32,
+  "fps": 25,
+  "crop": [
+    0,
+    0,
+    1,
+    0.63
+  ],
+  "key": "16388005-1796332597590-{\"crop\":[0,0,1,0.63],\"hold\":0.4,\"diff\":7,\"stable\":2.2,\"every\":2.5,\"minGap\":0.5,\"_about\":\"M64 scene stills: the area measured for scene changes = title + graphics canvas, above the captions (y ~0.66) and the speaker panel.\"}",
+  "scenes": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "t": 0.2,
+      "word": "guy",
+      "why": "first",
+      "diff": 0
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "t": 2.72,
+      "word": "500,000",
+      "why": "moving",
+      "diff": 27.8
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "t": 5.24,
+      "word": "are",
+      "why": "moving",
+      "diff": 28.2
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "t": 6.88,
+      "word": "hacks",
+      "why": "new look",
+      "diff": 21.3
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "t": 9.4,
+      "word": "one",
+      "why": "moving",
+      "diff": 20.3
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "t": 10.72,
+      "word": "identity",
+      "why": "new look",
+      "diff": 14.3
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "t": 13.24,
+      "word": "terms",
+      "why": "moving",
+      "diff": 25.1
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "t": 13.92,
+      "word": "intellectual",
+      "why": "new look",
+      "diff": 9.2
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "t": 15.48,
+      "word": "analytical",
+      "why": "new look",
+      "diff": 7
+    },
+    {
+      "n": 10,
+      "file": "10.png",
+      "t": 16.96,
+      "word": "dialectical",
+      "why": "new look",
+      "diff": 7
+    },
+    {
+      "n": 11,
+      "file": "11.png",
+      "t": 19.48,
+      "word": "people.",
+      "why": "moving",
+      "diff": 16.8
+    },
+    {
+      "n": 12,
+      "file": "12.png",
+      "t": 22,
+      "word": "horoscope.",
+      "why": "moving",
+      "diff": 46.8
+    },
+    {
+      "n": 13,
+      "file": "13.png",
+      "t": 24.52,
+      "word": "yourself,",
+      "why": "moving",
+      "diff": 46.3
+    },
+    {
+      "n": 14,
+      "file": "14.png",
+      "t": 27.04,
+      "word": "aggressively.",
+      "why": "moving",
+      "diff": 27.1
+    },
+    {
+      "n": 15,
+      "file": "15.png",
+      "t": 29.56,
+      "word": "concept",
+      "why": "moving",
+      "diff": 45.7
+    },
+    {
+      "n": 16,
+      "file": "16.png",
+      "t": 32.08,
+      "word": "this",
+      "why": "moving",
+      "diff": 46
+    },
+    {
+      "n": 17,
+      "file": "17.png",
+      "t": 34.6,
+      "word": "niche",
+      "why": "moving",
+      "diff": 22
+    },
+    {
+      "n": 18,
+      "file": "18.png",
+      "t": 37.04,
+      "word": "why",
+      "why": "new look",
+      "diff": 25
+    },
+    {
+      "n": 19,
+      "file": "19.png",
+      "t": 38.92,
+      "word": "familiarity.",
+      "why": "new look",
+      "diff": 8.1
+    },
+    {
+      "n": 20,
+      "file": "20.png",
+      "t": 40.84,
+      "word": "are",
+      "why": "new look",
+      "diff": 34.1
+    },
+    {
+      "n": 21,
+      "file": "21.png",
+      "t": 43.36,
+      "word": "approach.",
+      "why": "moving",
+      "diff": 44.1
+    },
+    {
+      "n": 22,
+      "file": "22.png",
+      "t": 45.88,
+      "word": "leaning",
+      "why": "moving",
+      "diff": 42.5
+    },
+    {
+      "n": 23,
+      "file": "23.png",
+      "t": 46.88,
+      "word": "or",
+      "why": "new look",
+      "diff": 11.6
+    },
+    {
+      "n": 24,
+      "file": "24.png",
+      "t": 49.4,
+      "word": "same",
+      "why": "moving",
+      "diff": 50.9
+    },
+    {
+      "n": 25,
+      "file": "25.png",
+      "t": 51.92,
+      "word": "repetitive.",
+      "why": "moving",
+      "diff": 16.6
+    },
+    {
+      "n": 26,
+      "file": "26.png",
+      "t": 54.44,
+      "word": "if",
+      "why": "moving",
+      "diff": 49.6
+    },
+    {
+      "n": 27,
+      "file": "27.png",
+      "t": 56.96,
+      "word": "one",
+      "why": "moving",
+      "diff": 30.2
+    },
+    {
+      "n": 28,
+      "file": "28.png",
+      "t": 59.48,
+      "word": "is",
+      "why": "moving",
+      "diff": 27
+    },
+    {
+      "n": 29,
+      "file": "29.png",
+      "t": 62,
+      "word": "one",
+      "why": "moving",
+      "diff": 20.6
+    },
+    {
+      "n": 30,
+      "file": "30.png",
+      "t": 64.52,
+      "word": "represents",
+      "why": "moving",
+      "diff": 23
+    },
+    {
+      "n": 31,
+      "file": "31.png",
+      "t": 67.04,
+      "word": "Now,",
+      "why": "moving",
+      "diff": 48.8
+    },
+    {
+      "n": 32,
+      "file": "32.png",
+      "t": 67.84,
+      "word": "why",
+      "why": "new look",
+      "diff": 48
+    },
+    {
+      "n": 33,
+      "file": "33.png",
+      "t": 69.2,
+      "word": "demeanor",
+      "why": "new look",
+      "diff": 8.6
+    },
+    {
+      "n": 34,
+      "file": "34.png",
+      "t": 71.72,
+      "word": "audience",
+      "why": "moving",
+      "diff": 23
+    },
+    {
+      "n": 35,
+      "file": "35.png",
+      "t": 73.56,
+      "word": "smart,",
+      "why": "new look",
+      "diff": 9.7
+    },
+    {
+      "n": 36,
+      "file": "36.png",
+      "t": 76.08,
+      "word": "authentically",
+      "why": "moving",
+      "diff": 28.4
+    },
+    {
+      "n": 37,
+      "file": "37.png",
+      "t": 78.6,
+      "word": "This",
+      "why": "moving",
+      "diff": 23
+    },
+    {
+      "n": 38,
+      "file": "38.png",
+      "t": 79.76,
+      "word": "match",
+      "why": "new look",
+      "diff": 31.6
+    },
+    {
+      "n": 39,
+      "file": "39.png",
+      "t": 82.04,
+      "word": "the",
+      "why": "new look",
+      "diff": 13.6
+    },
+    {
+      "n": 40,
+      "file": "40.png",
+      "t": 84.56,
+      "word": "to",
+      "why": "moving",
+      "diff": 56.1
+    },
+    {
+      "n": 41,
+      "file": "41.png",
+      "t": 87.08,
+      "word": "delivery",
+      "why": "moving",
+      "diff": 16.3
+    },
+    {
+      "n": 42,
+      "file": "42.png",
+      "t": 89.6,
+      "word": "audience",
+      "why": "moving",
+      "diff": 19.6
+    },
+    {
+      "n": 43,
+      "file": "43.png",
+      "t": 92.12,
+      "word": "in",
+      "why": "moving",
+      "diff": 44.4
+    },
+    {
+      "n": 44,
+      "file": "44.png",
+      "t": 93.88,
+      "word": "words",
+      "why": "new look",
+      "diff": 16.1
+    },
+    {
+      "n": 45,
+      "file": "45.png",
+      "t": 96.4,
+      "word": "to.",
+      "why": "moving",
+      "diff": 19
+    },
+    {
+      "n": 46,
+      "file": "46.png",
+      "t": 98.92,
+      "word": "louder,",
+      "why": "moving",
+      "diff": 18.2
+    },
+    {
+      "n": 47,
+      "file": "47.png",
+      "t": 101.44,
+      "word": "matching",
+      "why": "moving",
+      "diff": 46.6
+    },
+    {
+      "n": 48,
+      "file": "48.png",
+      "t": 105.08,
+      "word": "fewer",
+      "why": "moving",
+      "diff": 15.7
+    },
+    {
+      "n": 49,
+      "file": "49.png",
+      "t": 107.6,
+      "word": "order",
+      "why": "moving",
+      "diff": 45.6
+    },
+    {
+      "n": 50,
+      "file": "50.png",
+      "t": 110.12,
+      "word": "channel",
+      "why": "moving",
+      "diff": 16.5
+    },
+    {
+      "n": 51,
+      "file": "51.png",
+      "t": 113.2,
+      "word": "Comment",
+      "why": "moving",
+      "diff": 48.1
+    },
+    {
+      "n": 52,
+      "file": "52.png",
+      "t": 115.72,
+      "word": "similar",
+      "why": "moving",
+      "diff": 69.7
+    },
+    {
+      "n": 53,
+      "file": "53.png",
+      "t": 116.96,
+      "word": "any",
+      "why": "new look",
+      "diff": 7
+    },
+    {
+      "n": 54,
+      "file": "54.png",
+      "t": 119.48,
+      "word": "growth,",
+      "why": "moving",
+      "diff": 71
+    }
+  ]
+}

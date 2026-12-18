@@ -1,0 +1,120 @@
+{
+  "style": "bhairoo",
+  "ref": "ref-1",
+  "src": "presets/bhairoo/reference/ref-1.mp4",
+  "duration": 28.12,
+  "fps": 30,
+  "crop": [
+    0,
+    0,
+    1,
+    0.555
+  ],
+  "key": "3063202-1797449793762-{\"crop\":[0,0,1,0.555],\"hold\":0.4,\"diff\":7,\"stable\":2.2,\"every\":2.5,\"minGap\":0.5,\"_about\":\"M64 scene stills: the area measured for scene changes = the top panel (56 %), above the seam captions.\"}",
+  "scenes": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "t": 0.2,
+      "word": null,
+      "why": "first",
+      "diff": 0
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "t": 2.033,
+      "word": null,
+      "why": "new look",
+      "diff": 27.1
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "t": 4.533,
+      "word": null,
+      "why": "moving",
+      "diff": 63.6
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "t": 6.333,
+      "word": null,
+      "why": "new look",
+      "diff": 64.9
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "t": 8.833,
+      "word": null,
+      "why": "moving",
+      "diff": 55.2
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "t": 11.333,
+      "word": null,
+      "why": "moving",
+      "diff": 35.2
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "t": 13.6,
+      "word": null,
+      "why": "new look",
+      "diff": 26.2
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "t": 16.1,
+      "word": null,
+      "why": "moving",
+      "diff": 54.2
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "t": 18.6,
+      "word": null,
+      "why": "moving",
+      "diff": 27.5
+    },
+    {
+      "n": 10,
+      "file": "10.png",
+      "t": 21.1,
+      "word": null,
+      "why": "moving",
+      "diff": 52.9
+    },
+    {
+      "n": 11,
+      "file": "11.png",
+      "t": 23.6,
+      "word": null,
+      "why": "moving",
+      "diff": 52
+    },
+    {
+      "n": 12,
+      "file": "12.png",
+      "t": 24.933,
+      "word": null,
+      "why": "new look",
+      "diff": 67.9
+    },
+    {
+      "n": 13,
+      "file": "13.png",
+      "t": 26.167,
+      "word": null,
+      "why": "new look",
+      "diff": 20.8
+    }
+  ]
+}

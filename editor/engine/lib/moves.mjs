@@ -208,8 +208,13 @@ export async function conformInsert(ins, base, W, H, fps, outFile) {
       stats.applied = { brightness: +dB.toFixed(4), saturation: +sR.toFixed(4) };
     }
   }
-  const push = P.image ? `scale=w='trunc(${W}*(1+0.06*t/${need.toFixed(3)})/2)*2':h=-2:eval=frame,` : '';   // a still gets a slow push
-  const vf = `${pre}${speed !== 1 ? `setpts=PTS/${speed.toFixed(4)},` : ''}${push}scale=${W}:${Math.round(bh)}:force_original_aspect_ratio=increase:flags=lanczos,crop=${W}:${Math.round(bh)},${eq}${tintFilter(ins.tint) ? `${tintFilter(ins.tint)},` : ''}setsar=1,fps=${fps},format=yuv420p`;   // M31: the tint after the match
+  // a still gets a slow push 100 â†’ 106 %. BE1 low: it was a growing scale that the cover scale right after undid (a no-op); now the
+  // cover is made at 2x and zoompan pushes into its centre at the output size
+  const BH = Math.round(bh), nF = Math.max(1, Math.round(need * fps));
+  const fit = P.image
+    ? `scale=${W * 2}:${BH * 2}:force_original_aspect_ratio=increase:flags=lanczos,crop=${W * 2}:${BH * 2},zoompan=z='1+0.06*min(on/${nF},1)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=${W}x${BH}:fps=${fps},`
+    : `scale=${W}:${BH}:force_original_aspect_ratio=increase:flags=lanczos,crop=${W}:${BH},`;
+  const vf = `${pre}${speed !== 1 ? `setpts=PTS/${speed.toFixed(4)},` : ''}${fit}${eq}${tintFilter(ins.tint) ? `${tintFilter(ins.tint)},` : ''}setsar=1,fps=${fps},format=yuv420p`;   // M31: the tint after the match
   await ensureDir(path.dirname(outFile)); const tmp = outFile.replace(/\.mp4$/, '.part.mp4');
   await runOk(FFMPEG, ['-v', 'error', '-nostdin', '-y', ...(P.image ? [] : ['-ss', inPt.toFixed(3)]), ...(loop ? ['-stream_loop', '-1'] : []), '-i', ins.file, '-an', '-vf', vf, '-t', need.toFixed(3),
     '-c:v', 'libx264', '-preset', 'fast', '-crf', '16', '-g', String(Math.round(fps)), '-pix_fmt', 'yuv420p', tmp], `B-roll ${ins.id}`);

@@ -1,0 +1,113 @@
+{
+ "summary": {
+  "src": "presets/bhairoo/reference/ref-2.mp4",
+  "fps": 30.0,
+  "frames": 672,
+  "box": [
+   0,
+   1,
+   0,
+   0.38
+  ],
+  "share_still": 0.896,
+  "share_in_place_change": 0.024,
+  "share_camera_moving": 0.048,
+  "moves": 3,
+  "transitions": 0
+ },
+ "moves": [
+  {
+   "f0": 524,
+   "f1": 536,
+   "t0": 17.467,
+   "dur": 0.4,
+   "frames": 12,
+   "kind": "scroll down",
+   "zoom": 1.014,
+   "dx": 15,
+   "dy": -23,
+   "peak_at": 0.55,
+   "peak_px_per_f": 14.2,
+   "ease": "easeInOutSine",
+   "ease_rms": 0.071,
+   "ease_2nd": "linear",
+   "settle": false,
+   "progress": [
+    0.0,
+    0.173,
+    0.175,
+    0.247,
+    0.344,
+    0.356,
+    0.408,
+    0.614,
+    0.77,
+    0.895,
+    0.934,
+    0.977,
+    1.0
+   ]
+  },
+  {
+   "f0": 607,
+   "f1": 623,
+   "t0": 20.233,
+   "dur": 0.533,
+   "frames": 16,
+   "kind": "scroll down",
+   "zoom": 0.987,
+   "dx": -3,
+   "dy": -90,
+   "peak_at": 0.0,
+   "peak_px_per_f": 27.4,
+   "ease": "easeOutQuint",
+   "ease_rms": 0.039,
+   "ease_2nd": "easeOutExpo",
+   "settle": false,
+   "progress": [
+    0.0,
+    0.253,
+    0.456,
+    0.614,
+    0.724,
+    0.821,
+    0.848,
+    0.874,
+    0.92,
+    0.932,
+    0.943,
+    0.952,
+    0.961,
+    0.967,
+    0.977,
+    0.989,
+    1.0
+   ]
+  },
+  {
+   "f0": 645,
+   "f1": 649,
+   "t0": 21.5,
+   "dur": 0.133,
+   "frames": 4,
+   "kind": "zoom in",
+   "zoom": 1.125,
+   "dx": 1,
+   "dy": -45,
+   "peak_at": 1.0,
+   "peak_px_per_f": 169.4,
+   "ease": "easeInCubic",
+   "ease_rms": 0.186,
+   "ease_2nd": "linear",
+   "settle": false,
+   "progress": [
+    0.0,
+    0.008,
+    0.014,
+    0.021,
+    1.0
+   ]
+  }
+ ],
+ "transitions": []
+}

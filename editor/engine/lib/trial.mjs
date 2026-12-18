@@ -99,7 +99,8 @@ async function exportOf(child) {
   const file = mp4.map((f) => path.join(ex, f)).sort((a, b) => fs.statSync(b).mtimeMs - fs.statSync(a).mtimeMs)[0];
   const social = file.replace(/\.mp4$/i, '-social.mp4'), rep = exists(path.join(dir, 'export-report.md')) ? await fsp.readFile(path.join(dir, 'export-report.md'), 'utf8') : '';
   const cap = exists(path.join(ex, `${child}-caption.txt`)) ? path.join(ex, `${child}-caption.txt`) : null;
-  return { file, social: exists(social) ? social : null, pass: (/\*\*(PASS|NEEDS A LOOK)\*\*/.exec(rep) || [])[1] === 'PASS' && (!exists(social) || !/Social copy: \*\*NEEDS A LOOK/.test(rep)), caption: cap, mb: +(fs.statSync(file).size / 1048576).toFixed(1) };
+  const exSt = (await readJSON(path.join(dir, 'project.json')))?.stages?.export?.status;   // BE1 low: a stale export (changed after it) is not a PASS
+  return { file, social: exists(social) ? social : null, stale: exSt === 'stale', pass: exSt !== 'stale' && (/\*\*(PASS|NEEDS A LOOK)\*\*/.exec(rep) || [])[1] === 'PASS' && (!exists(social) || !/Social copy: \*\*NEEDS A LOOK/.test(rep)), caption: cap, mb: +(fs.statSync(file).size / 1048576).toFixed(1) };
 }
 
 /** Where each version is; trial-report.md in the parent once all three are exported. */

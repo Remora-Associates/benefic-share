@@ -684,14 +684,15 @@ export async function libraryBuild({ force = false, only = null, sheet = true } 
       const out = { still: path.join(PREV_DIR, `${it.id}.jpg`), loop: LOOPED.has(it.render.kind) ? path.join(PREV_DIR, `${it.id}.mp4`) : null };
       const p = prev.get(it.id);
       const want = !only || only.includes(it.id) || only.includes(it.type);
+      let stamp = hash;   // BE1 low: an item left out by --only (or a failed render) keeps its old hash, so the next run redoes it
       if (!force && p?.hash === hash && exists(out.still) && (!out.loop || exists(out.loop))) { reused.push(it.id); it.warn = p.warn; }
-      else if (!want) { reused.push(it.id); it.warn = p?.warn; }
+      else if (!want) { reused.push(it.id); it.warn = p?.warn; stamp = p?.hash ?? null; }
       else {
         log(`  preview ${it.id}…`);
         try { const w = await renderItem(C, it, out); if (w.length) it.warn = w; rendered.push(it.id); }
-        catch (e) { failed.push({ id: it.id, error: e.message.split('\n')[0] }); it.warn = [e.message.split('\n')[0]]; log(`  ! ${it.id}: ${e.message.split('\n')[0]}`); }
+        catch (e) { failed.push({ id: it.id, error: e.message.split('\n')[0] }); it.warn = [e.message.split('\n')[0]]; log(`  ! ${it.id}: ${e.message.split('\n')[0]}`); stamp = null; }
       }
-      it.hash = hash;
+      it.hash = stamp;
       it.preview = { still: exists(out.still) ? `previews/${it.id}.jpg` : null, loop: out.loop && exists(out.loop) ? `previews/${it.id}.mp4` : null, audio: it.audio || null };
       delete it.render; delete it.audio;
     }

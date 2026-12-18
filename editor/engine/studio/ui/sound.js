@@ -58,9 +58,10 @@ export function createSound() {
     return { g, srcs, t0, T, rate };
   }
   E.play = async (T, rate = 1) => {
-    E.stop(); if (!E.ready()) return;
+    E.stop(); if (!E.ready()) return; T = Math.max(0, Number(T) || 0);   // 2026-12-13: guard (a not-yet-loaded video gave T = -28 s and every play threw)
+    const token = {}; E.run = token;   // BE1 low: claimed before the await, so a pause during resume() wins (it used to start anyway)
     if (E.ctx.state !== 'running') await E.ctx.resume().catch(() => {});
-    const token = {}; E.run = token;
+    if (E.run !== token) return;
     const r = await start(E.ctx, E.ctx.destination, T, { rate });
     if (E.run !== token) { for (const s of r.srcs) try { s.stop(); } catch {} return; }
     E.run = r;
@@ -137,7 +138,14 @@ export function renderSoundTab(root, E, { T, onChange, onSave, seek }) {
   }
   root.appendChild(list);
   const row = document.createElement('div'); row.className = 'row';
-  const save = document.createElement('button'); save.className = 'accent'; save.id = 'soundSave'; save.textContent = 'Save & render'; save.disabled = !E.dirty(); save.onclick = () => onSave(E.payload());
+  const save = document.createElement('button'); save.className = 'accent'; save.id = 'soundSave'; save.textContent = 'Save & render'; save.disabled = !E.dirty();
+  save.onclick = async () => {   // BE1 #32: one save per click (a double click posted the new cues twice)
+    if (save.disabled) return;
+    save.disabled = true; save.textContent = 'Savingâ€¦';
+    const ok = await onSave(E.payload());
+    save.textContent = ok === false ? 'Save & render' : 'Saved: rendering';
+    if (ok === false) save.disabled = !E.dirty();
+  };
   const hint = document.createElement('span'); hint.className = 'muted small'; hint.textContent = 'Drag cues in the SFX lane · M: sound on/off';
   row.append(save, hint); root.appendChild(row);
 }

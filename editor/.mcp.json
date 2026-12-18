@@ -3,6 +3,13 @@
     "benefic-studio": {
       "command": "node",
       "args": ["engine/studio/mcp.mjs"]
+    },
+    "openseo": {
+      "type": "http",
+      "url": "http://localhost:3001/mcp",
+      "headers": {
+        "Authorization": "Bearer ${OPENSEO_API_KEY}"
+      }
     }
   }
 }

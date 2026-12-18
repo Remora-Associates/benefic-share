@@ -1,0 +1,139 @@
+{
+  "slug": "your-sale-borrowed-next-months-orders",
+  "script": "mm-sale-borrowed",
+  "title": "Hot Take: your sale borrowed next month's orders",
+  "job": "mm-sale-borrowed",
+  "exported": true,
+  "pictures": [
+    {
+      "name": "B01",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\mm-sale-borrowed\\gfx\\stills\\B01.png"
+    },
+    {
+      "name": "B04",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\mm-sale-borrowed\\gfx\\stills\\B04.png"
+    },
+    {
+      "name": "B06",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\mm-sale-borrowed\\gfx\\stills\\B06.png"
+    },
+    {
+      "name": "B08",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\mm-sale-borrowed\\gfx\\stills\\B08.png"
+    },
+    {
+      "name": "B10",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\mm-sale-borrowed\\gfx\\stills\\B10.png"
+    },
+    {
+      "name": "B12",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\mm-sale-borrowed\\gfx\\stills\\B12.png"
+    },
+    {
+      "name": "B14",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\mm-sale-borrowed\\gfx\\stills\\B14.png"
+    },
+    {
+      "name": "B16",
+      "kind": "graphic",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\mm-sale-borrowed\\gfx\\stills\\B16.png"
+    },
+    {
+      "name": "frame@2.7",
+      "kind": "export frame, graphic B01 panel (\"Your Black Friday sales probably looks like the best week of the year,…\"); frame@2.7full = with the speaker"
+    },
+    {
+      "name": "frame@14.4",
+      "kind": "export frame, graphic B04 panel (\"but a marketing textbook says that a sales profit should account for t…\"); frame@14.4full = with the speaker"
+    },
+    {
+      "name": "frame@20.3",
+      "kind": "export frame, graphic B06 panel (\"stocks up on your sales, they don't need to purchase the coming weeks.…\"); frame@20.3full = with the speaker"
+    },
+    {
+      "name": "frame@28.9",
+      "kind": "export frame, graphic B08 panel (\"brings in 10,000 extra. Then the next four weeks sales come in 6,000 u…\"); frame@28.9full = with the speaker"
+    },
+    {
+      "name": "frame@39",
+      "kind": "export frame, graphic B10 panel (\"And it gets worse. The same books draws a chart called a downward spir…\"); frame@39full = with the speaker"
+    },
+    {
+      "name": "frame@49.5",
+      "kind": "export frame, graphic B12 panel (\"sales periods plus four weeks after. Against a normal…\"); frame@49.5full = with the speaker"
+    },
+    {
+      "name": "frame@55.3",
+      "kind": "export frame, graphic B14 panel (\"list and see how they perform.…\"); frame@55.3full = with the speaker"
+    },
+    {
+      "name": "frame@60.3",
+      "kind": "export frame, graphic B16 panel (\"it just moved it. Follow for more.…\"); frame@60.3full = with the speaker"
+    },
+    {
+      "name": "cover",
+      "kind": "reel cover",
+      "file": "Z:\\Remora Associates\\CLAUDE CODE\\OS SYSTEM\\EDITOR\\Benefic\\projects\\mm-sale-borrowed\\exports\\mm-sale-borrowed-shorts-cover.jpg"
+    }
+  ],
+  "state": "live",
+  "created": "2026-12-16T21:03:23.365Z",
+  "pr": "https://github.com/Remora-Associates/remora-associates-website/pull/2",
+  "updated": "2026-12-16T22:01:14.293Z",
+  "keyword": "black friday sale results",
+  "cover": "frame@2.7",
+  "words": 869,
+  "check": {
+    "ok": true,
+    "fails": 0,
+    "warns": 3
+  },
+  "bodyImages": [
+    "frame@2.7",
+    "frame@29.2full",
+    "frame@39"
+  ],
+  "images": [
+    "frame@2.7",
+    "frame@29.2full",
+    "frame@39"
+  ],
+  "imagesMade": [
+    {
+      "f": "card.jpg",
+      "kb": 35
+    },
+    {
+      "f": "hero.jpg",
+      "kb": 54
+    },
+    {
+      "f": "frame_2_7.jpg",
+      "kb": 52
+    },
+    {
+      "f": "frame_29_2full.jpg",
+      "kb": 39
+    },
+    {
+      "f": "frame_39.jpg",
+      "kb": 63
+    }
+  ],
+  "stamps": {
+    "live": "2026-12-16T21:17:18.302Z"
+  },
+  "video": {
+    "mb": 8.5,
+    "crf": 26,
+    "posterKb": 68,
+    "from": "projects\\mm-sale-borrowed\\exports\\mm-sale-borrowed-shorts.mp4"
+  }
+}

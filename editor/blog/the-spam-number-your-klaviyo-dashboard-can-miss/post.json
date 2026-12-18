@@ -1,0 +1,241 @@
+{
+  "slug": "the-spam-number-your-klaviyo-dashboard-can-miss",
+  "label": "Article",
+  "title": "How to Check Your Real Gmail Spam Complaint Rate",
+  "articleTitle": "Your Klaviyo Spam Complaint Rate Looks Fine. Here's Why You Should Check It Somewhere Else",
+  "excerpt": "The spam complaint rate in Klaviyo can look healthy while Gmail sees something worse. Google Postmaster Tools is free and shows you the number that counts.",
+  "metaDescription": "Your Klaviyo spam complaint rate can look fine while Gmail sees worse. Check your real Gmail spam rate in Google Postmaster Tools and keep both numbers.",
+  "authorName": "Matthew Morris",
+  "authorRole": "founder of Remora Associates",
+  "authorBio": "Matthew Morris is the founder of Remora Associates. A data analyst turned email and SMS strategist, he builds Klaviyo flows, campaigns and SMS for DTC brands on their own customer data instead of guesswork.",
+  "image": {
+    "src": "/images/blog/the-spam-number-your-klaviyo-dashboard-can-miss/hero.jpg",
+    "thumbnail": "/images/blog/the-spam-number-your-klaviyo-dashboard-can-miss/card.jpg",
+    "alt": "Bar showing the spam complaint limits, 0.1% to stay below and 0.3% as the hard ceiling"
+  },
+  "body": [
+    {
+      "kind": "paragraph",
+      "content": [
+        "Your spam complaint rate in Klaviyo probably looks fine. And that's exactly why you should check your Gmail spam complaint rate somewhere else as well."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "So in this post I'll explain what a spam complaint is, the limits Google and Yahoo set, why the number on your Klaviyo dashboard can miss part of the picture, and the free tool I'd set up today to see what Gmail actually sees."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "This post started as a short video, which you can watch here or ",
+        {
+          "kind": "link",
+          "text": "on Instagram",
+          "href": "https://www.instagram.com/remorawigion/reel/Dg-MZ16hIzc/"
+        },
+        "."
+      ]
+    },
+    {
+      "kind": "video",
+      "src": "/videos/blog/the-spam-number-your-klaviyo-dashboard-can-miss/reel.mp4",
+      "poster": "/videos/blog/the-spam-number-your-klaviyo-dashboard-can-miss/poster.jpg",
+      "caption": "The original reel",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "What a spam complaint is"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "A spam complaint is when someone hits report spam on your email instead of unsubscribing. To you it might feel like the same thing, because either way they've stopped wanting your emails. But to the inbox provider they're very different."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "An unsubscribe is a polite goodbye. A spam complaint tells Gmail or Yahoo that your email isn't wanted at all, and inbox providers take that seriously."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "And if enough people do it, Gmail and Yahoo can start putting your emails in spam. That doesn't only hit the people who complained. It can affect everyone on your list who uses that inbox, including your best customers."
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "The limits you need to stay under"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "Google's ",
+        {
+          "kind": "link",
+          "text": "own guidance for bulk senders",
+          "href": "https://support.google.com/a/answer/81126"
+        },
+        " is to keep your spam rate below 0.10% and to avoid ever reaching 0.30%. ",
+        {
+          "kind": "link",
+          "text": "Yahoo's sender best practices",
+          "href": "https://senders.yahooinc.com/best-practices/"
+        },
+        " use the same 0.3% line."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "So the lower line is where Google wants you to stay, and the higher one is the hard ceiling. At Remora we aim for under 0.05%, because it gives you room before anything goes wrong."
+      ]
+    },
+    {
+      "kind": "image",
+      "src": "/images/blog/the-spam-number-your-klaviyo-dashboard-can-miss/frame_25_9.jpg",
+      "alt": "Bar showing 0.1% as the level to stay below and 0.3% as the hard ceiling",
+      "caption": "The limits Google and Yahoo set"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "These numbers are tiny, which is the point. Inbox providers expect almost nobody to report you, so even a small rise can put you in the danger zone."
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Why Klaviyo's number can look better than it is"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "But there's a catch. Klaviyo can under-report Gmail complaints. Gmail doesn't pass every complaint back to the platform you send from, so the number on your Klaviyo dashboard can look healthy while Gmail sees something worse."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "So if a lot of your list uses Gmail, which for most brands it will, you could be closer to the limit than your dashboard suggests. And you wouldn't know until your emails started landing in spam."
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Check your real Gmail spam complaint rate in Postmaster Tools"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "So the fix is ",
+        {
+          "kind": "link",
+          "text": "Google Postmaster Tools",
+          "href": "https://postmaster.google.com/"
+        },
+        ". It's free, and it shows the spam rate Gmail sees for your sending domain."
+      ]
+    },
+    {
+      "kind": "image",
+      "src": "/images/blog/the-spam-number-your-klaviyo-dashboard-can-miss/frame_41_2.jpg",
+      "alt": "Google Postmaster Tools spam rate graph for your domain, marked as free",
+      "caption": "Postmaster Tools shows the rate Gmail sees"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "Setting it up means adding your sending domain and proving you own it, which is usually a single record added to your domain settings. Once it's verified and you're sending enough email to Gmail, it starts showing you a daily spam rate."
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "If your spam rate is high"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "And if it's high, don't stop sending. It's tempting to go quiet until things settle, but going silent doesn't fix the reason people were complaining."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "What I'd do is narrow your sends to your most engaged people, the ones who've opened or clicked recently, because they're the least likely to report you. Then widen back out slowly as your rate comes down."
+      ]
+    },
+    {
+      "kind": "image",
+      "src": "/images/blog/the-spam-number-your-klaviyo-dashboard-can-miss/frame_48_6.jpg",
+      "alt": "Diagram of sending to the most engaged first, then widening to the whole list",
+      "caption": "Narrow to your most engaged, then widen slowly"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Keep both numbers side by side"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "But keep both numbers side by side. Don't swap Klaviyo for Postmaster Tools and forget the other one. If Klaviyo and Google disagree, that gap is the thing to look into."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "It's the same habit I use with every report, which is to never trust a single number on its own. There's more on that in ",
+        {
+          "kind": "link",
+          "text": "Open rate isn't a result",
+          "href": "/blog/open-rate-isnt-a-result"
+        },
+        ", which looks at another Klaviyo number that can look better than it really is."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "So what I'd do today is set up Postmaster Tools for your sending domain, if you haven't already."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "Because the spam number that counts is the one Gmail sees."
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Want us to check your deliverability?"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        "Checking spam complaints in more than one place is one of the first things we look at when we take on a new Klaviyo account. If you'd like a second pair of eyes on yours, you can ",
+        {
+          "kind": "link",
+          "text": "book a call",
+          "href": "/book-a-call"
+        },
+        " or read more about ",
+        {
+          "kind": "link",
+          "text": "our background in data",
+          "href": "/associates/matthew"
+        },
+        "."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,917 @@
+{
+  "duration": 123.29,
+  "cutsPerMin": 13.1,
+  "medianShot": 3.79,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 2.125,
+      "dur": 2.13,
+      "transition": "start",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESEN",
+        "modern",
+        "for",
+        "7 figure",
+        "The No.1StrategyFor",
+        "ModennPersonal Brands"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "This is the modern playbook for how to build a",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.49,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 2.125,
+      "end": 3.667,
+      "dur": 1.54,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESEN",
+        "REPRESENT",
+        "7 figure",
+        "brand.",
+        "It's",
+        "The"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "seven-figure personal brand.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.64,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 3.667,
+      "end": 9.542,
+      "dur": 5.88,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "the",
+        "content",
+        "stack.",
+        "All the",
+        "creator",
+        "that"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "It's called the Modern Content Stack. All the top creator entrepreneurs that you look up to are running this exact same framework,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.64,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 9.542,
+      "end": 11.333,
+      "dur": 1.79,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "E",
+        "REPRESEN",
+        "crushes",
+        "niche.",
+        "modern",
+        "1"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "and it crushes in every niche.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 11.333,
+      "end": 17.792,
+      "dur": 6.46,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "stack",
+        "upside",
+        "down",
+        "with",
+        "dotted",
+        "across"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "The Modern Content Stack is an upside-down triangle with a dotted line across the top. In one corner, you have short-form video.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.48,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 17.792,
+      "end": 19.667,
+      "dur": 1.88,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESENT",
+        "91",
+        "single",
+        "platform,",
+        "Instagram,"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "label@middle",
+        "subtitle@middle"
+      ],
+      "said": "You pick a single anchor platform, typically",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 19.667,
+      "end": 27.333,
+      "dur": 7.67,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESEN",
+        "facebook.",
+        "k",
+        "2",
+        "3",
+        "5"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Instagram, Facebook, TikTok, or LinkedIn. You post seven times per week, one time per day, also mixing in carousels and stories where relevant.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.42,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 27.333,
+      "end": 30.833,
+      "dur": 3.5,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESENT",
+        "REPRESEN",
+        "REPRESEN'",
+        "E",
+        "1",
+        "91"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "For each video you make, you run a super aligned lead magnet CTA",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 30.833,
+      "end": 32.625,
+      "dur": 1.79,
+      "transition": "jump",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESENT",
+        "REPRESE",
+        "REPRESEN",
+        "someone",
+        "email",
+        "list."
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "that drives someone to an email list.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.69,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 32.625,
+      "end": 44.167,
+      "dur": 11.54,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "the",
+        "triangle,",
+        "we'll go",
+        "On the",
+        "side,",
+        "have"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Emails at the bottom of the triangle, we'll go over that in a second. On the other side, you have long form video on YouTube. Now this can be medium form, 15 to 20 minute talking head videos, or super long form,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.34,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    },
+    {
+      "n": 11,
+      "start": 44.167,
+      "end": 44.875,
+      "dur": 0.71,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESENT",
+        "you",
+        "one",
+        "M",
+        "I",
+        "W"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Now,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.52,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_011.jpg"
+    },
+    {
+      "n": 12,
+      "start": 44.875,
+      "end": 48.917,
+      "dur": 4.04,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESEN",
+        "M",
+        "-F",
+        "s",
+        "T",
+        "W"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "within",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.44,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_012.jpg"
+    },
+    {
+      "n": 13,
+      "start": 48.917,
+      "end": 55.417,
+      "dur": 6.5,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESENT",
+        "REPRESE",
+        "REPRESEN",
+        "form",
+        "you're",
+        "running"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "your long form videos, you're also running super aligned CTA lead magnets that, again, drive emails to the email list.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_013.jpg"
+    },
+    {
+      "n": 14,
+      "start": 55.417,
+      "end": 62.125,
+      "dur": 6.71,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "1mj",
+        "are",
+        "independent",
+        "sources",
+        "traffic",
+        "that"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "These are two independent sources of traffic that both funnel separately to the email. Now on the email side, the bottom of the triangle,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.49,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_014.jpg"
+    },
+    {
+      "n": 15,
+      "start": 62.125,
+      "end": 63.25,
+      "dur": 1.13,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "E",
+        "REPRESENT",
+        "absolute",
+        "minimum",
+        "one",
+        "M"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "the absolute minimum is",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.67,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_015.jpg"
+    },
+    {
+      "n": 16,
+      "start": 63.25,
+      "end": 66.25,
+      "dur": 3,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "M",
+        "TWTF",
+        " s",
+        "TIW",
+        "TWTFS",
+        "8"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "one organic, high value email send per week.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.47,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_016.jpg"
+    },
+    {
+      "n": 17,
+      "start": 66.25,
+      "end": 68.708,
+      "dur": 2.46,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESEN",
+        "REPRESENT",
+        "run",
+        "of",
+        "whistles",
+        "top of"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "You can run all sorts of bells and whistles on top of that if you want,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.69,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_017.jpg"
+    },
+    {
+      "n": 18,
+      "start": 68.708,
+      "end": 70.083,
+      "dur": 1.38,
+      "transition": "jump",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESENT",
+        "really",
+        "it's",
+        "op",
+        "Modem.ContentStack"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "but really none of it's needed. If you",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_018.jpg"
+    },
+    {
+      "n": 19,
+      "start": 70.083,
+      "end": 75.292,
+      "dur": 5.21,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "this,",
+        "short",
+        "long",
+        "into",
+        "sending",
+        "email"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "do just this, short form and long form into email, sending email once per week and launching whatever offer you have,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.49,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_019.jpg"
+    },
+    {
+      "n": 20,
+      "start": 75.292,
+      "end": 80.542,
+      "dur": 5.25,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESENT",
+        "REPRESEN",
+        "E",
+        "build",
+        "seven",
+        "per"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "you can build a seven figure per year profit business on any personal brand in almost any niche.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.59,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_020.jpg"
+    },
+    {
+      "n": 21,
+      "start": 80.542,
+      "end": 87.5,
+      "dur": 6.96,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESEL",
+        "Email",
+        "one",
+        "thing,",
+        "thatd",
+        "dotted"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "label@middle",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Now one last thing, why is that line dotted at the top? This is very important. Ideas and topics can transfer between long and short form,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.43,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_021.jpg"
+    },
+    {
+      "n": 22,
+      "start": 87.5,
+      "end": 89.375,
+      "dur": 1.88,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pan / track",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESEI",
+        "REPRESE",
+        "REPRESEN",
+        "but full",
+        "cannot."
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "but full videos cannot.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.65,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_022.jpg"
+    },
+    {
+      "n": 23,
+      "start": 89.375,
+      "end": 100.75,
+      "dur": 11.38,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESEN",
+        "16:24",
+        "FUNNEL",
+        "Short",
+        "50/mph",
+        "you"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "If you make long form videos expecting to just chop out clips and post them on short form, this will not work. That's because long form videos are typically filmed at 20 miles an hour, while short form consumes at 50 miles per hour.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.4,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_023.jpg"
+    },
+    {
+      "n": 24,
+      "start": 100.75,
+      "end": 105.792,
+      "dur": 5.04,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "REPRESEN",
+        "E",
+        "REPRESENT",
+        "ideas,",
+        "medium",
+        "to"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "So you can transfer ideas, but each medium needs to be filmed natively for its respective speed.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_024.jpg"
+    },
+    {
+      "n": 25,
+      "start": 105.792,
+      "end": 108.333,
+      "dur": 2.54,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "Modern Content",
+        "Stack",
+        "this",
+        "very",
+        "qnq",
+        "obviously"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "Now this system is very simple, but it's obviously not easy",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.49,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_025.jpg"
+    },
+    {
+      "n": 26,
+      "start": 108.333,
+      "end": 110.833,
+      "dur": 2.5,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "E",
+        "REPRESENT",
+        "REPRESEN",
+        "of",
+        "moving",
+        "and"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle"
+      ],
+      "said": "because of all the moving parts and the content required.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_026.jpg"
+    },
+    {
+      "n": 27,
+      "start": 110.833,
+      "end": 114.625,
+      "dur": 3.79,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "E",
+        "Modern Content",
+        "Stack",
+        "exact",
+        "playbook",
+        "personally"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "But this is the exact same playbook I've personally been running over the last 18 months,",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.49,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_027.jpg"
+    },
+    {
+      "n": 28,
+      "start": 114.625,
+      "end": 123.292,
+      "dur": 8.67,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "E",
+        "REPRESENT",
+        "REPR",
+        "and",
+        "you",
+        "information."
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "subtitle@middle",
+        "label@middle"
+      ],
+      "said": "and that I help creators, founders, and business owners install for themselves. If you want to work with me personally one-on-one to build this, comment stack and I will send you more information.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_028.jpg"
+    }
+  ],
+  "transcript": "Df7Qfs2sqa9.transcript.json"
+}

@@ -13,9 +13,10 @@ import fsp from 'node:fs/promises';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { ROOT, PATHS, FFMPEG, STORAGE_ENV, readJSON, writeJSON, writeFileAtomic, ensureDir, exists, runOk } from '../lib/util.mjs';
+import { ROOT, PATHS, FFMPEG, STORAGE_ENV, readJSON, writeJSON, writeFileAtomic, ensureDir, exists, runOk, renameRetry } from '../lib/util.mjs';
 import { STAGES, projectDir, loadProject, saveProject } from '../lib/project.mjs';
 import { timeMap } from '../lib/sync.mjs';
+import { strongHits } from '../lib/musicbeats.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const UI = path.join(HERE, 'ui');
@@ -114,7 +115,7 @@ async function expand(job, items) {
   const abs = (r) => (r ? path.join(pDir(job), r) : null);
   return items.map((it) => {
     if (it.type !== 'notes') return it;
-    const notes = it.ids.map((id) => N.notes.find((n) => n.id === id)).filter(Boolean).map((n) => ({ ...n, frame: abs(n.frame), closeup: abs(n.closeup) }));
+    const notes = it.ids.map((id) => N.notes.find((n) => n.id === id)).filter(Boolean).map((n) => ({ ...n, frame: abs(n.frame), closeup: abs(n.closeup), ...(n.before ? { before: { ...n.before, frame: abs(n.before.frame) } } : {}), ...(n.fix ? { fix: { ...n.fix, frame: abs(n.fix.frame) } } : {}) }));   // BE1 #23: before/fix frames absolute too
     return { ...it, notes };
   });
 }
@@ -180,7 +181,7 @@ async function planBundle(dir) {
   const t = await readJSON(path.join(dir, 'plan', 'beatmap.timed.json'));
   if (!t) return null;
   const grid = t.music ? await readJSON(path.join(dir, 'analysis', 'music', `${t.music.asset}.beats.json`)) : null;
-  return { ...t, limits: undefined, grid: grid ? { bpm: grid.bpm, beats: grid.beats, bars: grid.bars, drops: grid.drops, offset: t.music.offset || 0 } : null,
+  return { ...t, limits: undefined, grid: grid ? { bpm: grid.bpm, beats: grid.beats, bars: grid.bars, drops: grid.drops, hits: strongHits(grid), offset: t.music.offset || 0 } : null,   // M52: strong hits for the MUSIC lane
     mtime: fs.statSync(path.join(dir, 'plan', 'beatmap.timed.json')).mtimeMs };
 }
 
@@ -276,9 +277,17 @@ async function buildVoiceProxy(job, c, mic, s) {
   // timestamps start at exactly 0 (Chromium refuses a first AAC packet with a negative timestamp)
   const af = ['-af', [a < 0 ? `adelay=${Math.round(-a * 1000)}:all=1` : '', 'aresample=async=1:first_pts=0'].filter(Boolean).join(',')];
   const tmp = out.replace(/\.mp4$/, `.part-${process.pid}-${Date.now()}.mp4`);
-  await runOk(FFMPEG, ['-v', 'error', '-nostdin', '-y', '-i', src, ...aIn, '-map', '0:v:0', '-map', '1:a:0', ...af, '-t', String(c.probe.duration),
-    '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', tmp], `voice proxy ${c.id}`);
-  await fsp.rename(tmp, out);
+  // BE1 #27: the old proxy may be playing (Windows refuses the rename): retry (asking the player to let go); on failure keep
+  // the old one and never leave the full-size temp file behind
+  try {
+    await runOk(FFMPEG, ['-v', 'error', '-nostdin', '-y', '-i', src, ...aIn, '-map', '0:v:0', '-map', '1:a:0', ...af, '-t', String(c.probe.duration),
+      '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', tmp], `voice proxy ${c.id}`);
+    await renameRetry(tmp, out);
+  } catch (e) {
+    await fsp.rm(tmp, { force: true }).catch(() => {});
+    if (exists(out)) { console.error(`voice proxy ${c.id}: ${e.message} (the older one is used)`); return rel(job, out); }
+    throw e;
+  }
   return rel(job, out);
 }
 
@@ -339,7 +348,7 @@ function sourceAt(tl, t) {
   const f = Math.round(t * fps);
   const s = tl.tracks.V1.find((x) => f >= x.recIn && f < x.recOut) || tl.tracks.V1[tl.tracks.V1.length - 1];
   if (!s) return null;
-  return { clip: s.clip, srcSec: (s.srcIn + Math.max(0, f - s.recIn)) / fps, segment: s.id };
+  return { clip: s.clip, srcSec: (s.srcIn + Math.min(Math.max(0, f - s.recIn), Math.max(0, s.recOut - s.recIn - 1))) / fps, segment: s.id };   // BE1 low: a note past the last frame stays inside its segment
 }
 async function wordsAround(job, t, t2) {
   const w = await readJSON(path.join(pDir(job), 'conform', 'words.json'));
@@ -418,7 +427,9 @@ function markExportStale(job, cmd) {
   if (s?.status === 'stale' && s.reexport) return true;
   if (!s || !['done', 'approved'].includes(s.status)) return false;
   p.stages.export = { ...s, status: 'stale', note: `changed in the Studio after the export (${cmd}): exporting again`, wasStatus: s.status, reexport: true };
-  p.updated = new Date().toISOString(); fs.writeFileSync(f, JSON.stringify(p, null, 2));
+  p.updated = new Date().toISOString();
+  const tmp = `${f}.tmp-${process.pid}-${Date.now()}`; fs.writeFileSync(tmp, JSON.stringify(p, null, 2) + '\n');   // BE1 #26: atomic (tmp + rename)
+  for (let i = 0; ; i++) { try { fs.renameSync(tmp, f); break; } catch (e) { if (i >= 10 || !['EPERM', 'EBUSY', 'EACCES'].includes(e.code)) { fs.rmSync(tmp, { force: true }); throw e; } Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 50 * (i + 1)); } }
   return true;
 }
 function pump() {
@@ -447,6 +458,7 @@ function runQueued(x) {
   });
   child.on('close', (code) => {
     procs.delete(x.id); x.ended = Date.now();
+    if (x.cancelling) { x.state = 'cancelled'; x.line = 'cancelled'; x.ok = false; }
     if (x.state !== 'cancelled') {
       try { x.result = JSON.parse(out); } catch { x.result = { error: out.trim().slice(-400) || 'exit ' + code }; }
       x.ok = code === 0 && !x.result.error; x.state = x.ok ? 'done' : 'failed';
@@ -479,7 +491,9 @@ function cancelQueued(id) {
   const x = queue.find((y) => y.id === id); if (!x) throw httpErr(404, 'no such render');
   if (x.state === 'queued') { x.state = 'cancelled'; x.ended = Date.now(); x.line = 'cancelled before it started'; queueChanged(x); return pubOf(x); }
   if (x.state !== 'running') throw httpErr(409, 'render ' + id + ' is ' + x.state);
-  x.state = 'cancelled'; x.line = 'cancelled';
+  // BE1 low: the render counts as running until its process tree has really gone (it used to read "cancelled" at once, so a
+  // new render of the same job could start next to the dying one); close() then marks it cancelled
+  x.cancelling = true; x.line = 'cancellingâ€¦';
   const c = procs.get(id); if (c?.pid) spawn('taskkill', ['/pid', String(c.pid), '/T', '/F'], { windowsHide: true, stdio: 'ignore' });
   queueChanged(x); return pubOf(x);
 }
@@ -490,7 +504,7 @@ const posterBusy = new Map();
 async function poster(job) {
   const dir = pDir(job), out = path.join(dir, 'review', 'poster.jpg');
   const src = ['conform/cut-mix.mp4', 'conform/cut-gfx.mp4', 'conform/cut-graded.mp4', 'conform/cut.mp4'].map((f) => path.join(dir, f)).find(exists)
-    || (await readJSON(path.join(dir, 'analysis', 'media.json')))?.assets?.map((a) => a.proxy && path.join(dir, a.proxy)).find((f) => f && exists(f));
+    || (await readJSON(path.join(dir, 'analysis', 'media.json')))?.assets?.map((a) => a.outputs?.proxy && path.join(dir, a.outputs.proxy)).find((f) => f && exists(f));   // BE1 #22: a.proxy is the probe object
   if (!src) return null;
   if (exists(out) && fs.statSync(out).mtimeMs >= fs.statSync(src).mtimeMs) return out;
   if (!posterBusy.has(job)) posterBusy.set(job, (async () => {
@@ -856,6 +870,8 @@ async function handle(req, res) {
   // the Blender page: render files from BLENDER\renders, and the board stills of the Storyboards shots that need one (read-only)
   if (parts[0] === 'blender') { const B = await import('../lib/blender.mjs'), R = (await B.blenderConfig()).renders, f = path.join(R, ...parts.slice(1)); if (!inside(R, f)) throw httpErr(403, 'no'); return serveFile(req, res, f); }
   if (parts[0] === 'blender-board') { const P = (await (await import('../lib/storyboards.mjs')).sbConfig()).projects, f = path.join(P, ...parts.slice(1)); if (!inside(P, f) || !/\.(jpe?g|png|webp)$/i.test(f)) throw httpErr(403, 'no'); return serveFile(req, res, f); }
+  // M55 the Blog page: blog/<slug>/preview.html + images/ (read-only)
+  if (parts[0] === 'blogfiles') { const B = path.join(ROOT, 'blog'), f = path.join(B, ...parts.slice(1)); if (!inside(B, f) || !/\.(html|jpe?g|png)$/i.test(f)) throw httpErr(403, 'no'); return serveFile(req, res, f); }
   if (parts[0] === 'media') { const dir = pDir(parts[1]); const f = path.join(dir, ...parts.slice(2)); if (!inside(dir, f)) throw httpErr(403, 'no'); return serveFile(req, res, f); }
   if (parts[0] !== 'api') throw httpErr(404, 'not found');
 
@@ -867,6 +883,31 @@ async function handle(req, res) {
   if (a1 === 'library') {   // the Effects page: the catalog benefic library wrote (previews under /library/previews/)
     const lib = await readJSON(path.join(LIBDIR, 'library.json'));
     return send(res, 200, lib || { missing: true, items: [], sources: [], types: [], fix: 'Run: benefic library  (renders every preview; a few minutes)' });
+  }
+  if (a1 === 'batches' && job) {   // M69: GET /api/batches/<job> · POST /api/batches/<job> {id, status: ok|note|pending, note}
+    const BT = await import('../lib/batches.mjs');
+    if (req.method === 'POST') { const b = await readBody(req); return send(res, 200, await BT.setBatch(job, String(b.id || ''), String(b.status || ''), b.note || '')); }
+    const g = await BT.gateState(job); return send(res, 200, { gate: g.on, open: g.open, batches: g.batches.map((x) => ({ ...x, url: `/media/${encodeURIComponent(job)}/${x.strip}` })) });
+  }
+  if (a1 === 'lineplan') {   // M68: GET /api/lineplan/<job> · POST …/line {id, note?, aroll?, reuse?, tag?} · POST …/ref {id, dataUrl | scene} · POST …/unref {id, k} · GET …/md · GET /api/lineplan/lib?f=<presets path>
+    const LP = await import('../lib/lineplan.mjs');
+    if (job === 'lib') { const f = path.resolve(ROOT, String(url.searchParams.get('f') || '')); if (!inside(path.join(ROOT, 'presets'), f) || !/[\\/]scenes[\\/][^\\/]+[\\/](design|keyframes)\.png$/i.test(f) || !exists(f)) throw httpErr(404, 'no picture'); return serveFile(req, res, f, { cache: true }); }
+    if (!job) throw httpErr(400, 'job?');
+    if (!a3 && req.method === 'GET') { const P = await LP.loadPlan(job); return send(res, 200, { ...P, library: await LP.library(P.style), video: exists(path.join(pDir(job), 'conform', 'cut.mp4')) ? `/media/${encodeURIComponent(job)}/conform/cut.mp4` : null }); }
+    if (a3 === 'line' && req.method === 'POST') { const b = await readBody(req); return send(res, 200, await LP.setLine(job, b.id, b)); }
+    if (a3 === 'ref' && req.method === 'POST') { const b = await readBody(req); return send(res, 200, await LP.addRef(job, b.id, b)); }
+    if (a3 === 'unref' && req.method === 'POST') { const b = await readBody(req); return send(res, 200, await LP.removeRef(job, b.id, +b.k)); }
+    if (a3 === 'md') return send(res, 200, await LP.planMarkdown(job));
+    throw httpErr(404, 'not found');
+  }
+  if (a1 === 'blog') {   // M55: GET = every post · GET /api/blog/<slug>/notes · POST /api/blog/<slug>/note {text, block, quote} · POST /api/blog/<slug>/state {state}
+    const BL = await import('../lib/blog.mjs');
+    if (!job) return send(res, 200, { posts: await BL.list() });
+    const slug = await BL.resolveSlug(job); if (!slug) throw httpErr(404, 'no such post');
+    if (a3 === 'notes') return send(res, 200, await BL.loadNotes(slug));
+    if (a3 === 'note' && req.method === 'POST') { const b = await readBody(req); return send(res, 200, { note: await BL.addNote(slug, { text: b.text, block: b.block ?? null, quote: b.quote || '' }) }); }
+    if (a3 === 'state' && req.method === 'POST') { const b = await readBody(req); if (!['drafted', 'approved', 'live'].includes(b.state)) throw httpErr(400, 'state must be drafted, approved or live'); return send(res, 200, { meta: await BL.setState(slug, b.state) }); }
+    throw httpErr(404, 'not found');
   }
   if (a1 === 'blender') {   // the Blender page: GET = latest renders + the boards' Blender shots · /api/blender/poster?f=<rel> · POST /api/blender/reveal {rel}
     const B = await import('../lib/blender.mjs');
@@ -899,7 +940,7 @@ async function handle(req, res) {
   if (a1 === 'events') {
     res.writeHead(200, { 'content-type': 'text/event-stream', 'cache-control': 'no-store', connection: 'keep-alive' });
     res.write('retry: 2000\n\n');
-    const c = { res, job: url.searchParams.get('job') || null }; clients.add(c);
+    const c = { res, job: url.searchParams.get('job') || null, focus: url.searchParams.get('focus') || null }; clients.add(c);   // 2026-12-13: focus = the job a page shows (one stream per page; Chrome allows 6 connections per host)
     req.on('close', () => clients.delete(c));
     return;
   }
@@ -922,7 +963,9 @@ async function handle(req, res) {
     return send(res, 200, { parallel: parallel(), slots: cur.slots || {} });
   }
   if (a1 === 'wait-any') {   // Claude: GET /api/wait-any?jobs=a,b&seconds=N (M21: reviewing several videos at once)
-    const jobs = String(url.searchParams.get('jobs') || '').split(',').map((x) => x.trim()).filter((x) => JOB_RE.test(x));
+    const raw = String(url.searchParams.get('jobs') || '');   // BE1 #24: a JSON list (job names may contain commas); "a,b" still works
+    let list; try { list = raw.startsWith('[') ? JSON.parse(raw).map(String) : raw.split(','); } catch { throw httpErr(400, 'jobs: bad JSON list'); }
+    const jobs = list.map((x) => x.trim()).filter((x) => JOB_RE.test(x));
     if (!jobs.length) throw httpErr(400, 'jobs=a,b needed');
     const secs = Math.max(1, Math.min(560, Number(url.searchParams.get('seconds')) || 540));
     const r = await waitAny(jobs, secs, req); if (r === null) return;
@@ -965,9 +1008,10 @@ async function handle(req, res) {
     await ensureDir(dir);
     const dest = path.join(dir, name);
     if (exists(dest)) throw httpErr(409, `${role}/${name} is already there (files in the inbox are never replaced)`);
-    const part = dest + '.part';
+    const part = `${dest}.${process.pid}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.part`;   // BE1 low: two uploads of one name no longer share (and delete) one .part
     await new Promise((resolve, reject) => pipeline(req, fs.createWriteStream(part, { flags: 'wx' }), (e) => (e ? reject(e) : resolve())))
       .catch(async (e) => { await fsp.rm(part, { force: true }); throw httpErr(500, `upload failed: ${e.message}`); });
+    if (exists(dest)) { await fsp.rm(part, { force: true }); throw httpErr(409, `${role}/${name} arrived meanwhile (files in the inbox are never replaced)`); }
     await fsp.rename(part, dest);
     emitAll('inbox', { job });
     return send(res, 200, { job, role, file: `${role}/${name}`, bytes: fs.statSync(dest).size });
@@ -1043,7 +1087,7 @@ async function handle(req, res) {
     if (pick.front && b.open?.clip) {   // the stronger later line plays first, then the cut as it was
       const tl = await readJSON(path.join(pDir(job), 'timeline.json'));
       const [n, d] = String(tl.fps).split('/').map(Number), fps = n / (d || 1);
-      const segs = tl.tracks.V1.map((v) => ({ clip: v.clip, in: +(v.srcIn / fps).toFixed(3), out: +(v.srcOut / fps).toFixed(3), why: v.why || '' }));
+      const segs = tl.tracks.V1.map((v) => ({ clip: v.clip, in: +(v.srcInSec ?? v.srcIn / fps).toFixed(3), out: +(v.srcOutSec ?? v.srcOut / fps).toFixed(3), why: v.why || '' }));
       render = await applyEdit(job, { segments: [{ clip: b.open.clip, in: +b.open.in, out: +b.open.out, why: 'hook moved to the front (guided)' }, ...segs], note: 'guided: hook line moved to the front' });
     }
     await pushInbox(job, { type: 'guided', part: 'hook', summary: `hook: ${pick.id === 'none' ? 'none' : `"${pick.text}"`} (${pick.variant})${pick.front ? ', its line moved to the front of the cut' : ''}` });
@@ -1182,7 +1226,7 @@ async function handle(req, res) {
       if (!name || !(VIDEO_EXT.has(ext) || IMAGE_EXT.has(ext))) throw httpErr(400, `not a video or picture: ${name}`);
       const od = await ensureDir(path.join(dir, 'assets', 'own'));
       let dest = path.join(od, name); for (let k = 2; exists(dest); k++) dest = path.join(od, `${path.basename(name, ext)}-${k}${ext}`);
-      const part = dest + '.part';
+      const part = `${dest}.${process.pid}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.part`;   // BE1 low: own .part per upload
       await new Promise((resolve, reject) => pipeline(req, fs.createWriteStream(part, { flags: 'wx' }), (e) => (e ? reject(e) : resolve())))
         .catch(async (e) => { await fsp.rm(part, { force: true }); throw httpErr(500, `upload failed: ${e.message}`); });
       await fsp.rename(part, dest);
@@ -1365,7 +1409,7 @@ async function handle(req, res) {
 // watch the timeline / notes files of jobs someone is looking at: an outside change (Claude ran `benefic cut`) reloads the UI
 const watched = new Map();
 setInterval(() => {
-  const jobs = new Set([...clients].map((c) => c.job).filter(Boolean));
+  const jobs = new Set([...clients].map((c) => c.job || c.focus).filter(Boolean));
   for (const job of jobs) {
     try {
       const f = path.join(pDir(job), 'timeline.json'), f2 = path.join(pDir(job), 'plan', 'beatmap.timed.json'), f3 = path.join(pDir(job), 'gfx', 'spec.json'), f4 = path.join(pDir(job), 'sound', 'sound.applied.json'), f5 = path.join(pDir(job), 'qa', 'qa.json'), f6 = path.join(pDir(job), 'edit.json');
@@ -1390,6 +1434,7 @@ function listen(port, tries = 10) {
   server.listen(port, '127.0.0.1', async () => {
     PORT = port;
     await writeFileAtomic(STATE_FILE, JSON.stringify({ port, pid: process.pid, started: new Date().toISOString() }));
+    try { fs.rmSync(STARTING, { force: true }); } catch {}
     const url = `http://127.0.0.1:${port}/${argVal('--open') ? `#${argVal('--open')}` : ''}`;
     console.error(`Benefic Studio: ${url}`);
     if (args.includes('--open') || argVal('--open')) spawn('cmd', ['/c', 'start', '', url], { windowsHide: true, detached: true, stdio: 'ignore' }).unref();
@@ -1397,7 +1442,41 @@ function listen(port, tries = 10) {
 }
 setInterval(() => {
   const busy = clients.size || [...waiters.values()].some((s) => s.size) || queue.some((x) => x.state === 'running' || x.state === 'queued');
-  if (!busy && Date.now() - lastActivity > IDLE_MS) { try { fs.rmSync(STATE_FILE, { force: true }); } catch {} process.exit(0); }
+  if (!busy && Date.now() - lastActivity > IDLE_MS) process.exit(0);
 }, 60e3).unref();
-process.on('SIGINT', () => { try { fs.rmSync(STATE_FILE, { force: true }); } catch {} process.exit(0); });
+// BE1 #28: studio.json is removed only by the server it names (an old server exiting no longer deletes the live one's), and on
+// every exit (lock.mjs's Ctrl+C handler exits first, so a SIGINT handler here never ran)
+const STARTING = `${STATE_FILE}.starting`;
+function dropState() { try { if (JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')).pid === process.pid) fs.rmSync(STATE_FILE, { force: true }); } catch {} }
+process.on('exit', dropState);
+process.on('SIGINT', () => process.exit(0));
+/** BE1 #28: one Studio at a time. A live one (studio.json + ping) â†’ open it and exit; a second start in the same moment waits
+ *  for the first (exclusive `studio.json.starting`, taken over after 20 s). */
+async function liveStudio() {
+  try {
+    const st = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
+    if (st.pid === process.pid) return null;
+    const j = await (await fetch(`http://127.0.0.1:${st.port}/api/ping`, { signal: AbortSignal.timeout(1500) })).json();
+    return j.app === 'benefic-studio' ? st : null;
+  } catch { return null; }
+}
+async function singleFlight() {
+  if (argVal('--port')) return;   // an explicit port = a deliberate extra server (the tests start their own)
+  for (let i = 0; ; i++) {
+    const live = await liveStudio();
+    if (live) {
+      const url = `http://127.0.0.1:${live.port}/${argVal('--open') ? `#${argVal('--open')}` : ''}`;
+      console.error(`Benefic Studio already running: ${url}`);
+      if (args.includes('--open') || argVal('--open')) spawn('cmd', ['/c', 'start', '', url], { windowsHide: true, detached: true, stdio: 'ignore' }).unref();
+      process.exit(0);
+    }
+    try { await ensureDir(path.dirname(STARTING)); fs.closeSync(fs.openSync(STARTING, 'wx')); return; } catch (e) {
+      if (e.code !== 'EEXIST') return;
+      let age = 0; try { age = Date.now() - fs.statSync(STARTING).mtimeMs; } catch { continue; }
+      if (age > 20e3 || i > 60) { try { fs.rmSync(STARTING, { force: true }); } catch {} continue; }
+      await new Promise((r) => setTimeout(r, 300));
+    }
+  }
+}
+await singleFlight();
 listen(PORT);

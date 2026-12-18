@@ -13,7 +13,7 @@ import fs from 'node:fs';
 import fsp from 'node:fs/promises';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
-import { ROOT, FFMPEG, PATHS, STORAGE_ENV, BeneficError, runOk, run, readJSON, writeJSON, exists, ensureDir, log, pool, sleep, slug } from './util.mjs';
+import { ROOT, FFMPEG, PATHS, STORAGE_ENV, BeneficError, runOk, run, readJSON, readJSONStrict, writeJSON, exists, ensureDir, log, pool, sleep, slug } from './util.mjs';
 import { PY } from './stt.mjs';
 
 const UA = 'BeneficArchive/1.0 (personal video editor)';
@@ -147,6 +147,7 @@ export async function searchFilms(name, { collections = null, allow = false, lin
   const missing = L.lines.filter((l) => !l.looks?.length);
   if (missing.length) throw new BeneficError(`Lines ${missing.map((l) => l.n).join(', ')} have no "looks"`, `Write 2-3 filmable things per line in ${linesFile(name)} (lines[].looks), e.g. "switchboard operator", "finger on a rotary dial"`);
   const out = [];
+  if (line != null && !L.lines.some((x) => x.n === Number(line))) throw new BeneficError(`No line ${line}`, `Lines: ${L.lines.map((x) => x.n).join(', ')}`);   // BE1 low
   const todo = L.lines.filter((l) => !line || l.n === Number(line));
   await pool(todo, 3, async (l) => { out.push({ n: l.n, ranked: await findFilms(l.looks, { collections: cols, allow, tag: `line ${l.n}` }) }); });
   out.sort((a, b) => a.n - b.n);
@@ -199,7 +200,12 @@ async function tileSheet(tiles, cols, out) {
 /** 36 frames spread over each line's film (skipping the first and last 4 %: titles and end cards). */
 export async function surveyFilms(name, { line = null, n = 36, film = null, seek = false } = {}) {
   const L = await readLines(name);
-  if (film && line) { const l = L.lines.find((x) => x.n === Number(line)); l.film = film; l.shots = []; await writeJSON(linesFile(name), L); }
+  if (line != null && !L.lines.some((x) => x.n === Number(line))) throw new BeneficError(`No line ${line}`, `Lines: ${L.lines.map((x) => x.n).join(', ')}`);   // BE1 low: a bad --line crashed
+  if (film && line) {
+    const l = L.lines.find((x) => x.n === Number(line)); l.film = film; l.shots = []; await writeJSON(linesFile(name), L);
+    // BE1 low: the old film's frames for this line go too (they showed as this line's options after the change)
+    for (const k of 'ABCDEF') await fsp.rm(path.join(dirOf(name), 'frames', `${l.n}${k}.jpg`), { force: true });
+  }
   const todo = L.lines.filter((l) => l.film && (!line || l.n === Number(line)));
   if (!todo.length) throw new BeneficError('No line has a film yet', `benefic retro ${name} --search`);
   const D = await ensureDir(path.join(dirOf(name), 'survey'));
@@ -241,6 +247,7 @@ export async function pickFrames(name) {
     const shots = l.shots.slice(0, 3);
     const got = await pool(shots, 3, async (t, k) => {
       const lab = String(l.n) + 'ABCDEF'[k], f = path.join(D, `${lab}.jpg`);
+      await fsp.rm(f, { force: true });   // BE1 low: a failed grab never leaves the previous frame in place
       const ok = await grab(M.sharp || M.survey, Number(t), f, { w: 960 });
       return { lab, t: Number(t), file: ok ? f : null };
     });
@@ -512,7 +519,7 @@ async function addToLibrary(name, segs) {
       tags: [...new Set(['archive', 'retro', 'vintage', ...s.looks.flatMap((x) => x.toLowerCase().split(/[^a-z]+/)).filter((w) => w.length > 3)])].slice(0, 12) });
     added.push(dst);
   }
-  const pf = path.join(ROOT, 'profile.json'), P = (await readJSON(pf)) || {};
+  const pf = path.join(ROOT, 'profile.json'), P = (await readJSONStrict(pf)) || {};
   P.brand = P.brand || {}; P.brand.brollDirs = P.brand.brollDirs || [];
   let joined = false; if (!P.brand.brollDirs.some((d) => path.resolve(d) === path.resolve(LIB))) { P.brand.brollDirs.push(LIB); await writeJSON(pf, P); joined = true; }
   return { dir: LIB, added, joined };

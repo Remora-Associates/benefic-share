@@ -116,6 +116,13 @@ export const writeJSON = (file, obj) => writeFileAtomic(file, JSON.stringify(obj
 export async function readJSON(file, fallback = null) {
   try { return JSON.parse(await fsp.readFile(file, 'utf8')); } catch { return fallback; }
 }
+/** BE1 #39: for a file that gets read, changed and written back (profile.json, engines.json): missing = fallback, but a file
+ *  that is there and isn't valid JSON is an error, so it is never replaced by an almost empty one. */
+export async function readJSONStrict(file, fallback = null) {
+  let txt; try { txt = await fsp.readFile(file, 'utf8'); } catch (e) { if (e.code === 'ENOENT') return fallback; throw e; }
+  if (!txt.trim()) return fallback;
+  try { return JSON.parse(txt); } catch (e) { throw new BeneficError(`${path.basename(file)} is not valid JSON (${e.message}), so it was left as it is`, `Fix it by hand: ${file}`); }
+}
 export const exists = (p) => fs.existsSync(p);
 
 /** Content fingerprint: size + sha1 of the first and last MiB (fast on huge files). */
@@ -191,4 +198,14 @@ export function checkJobName(job) {
     throw new BeneficError(`Bad job name "${job}"`, 'Use a plain folder name, e.g. benefic intake my-first-video');
   }
   return job;
+}
+
+/** BE1 #21: a language code as WhisperX takes it (ISO 639-1, "en"). Cloud engines return "eng" / "en-US"; an unknown code
+ *  becomes null (WhisperX then detects the language) instead of crashing the run. */
+const ISO3 = { eng: 'en', spa: 'es', fra: 'fr', fre: 'fr', deu: 'de', ger: 'de', ita: 'it', por: 'pt', nld: 'nl', dut: 'nl', pol: 'pl', rus: 'ru', ukr: 'uk', tur: 'tr', ara: 'ar', hin: 'hi', jpn: 'ja', kor: 'ko', zho: 'zh', chi: 'zh', cmn: 'zh', swe: 'sv', nor: 'no', nob: 'no', dan: 'da', fin: 'fi', ell: 'el', gre: 'el', ces: 'cs', cze: 'cs', ron: 'ro', rum: 'ro', hun: 'hu', heb: 'he', ind: 'id', vie: 'vi', tha: 'th', cym: 'cy', wel: 'cy', gle: 'ga' };
+export function whisperLang(code) {
+  if (!code) return null;
+  const c = String(code).trim().toLowerCase().split(/[-_]/)[0];
+  if (/^[a-z]{2}$/.test(c)) return c;
+  return ISO3[c] || null;
 }

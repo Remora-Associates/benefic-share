@@ -41,6 +41,7 @@
   const stageIco = k => '<svg class="sico s-' + k + '" viewBox="0 0 24 24" aria-hidden="true">' + ({
     active: '<path d="M7 4h7l4 4v12H7z"/><path d="M10 12h5M10 16h5"/>',
     torecord: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2" class="f"/>',
+    recording: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4.2" class="f"/><path d="M12 1.5v2M12 20.5v2M1.5 12h2M20.5 12h2"/>',
     recorded: '<rect x="3.5" y="6.5" width="12" height="11" rx="2"/><path d="M15.5 10.5l5-3v9l-5-3"/>',
     edited: '<circle cx="7" cy="7" r="2.6"/><circle cx="7" cy="17" r="2.6"/><path d="M9 8.5 20 17M9 15.5 20 7"/>',
     posted: '<path d="M4 12l16-7-6 16-3-7z"/>',
@@ -106,11 +107,23 @@
     openComments(s) { const it = this.state.items[s.id]; return it && it.comments ? it.comments.filter(c => !c.applied) : []; },
     touch(id) { this.item(id).touched = Date.now(); },
     // the stage a script is at: what you set in the app (state.json) wins over what the agent wrote in scripts.json
-    stage(s) { const it = this.state.items[s.id]; const st = (it && it.status) || s.status || 'active'; return STAGES.some(x => x.key === st) ? st : 'active'; },
+    stage(s) { const it = this.state.items[s.id]; const st = (it && it.status) || s.status || 'active', x = STAGES.find(x => x.key === st); return x ? (x.into || st) : 'active'; },   // into: a stage shown inside another tab (edited > Recorded and edited)
     stageAt(s) { const it = this.state.items[s.id] || {}, st = this.stage(s); return (it.stamps && it.stamps[st]) || (st === 'recorded' && it.recordedAt) || 0; },   // recordedAt: the first version's date
-    setStage(id, st) {
-      const it = this.item(id); it.status = st; it.stamps = it.stamps || {}; it.stamps[st] = Date.now(); delete it.recordedAt;
+    setStage(id, st) { this.move(id, st); },
+    // 2026-12-13: the ONE place a script changes stage. Touches only status, stamps and recordedAt, and hands back an
+    // undo that puts exactly those three back as they were (or removes them if they weren't there).
+    move(id, st) {
+      const items = this.state.items, had = Object.prototype.hasOwnProperty.call(items, id), it = items[id] || (items[id] = {});
+      const KEYS = ['status', 'stamps', 'recordedAt'], prev = {};
+      KEYS.forEach(k => { prev[k] = k in it ? { v: clone(it[k] === undefined ? null : it[k]) } : null; });
+      it.status = st; it.stamps = Object.assign({}, it.stamps); it.stamps[st] = Date.now(); delete it.recordedAt;
       this.save();
+      return () => {
+        const now = this.state.items[id] || (this.state.items[id] = {});
+        KEYS.forEach(k => { if (prev[k]) now[k] = clone(prev[k].v); else delete now[k]; });
+        if (!had && !Object.keys(now).length) delete this.state.items[id];
+        this.save();
+      };
     },
     timer: 0, saving: false, again: false,
     save() { clearTimeout(this.timer); this.setStatus('Saving'); this.timer = setTimeout(() => this.flush(), 350); },
@@ -147,11 +160,86 @@
     }
   };
 
-  function toast(msg, t) {
+  // toast(msg, ms, action): action = { label, fn } adds a button (Undo) to the toast
+  function toast(msg, t, action) {
     let el = document.getElementById('toast');
     if (!el) { el = document.createElement('div'); el.id = 'toast'; el.className = 'toast'; el.setAttribute('role', 'status'); document.body.appendChild(el); }
-    el.textContent = msg; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { el.hidden = true; }, t || 3200);
+    el.textContent = msg;
+    if (action) {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'toast-act'; b.textContent = action.label;
+      b.addEventListener('click', () => { el.hidden = true; clearTimeout(toast.t); action.fn(); });
+      el.appendChild(b);
+    }
+    el.hidden = false; clearTimeout(toast.t); toast.ms = t || 3200; toast.t = setTimeout(() => { el.hidden = true; }, toast.ms);
+    // while the pointer is on the toast it stays, so Undo never vanishes under the click
+    if (!el.dataset.hold) {
+      el.dataset.hold = '1';
+      el.addEventListener('mouseenter', () => clearTimeout(toast.t));
+      el.addEventListener('mouseleave', () => { clearTimeout(toast.t); toast.t = setTimeout(() => { el.hidden = true; }, 2500); });
+    }
   }
+
+  // ---------- 2026-12-13: two separate jobs, kept apart on purpose ----------
+  // 1. The stage bar (stageNav) only SHOWS a stage's list. It never changes a script.
+  // 2. "Move to..." (moveMenu + moveScript) is the only thing that changes a script's stage, with Undo in the toast.
+  const MOVE_TARGETS = STAGES.filter(x => !x.extra || x.key === 'archived');
+  const stageLabel = k => (STAGES.find(x => x.key === k) || {}).label || k;
+  function stageCounts() { const c = {}; Store.scripts.forEach(s => { const k = Store.stage(s); c[k] = (c[k] || 0) + 1; }); return c; }
+  // the bar: Scripts > To record > Recording today > Recorded and edited > Posted, each with its count (Archived only when used)
+  function stageNav(active, hrefOf) {
+    const c = stageCounts(), shown = STAGES.filter(x => !x.into && (!x.extra || c[x.key] || active === x.key));
+    return shown.map((x, i) => (i && !x.extra ? '<span class="arrow" aria-hidden="true">&rsaquo;</span>' : '') +
+      '<a href="' + esc(hrefOf(x)) + '" data-group="' + x.key + '" class="' + (active === x.key ? 'on' : '') + '"' + (active === x.key ? ' aria-current="page"' : '') +
+      ' title="Show ' + esc(x.label) + ' (only shows the list, moves nothing)"><span class="st-' + x.key + '" style="display:inline-flex">' + stageIco(x.key) + '</span>' + esc(x.label) +
+      '<span class="n">' + (c[x.key] || 0) + '</span></a>').join('');
+  }
+  // move one script, then say so with an Undo that puts it back exactly
+  function moveScript(id, k, after) {
+    const s = Store.byId(id); if (!s || Store.stage(s) === k) return false;
+    const from = Store.stage(s), undo = Store.move(id, k);
+    if (after) after();
+    toast('Moved to ' + stageLabel(k) + '.', 10000, { label: 'Undo', fn: () => { undo(); if (after) after(); toast('Moved back to ' + stageLabel(from) + '.', 1800); } });
+    return true;
+  }
+  // the Move to... menu: opens under a button, lists every stage with the current one ticked. Arrows or 1-6 pick, Esc closes
+  const moveMenu = {
+    el: null, id: null, after: null, anchor: null,
+    open(anchor, id, after) {
+      const s = Store.byId(id); if (!s) return;
+      if (this.el && this.id === id && this.anchor === anchor) { this.close(); return; }
+      this.close(); this.id = id; this.after = after; this.anchor = anchor;
+      const cur = Store.stage(s), m = document.createElement('div');
+      m.className = 'movemenu'; m.setAttribute('role', 'menu'); m.setAttribute('aria-label', 'Move to');
+      m.innerHTML = '<div class="mm-h">Move &ldquo;' + esc(s.keyword || s.title) + '&rdquo; to</div>' + MOVE_TARGETS.map((x, i) =>
+        '<button type="button" role="menuitemradio" aria-checked="' + (x.key === cur) + '" data-move="' + x.key + '"' + (x.key === cur ? ' class="here"' : '') + '>' +
+        '<span class="st-' + x.key + '" style="display:inline-flex">' + stageIco(x.key) + '</span><span class="mm-l">' + esc(x.label) + '</span>' +
+        (x.key === cur ? '<span class="mm-here">here now</span>' : '') + '<kbd>' + (i + 1) + '</kbd></button>').join('');
+      document.body.appendChild(m); this.el = m;
+      const r = anchor.getBoundingClientRect(), w = m.offsetWidth, h = m.offsetHeight;
+      let left = Math.min(r.left, innerWidth - w - 12), top = r.bottom + 6;
+      if (top + h > innerHeight - 8) top = Math.max(8, r.top - h - 6);
+      m.style.left = Math.max(8, left) + 'px'; m.style.top = top + 'px';
+      anchor.setAttribute('aria-expanded', 'true');
+      const first = m.querySelector('[data-move]:not(.here)'); if (first) first.focus();
+    },
+    close() { if (!this.el) return; this.el.remove(); this.el = null; if (this.anchor) this.anchor.setAttribute('aria-expanded', 'false'); this.anchor = null; },
+    pick(k) { const id = this.id, after = this.after, a = this.anchor; this.close(); moveScript(id, k, after); if (a && document.body.contains(a)) a.focus(); }
+  };
+  document.addEventListener('click', e => {
+    if (!moveMenu.el) return;
+    const b = e.target.closest('.movemenu [data-move]'); if (b) { e.preventDefault(); e.stopPropagation(); moveMenu.pick(b.dataset.move); return; }
+    if (!e.target.closest('.movemenu') && !(moveMenu.anchor && moveMenu.anchor.contains(e.target))) moveMenu.close();
+  }, true);
+  document.addEventListener('keydown', e => {
+    if (!moveMenu.el) return;
+    const items = [...moveMenu.el.querySelectorAll('[data-move]')], i = items.indexOf(document.activeElement);
+    if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); const a = moveMenu.anchor; moveMenu.close(); if (a) a.focus(); return; }
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); e.stopImmediatePropagation(); items[(i + (e.key === 'ArrowDown' ? 1 : items.length - 1)) % items.length].focus(); return; }
+    if (/^[1-9]$/.test(e.key) && items[+e.key - 1]) { e.preventDefault(); e.stopImmediatePropagation(); moveMenu.pick(items[+e.key - 1].dataset.move); return; }
+    if (e.key === 'Tab') { moveMenu.close(); return; }
+    if (!(e.key === 'Enter' || e.key === ' ')) { e.stopImmediatePropagation(); }   // other keys don't reach the page while the menu is open
+  }, true);
+  addEventListener('resize', () => moveMenu.close()); addEventListener('scroll', () => moveMenu.close(), true);
   async function copyText(t) {
     try { await navigator.clipboard.writeText(t); return true; } catch (e) {
       const ta = document.createElement('textarea'); ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
@@ -197,5 +285,5 @@
     return { text: out.join('\n').split(String.fromCharCode(0x2014)).join(' - '), count };   // never hand a long dash to the agent
   }
 
-  window.RS = { STAGES, SH, stageIco, local, esc, words, secs, day, ago, ms, art, Store, toast, copyText, exportText, wireTheme };
+  window.RS = { STAGES, SH, stageIco, stageNav, stageLabel, moveMenu, moveScript, MOVE_TARGETS, local, esc, words, secs, day, ago, ms, art, Store, toast, copyText, exportText, wireTheme };
 })();

@@ -1,0 +1,256 @@
+{
+  "style": "kallaway",
+  "ref": "ref-2",
+  "src": "presets/kallaway/reference/ref-2.mp4",
+  "duration": 68.99,
+  "fps": 23.976,
+  "crop": [
+    0,
+    0,
+    1,
+    0.63
+  ],
+  "key": "8090646-1796332607746-{\"crop\":[0,0,1,0.63],\"hold\":0.4,\"diff\":7,\"stable\":2.2,\"every\":2.5,\"minGap\":0.5,\"_about\":\"M64 scene stills: the area measured for scene changes = title + graphics canvas, above the captions (y ~0.66) and the speaker panel.\"}",
+  "scenes": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "t": 0.209,
+      "word": "to",
+      "why": "first",
+      "diff": 0
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "t": 2.711,
+      "word": "to",
+      "why": "moving",
+      "diff": 17.2
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "t": 5.255,
+      "word": "from",
+      "why": "moving",
+      "diff": 14
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "t": 6.173,
+      "word": "followers.",
+      "why": "new look",
+      "diff": 11.5
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "t": 8.675,
+      "word": "drove",
+      "why": "moving",
+      "diff": 18.8
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "t": 9.259,
+      "word": "$250,000",
+      "why": "new look",
+      "diff": 11.2
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "t": 11.72,
+      "word": "revenue.",
+      "why": "new look",
+      "diff": 16.1
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "t": 15.265,
+      "word": "here's",
+      "why": "moving",
+      "diff": 42.8
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "t": 17.768,
+      "word": "videos",
+      "why": "moving",
+      "diff": 43.5
+    },
+    {
+      "n": 10,
+      "file": "10.png",
+      "t": 19.394,
+      "word": "views",
+      "why": "new look",
+      "diff": 19.8
+    },
+    {
+      "n": 11,
+      "file": "11.png",
+      "t": 21.355,
+      "word": "over",
+      "why": "new look",
+      "diff": 15.9
+    },
+    {
+      "n": 12,
+      "file": "12.png",
+      "t": 23.857,
+      "word": "after",
+      "why": "moving",
+      "diff": 43.1
+    },
+    {
+      "n": 13,
+      "file": "13.png",
+      "t": 26.36,
+      "word": "completely",
+      "why": "moving",
+      "diff": 14.1
+    },
+    {
+      "n": 14,
+      "file": "14.png",
+      "t": 28.278,
+      "word": "social",
+      "why": "new look",
+      "diff": 43.2
+    },
+    {
+      "n": 15,
+      "file": "15.png",
+      "t": 29.947,
+      "word": "followers",
+      "why": "new look",
+      "diff": 8.4
+    },
+    {
+      "n": 16,
+      "file": "16.png",
+      "t": 32.449,
+      "word": "hundred",
+      "why": "moving",
+      "diff": 18.5
+    },
+    {
+      "n": 17,
+      "file": "17.png",
+      "t": 34.952,
+      "word": "views",
+      "why": "moving",
+      "diff": 37
+    },
+    {
+      "n": 18,
+      "file": "18.png",
+      "t": 37.454,
+      "word": "equal",
+      "why": "moving",
+      "diff": 40.4
+    },
+    {
+      "n": 19,
+      "file": "19.png",
+      "t": 39.957,
+      "word": "personal",
+      "why": "moving",
+      "diff": 41.9
+    },
+    {
+      "n": 20,
+      "file": "20.png",
+      "t": 41.124,
+      "word": "driving",
+      "why": "new look",
+      "diff": 8.3
+    },
+    {
+      "n": 21,
+      "file": "21.png",
+      "t": 44.878,
+      "word": "call",
+      "why": "moving",
+      "diff": 46.3
+    },
+    {
+      "n": 22,
+      "file": "22.png",
+      "t": 47.923,
+      "word": "to",
+      "why": "moving",
+      "diff": 14.1
+    },
+    {
+      "n": 23,
+      "file": "23.png",
+      "t": 50.884,
+      "word": "bring",
+      "why": "moving",
+      "diff": 14.2
+    },
+    {
+      "n": 24,
+      "file": "24.png",
+      "t": 53.804,
+      "word": "buyers.",
+      "why": "moving",
+      "diff": 14
+    },
+    {
+      "n": 25,
+      "file": "25.png",
+      "t": 56.181,
+      "word": "strategy",
+      "why": "new look",
+      "diff": 38.9
+    },
+    {
+      "n": 26,
+      "file": "26.png",
+      "t": 57.808,
+      "word": "run",
+      "why": "new look",
+      "diff": 10.4
+    },
+    {
+      "n": 27,
+      "file": "27.png",
+      "t": 60.811,
+      "word": "followers,",
+      "why": "new look",
+      "diff": 11.6
+    },
+    {
+      "n": 28,
+      "file": "28.png",
+      "t": 62.688,
+      "word": "lead",
+      "why": "new look",
+      "diff": 13.6
+    },
+    {
+      "n": 29,
+      "file": "29.png",
+      "t": 65.19,
+      "word": "information",
+      "why": "moving",
+      "diff": 43.4
+    },
+    {
+      "n": 30,
+      "file": "30.png",
+      "t": 67.693,
+      "word": "strategy",
+      "why": "moving",
+      "diff": 80.6
+    }
+  ]
+}

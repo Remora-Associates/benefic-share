@@ -1,0 +1,232 @@
+{
+  "style": "kallaway",
+  "ref": "ref-1",
+  "src": "presets/kallaway/reference/ref-1.mp4",
+  "duration": 69.16,
+  "fps": 25,
+  "crop": [
+    0,
+    0,
+    1,
+    0.63
+  ],
+  "key": "9645543-1796332613940-{\"crop\":[0,0,1,0.63],\"hold\":0.4,\"diff\":7,\"stable\":2.2,\"every\":2.5,\"minGap\":0.5,\"_about\":\"M64 scene stills: the area measured for scene changes = title + graphics canvas, above the captions (y ~0.66) and the speaker panel.\"}",
+  "scenes": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "t": 0.2,
+      "word": "is",
+      "why": "first",
+      "diff": 0
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "t": 2.72,
+      "word": "storyteller.",
+      "why": "moving",
+      "diff": 23.3
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "t": 5.24,
+      "word": "I've",
+      "why": "moving",
+      "diff": 46.1
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "t": 7.76,
+      "word": "of",
+      "why": "moving",
+      "diff": 43.2
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "t": 10.28,
+      "word": "introduce",
+      "why": "moving",
+      "diff": 15.9
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "t": 12.8,
+      "word": "understanding",
+      "why": "moving",
+      "diff": 16.4
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "t": 15.32,
+      "word": "thing",
+      "why": "moving",
+      "diff": 17.7
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "t": 17.84,
+      "word": "new",
+      "why": "moving",
+      "diff": 15.6
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "t": 20.36,
+      "word": "social",
+      "why": "moving",
+      "diff": 43.2
+    },
+    {
+      "n": 10,
+      "file": "10.png",
+      "t": 22.88,
+      "word": "to",
+      "why": "moving",
+      "diff": 35.2
+    },
+    {
+      "n": 11,
+      "file": "11.png",
+      "t": 25.4,
+      "word": "use",
+      "why": "moving",
+      "diff": 27.1
+    },
+    {
+      "n": 12,
+      "file": "12.png",
+      "t": 27.92,
+      "word": "something",
+      "why": "moving",
+      "diff": 41.6
+    },
+    {
+      "n": 13,
+      "file": "13.png",
+      "t": 30.44,
+      "word": "a",
+      "why": "moving",
+      "diff": 40
+    },
+    {
+      "n": 14,
+      "file": "14.png",
+      "t": 32.96,
+      "word": "algorithms.",
+      "why": "moving",
+      "diff": 21.9
+    },
+    {
+      "n": 15,
+      "file": "15.png",
+      "t": 34.72,
+      "word": "relationship",
+      "why": "new look",
+      "diff": 42.9
+    },
+    {
+      "n": 16,
+      "file": "16.png",
+      "t": 37.04,
+      "word": "code",
+      "why": "new look",
+      "diff": 9.8
+    },
+    {
+      "n": 17,
+      "file": "17.png",
+      "t": 39.56,
+      "word": "stories.",
+      "why": "moving",
+      "diff": 27.3
+    },
+    {
+      "n": 18,
+      "file": "18.png",
+      "t": 42.08,
+      "word": "here's",
+      "why": "moving",
+      "diff": 19.3
+    },
+    {
+      "n": 19,
+      "file": "19.png",
+      "t": 44.6,
+      "word": "introducing",
+      "why": "moving",
+      "diff": 21.8
+    },
+    {
+      "n": 20,
+      "file": "20.png",
+      "t": 46.84,
+      "word": "something",
+      "why": "new look",
+      "diff": 9.1
+    },
+    {
+      "n": 21,
+      "file": "21.png",
+      "t": 50.24,
+      "word": "already",
+      "why": "new look",
+      "diff": 7
+    },
+    {
+      "n": 22,
+      "file": "22.png",
+      "t": 52.76,
+      "word": "comparison",
+      "why": "moving",
+      "diff": 51.3
+    },
+    {
+      "n": 23,
+      "file": "23.png",
+      "t": 57.72,
+      "word": "this",
+      "why": "moving",
+      "diff": 50.3
+    },
+    {
+      "n": 24,
+      "file": "24.png",
+      "t": 61.12,
+      "word": "performance",
+      "why": "moving",
+      "diff": 14.3
+    },
+    {
+      "n": 25,
+      "file": "25.png",
+      "t": 63.64,
+      "word": "list",
+      "why": "moving",
+      "diff": 47.6
+    },
+    {
+      "n": 26,
+      "file": "26.png",
+      "t": 64.84,
+      "word": "storytelling",
+      "why": "new look",
+      "diff": 62.6
+    },
+    {
+      "n": 27,
+      "file": "27.png",
+      "t": 66.04,
+      "word": "principles",
+      "why": "new look",
+      "diff": 13.6
+    }
+  ]
+}

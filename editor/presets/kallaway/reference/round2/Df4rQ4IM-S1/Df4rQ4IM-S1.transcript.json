@@ -1,0 +1,2568 @@
+{
+ "engine": "whisperx",
+ "model": "large-v3",
+ "language": "en",
+ "device": "cuda",
+ "compute": "float16",
+ "prompt": "Umm, so, uh, I mean, like, you know. Okay so, I-I think, hmm, let me, let me start again.",
+ "duration": 91.601,
+ "seconds": 45.4,
+ "words": [
+  {
+   "text": "Here's",
+   "start": 0.131,
+   "end": 0.271,
+   "p": 0.868,
+   "i": 0
+  },
+  {
+   "text": "how",
+   "start": 0.291,
+   "end": 0.351,
+   "p": 0.326,
+   "i": 1
+  },
+  {
+   "text": "to",
+   "start": 0.371,
+   "end": 0.411,
+   "p": 0.2,
+   "i": 2
+  },
+  {
+   "text": "plan",
+   "start": 0.451,
+   "end": 0.611,
+   "p": 0.734,
+   "i": 3
+  },
+  {
+   "text": "your",
+   "start": 0.631,
+   "end": 0.751,
+   "p": 0.78,
+   "i": 4
+  },
+  {
+   "text": "next",
+   "start": 0.811,
+   "end": 0.991,
+   "p": 0.984,
+   "i": 5
+  },
+  {
+   "text": "60",
+   "start": 1.211,
+   "end": 1.472,
+   "p": 0.861,
+   "i": 6
+  },
+  {
+   "text": "days",
+   "start": 1.512,
+   "end": 1.672,
+   "p": 0.819,
+   "i": 7
+  },
+  {
+   "text": "of",
+   "start": 1.732,
+   "end": 1.792,
+   "p": 0.761,
+   "i": 8
+  },
+  {
+   "text": "content",
+   "start": 1.852,
+   "end": 2.272,
+   "p": 0.863,
+   "i": 9
+  },
+  {
+   "text": "as",
+   "start": 2.492,
+   "end": 2.612,
+   "p": 0.743,
+   "i": 10
+  },
+  {
+   "text": "a",
+   "start": 2.652,
+   "end": 2.692,
+   "p": 0.44,
+   "i": 11
+  },
+  {
+   "text": "business",
+   "start": 2.732,
+   "end": 2.992,
+   "p": 0.362,
+   "i": 12
+  },
+  {
+   "text": "owner.",
+   "start": 3.052,
+   "end": 3.192,
+   "p": 0.352,
+   "i": 13
+  },
+  {
+   "text": "This",
+   "start": 3.232,
+   "end": 3.352,
+   "p": 0.973,
+   "i": 14
+  },
+  {
+   "text": "is",
+   "start": 3.412,
+   "end": 3.472,
+   "p": 0.753,
+   "i": 15
+  },
+  {
+   "text": "called",
+   "start": 3.492,
+   "end": 3.712,
+   "p": 0.718,
+   "i": 16
+  },
+  {
+   "text": "the",
+   "start": 3.892,
+   "end": 4.112,
+   "p": 0.866,
+   "i": 17
+  },
+  {
+   "text": "3-2-1",
+   "start": 4.152,
+   "end": 4.553,
+   "p": 0.757,
+   "i": 18
+  },
+  {
+   "text": "content",
+   "start": 4.653,
+   "end": 5.033,
+   "p": 0.809,
+   "i": 19
+  },
+  {
+   "text": "strategy,",
+   "start": 5.073,
+   "end": 5.473,
+   "p": 0.791,
+   "i": 20
+  },
+  {
+   "text": "and",
+   "start": 5.573,
+   "end": 5.633,
+   "p": 0.811,
+   "i": 21
+  },
+  {
+   "text": "it's",
+   "start": 5.673,
+   "end": 5.753,
+   "p": 0.616,
+   "i": 22
+  },
+  {
+   "text": "designed",
+   "start": 5.773,
+   "end": 6.133,
+   "p": 0.798,
+   "i": 23
+  },
+  {
+   "text": "to",
+   "start": 6.173,
+   "end": 6.253,
+   "p": 0.958,
+   "i": 24
+  },
+  {
+   "text": "both",
+   "start": 6.373,
+   "end": 6.653,
+   "p": 0.826,
+   "i": 25
+  },
+  {
+   "text": "grow",
+   "start": 6.733,
+   "end": 6.933,
+   "p": 0.896,
+   "i": 26
+  },
+  {
+   "text": "your",
+   "start": 6.953,
+   "end": 7.114,
+   "p": 0.668,
+   "i": 27
+  },
+  {
+   "text": "followers",
+   "start": 7.154,
+   "end": 7.614,
+   "p": 0.836,
+   "i": 28
+  },
+  {
+   "text": "and",
+   "start": 8.054,
+   "end": 8.254,
+   "p": 0.525,
+   "i": 29
+  },
+  {
+   "text": "drive",
+   "start": 8.394,
+   "end": 8.694,
+   "p": 0.794,
+   "i": 30
+  },
+  {
+   "text": "tons",
+   "start": 8.734,
+   "end": 8.994,
+   "p": 0.777,
+   "i": 31
+  },
+  {
+   "text": "of",
+   "start": 9.034,
+   "end": 9.094,
+   "p": 0.752,
+   "i": 32
+  },
+  {
+   "text": "leads",
+   "start": 9.134,
+   "end": 9.314,
+   "p": 0.827,
+   "i": 33
+  },
+  {
+   "text": "and",
+   "start": 9.374,
+   "end": 9.454,
+   "p": 0.86,
+   "i": 34
+  },
+  {
+   "text": "sales.",
+   "start": 9.494,
+   "end": 9.775,
+   "p": 0.883,
+   "i": 35
+  },
+  {
+   "text": "Step",
+   "start": 9.895,
+   "end": 10.115,
+   "p": 0.911,
+   "i": 36
+  },
+  {
+   "text": "one",
+   "start": 10.235,
+   "end": 10.355,
+   "p": 0.642,
+   "i": 37
+  },
+  {
+   "text": "is",
+   "start": 10.435,
+   "end": 10.515,
+   "p": 0.67,
+   "i": 38
+  },
+  {
+   "text": "to",
+   "start": 10.555,
+   "end": 10.655,
+   "p": 0.832,
+   "i": 39
+  },
+  {
+   "text": "build",
+   "start": 10.715,
+   "end": 11.015,
+   "p": 0.633,
+   "i": 40
+  },
+  {
+   "text": "your",
+   "start": 11.055,
+   "end": 11.215,
+   "p": 0.689,
+   "i": 41
+  },
+  {
+   "text": "three",
+   "start": 11.295,
+   "end": 11.575,
+   "p": 0.677,
+   "i": 42
+  },
+  {
+   "text": "content",
+   "start": 11.675,
+   "end": 12.115,
+   "p": 0.848,
+   "i": 43
+  },
+  {
+   "text": "buckets.",
+   "start": 12.155,
+   "end": 12.495,
+   "p": 0.879,
+   "i": 44
+  },
+  {
+   "text": "For",
+   "start": 12.576,
+   "end": 12.676,
+   "p": 0.951,
+   "i": 45
+  },
+  {
+   "text": "each",
+   "start": 12.736,
+   "end": 12.856,
+   "p": 0.874,
+   "i": 46
+  },
+  {
+   "text": "of",
+   "start": 12.876,
+   "end": 12.916,
+   "p": 0.996,
+   "i": 47
+  },
+  {
+   "text": "these,",
+   "start": 12.956,
+   "end": 13.076,
+   "p": 0.644,
+   "i": 48
+  },
+  {
+   "text": "you're",
+   "start": 13.096,
+   "end": 13.216,
+   "p": 0.582,
+   "i": 49
+  },
+  {
+   "text": "gonna",
+   "start": 13.236,
+   "end": 13.336,
+   "p": 0.021,
+   "i": 50
+  },
+  {
+   "text": "make",
+   "start": 13.376,
+   "end": 13.496,
+   "p": 0.784,
+   "i": 51
+  },
+  {
+   "text": "two",
+   "start": 13.636,
+   "end": 13.876,
+   "p": 0.904,
+   "i": 52
+  },
+  {
+   "text": "videos",
+   "start": 13.936,
+   "end": 14.336,
+   "p": 0.856,
+   "i": 53
+  },
+  {
+   "text": "per",
+   "start": 14.416,
+   "end": 14.616,
+   "p": 0.745,
+   "i": 54
+  },
+  {
+   "text": "week.",
+   "start": 14.656,
+   "end": 14.856,
+   "p": 0.885,
+   "i": 55
+  },
+  {
+   "text": "One",
+   "start": 14.956,
+   "end": 15.036,
+   "p": 0.837,
+   "i": 56
+  },
+  {
+   "text": "of",
+   "start": 15.056,
+   "end": 15.096,
+   "p": 0.999,
+   "i": 57
+  },
+  {
+   "text": "these",
+   "start": 15.136,
+   "end": 15.256,
+   "p": 0.954,
+   "i": 58
+  },
+  {
+   "text": "should",
+   "start": 15.276,
+   "end": 15.437,
+   "p": 0.862,
+   "i": 59
+  },
+  {
+   "text": "be",
+   "start": 15.477,
+   "end": 15.557,
+   "p": 0.668,
+   "i": 60
+  },
+  {
+   "text": "more",
+   "start": 15.597,
+   "end": 15.777,
+   "p": 0.803,
+   "i": 61
+  },
+  {
+   "text": "broadly",
+   "start": 15.897,
+   "end": 16.357,
+   "p": 0.907,
+   "i": 62
+  },
+  {
+   "text": "positioned,",
+   "start": 16.397,
+   "end": 16.837,
+   "p": 0.838,
+   "i": 63
+  },
+  {
+   "text": "and",
+   "start": 16.977,
+   "end": 17.057,
+   "p": 0.877,
+   "i": 64
+  },
+  {
+   "text": "the",
+   "start": 17.077,
+   "end": 17.157,
+   "p": 0.854,
+   "i": 65
+  },
+  {
+   "text": "other",
+   "start": 17.297,
+   "end": 17.497,
+   "p": 0.826,
+   "i": 66
+  },
+  {
+   "text": "two",
+   "start": 17.557,
+   "end": 17.717,
+   "p": 0.921,
+   "i": 67
+  },
+  {
+   "text": "should",
+   "start": 17.777,
+   "end": 17.937,
+   "p": 0.925,
+   "i": 68
+  },
+  {
+   "text": "be",
+   "start": 17.977,
+   "end": 18.037,
+   "p": 0.75,
+   "i": 69
+  },
+  {
+   "text": "more",
+   "start": 18.077,
+   "end": 18.258,
+   "p": 0.684,
+   "i": 70
+  },
+  {
+   "text": "narrowly",
+   "start": 18.338,
+   "end": 18.718,
+   "p": 0.918,
+   "i": 71
+  },
+  {
+   "text": "positioned.",
+   "start": 18.758,
+   "end": 19.158,
+   "p": 0.772,
+   "i": 72
+  },
+  {
+   "text": "If",
+   "start": 19.178,
+   "end": 19.218,
+   "p": 0.002,
+   "i": 73
+  },
+  {
+   "text": "I'm",
+   "start": 19.238,
+   "end": 19.318,
+   "p": 0.326,
+   "i": 74
+  },
+  {
+   "text": "an",
+   "start": 19.338,
+   "end": 19.398,
+   "p": 0.744,
+   "i": 75
+  },
+  {
+   "text": "oral",
+   "start": 19.518,
+   "end": 19.758,
+   "p": 0.585,
+   "i": 76
+  },
+  {
+   "text": "surgeon",
+   "start": 19.838,
+   "end": 20.198,
+   "p": 0.853,
+   "i": 77
+  },
+  {
+   "text": "making",
+   "start": 20.238,
+   "end": 20.478,
+   "p": 0.931,
+   "i": 78
+  },
+  {
+   "text": "content,",
+   "start": 20.538,
+   "end": 20.919,
+   "p": 0.882,
+   "i": 79
+  },
+  {
+   "text": "maybe",
+   "start": 20.979,
+   "end": 21.159,
+   "p": 0.481,
+   "i": 80
+  },
+  {
+   "text": "my",
+   "start": 21.199,
+   "end": 21.339,
+   "p": 0.854,
+   "i": 81
+  },
+  {
+   "text": "broadly",
+   "start": 21.439,
+   "end": 21.819,
+   "p": 0.851,
+   "i": 82
+  },
+  {
+   "text": "positioned",
+   "start": 21.859,
+   "end": 22.179,
+   "p": 0.74,
+   "i": 83
+  },
+  {
+   "text": "bucket",
+   "start": 22.219,
+   "end": 22.439,
+   "p": 0.951,
+   "i": 84
+  },
+  {
+   "text": "would",
+   "start": 22.459,
+   "end": 22.599,
+   "p": 0.931,
+   "i": 85
+  },
+  {
+   "text": "be,",
+   "start": 22.639,
+   "end": 22.739,
+   "p": 0.803,
+   "i": 86
+  },
+  {
+   "text": "like,",
+   "start": 22.959,
+   "end": 23.119,
+   "p": 0.858,
+   "i": 87
+  },
+  {
+   "text": "celebrity",
+   "start": 23.179,
+   "end": 23.76,
+   "p": 0.927,
+   "i": 88
+  },
+  {
+   "text": "veneer",
+   "start": 23.9,
+   "end": 24.34,
+   "p": 0.765,
+   "i": 89
+  },
+  {
+   "text": "breakdowns.",
+   "start": 24.4,
+   "end": 24.92,
+   "p": 0.896,
+   "i": 90
+  },
+  {
+   "text": "And",
+   "start": 25.12,
+   "end": 25.18,
+   "p": 0.328,
+   "i": 91
+  },
+  {
+   "text": "then",
+   "start": 25.2,
+   "end": 25.3,
+   "p": 0.629,
+   "i": 92
+  },
+  {
+   "text": "the",
+   "start": 25.32,
+   "end": 25.38,
+   "p": 0.0,
+   "i": 93
+  },
+  {
+   "text": "other",
+   "start": 25.4,
+   "end": 25.6,
+   "p": 0.841,
+   "i": 94
+  },
+  {
+   "text": "two",
+   "start": 25.661,
+   "end": 25.821,
+   "p": 0.981,
+   "i": 95
+  },
+  {
+   "text": "narrower",
+   "start": 25.901,
+   "end": 26.241,
+   "p": 0.816,
+   "i": 96
+  },
+  {
+   "text": "buckets",
+   "start": 26.261,
+   "end": 26.561,
+   "p": 0.998,
+   "i": 97
+  },
+  {
+   "text": "might",
+   "start": 26.601,
+   "end": 26.741,
+   "p": 0.933,
+   "i": 98
+  },
+  {
+   "text": "be",
+   "start": 26.762,
+   "end": 26.842,
+   "p": 0.921,
+   "i": 99
+  },
+  {
+   "text": "something",
+   "start": 26.882,
+   "end": 27.142,
+   "p": 0.934,
+   "i": 100
+  },
+  {
+   "text": "like",
+   "start": 27.182,
+   "end": 27.382,
+   "p": 0.776,
+   "i": 101
+  },
+  {
+   "text": "dental",
+   "start": 27.622,
+   "end": 27.943,
+   "p": 0.863,
+   "i": 102
+  },
+  {
+   "text": "question",
+   "start": 28.003,
+   "end": 28.323,
+   "p": 0.937,
+   "i": 103
+  },
+  {
+   "text": "breakdowns",
+   "start": 28.343,
+   "end": 28.983,
+   "p": 0.879,
+   "i": 104
+  },
+  {
+   "text": "for",
+   "start": 29.064,
+   "end": 29.304,
+   "p": 0.807,
+   "i": 105
+  },
+  {
+   "text": "45",
+   "start": 29.344,
+   "end": 29.544,
+   "p": 0.736,
+   "i": 106
+  },
+  {
+   "text": "plus",
+   "start": 29.584,
+   "end": 29.784,
+   "p": 0.9,
+   "i": 107
+  },
+  {
+   "text": "year",
+   "start": 29.804,
+   "end": 29.924,
+   "p": 0.592,
+   "i": 108
+  },
+  {
+   "text": "old",
+   "start": 29.944,
+   "end": 30.064,
+   "p": 0.712,
+   "i": 109
+  },
+  {
+   "text": "men",
+   "start": 30.084,
+   "end": 30.305,
+   "p": 0.912,
+   "i": 110
+  },
+  {
+   "text": "and",
+   "start": 30.525,
+   "end": 30.665,
+   "p": 0.799,
+   "i": 111
+  },
+  {
+   "text": "medical",
+   "start": 30.725,
+   "end": 31.065,
+   "p": 0.875,
+   "i": 112
+  },
+  {
+   "text": "conditions",
+   "start": 31.085,
+   "end": 31.566,
+   "p": 0.871,
+   "i": 113
+  },
+  {
+   "text": "that",
+   "start": 31.606,
+   "end": 31.726,
+   "p": 0.998,
+   "i": 114
+  },
+  {
+   "text": "come",
+   "start": 31.786,
+   "end": 31.966,
+   "p": 0.91,
+   "i": 115
+  },
+  {
+   "text": "from",
+   "start": 32.006,
+   "end": 32.146,
+   "p": 0.965,
+   "i": 116
+  },
+  {
+   "text": "geriatric",
+   "start": 32.266,
+   "end": 33.047,
+   "p": 0.877,
+   "i": 117
+  },
+  {
+   "text": "dental",
+   "start": 33.147,
+   "end": 33.547,
+   "p": 0.875,
+   "i": 118
+  },
+  {
+   "text": "issues.",
+   "start": 33.648,
+   "end": 34.008,
+   "p": 0.641,
+   "i": 119
+  },
+  {
+   "text": "The",
+   "start": 34.028,
+   "end": 34.128,
+   "p": 0.86,
+   "i": 120
+  },
+  {
+   "text": "celebrity",
+   "start": 34.148,
+   "end": 34.468,
+   "p": 0.719,
+   "i": 121
+  },
+  {
+   "text": "breakdowns",
+   "start": 34.488,
+   "end": 34.889,
+   "p": 0.811,
+   "i": 122
+  },
+  {
+   "text": "are",
+   "start": 34.989,
+   "end": 35.089,
+   "p": 0.938,
+   "i": 123
+  },
+  {
+   "text": "meant",
+   "start": 35.169,
+   "end": 35.349,
+   "p": 0.723,
+   "i": 124
+  },
+  {
+   "text": "to",
+   "start": 35.369,
+   "end": 35.449,
+   "p": 0.578,
+   "i": 125
+  },
+  {
+   "text": "go",
+   "start": 35.469,
+   "end": 35.629,
+   "p": 0.658,
+   "i": 126
+  },
+  {
+   "text": "more",
+   "start": 35.669,
+   "end": 35.829,
+   "p": 0.795,
+   "i": 127
+  },
+  {
+   "text": "viral",
+   "start": 35.889,
+   "end": 36.25,
+   "p": 0.922,
+   "i": 128
+  },
+  {
+   "text": "but",
+   "start": 36.29,
+   "end": 36.43,
+   "p": 0.676,
+   "i": 129
+  },
+  {
+   "text": "still",
+   "start": 36.55,
+   "end": 36.87,
+   "p": 0.916,
+   "i": 130
+  },
+  {
+   "text": "infuse",
+   "start": 37.01,
+   "end": 37.571,
+   "p": 0.867,
+   "i": 131
+  },
+  {
+   "text": "your",
+   "start": 37.611,
+   "end": 37.751,
+   "p": 0.915,
+   "i": 132
+  },
+  {
+   "text": "expertise.",
+   "start": 37.851,
+   "end": 38.452,
+   "p": 0.759,
+   "i": 133
+  },
+  {
+   "text": "The",
+   "start": 38.592,
+   "end": 38.672,
+   "p": 0.84,
+   "i": 134
+  },
+  {
+   "text": "other",
+   "start": 38.692,
+   "end": 38.872,
+   "p": 0.788,
+   "i": 135
+  },
+  {
+   "text": "two",
+   "start": 38.892,
+   "end": 39.092,
+   "p": 0.775,
+   "i": 136
+  },
+  {
+   "text": "are",
+   "start": 39.212,
+   "end": 39.312,
+   "p": 0.67,
+   "i": 137
+  },
+  {
+   "text": "specifically",
+   "start": 39.353,
+   "end": 39.833,
+   "p": 0.921,
+   "i": 138
+  },
+  {
+   "text": "chosen",
+   "start": 39.873,
+   "end": 40.233,
+   "p": 0.813,
+   "i": 139
+  },
+  {
+   "text": "to",
+   "start": 40.273,
+   "end": 40.353,
+   "p": 0.975,
+   "i": 140
+  },
+  {
+   "text": "map",
+   "start": 40.413,
+   "end": 40.614,
+   "p": 0.999,
+   "i": 141
+  },
+  {
+   "text": "exactly",
+   "start": 40.754,
+   "end": 41.274,
+   "p": 0.886,
+   "i": 142
+  },
+  {
+   "text": "to",
+   "start": 41.314,
+   "end": 41.454,
+   "p": 0.962,
+   "i": 143
+  },
+  {
+   "text": "pain",
+   "start": 41.534,
+   "end": 41.835,
+   "p": 0.915,
+   "i": 144
+  },
+  {
+   "text": "points",
+   "start": 41.875,
+   "end": 42.135,
+   "p": 0.724,
+   "i": 145
+  },
+  {
+   "text": "or",
+   "start": 42.235,
+   "end": 42.335,
+   "p": 0.771,
+   "i": 146
+  },
+  {
+   "text": "outcomes",
+   "start": 42.495,
+   "end": 42.836,
+   "p": 0.792,
+   "i": 147
+  },
+  {
+   "text": "that",
+   "start": 42.856,
+   "end": 42.976,
+   "p": 0.928,
+   "i": 148
+  },
+  {
+   "text": "your",
+   "start": 43.056,
+   "end": 43.296,
+   "p": 0.824,
+   "i": 149
+  },
+  {
+   "text": "core",
+   "start": 43.356,
+   "end": 43.576,
+   "p": 0.79,
+   "i": 150
+  },
+  {
+   "text": "customer",
+   "start": 43.616,
+   "end": 44.037,
+   "p": 0.811,
+   "i": 151
+  },
+  {
+   "text": "has.",
+   "start": 44.077,
+   "end": 44.337,
+   "p": 0.989,
+   "i": 152
+  },
+  {
+   "text": "The",
+   "start": 44.497,
+   "end": 44.557,
+   "p": 0.043,
+   "i": 153
+  },
+  {
+   "text": "beauty",
+   "start": 44.577,
+   "end": 44.697,
+   "p": 0.011,
+   "i": 154
+  },
+  {
+   "text": "of",
+   "start": 44.717,
+   "end": 44.757,
+   "p": 0.005,
+   "i": 155
+  },
+  {
+   "text": "this",
+   "start": 44.777,
+   "end": 44.877,
+   "p": 0.944,
+   "i": 156
+  },
+  {
+   "text": "is",
+   "start": 44.897,
+   "end": 44.937,
+   "p": 0.016,
+   "i": 157
+  },
+  {
+   "text": "that",
+   "start": 44.957,
+   "end": 45.057,
+   "p": 0.93,
+   "i": 158
+  },
+  {
+   "text": "all",
+   "start": 45.157,
+   "end": 45.298,
+   "p": 0.751,
+   "i": 159
+  },
+  {
+   "text": "three",
+   "start": 45.338,
+   "end": 45.518,
+   "p": 0.873,
+   "i": 160
+  },
+  {
+   "text": "buckets",
+   "start": 45.578,
+   "end": 45.858,
+   "p": 0.917,
+   "i": 161
+  },
+  {
+   "text": "are",
+   "start": 45.938,
+   "end": 46.038,
+   "p": 0.787,
+   "i": 162
+  },
+  {
+   "text": "still",
+   "start": 46.098,
+   "end": 46.338,
+   "p": 0.703,
+   "i": 163
+  },
+  {
+   "text": "accruing",
+   "start": 46.398,
+   "end": 46.738,
+   "p": 0.834,
+   "i": 164
+  },
+  {
+   "text": "trust",
+   "start": 46.839,
+   "end": 47.139,
+   "p": 0.877,
+   "i": 165
+  },
+  {
+   "text": "and",
+   "start": 47.219,
+   "end": 47.299,
+   "p": 0.83,
+   "i": 166
+  },
+  {
+   "text": "authority",
+   "start": 47.319,
+   "end": 47.759,
+   "p": 0.861,
+   "i": 167
+  },
+  {
+   "text": "to",
+   "start": 47.839,
+   "end": 47.959,
+   "p": 0.59,
+   "i": 168
+  },
+  {
+   "text": "you",
+   "start": 47.999,
+   "end": 48.219,
+   "p": 0.8,
+   "i": 169
+  },
+  {
+   "text": "as",
+   "start": 48.44,
+   "end": 48.56,
+   "p": 0.684,
+   "i": 170
+  },
+  {
+   "text": "an",
+   "start": 48.6,
+   "end": 48.66,
+   "p": 0.752,
+   "i": 171
+  },
+  {
+   "text": "oral",
+   "start": 48.76,
+   "end": 48.98,
+   "p": 0.656,
+   "i": 172
+  },
+  {
+   "text": "surgeon.",
+   "start": 49.0,
+   "end": 49.32,
+   "p": 0.912,
+   "i": 173
+  },
+  {
+   "text": "For",
+   "start": 49.38,
+   "end": 49.48,
+   "p": 0.781,
+   "i": 174
+  },
+  {
+   "text": "the",
+   "start": 49.5,
+   "end": 49.58,
+   "p": 0.835,
+   "i": 175
+  },
+  {
+   "text": "seventh",
+   "start": 49.62,
+   "end": 49.901,
+   "p": 0.808,
+   "i": 176
+  },
+  {
+   "text": "video,",
+   "start": 49.921,
+   "end": 50.281,
+   "p": 0.897,
+   "i": 177
+  },
+  {
+   "text": "you",
+   "start": 50.321,
+   "end": 50.421,
+   "p": 0.806,
+   "i": 178
+  },
+  {
+   "text": "have",
+   "start": 50.441,
+   "end": 50.561,
+   "p": 0.877,
+   "i": 179
+  },
+  {
+   "text": "permission",
+   "start": 50.601,
+   "end": 50.961,
+   "p": 0.842,
+   "i": 180
+  },
+  {
+   "text": "to",
+   "start": 51.001,
+   "end": 51.061,
+   "p": 0.998,
+   "i": 181
+  },
+  {
+   "text": "either",
+   "start": 51.101,
+   "end": 51.281,
+   "p": 0.837,
+   "i": 182
+  },
+  {
+   "text": "triple",
+   "start": 51.362,
+   "end": 51.622,
+   "p": 0.836,
+   "i": 183
+  },
+  {
+   "text": "down",
+   "start": 51.642,
+   "end": 51.802,
+   "p": 0.75,
+   "i": 184
+  },
+  {
+   "text": "on",
+   "start": 51.842,
+   "end": 51.902,
+   "p": 0.752,
+   "i": 185
+  },
+  {
+   "text": "one",
+   "start": 51.942,
+   "end": 52.022,
+   "p": 0.834,
+   "i": 186
+  },
+  {
+   "text": "of",
+   "start": 52.042,
+   "end": 52.082,
+   "p": 0.999,
+   "i": 187
+  },
+  {
+   "text": "these",
+   "start": 52.102,
+   "end": 52.222,
+   "p": 0.9,
+   "i": 188
+  },
+  {
+   "text": "three",
+   "start": 52.242,
+   "end": 52.422,
+   "p": 0.804,
+   "i": 189
+  },
+  {
+   "text": "buckets",
+   "start": 52.462,
+   "end": 52.762,
+   "p": 0.977,
+   "i": 190
+  },
+  {
+   "text": "or",
+   "start": 53.023,
+   "end": 53.123,
+   "p": 0.581,
+   "i": 191
+  },
+  {
+   "text": "come",
+   "start": 53.303,
+   "end": 53.423,
+   "p": 0.815,
+   "i": 192
+  },
+  {
+   "text": "up",
+   "start": 53.443,
+   "end": 53.503,
+   "p": 0.765,
+   "i": 193
+  },
+  {
+   "text": "with",
+   "start": 53.543,
+   "end": 53.623,
+   "p": 0.99,
+   "i": 194
+  },
+  {
+   "text": "something",
+   "start": 53.643,
+   "end": 53.903,
+   "p": 0.779,
+   "i": 195
+  },
+  {
+   "text": "super",
+   "start": 54.003,
+   "end": 54.303,
+   "p": 0.864,
+   "i": 196
+  },
+  {
+   "text": "random",
+   "start": 54.323,
+   "end": 54.684,
+   "p": 0.713,
+   "i": 197
+  },
+  {
+   "text": "based",
+   "start": 54.724,
+   "end": 54.944,
+   "p": 0.912,
+   "i": 198
+  },
+  {
+   "text": "on",
+   "start": 54.984,
+   "end": 55.044,
+   "p": 0.758,
+   "i": 199
+  },
+  {
+   "text": "what",
+   "start": 55.084,
+   "end": 55.204,
+   "p": 0.76,
+   "i": 200
+  },
+  {
+   "text": "you've",
+   "start": 55.224,
+   "end": 55.384,
+   "p": 0.895,
+   "i": 201
+  },
+  {
+   "text": "seen.",
+   "start": 55.424,
+   "end": 55.604,
+   "p": 0.888,
+   "i": 202
+  },
+  {
+   "text": "This",
+   "start": 55.684,
+   "end": 55.824,
+   "p": 0.858,
+   "i": 203
+  },
+  {
+   "text": "framework",
+   "start": 55.864,
+   "end": 56.225,
+   "p": 0.91,
+   "i": 204
+  },
+  {
+   "text": "creates",
+   "start": 56.285,
+   "end": 56.585,
+   "p": 0.83,
+   "i": 205
+  },
+  {
+   "text": "a",
+   "start": 56.685,
+   "end": 56.745,
+   "p": 0.665,
+   "i": 206
+  },
+  {
+   "text": "batch",
+   "start": 56.845,
+   "end": 57.105,
+   "p": 0.924,
+   "i": 207
+  },
+  {
+   "text": "of",
+   "start": 57.185,
+   "end": 57.245,
+   "p": 0.75,
+   "i": 208
+  },
+  {
+   "text": "seven",
+   "start": 57.385,
+   "end": 57.726,
+   "p": 0.726,
+   "i": 209
+  },
+  {
+   "text": "weekly",
+   "start": 57.786,
+   "end": 58.086,
+   "p": 0.849,
+   "i": 210
+  },
+  {
+   "text": "videos",
+   "start": 58.106,
+   "end": 58.466,
+   "p": 0.798,
+   "i": 211
+  },
+  {
+   "text": "that",
+   "start": 58.486,
+   "end": 58.586,
+   "p": 0.868,
+   "i": 212
+  },
+  {
+   "text": "you",
+   "start": 58.606,
+   "end": 58.706,
+   "p": 0.818,
+   "i": 213
+  },
+  {
+   "text": "can",
+   "start": 58.726,
+   "end": 58.846,
+   "p": 0.995,
+   "i": 214
+  },
+  {
+   "text": "run.",
+   "start": 58.886,
+   "end": 59.067,
+   "p": 0.93,
+   "i": 215
+  },
+  {
+   "text": "Now,",
+   "start": 59.147,
+   "end": 59.247,
+   "p": 0.886,
+   "i": 216
+  },
+  {
+   "text": "every",
+   "start": 59.327,
+   "end": 59.507,
+   "p": 0.761,
+   "i": 217
+  },
+  {
+   "text": "two",
+   "start": 59.567,
+   "end": 59.687,
+   "p": 0.861,
+   "i": 218
+  },
+  {
+   "text": "weeks,",
+   "start": 59.727,
+   "end": 59.907,
+   "p": 0.79,
+   "i": 219
+  },
+  {
+   "text": "you",
+   "start": 59.927,
+   "end": 60.007,
+   "p": 0.997,
+   "i": 220
+  },
+  {
+   "text": "want",
+   "start": 60.027,
+   "end": 60.127,
+   "p": 0.568,
+   "i": 221
+  },
+  {
+   "text": "to",
+   "start": 60.147,
+   "end": 60.187,
+   "p": 0.06,
+   "i": 222
+  },
+  {
+   "text": "reevaluate",
+   "start": 60.267,
+   "end": 60.888,
+   "p": 0.866,
+   "i": 223
+  },
+  {
+   "text": "the",
+   "start": 60.908,
+   "end": 60.988,
+   "p": 0.833,
+   "i": 224
+  },
+  {
+   "text": "performance",
+   "start": 61.008,
+   "end": 61.468,
+   "p": 0.869,
+   "i": 225
+  },
+  {
+   "text": "data,",
+   "start": 61.488,
+   "end": 61.748,
+   "p": 0.767,
+   "i": 226
+  },
+  {
+   "text": "and",
+   "start": 61.808,
+   "end": 61.868,
+   "p": 0.996,
+   "i": 227
+  },
+  {
+   "text": "if",
+   "start": 61.908,
+   "end": 61.968,
+   "p": 0.754,
+   "i": 228
+  },
+  {
+   "text": "a",
+   "start": 62.009,
+   "end": 62.049,
+   "p": 0.505,
+   "i": 229
+  },
+  {
+   "text": "bucket",
+   "start": 62.129,
+   "end": 62.409,
+   "p": 0.831,
+   "i": 230
+  },
+  {
+   "text": "is",
+   "start": 62.469,
+   "end": 62.529,
+   "p": 0.922,
+   "i": 231
+  },
+  {
+   "text": "significantly",
+   "start": 62.589,
+   "end": 63.109,
+   "p": 0.829,
+   "i": 232
+  },
+  {
+   "text": "underperforming,",
+   "start": 63.149,
+   "end": 63.75,
+   "p": 0.919,
+   "i": 233
+  },
+  {
+   "text": "you",
+   "start": 63.99,
+   "end": 64.13,
+   "p": 0.772,
+   "i": 234
+  },
+  {
+   "text": "cut",
+   "start": 64.21,
+   "end": 64.43,
+   "p": 0.799,
+   "i": 235
+  },
+  {
+   "text": "it",
+   "start": 64.45,
+   "end": 64.51,
+   "p": 0.746,
+   "i": 236
+  },
+  {
+   "text": "and",
+   "start": 64.75,
+   "end": 64.85,
+   "p": 0.693,
+   "i": 237
+  },
+  {
+   "text": "promote",
+   "start": 64.95,
+   "end": 65.391,
+   "p": 0.867,
+   "i": 238
+  },
+  {
+   "text": "a",
+   "start": 65.491,
+   "end": 65.531,
+   "p": 0.799,
+   "i": 239
+  },
+  {
+   "text": "new",
+   "start": 65.611,
+   "end": 65.751,
+   "p": 0.886,
+   "i": 240
+  },
+  {
+   "text": "bucket",
+   "start": 65.791,
+   "end": 66.071,
+   "p": 0.776,
+   "i": 241
+  },
+  {
+   "text": "from",
+   "start": 66.111,
+   "end": 66.211,
+   "p": 0.963,
+   "i": 242
+  },
+  {
+   "text": "one",
+   "start": 66.251,
+   "end": 66.331,
+   "p": 0.833,
+   "i": 243
+  },
+  {
+   "text": "of",
+   "start": 66.351,
+   "end": 66.391,
+   "p": 0.999,
+   "i": 244
+  },
+  {
+   "text": "those",
+   "start": 66.411,
+   "end": 66.552,
+   "p": 0.8,
+   "i": 245
+  },
+  {
+   "text": "random",
+   "start": 66.612,
+   "end": 66.932,
+   "p": 0.798,
+   "i": 246
+  },
+  {
+   "text": "tests.",
+   "start": 66.992,
+   "end": 67.292,
+   "p": 0.955,
+   "i": 247
+  },
+  {
+   "text": "This",
+   "start": 67.352,
+   "end": 67.512,
+   "p": 0.851,
+   "i": 248
+  },
+  {
+   "text": "is",
+   "start": 67.572,
+   "end": 67.653,
+   "p": 0.976,
+   "i": 249
+  },
+  {
+   "text": "the",
+   "start": 67.713,
+   "end": 67.773,
+   "p": 0.999,
+   "i": 250
+  },
+  {
+   "text": "easiest",
+   "start": 67.913,
+   "end": 68.193,
+   "p": 0.853,
+   "i": 251
+  },
+  {
+   "text": "way",
+   "start": 68.233,
+   "end": 68.374,
+   "p": 0.833,
+   "i": 252
+  },
+  {
+   "text": "to",
+   "start": 68.434,
+   "end": 68.594,
+   "p": 0.831,
+   "i": 253
+  },
+  {
+   "text": "build",
+   "start": 68.674,
+   "end": 68.914,
+   "p": 0.729,
+   "i": 254
+  },
+  {
+   "text": "a",
+   "start": 68.974,
+   "end": 69.015,
+   "p": 0.372,
+   "i": 255
+  },
+  {
+   "text": "content",
+   "start": 69.055,
+   "end": 69.415,
+   "p": 0.931,
+   "i": 256
+  },
+  {
+   "text": "strategy",
+   "start": 69.435,
+   "end": 69.836,
+   "p": 0.761,
+   "i": 257
+  },
+  {
+   "text": "that",
+   "start": 69.876,
+   "end": 69.976,
+   "p": 0.909,
+   "i": 258
+  },
+  {
+   "text": "allows",
+   "start": 69.996,
+   "end": 70.236,
+   "p": 0.989,
+   "i": 259
+  },
+  {
+   "text": "you",
+   "start": 70.276,
+   "end": 70.377,
+   "p": 0.778,
+   "i": 260
+  },
+  {
+   "text": "to",
+   "start": 70.397,
+   "end": 70.457,
+   "p": 0.75,
+   "i": 261
+  },
+  {
+   "text": "compound",
+   "start": 70.577,
+   "end": 71.098,
+   "p": 0.894,
+   "i": 262
+  },
+  {
+   "text": "what",
+   "start": 71.158,
+   "end": 71.298,
+   "p": 0.868,
+   "i": 263
+  },
+  {
+   "text": "the",
+   "start": 71.318,
+   "end": 71.398,
+   "p": 0.828,
+   "i": 264
+  },
+  {
+   "text": "data",
+   "start": 71.458,
+   "end": 71.739,
+   "p": 0.92,
+   "i": 265
+  },
+  {
+   "text": "shows",
+   "start": 71.759,
+   "end": 72.039,
+   "p": 0.74,
+   "i": 266
+  },
+  {
+   "text": "but",
+   "start": 72.279,
+   "end": 72.4,
+   "p": 0.927,
+   "i": 267
+  },
+  {
+   "text": "still",
+   "start": 72.46,
+   "end": 72.68,
+   "p": 0.802,
+   "i": 268
+  },
+  {
+   "text": "have",
+   "start": 72.74,
+   "end": 72.86,
+   "p": 0.77,
+   "i": 269
+  },
+  {
+   "text": "flexibility",
+   "start": 72.92,
+   "end": 73.521,
+   "p": 0.934,
+   "i": 270
+  },
+  {
+   "text": "to",
+   "start": 73.561,
+   "end": 73.681,
+   "p": 0.556,
+   "i": 271
+  },
+  {
+   "text": "grow",
+   "start": 73.721,
+   "end": 73.942,
+   "p": 0.808,
+   "i": 272
+  },
+  {
+   "text": "big",
+   "start": 74.022,
+   "end": 74.262,
+   "p": 0.911,
+   "i": 273
+  },
+  {
+   "text": "and",
+   "start": 74.463,
+   "end": 74.583,
+   "p": 0.591,
+   "i": 274
+  },
+  {
+   "text": "deep.",
+   "start": 74.683,
+   "end": 74.883,
+   "p": 0.995,
+   "i": 275
+  },
+  {
+   "text": "Now",
+   "start": 74.903,
+   "end": 74.983,
+   "p": 0.526,
+   "i": 276
+  },
+  {
+   "text": "the",
+   "start": 75.003,
+   "end": 75.084,
+   "p": 0.838,
+   "i": 277
+  },
+  {
+   "text": "easiest",
+   "start": 75.184,
+   "end": 75.384,
+   "p": 0.651,
+   "i": 278
+  },
+  {
+   "text": "way",
+   "start": 75.404,
+   "end": 75.504,
+   "p": 0.79,
+   "i": 279
+  },
+  {
+   "text": "to",
+   "start": 75.544,
+   "end": 75.584,
+   "p": 0.999,
+   "i": 280
+  },
+  {
+   "text": "come",
+   "start": 75.684,
+   "end": 75.845,
+   "p": 0.991,
+   "i": 281
+  },
+  {
+   "text": "up",
+   "start": 75.885,
+   "end": 75.945,
+   "p": 0.947,
+   "i": 282
+  },
+  {
+   "text": "with",
+   "start": 75.985,
+   "end": 76.065,
+   "p": 0.988,
+   "i": 283
+  },
+  {
+   "text": "those",
+   "start": 76.105,
+   "end": 76.245,
+   "p": 0.82,
+   "i": 284
+  },
+  {
+   "text": "topic",
+   "start": 76.305,
+   "end": 76.646,
+   "p": 0.953,
+   "i": 285
+  },
+  {
+   "text": "buckets",
+   "start": 76.706,
+   "end": 76.986,
+   "p": 0.874,
+   "i": 286
+  },
+  {
+   "text": "in",
+   "start": 77.066,
+   "end": 77.127,
+   "p": 0.946,
+   "i": 287
+  },
+  {
+   "text": "the",
+   "start": 77.147,
+   "end": 77.227,
+   "p": 0.905,
+   "i": 288
+  },
+  {
+   "text": "first",
+   "start": 77.267,
+   "end": 77.447,
+   "p": 0.864,
+   "i": 289
+  },
+  {
+   "text": "place",
+   "start": 77.487,
+   "end": 77.687,
+   "p": 0.874,
+   "i": 290
+  },
+  {
+   "text": "is",
+   "start": 77.788,
+   "end": 77.868,
+   "p": 0.53,
+   "i": 291
+  },
+  {
+   "text": "to",
+   "start": 77.908,
+   "end": 77.988,
+   "p": 0.8,
+   "i": 292
+  },
+  {
+   "text": "use",
+   "start": 78.148,
+   "end": 78.328,
+   "p": 0.736,
+   "i": 293
+  },
+  {
+   "text": "a",
+   "start": 78.448,
+   "end": 78.509,
+   "p": 0.667,
+   "i": 294
+  },
+  {
+   "text": "dashboard",
+   "start": 78.629,
+   "end": 79.25,
+   "p": 0.807,
+   "i": 295
+  },
+  {
+   "text": "like",
+   "start": 79.37,
+   "end": 79.55,
+   "p": 0.719,
+   "i": 296
+  },
+  {
+   "text": "this.",
+   "start": 79.61,
+   "end": 79.831,
+   "p": 0.889,
+   "i": 297
+  },
+  {
+   "text": "This",
+   "start": 79.951,
+   "end": 80.051,
+   "p": 0.997,
+   "i": 298
+  },
+  {
+   "text": "will",
+   "start": 80.071,
+   "end": 80.191,
+   "p": 0.88,
+   "i": 299
+  },
+  {
+   "text": "run",
+   "start": 80.211,
+   "end": 80.311,
+   "p": 0.853,
+   "i": 300
+  },
+  {
+   "text": "a",
+   "start": 80.351,
+   "end": 80.391,
+   "p": 0.5,
+   "i": 301
+  },
+  {
+   "text": "weekly",
+   "start": 80.451,
+   "end": 80.732,
+   "p": 0.873,
+   "i": 302
+  },
+  {
+   "text": "analysis",
+   "start": 80.792,
+   "end": 81.233,
+   "p": 0.706,
+   "i": 303
+  },
+  {
+   "text": "on",
+   "start": 81.293,
+   "end": 81.353,
+   "p": 0.754,
+   "i": 304
+  },
+  {
+   "text": "all",
+   "start": 81.473,
+   "end": 81.593,
+   "p": 0.834,
+   "i": 305
+  },
+  {
+   "text": "your",
+   "start": 81.633,
+   "end": 81.733,
+   "p": 0.875,
+   "i": 306
+  },
+  {
+   "text": "latest",
+   "start": 81.753,
+   "end": 81.954,
+   "p": 0.968,
+   "i": 307
+  },
+  {
+   "text": "videos",
+   "start": 81.994,
+   "end": 82.354,
+   "p": 0.788,
+   "i": 308
+  },
+  {
+   "text": "and",
+   "start": 82.474,
+   "end": 82.555,
+   "p": 0.867,
+   "i": 309
+  },
+  {
+   "text": "readjust",
+   "start": 82.675,
+   "end": 83.316,
+   "p": 0.876,
+   "i": 310
+  },
+  {
+   "text": "those",
+   "start": 83.356,
+   "end": 83.516,
+   "p": 0.919,
+   "i": 311
+  },
+  {
+   "text": "topic",
+   "start": 83.576,
+   "end": 83.917,
+   "p": 0.939,
+   "i": 312
+  },
+  {
+   "text": "buckets",
+   "start": 83.957,
+   "end": 84.217,
+   "p": 0.835,
+   "i": 313
+  },
+  {
+   "text": "for",
+   "start": 84.257,
+   "end": 84.437,
+   "p": 0.816,
+   "i": 314
+  },
+  {
+   "text": "you",
+   "start": 84.477,
+   "end": 84.598,
+   "p": 0.913,
+   "i": 315
+  },
+  {
+   "text": "automatically.",
+   "start": 84.738,
+   "end": 85.259,
+   "p": 0.952,
+   "i": 316
+  },
+  {
+   "text": "Comment",
+   "start": 85.299,
+   "end": 85.819,
+   "p": 0.815,
+   "i": 317
+  },
+  {
+   "text": "321",
+   "start": 85.9,
+   "end": 85.98,
+   "p": 0.861,
+   "i": 318
+  },
+  {
+   "text": "and",
+   "start": 86.0,
+   "end": 86.06,
+   "p": 0.998,
+   "i": 319
+  },
+  {
+   "text": "I'll",
+   "start": 86.08,
+   "end": 86.2,
+   "p": 0.876,
+   "i": 320
+  },
+  {
+   "text": "send",
+   "start": 86.22,
+   "end": 86.36,
+   "p": 0.653,
+   "i": 321
+  },
+  {
+   "text": "you",
+   "start": 86.38,
+   "end": 86.48,
+   "p": 0.779,
+   "i": 322
+  },
+  {
+   "text": "a",
+   "start": 86.52,
+   "end": 86.54,
+   "p": 0.996,
+   "i": 323
+  },
+  {
+   "text": "link",
+   "start": 86.621,
+   "end": 86.801,
+   "p": 0.943,
+   "i": 324
+  },
+  {
+   "text": "for",
+   "start": 86.841,
+   "end": 86.941,
+   "p": 0.986,
+   "i": 325
+  },
+  {
+   "text": "exactly",
+   "start": 87.001,
+   "end": 87.422,
+   "p": 0.862,
+   "i": 326
+  },
+  {
+   "text": "how",
+   "start": 87.462,
+   "end": 87.522,
+   "p": 0.983,
+   "i": 327
+  },
+  {
+   "text": "to",
+   "start": 87.562,
+   "end": 87.622,
+   "p": 0.769,
+   "i": 328
+  },
+  {
+   "text": "set",
+   "start": 87.702,
+   "end": 87.862,
+   "p": 0.991,
+   "i": 329
+  },
+  {
+   "text": "up",
+   "start": 87.902,
+   "end": 87.963,
+   "p": 0.771,
+   "i": 330
+  },
+  {
+   "text": "this",
+   "start": 88.003,
+   "end": 88.143,
+   "p": 0.911,
+   "i": 331
+  },
+  {
+   "text": "dashboard",
+   "start": 88.183,
+   "end": 88.664,
+   "p": 0.884,
+   "i": 332
+  },
+  {
+   "text": "so",
+   "start": 88.744,
+   "end": 88.804,
+   "p": 0.929,
+   "i": 333
+  },
+  {
+   "text": "that",
+   "start": 88.824,
+   "end": 88.904,
+   "p": 0.895,
+   "i": 334
+  },
+  {
+   "text": "you",
+   "start": 88.924,
+   "end": 89.004,
+   "p": 0.848,
+   "i": 335
+  },
+  {
+   "text": "can",
+   "start": 89.024,
+   "end": 89.144,
+   "p": 0.885,
+   "i": 336
+  },
+  {
+   "text": "optimize",
+   "start": 89.305,
+   "end": 89.785,
+   "p": 0.88,
+   "i": 337
+  },
+  {
+   "text": "your",
+   "start": 89.805,
+   "end": 89.946,
+   "p": 0.939,
+   "i": 338
+  },
+  {
+   "text": "content",
+   "start": 89.986,
+   "end": 90.346,
+   "p": 0.936,
+   "i": 339
+  },
+  {
+   "text": "strategy",
+   "start": 90.386,
+   "end": 90.847,
+   "p": 0.948,
+   "i": 340
+  },
+  {
+   "text": "way",
+   "start": 91.047,
+   "end": 91.227,
+   "p": 0.985,
+   "i": 341
+  },
+  {
+   "text": "faster.",
+   "start": 91.267,
+   "end": 91.568,
+   "p": 0.692,
+   "i": 342
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.131,
+   "end": 3.192,
+   "text": "Here's how to plan your next 60 days of content as a business owner.",
+   "words": [
+    0,
+    13
+   ]
+  },
+  {
+   "start": 3.232,
+   "end": 9.775,
+   "text": "This is called the 3-2-1 content strategy, and it's designed to both grow your followers and drive tons of leads and sales.",
+   "words": [
+    14,
+    35
+   ]
+  },
+  {
+   "start": 9.895,
+   "end": 12.495,
+   "text": "Step one is to build your three content buckets.",
+   "words": [
+    36,
+    44
+   ]
+  },
+  {
+   "start": 12.576,
+   "end": 14.856,
+   "text": "For each of these, you're gonna make two videos per week.",
+   "words": [
+    45,
+    55
+   ]
+  },
+  {
+   "start": 14.956,
+   "end": 19.158,
+   "text": "One of these should be more broadly positioned, and the other two should be more narrowly positioned.",
+   "words": [
+    56,
+    72
+   ]
+  },
+  {
+   "start": 19.178,
+   "end": 24.92,
+   "text": "If I'm an oral surgeon making content, maybe my broadly positioned bucket would be, like, celebrity veneer breakdowns.",
+   "words": [
+    73,
+    90
+   ]
+  },
+  {
+   "start": 25.12,
+   "end": 34.008,
+   "text": "And then the other two narrower buckets might be something like dental question breakdowns for 45 plus year old men and medical conditions that come from geriatric dental issues.",
+   "words": [
+    91,
+    119
+   ]
+  },
+  {
+   "start": 34.028,
+   "end": 38.452,
+   "text": "The celebrity breakdowns are meant to go more viral but still infuse your expertise.",
+   "words": [
+    120,
+    133
+   ]
+  },
+  {
+   "start": 38.592,
+   "end": 44.337,
+   "text": "The other two are specifically chosen to map exactly to pain points or outcomes that your core customer has.",
+   "words": [
+    134,
+    152
+   ]
+  },
+  {
+   "start": 44.497,
+   "end": 49.32,
+   "text": "The beauty of this is that all three buckets are still accruing trust and authority to you as an oral surgeon.",
+   "words": [
+    153,
+    173
+   ]
+  },
+  {
+   "start": 49.38,
+   "end": 55.604,
+   "text": "For the seventh video, you have permission to either triple down on one of these three buckets or come up with something super random based on what you've seen.",
+   "words": [
+    174,
+    202
+   ]
+  },
+  {
+   "start": 55.684,
+   "end": 59.067,
+   "text": "This framework creates a batch of seven weekly videos that you can run.",
+   "words": [
+    203,
+    215
+   ]
+  },
+  {
+   "start": 59.147,
+   "end": 67.292,
+   "text": "Now, every two weeks, you want to reevaluate the performance data, and if a bucket is significantly underperforming, you cut it and promote a new bucket from one of those random tests.",
+   "words": [
+    216,
+    247
+   ]
+  },
+  {
+   "start": 67.352,
+   "end": 74.883,
+   "text": "This is the easiest way to build a content strategy that allows you to compound what the data shows but still have flexibility to grow big and deep.",
+   "words": [
+    248,
+    275
+   ]
+  },
+  {
+   "start": 74.903,
+   "end": 79.831,
+   "text": "Now the easiest way to come up with those topic buckets in the first place is to use a dashboard like this.",
+   "words": [
+    276,
+    297
+   ]
+  },
+  {
+   "start": 79.951,
+   "end": 85.259,
+   "text": "This will run a weekly analysis on all your latest videos and readjust those topic buckets for you automatically.",
+   "words": [
+    298,
+    316
+   ]
+  },
+  {
+   "start": 85.299,
+   "end": 91.568,
+   "text": "Comment 321 and I'll send you a link for exactly how to set up this dashboard so that you can optimize your content strategy way faster.",
+   "words": [
+    317,
+    342
+   ]
+  }
+ ]
+}

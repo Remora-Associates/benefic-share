@@ -9,7 +9,7 @@ A hook is the first thing people hear or see. Its one job is to make the right p
 
 <!-- YOUR DEFAULTS: change these values here, in one place. -->
 - Hooks per idea: 3, each in a different shape
-- Length: about 3 seconds out loud, roughly 8 to 12 words (one short second sentence is fine)
+- Length (changed 2026-12-13 to match the brain): 1 to 4 short lines, with context and contrast in sentence 1 and the first value inside about 4 seconds (`hooks.md` §3, §7, §9A). The brain's 3-beat formula (context lean, interjection, snapback) often runs 16 to 30 words; keep every word that removes a misreading and cut the rest
 - Voice skill: /tone
 - Shapes and examples: `references/shapes.md` (yours to grow)
 - Method brain (added 2026-12-03): `Z:\Remora Associates\CLAUDE CODE\OS SYSTEM\EDITOR\BRAINS\short-form-academy\brain\hooks.md`. It holds the course's 13 spoken bricks, the text and visual hooks, the alignment rule (§2) and the quality gates (§9). Your shapes stay first; use the brain to sharpen a shape and to check the hook
@@ -31,7 +31,7 @@ A hook is the first thing people hear or see. Its one job is to make the right p
 2. **Read the shapes.** Open `references/shapes.md`: every shape, its "fits when" and "watch out" lines, and any shapes and examples the user added. Done when you can name every shape in the file.
 3. **Check the facts.** List what the idea actually gives you: the claim, the number, the result, the proof. Done when you know which shapes you can write without guessing (rule 1).
 4. **Pick 3 shapes.** Match the idea to the "fits when" lines. Breaking news suits the investigator, a result you got suits the experimenter, a countable payoff suits the list, something worth seeing suits the magician. When nothing stands out, the curiosity gap is a safe fallback. Blending two shapes in one line is fine; name both. Done when you have 3 different shapes, best first.
-5. **Write and check.** One hook per shape, through /tone if they have it. Read each one out loud in your head and trim to the length in YOUR DEFAULTS. Then run each hook through the quality gates in the brain's `hooks.md` §9: on-target, rapid context in the first sentence, contrast, and text + visual + spoken aligned. Fix what fails. Done when every hook passes rules 1, 3 and 4 and the gates.
+5. **Write and check.** One hook per shape, through /tone if they have it. Read each one out loud in your head and trim to the length in YOUR DEFAULTS. Then run each hook through the quality gates in the brain's `hooks.md` §9: on-target, rapid context in the first sentence, contrast, and text + visual + spoken aligned. Also run `hooks.md` §11 (added 2026-12-13): no banned or weak opener ("In my opinion", "Wait till you see this", a made-up term in line 1, an "I/me" educational hook, a question in the title text answered by the speech, contrast only in sentence 3). Every hook names all 4 components of §2: spoken, title text, visual and an **audio cue** (music bed + SFX); a hook with no audio cue fails. Fix what fails. Done when every hook passes rules 1, 3 and 4 and the gates.
 6. **Report** in the format below, then stop. The user picks.
 
 ```text
@@ -44,7 +44,8 @@ A hook is the first thing people hear or see. Its one job is to make the right p
 3. <Shape>: "<hook>"
    Why: <one line>
 
-First frame: <one line on what the screen shows in the first second>
+First frame: <one line on what the screen shows in the first second, with the title text>
+Audio: <the music bed and SFX for the hook>
 Check before you record: <any line that needs a fact or action from the user, or "nothing">
 ```
 

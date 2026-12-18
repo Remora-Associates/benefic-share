@@ -1,0 +1,146 @@
+{
+  "duration": 43.1,
+  "cutsPerMin": 5.6,
+  "medianShot": 0.97,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 0.4,
+      "dur": 0.4,
+      "transition": "start",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "I don't"
+      ],
+      "textKinds": [
+        "label@middle"
+      ],
+      "said": "I don't think I've",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.35,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 0.4,
+      "end": 0.533,
+      "dur": 0.13,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "SUSPICIOL",
+        "I don't think I've talked",
+        "about this"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "talked",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.48,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 0.533,
+      "end": 39.2,
+      "dur": 38.67,
+      "transition": "cut",
+      "shotSize": null,
+      "subject": null,
+      "position": null,
+      "camera": null,
+      "light": null,
+      "textOnScreen": [
+        "Se",
+        "S",
+        "Full Conversation on YouTube",
+        "Ful1 Conversation on YouTube",
+        "SUSPICIOUS",
+        "I don't think I've talked"
+      ],
+      "textKinds": [
+        "subtitle@bottom",
+        "label@bottom",
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "about this anywhere. The easiest way for short form to, like, validate the story, you write the first line. The first line should open a question in the viewer's head based on whatever it is. Now, whatever that question is, answer that question in the next line. That next line will pop another question. Answer that question in the next line. If you just do that all the way through, your story is perfect. So, like, Google just dropped Gemini 3. It's a crazy model. The question is, what can it do? It's crazy because it can do da-da-da. Next question is, how do I use it? If you want to use it, go to this. Next question is, how much does it cost? And if you go here, you can actually get a discount. Like, it's just logical thinking one question at a time.",
+      "made": {
+        "guess": "code_render",
+        "as": "graphic/card",
+        "p": 0.77,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 39.2,
+      "end": 42.133,
+      "dur": 2.93,
+      "transition": "flash",
+      "shotSize": null,
+      "subject": null,
+      "position": null,
+      "camera": null,
+      "light": null,
+      "textOnScreen": [
+        "OPEN-RESIDENCY",
+        "PRESENTED BY  AppLovin"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "",
+      "made": {
+        "guess": "code_render",
+        "as": "graphic/card",
+        "p": 0.92,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 42.133,
+      "end": 43.1,
+      "dur": 0.97,
+      "transition": "flash",
+      "shotSize": null,
+      "subject": null,
+      "position": null,
+      "camera": null,
+      "light": null,
+      "textOnScreen": [],
+      "textKinds": [],
+      "said": "",
+      "made": {
+        "guess": "code_render",
+        "as": "graphic/card",
+        "p": 0.84,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    }
+  ],
+  "transcript": "DgJoQL2BlwV.transcript.json"
+}

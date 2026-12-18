@@ -1,0 +1,44 @@
+{
+  "slug": "before-i-build-any-flow-i-check-this",
+  "script": "rt-dead-trigger",
+  "title": "Before I build any flow, I check this first",
+  "job": null,
+  "exported": false,
+  "pictures": [],
+  "state": "drafted",
+  "created": "2026-12-16T11:38:45.963Z",
+  "pr": "https://github.com/Remora-Associates/remora-associates-website/pull/1",
+  "updated": "2026-12-16T21:17:18.311Z",
+  "keyword": "klaviyo flow not sending",
+  "cover": "text",
+  "words": 705,
+  "check": {
+    "ok": true,
+    "fails": 0,
+    "warns": 5
+  },
+  "images": [
+    "text"
+  ],
+  "imagesMade": [
+    {
+      "f": "card.jpg",
+      "kb": 32
+    },
+    {
+      "f": "hero.jpg",
+      "kb": 49
+    }
+  ],
+  "stamps": {
+    "pr": "2026-12-16T14:08:07.329Z",
+    "live": "2026-12-16T20:25:38.929Z",
+    "drafted": "2026-12-16T21:17:18.311Z"
+  },
+  "bodyImages": [],
+  "removed": {
+    "at": "2026-12-16",
+    "by": "Matthew",
+    "pr": "https://github.com/Remora-Associates/remora-associates-website/pull/2"
+  }
+}

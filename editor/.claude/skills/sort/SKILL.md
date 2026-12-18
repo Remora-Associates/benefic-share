@@ -23,10 +23,11 @@ Read `projects/<session>/sort-report.md` (not sort.json). Then open the Studio o
 ```
 benefic sort <session> --apply [--only id,id] [--prep]
 ```
-One job per script: `inbox/<script-id>/` (raw + audio pieces, `script.txt`), and the scripts go to **Recorded** in RUBRIC Scripts. `--prep` starts intake + transcript on each in the background. Then each job is a normal edit (`.claude/skills/edit`); the cut finds every take of every line from `script.txt` and keeps the last clean one.
+One job per script: `inbox/<script-id>/` (raw + audio pieces, `script.txt`), and the scripts go to **Recorded** in RUBRIC Scripts, and the used files move out of `_drop` to `inbox/_sorted/`. `--prep` starts intake + transcript on each in the background. Then each job is a normal edit (`.claude/skills/edit`); the cut finds every take of every line from `script.txt` and keeps the last clean one.
 
 ## Rules
-- Never touch `inbox/_drop` (read-only; the session holds hard links) or an existing job: a second recording of a script becomes `<id>-take2`.
+- `inbox/_drop` = raw files nobody has started on (the user's rule, 2026-12-14). `--apply` moves the files it used (+ .aup3/.modd/XML) to `inbox/_sorted/<job>/` (or `<session>/` + WHERE.txt when one take fed several jobs); `benefic sort tidy [--dry-run]` does it for older sorts; `--keep-drop` skips it. Never rename or edit a file's content, never delete; files not yet sorted stay put.
+- Never touch an existing job: a second recording of a script becomes `<id>-take2`.
 - One recording with many scripts is the normal case: never ask the user to split files.
 - If RUBRIC Scripts can't be marked (`--no-mark`, or an error), tell the user to mark them in the app.
 - Tests point at their own paths (`BENEFIC_SORT_DROP`, `BENEFIC_SORT_LEDGER`, `BENEFIC_SORT_PREFIX`, `BENEFIC_RUBRIC_DATA`, `BENEFIC_RUBRIC_URL`): never run a test against the real RUBRIC data.

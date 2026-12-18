@@ -1,0 +1,329 @@
+{
+  "duration": 82.58,
+  "cutsPerMin": 6.5,
+  "medianShot": 6.92,
+  "shots": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 6.215,
+      "dur": 6.21,
+      "transition": "start",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "to",
+        "best",
+        "new",
+        "formats",
+        "not",
+        "currently"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "Here's how to find the best new formats that are not currently being used in your niche. This is called transpositioning.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.61,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_001.jpg"
+    },
+    {
+      "n": 2,
+      "start": 6.215,
+      "end": 13.388,
+      "dur": 7.17,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "handheld, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "E",
+        "study",
+        "competitors",
+        "inside",
+        "their",
+        "for"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "Most people study competitors inside their niche for inspiration. The problem is, everyone is copying each other, which is why nothing feels new.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.6,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_002.jpg"
+    },
+    {
+      "n": 3,
+      "start": 13.388,
+      "end": 23.273,
+      "dur": 9.88,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "medium-soft, frontal, warm",
+      "textOnScreen": [
+        "520K",
+        "Views",
+        "10/10 content formats",
+        "theseare",
+        "10outof10",
+        "not to flex"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "But the best creators never look for formats inside their niche. Instead, they look outside. For example, this visual format I'm making right now didn't exist in the social media niche.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.54,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_003.jpg"
+    },
+    {
+      "n": 4,
+      "start": 23.273,
+      "end": 26.151,
+      "dur": 2.88,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "E",
+        "niche",
+        "was",
+        "one",
+        "it",
+        "that's"
+      ],
+      "textKinds": [
+        "label@bottom",
+        "subtitle@middle"
+      ],
+      "said": "I saw it in the tech niche and was the first one to bring it over.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_004.jpg"
+    },
+    {
+      "n": 5,
+      "start": 26.151,
+      "end": 35.827,
+      "dur": 9.68,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving",
+      "light": "hard light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "kallawaymarketing ",
+        "179",
+        "68k",
+        "2.",
+        "following",
+        "kallawaymarketing"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "And that's one of the reasons I was able to grow to 100,000 followers in less than five months. And it's not that this edit style is best, it's that nobody was using it. So in this niche, it popped off the feed.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.57,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_005.jpg"
+    },
+    {
+      "n": 6,
+      "start": 35.827,
+      "end": 39.998,
+      "dur": 4.17,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, pull-out",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "want",
+        "exposure",
+        "to",
+        "formats",
+        "outside",
+        "your"
+      ],
+      "textKinds": [
+        "subtitle@middle"
+      ],
+      "said": "So if you want more exposure to top formats outside your niche, this is what you do.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_006.jpg"
+    },
+    {
+      "n": 7,
+      "start": 39.998,
+      "end": 68.652,
+      "dur": 28.65,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "C Search with Meta Al",
+        "talking,",
+        "head",
+        "Ct Search with Meta Al",
+        "W",
+        "Claude"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "label@middle",
+        "title@top"
+      ],
+      "said": "You can't use your explore feed because that's probably already tailored too much for your niche. So instead in sandcastles.ai, there is a global search tool that allows you to search top outlier videos across any niche based on metrics. So I'll just enter above 50,000 views above 2% engagement score in the last six months with less than a 500 X outlier. And I'll sort those from best to worst. Then I can search the database with any keyword, niche, or format type. And it reveals all the top videos for me. I can then either watch them in a new tab or",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.43,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_007.jpg"
+    },
+    {
+      "n": 8,
+      "start": 68.652,
+      "end": 72.656,
+      "dur": 4,
+      "transition": "jump",
+      "shotSize": null,
+      "subject": null,
+      "position": null,
+      "camera": null,
+      "light": null,
+      "textOnScreen": [
+        "HowHisROI",
+        "Jumped By458",
+        "analyze",
+        "get",
+        "transcript",
+        "information"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "deep analyze them to get the transcript and all the information about the idea and hook.",
+      "made": {
+        "guess": "code_render",
+        "as": "graphic/card",
+        "p": 0.89,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_008.jpg"
+    },
+    {
+      "n": 9,
+      "start": 72.656,
+      "end": 79.58,
+      "dur": 6.92,
+      "transition": "cut",
+      "shotSize": "close-up",
+      "subject": "face",
+      "position": "centred",
+      "camera": "moving, push-in",
+      "light": "soft light, frame left, three-quarter front, warm",
+      "textOnScreen": [
+        "easiest",
+        "get",
+        "exposed",
+        "top",
+        "formats",
+        "across"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "This is the easiest way to get exposed to top new formats across other niches without seeing all the noise from scrolling on social.",
+      "made": {
+        "guess": "ai_video",
+        "as": "AI video?",
+        "p": 0.7,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_009.jpg"
+    },
+    {
+      "n": 10,
+      "start": 79.58,
+      "end": 82.583,
+      "dur": 3,
+      "transition": "cut",
+      "shotSize": "medium shot",
+      "subject": "face",
+      "position": "centred",
+      "camera": "fixed",
+      "light": "soft light, frontal, warm",
+      "textOnScreen": [
+        "send",
+        "link",
+        "instructions",
+        "how",
+        "this",
+        "Comment\"Format' To Get The"
+      ],
+      "textKinds": [
+        "subtitle@middle",
+        "title@top"
+      ],
+      "said": "Comment format I'll send through the link and the instructions for how to set this up.",
+      "made": {
+        "guess": "cg_3d",
+        "as": "3D?",
+        "p": 0.42,
+        "confirmed": false
+      },
+      "sheet": "shots/shot_010.jpg"
+    }
+  ],
+  "transcript": "Df2E7aDsFCZ.transcript.json"
+}

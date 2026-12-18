@@ -120,7 +120,9 @@ export async function setPreset(job, name, { mix } = {}) {
     if (!exists(f)) continue;
     const { _about, ...own } = (await readJSON(f)) || {}; void _about;
     if (!Object.keys(own).length) continue;
-    const to = f.replace(/\.json$/, `.before-${name}.json`); await fsp.rename(f, to); parked.push(path.relative(projectDir(job), to).split(path.sep).join('/'));
+    let to = f.replace(/\.json$/, `.before-${name}.json`);   // BE1 low: Aâ†’Bâ†’Aâ†’B overwrote the first parked file: never replace one
+    for (let k = 2; exists(to); k++) to = f.replace(/\.json$/, `.before-${name}-${k}.json`);
+    await fsp.rename(f, to); parked.push(path.relative(projectDir(job), to).split(path.sep).join('/'));
   }
   await saveProject(project);
   return { job, preset: name, was, mix: project.mix || {}, stale, parked };

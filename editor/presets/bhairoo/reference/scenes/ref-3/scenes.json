@@ -1,0 +1,176 @@
+{
+  "style": "bhairoo",
+  "ref": "ref-3",
+  "src": "presets/bhairoo/reference/ref-3.mp4",
+  "duration": 39.32,
+  "fps": 30,
+  "crop": [
+    0,
+    0,
+    1,
+    0.555
+  ],
+  "key": "8009289-1797449793846-{\"crop\":[0,0,1,0.555],\"hold\":0.4,\"diff\":7,\"stable\":2.2,\"every\":2.5,\"minGap\":0.5,\"_about\":\"M64 scene stills: the area measured for scene changes = the top panel (56 %), above the seam captions.\"}",
+  "scenes": [
+    {
+      "n": 1,
+      "file": "01.png",
+      "t": 0.2,
+      "word": null,
+      "why": "first",
+      "diff": 0
+    },
+    {
+      "n": 2,
+      "file": "02.png",
+      "t": 5.733,
+      "word": null,
+      "why": "moving",
+      "diff": 16.2
+    },
+    {
+      "n": 3,
+      "file": "03.png",
+      "t": 7.033,
+      "word": null,
+      "why": "new look",
+      "diff": 64.9
+    },
+    {
+      "n": 4,
+      "file": "04.png",
+      "t": 9.533,
+      "word": null,
+      "why": "moving",
+      "diff": 52.5
+    },
+    {
+      "n": 5,
+      "file": "05.png",
+      "t": 12.033,
+      "word": null,
+      "why": "moving",
+      "diff": 68.7
+    },
+    {
+      "n": 6,
+      "file": "06.png",
+      "t": 13.333,
+      "word": null,
+      "why": "new look",
+      "diff": 14.3
+    },
+    {
+      "n": 7,
+      "file": "07.png",
+      "t": 15.833,
+      "word": null,
+      "why": "moving",
+      "diff": 103.9
+    },
+    {
+      "n": 8,
+      "file": "08.png",
+      "t": 16.333,
+      "word": null,
+      "why": "new look",
+      "diff": 30.4
+    },
+    {
+      "n": 9,
+      "file": "09.png",
+      "t": 18,
+      "word": null,
+      "why": "new look",
+      "diff": 125.4
+    },
+    {
+      "n": 10,
+      "file": "10.png",
+      "t": 20.5,
+      "word": null,
+      "why": "moving",
+      "diff": 65.4
+    },
+    {
+      "n": 11,
+      "file": "11.png",
+      "t": 22.767,
+      "word": null,
+      "why": "new look",
+      "diff": 107.8
+    },
+    {
+      "n": 12,
+      "file": "12.png",
+      "t": 25.267,
+      "word": null,
+      "why": "moving",
+      "diff": 81.8
+    },
+    {
+      "n": 13,
+      "file": "13.png",
+      "t": 25.767,
+      "word": null,
+      "why": "new look",
+      "diff": 13.6
+    },
+    {
+      "n": 14,
+      "file": "14.png",
+      "t": 27.3,
+      "word": null,
+      "why": "new look",
+      "diff": 85.6
+    },
+    {
+      "n": 15,
+      "file": "15.png",
+      "t": 29.267,
+      "word": null,
+      "why": "new look",
+      "diff": 62.3
+    },
+    {
+      "n": 16,
+      "file": "16.png",
+      "t": 30.7,
+      "word": null,
+      "why": "new look",
+      "diff": 88.1
+    },
+    {
+      "n": 17,
+      "file": "17.png",
+      "t": 33.2,
+      "word": null,
+      "why": "moving",
+      "diff": 52.5
+    },
+    {
+      "n": 18,
+      "file": "18.png",
+      "t": 33.967,
+      "word": null,
+      "why": "new look",
+      "diff": 47.8
+    },
+    {
+      "n": 19,
+      "file": "19.png",
+      "t": 35.167,
+      "word": null,
+      "why": "new look",
+      "diff": 48.9
+    },
+    {
+      "n": 20,
+      "file": "20.png",
+      "t": 37.467,
+      "word": null,
+      "why": "new look",
+      "diff": 70.2
+    }
+  ]
+}

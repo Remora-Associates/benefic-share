@@ -1,0 +1,2410 @@
+{
+ "engine": "whisperx",
+ "model": "large-v3",
+ "language": "en",
+ "device": "cuda",
+ "compute": "float16",
+ "prompt": "Umm, so, uh, I mean, like, you know. Okay so, I-I think, hmm, let me, let me start again.",
+ "duration": 91.23,
+ "seconds": 29.8,
+ "words": [
+  {
+   "text": "There's",
+   "start": 0.031,
+   "end": 0.171,
+   "p": 0.288,
+   "i": 0
+  },
+  {
+   "text": "a",
+   "start": 0.211,
+   "end": 0.231,
+   "p": 0.998,
+   "i": 1
+  },
+  {
+   "text": "new",
+   "start": 0.271,
+   "end": 0.371,
+   "p": 0.835,
+   "i": 2
+  },
+  {
+   "text": "type",
+   "start": 0.411,
+   "end": 0.571,
+   "p": 0.913,
+   "i": 3
+  },
+  {
+   "text": "of",
+   "start": 0.591,
+   "end": 0.651,
+   "p": 0.745,
+   "i": 4
+  },
+  {
+   "text": "content",
+   "start": 0.691,
+   "end": 1.011,
+   "p": 0.887,
+   "i": 5
+  },
+  {
+   "text": "that",
+   "start": 1.051,
+   "end": 1.151,
+   "p": 0.875,
+   "i": 6
+  },
+  {
+   "text": "is",
+   "start": 1.191,
+   "end": 1.252,
+   "p": 0.73,
+   "i": 7
+  },
+  {
+   "text": "starting",
+   "start": 1.292,
+   "end": 1.592,
+   "p": 0.931,
+   "i": 8
+  },
+  {
+   "text": "to",
+   "start": 1.632,
+   "end": 1.772,
+   "p": 0.816,
+   "i": 9
+  },
+  {
+   "text": "crush",
+   "start": 1.892,
+   "end": 2.212,
+   "p": 0.877,
+   "i": 10
+  },
+  {
+   "text": "on",
+   "start": 2.332,
+   "end": 2.412,
+   "p": 0.832,
+   "i": 11
+  },
+  {
+   "text": "social",
+   "start": 2.472,
+   "end": 2.732,
+   "p": 0.914,
+   "i": 12
+  },
+  {
+   "text": "media.",
+   "start": 2.772,
+   "end": 3.012,
+   "p": 0.852,
+   "i": 13
+  },
+  {
+   "text": "It's",
+   "start": 3.092,
+   "end": 3.192,
+   "p": 0.886,
+   "i": 14
+  },
+  {
+   "text": "called",
+   "start": 3.232,
+   "end": 3.472,
+   "p": 0.892,
+   "i": 15
+  },
+  {
+   "text": "application",
+   "start": 3.693,
+   "end": 4.273,
+   "p": 0.915,
+   "i": 16
+  },
+  {
+   "text": "content.",
+   "start": 4.313,
+   "end": 4.673,
+   "p": 0.907,
+   "i": 17
+  },
+  {
+   "text": "From",
+   "start": 4.713,
+   "end": 5.073,
+   "p": 0.797,
+   "i": 18
+  },
+  {
+   "text": "2021",
+   "start": 5.153,
+   "end": 5.453,
+   "p": 0.575,
+   "i": 19
+  },
+  {
+   "text": "to",
+   "start": 5.473,
+   "end": 5.533,
+   "p": 0.75,
+   "i": 20
+  },
+  {
+   "text": "2024,",
+   "start": 5.593,
+   "end": 6.274,
+   "p": 0.431,
+   "i": 21
+  },
+  {
+   "text": "social",
+   "start": 6.334,
+   "end": 6.594,
+   "p": 0.851,
+   "i": 22
+  },
+  {
+   "text": "media",
+   "start": 6.614,
+   "end": 6.854,
+   "p": 0.928,
+   "i": 23
+  },
+  {
+   "text": "roughly",
+   "start": 6.954,
+   "end": 7.334,
+   "p": 0.812,
+   "i": 24
+  },
+  {
+   "text": "looked",
+   "start": 7.374,
+   "end": 7.594,
+   "p": 0.838,
+   "i": 25
+  },
+  {
+   "text": "like",
+   "start": 7.614,
+   "end": 7.754,
+   "p": 0.846,
+   "i": 26
+  },
+  {
+   "text": "this.",
+   "start": 7.814,
+   "end": 8.014,
+   "p": 0.913,
+   "i": 27
+  },
+  {
+   "text": "Entertainment",
+   "start": 8.234,
+   "end": 8.735,
+   "p": 0.815,
+   "i": 28
+  },
+  {
+   "text": "content",
+   "start": 8.775,
+   "end": 9.095,
+   "p": 0.786,
+   "i": 29
+  },
+  {
+   "text": "on",
+   "start": 9.115,
+   "end": 9.175,
+   "p": 0.777,
+   "i": 30
+  },
+  {
+   "text": "one",
+   "start": 9.275,
+   "end": 9.375,
+   "p": 0.744,
+   "i": 31
+  },
+  {
+   "text": "side",
+   "start": 9.435,
+   "end": 9.675,
+   "p": 0.898,
+   "i": 32
+  },
+  {
+   "text": "and",
+   "start": 9.855,
+   "end": 9.935,
+   "p": 0.744,
+   "i": 33
+  },
+  {
+   "text": "education",
+   "start": 10.055,
+   "end": 10.535,
+   "p": 0.914,
+   "i": 34
+  },
+  {
+   "text": "content",
+   "start": 10.575,
+   "end": 10.876,
+   "p": 0.871,
+   "i": 35
+  },
+  {
+   "text": "on",
+   "start": 10.916,
+   "end": 10.976,
+   "p": 0.827,
+   "i": 36
+  },
+  {
+   "text": "the",
+   "start": 11.016,
+   "end": 11.096,
+   "p": 0.85,
+   "i": 37
+  },
+  {
+   "text": "other.",
+   "start": 11.136,
+   "end": 11.296,
+   "p": 0.868,
+   "i": 38
+  },
+  {
+   "text": "You",
+   "start": 11.416,
+   "end": 11.496,
+   "p": 0.999,
+   "i": 39
+  },
+  {
+   "text": "could",
+   "start": 11.516,
+   "end": 11.636,
+   "p": 0.904,
+   "i": 40
+  },
+  {
+   "text": "pretty",
+   "start": 11.656,
+   "end": 11.776,
+   "p": 0.893,
+   "i": 41
+  },
+  {
+   "text": "much",
+   "start": 11.816,
+   "end": 11.936,
+   "p": 0.872,
+   "i": 42
+  },
+  {
+   "text": "make",
+   "start": 11.996,
+   "end": 12.136,
+   "p": 0.885,
+   "i": 43
+  },
+  {
+   "text": "any",
+   "start": 12.316,
+   "end": 12.456,
+   "p": 0.752,
+   "i": 44
+  },
+  {
+   "text": "type",
+   "start": 12.516,
+   "end": 12.716,
+   "p": 0.914,
+   "i": 45
+  },
+  {
+   "text": "of",
+   "start": 12.756,
+   "end": 12.796,
+   "p": 0.994,
+   "i": 46
+  },
+  {
+   "text": "video",
+   "start": 12.816,
+   "end": 13.076,
+   "p": 0.728,
+   "i": 47
+  },
+  {
+   "text": "in",
+   "start": 13.116,
+   "end": 13.177,
+   "p": 0.388,
+   "i": 48
+  },
+  {
+   "text": "either",
+   "start": 13.337,
+   "end": 13.497,
+   "p": 0.88,
+   "i": 49
+  },
+  {
+   "text": "of",
+   "start": 13.517,
+   "end": 13.557,
+   "p": 0.896,
+   "i": 50
+  },
+  {
+   "text": "these",
+   "start": 13.597,
+   "end": 13.717,
+   "p": 0.895,
+   "i": 51
+  },
+  {
+   "text": "categories",
+   "start": 13.777,
+   "end": 14.237,
+   "p": 0.91,
+   "i": 52
+  },
+  {
+   "text": "and",
+   "start": 14.337,
+   "end": 14.397,
+   "p": 0.871,
+   "i": 53
+  },
+  {
+   "text": "it",
+   "start": 14.417,
+   "end": 14.457,
+   "p": 0.871,
+   "i": 54
+  },
+  {
+   "text": "would",
+   "start": 14.497,
+   "end": 14.617,
+   "p": 0.989,
+   "i": 55
+  },
+  {
+   "text": "work",
+   "start": 14.657,
+   "end": 14.857,
+   "p": 0.916,
+   "i": 56
+  },
+  {
+   "text": "in",
+   "start": 14.957,
+   "end": 15.037,
+   "p": 0.715,
+   "i": 57
+  },
+  {
+   "text": "every",
+   "start": 15.177,
+   "end": 15.377,
+   "p": 0.845,
+   "i": 58
+  },
+  {
+   "text": "niche.",
+   "start": 15.437,
+   "end": 16.198,
+   "p": 0.651,
+   "i": 59
+  },
+  {
+   "text": "In",
+   "start": 16.298,
+   "end": 16.438,
+   "p": 0.168,
+   "i": 60
+  },
+  {
+   "text": "2024,",
+   "start": 16.498,
+   "end": 16.758,
+   "p": 0.821,
+   "i": 61
+  },
+  {
+   "text": "we",
+   "start": 16.798,
+   "end": 16.898,
+   "p": 0.87,
+   "i": 62
+  },
+  {
+   "text": "got",
+   "start": 16.938,
+   "end": 17.058,
+   "p": 0.846,
+   "i": 63
+  },
+  {
+   "text": "our",
+   "start": 17.098,
+   "end": 17.178,
+   "p": 0.837,
+   "i": 64
+  },
+  {
+   "text": "third",
+   "start": 17.318,
+   "end": 17.598,
+   "p": 0.763,
+   "i": 65
+  },
+  {
+   "text": "content",
+   "start": 17.678,
+   "end": 18.059,
+   "p": 0.832,
+   "i": 66
+  },
+  {
+   "text": "type",
+   "start": 18.079,
+   "end": 18.259,
+   "p": 0.972,
+   "i": 67
+  },
+  {
+   "text": "that",
+   "start": 18.279,
+   "end": 18.419,
+   "p": 0.832,
+   "i": 68
+  },
+  {
+   "text": "really",
+   "start": 18.499,
+   "end": 18.719,
+   "p": 0.881,
+   "i": 69
+  },
+  {
+   "text": "started",
+   "start": 18.759,
+   "end": 19.039,
+   "p": 0.83,
+   "i": 70
+  },
+  {
+   "text": "working.",
+   "start": 19.079,
+   "end": 19.579,
+   "p": 0.856,
+   "i": 71
+  },
+  {
+   "text": "Storytelling",
+   "start": 19.599,
+   "end": 20.119,
+   "p": 0.881,
+   "i": 72
+  },
+  {
+   "text": "content.",
+   "start": 20.159,
+   "end": 20.5,
+   "p": 0.685,
+   "i": 73
+  },
+  {
+   "text": "And",
+   "start": 20.54,
+   "end": 20.62,
+   "p": 0.882,
+   "i": 74
+  },
+  {
+   "text": "this",
+   "start": 20.64,
+   "end": 20.74,
+   "p": 0.891,
+   "i": 75
+  },
+  {
+   "text": "was",
+   "start": 20.78,
+   "end": 20.86,
+   "p": 0.849,
+   "i": 76
+  },
+  {
+   "text": "a",
+   "start": 20.9,
+   "end": 20.94,
+   "p": 0.501,
+   "i": 77
+  },
+  {
+   "text": "perfect",
+   "start": 20.98,
+   "end": 21.3,
+   "p": 0.877,
+   "i": 78
+  },
+  {
+   "text": "blend",
+   "start": 21.38,
+   "end": 21.72,
+   "p": 0.932,
+   "i": 79
+  },
+  {
+   "text": "of",
+   "start": 21.76,
+   "end": 21.82,
+   "p": 0.739,
+   "i": 80
+  },
+  {
+   "text": "the",
+   "start": 21.84,
+   "end": 21.94,
+   "p": 0.671,
+   "i": 81
+  },
+  {
+   "text": "original",
+   "start": 21.98,
+   "end": 22.36,
+   "p": 0.744,
+   "i": 82
+  },
+  {
+   "text": "two.",
+   "start": 22.4,
+   "end": 22.6,
+   "p": 0.903,
+   "i": 83
+  },
+  {
+   "text": "Entertaining",
+   "start": 22.761,
+   "end": 23.161,
+   "p": 0.753,
+   "i": 84
+  },
+  {
+   "text": "stories",
+   "start": 23.201,
+   "end": 23.561,
+   "p": 0.763,
+   "i": 85
+  },
+  {
+   "text": "wrapped",
+   "start": 23.721,
+   "end": 24.001,
+   "p": 0.824,
+   "i": 86
+  },
+  {
+   "text": "around",
+   "start": 24.041,
+   "end": 24.301,
+   "p": 0.688,
+   "i": 87
+  },
+  {
+   "text": "educational",
+   "start": 24.481,
+   "end": 25.121,
+   "p": 0.811,
+   "i": 88
+  },
+  {
+   "text": "lessons",
+   "start": 25.202,
+   "end": 25.542,
+   "p": 0.865,
+   "i": 89
+  },
+  {
+   "text": "or",
+   "start": 25.582,
+   "end": 25.662,
+   "p": 0.813,
+   "i": 90
+  },
+  {
+   "text": "takeaways.",
+   "start": 25.722,
+   "end": 26.162,
+   "p": 0.873,
+   "i": 91
+  },
+  {
+   "text": "Storytelling",
+   "start": 26.342,
+   "end": 26.722,
+   "p": 0.7,
+   "i": 92
+  },
+  {
+   "text": "content",
+   "start": 26.742,
+   "end": 27.042,
+   "p": 0.846,
+   "i": 93
+  },
+  {
+   "text": "is",
+   "start": 27.102,
+   "end": 27.182,
+   "p": 0.924,
+   "i": 94
+  },
+  {
+   "text": "amazing",
+   "start": 27.242,
+   "end": 27.683,
+   "p": 0.904,
+   "i": 95
+  },
+  {
+   "text": "at",
+   "start": 27.723,
+   "end": 27.783,
+   "p": 0.809,
+   "i": 96
+  },
+  {
+   "text": "building",
+   "start": 27.823,
+   "end": 28.043,
+   "p": 0.867,
+   "i": 97
+  },
+  {
+   "text": "authority,",
+   "start": 28.063,
+   "end": 28.443,
+   "p": 0.856,
+   "i": 98
+  },
+  {
+   "text": "but",
+   "start": 28.523,
+   "end": 28.623,
+   "p": 0.843,
+   "i": 99
+  },
+  {
+   "text": "it's",
+   "start": 28.643,
+   "end": 28.763,
+   "p": 0.786,
+   "i": 100
+  },
+  {
+   "text": "very",
+   "start": 28.863,
+   "end": 29.103,
+   "p": 0.836,
+   "i": 101
+  },
+  {
+   "text": "tough",
+   "start": 29.163,
+   "end": 29.363,
+   "p": 0.789,
+   "i": 102
+  },
+  {
+   "text": "to",
+   "start": 29.383,
+   "end": 29.463,
+   "p": 0.738,
+   "i": 103
+  },
+  {
+   "text": "scale,",
+   "start": 29.503,
+   "end": 29.803,
+   "p": 0.76,
+   "i": 104
+  },
+  {
+   "text": "so",
+   "start": 29.903,
+   "end": 30.023,
+   "p": 0.871,
+   "i": 105
+  },
+  {
+   "text": "most",
+   "start": 30.084,
+   "end": 30.244,
+   "p": 0.67,
+   "i": 106
+  },
+  {
+   "text": "personal",
+   "start": 30.264,
+   "end": 30.524,
+   "p": 0.833,
+   "i": 107
+  },
+  {
+   "text": "brands",
+   "start": 30.564,
+   "end": 30.804,
+   "p": 0.8,
+   "i": 108
+  },
+  {
+   "text": "stick",
+   "start": 30.844,
+   "end": 31.064,
+   "p": 0.825,
+   "i": 109
+  },
+  {
+   "text": "to",
+   "start": 31.084,
+   "end": 31.164,
+   "p": 0.581,
+   "i": 110
+  },
+  {
+   "text": "education.",
+   "start": 31.244,
+   "end": 31.984,
+   "p": 0.821,
+   "i": 111
+  },
+  {
+   "text": "Well,",
+   "start": 32.044,
+   "end": 32.184,
+   "p": 0.508,
+   "i": 112
+  },
+  {
+   "text": "in",
+   "start": 32.284,
+   "end": 32.404,
+   "p": 0.114,
+   "i": 113
+  },
+  {
+   "text": "2026,",
+   "start": 32.424,
+   "end": 32.685,
+   "p": 0.846,
+   "i": 114
+  },
+  {
+   "text": "as",
+   "start": 32.785,
+   "end": 32.865,
+   "p": 0.836,
+   "i": 115
+  },
+  {
+   "text": "AI",
+   "start": 33.025,
+   "end": 33.265,
+   "p": 0.814,
+   "i": 116
+  },
+  {
+   "text": "content",
+   "start": 33.305,
+   "end": 33.705,
+   "p": 0.877,
+   "i": 117
+  },
+  {
+   "text": "and",
+   "start": 33.765,
+   "end": 33.865,
+   "p": 0.792,
+   "i": 118
+  },
+  {
+   "text": "copy",
+   "start": 33.945,
+   "end": 34.245,
+   "p": 0.998,
+   "i": 119
+  },
+  {
+   "text": "culture",
+   "start": 34.285,
+   "end": 34.585,
+   "p": 0.927,
+   "i": 120
+  },
+  {
+   "text": "has",
+   "start": 34.625,
+   "end": 34.725,
+   "p": 0.969,
+   "i": 121
+  },
+  {
+   "text": "emerged,",
+   "start": 34.785,
+   "end": 35.146,
+   "p": 0.91,
+   "i": 122
+  },
+  {
+   "text": "education",
+   "start": 35.346,
+   "end": 35.946,
+   "p": 0.936,
+   "i": 123
+  },
+  {
+   "text": "content",
+   "start": 35.986,
+   "end": 36.386,
+   "p": 0.766,
+   "i": 124
+  },
+  {
+   "text": "has",
+   "start": 36.426,
+   "end": 36.566,
+   "p": 0.795,
+   "i": 125
+  },
+  {
+   "text": "now",
+   "start": 36.606,
+   "end": 36.746,
+   "p": 0.888,
+   "i": 126
+  },
+  {
+   "text": "split",
+   "start": 36.846,
+   "end": 37.106,
+   "p": 0.787,
+   "i": 127
+  },
+  {
+   "text": "again.",
+   "start": 37.146,
+   "end": 37.386,
+   "p": 0.996,
+   "i": 128
+  },
+  {
+   "text": "There's",
+   "start": 37.487,
+   "end": 37.707,
+   "p": 0.823,
+   "i": 129
+  },
+  {
+   "text": "three",
+   "start": 37.787,
+   "end": 38.047,
+   "p": 0.766,
+   "i": 130
+  },
+  {
+   "text": "different",
+   "start": 38.087,
+   "end": 38.327,
+   "p": 0.931,
+   "i": 131
+  },
+  {
+   "text": "categories,",
+   "start": 38.347,
+   "end": 38.827,
+   "p": 0.841,
+   "i": 132
+  },
+  {
+   "text": "application",
+   "start": 39.067,
+   "end": 39.587,
+   "p": 0.878,
+   "i": 133
+  },
+  {
+   "text": "content,",
+   "start": 39.627,
+   "end": 40.048,
+   "p": 0.899,
+   "i": 134
+  },
+  {
+   "text": "tactical",
+   "start": 40.208,
+   "end": 40.648,
+   "p": 0.829,
+   "i": 135
+  },
+  {
+   "text": "education,",
+   "start": 40.688,
+   "end": 41.208,
+   "p": 0.863,
+   "i": 136
+  },
+  {
+   "text": "and",
+   "start": 41.448,
+   "end": 41.548,
+   "p": 0.754,
+   "i": 137
+  },
+  {
+   "text": "edu-slop.",
+   "start": 41.688,
+   "end": 42.268,
+   "p": 0.763,
+   "i": 138
+  },
+  {
+   "text": "Edu-slop",
+   "start": 42.449,
+   "end": 42.869,
+   "p": 0.83,
+   "i": 139
+  },
+  {
+   "text": "is",
+   "start": 42.909,
+   "end": 42.969,
+   "p": 0.752,
+   "i": 140
+  },
+  {
+   "text": "where",
+   "start": 42.989,
+   "end": 43.109,
+   "p": 0.898,
+   "i": 141
+  },
+  {
+   "text": "the",
+   "start": 43.129,
+   "end": 43.189,
+   "p": 0.996,
+   "i": 142
+  },
+  {
+   "text": "creator",
+   "start": 43.229,
+   "end": 43.529,
+   "p": 0.873,
+   "i": 143
+  },
+  {
+   "text": "just",
+   "start": 43.649,
+   "end": 43.869,
+   "p": 0.911,
+   "i": 144
+  },
+  {
+   "text": "says",
+   "start": 43.949,
+   "end": 44.189,
+   "p": 0.782,
+   "i": 145
+  },
+  {
+   "text": "words,",
+   "start": 44.289,
+   "end": 44.629,
+   "p": 0.828,
+   "i": 146
+  },
+  {
+   "text": "but",
+   "start": 44.689,
+   "end": 44.809,
+   "p": 0.834,
+   "i": 147
+  },
+  {
+   "text": "doesn't",
+   "start": 44.849,
+   "end": 45.11,
+   "p": 0.743,
+   "i": 148
+  },
+  {
+   "text": "add",
+   "start": 45.33,
+   "end": 45.47,
+   "p": 0.869,
+   "i": 149
+  },
+  {
+   "text": "any",
+   "start": 45.61,
+   "end": 45.75,
+   "p": 0.758,
+   "i": 150
+  },
+  {
+   "text": "opinion",
+   "start": 45.83,
+   "end": 46.25,
+   "p": 0.861,
+   "i": 151
+  },
+  {
+   "text": "or",
+   "start": 46.31,
+   "end": 46.39,
+   "p": 0.653,
+   "i": 152
+  },
+  {
+   "text": "insight",
+   "start": 46.53,
+   "end": 46.89,
+   "p": 0.841,
+   "i": 153
+  },
+  {
+   "text": "on",
+   "start": 46.99,
+   "end": 47.07,
+   "p": 0.851,
+   "i": 154
+  },
+  {
+   "text": "top.",
+   "start": 47.15,
+   "end": 47.39,
+   "p": 0.818,
+   "i": 155
+  },
+  {
+   "text": "This",
+   "start": 47.471,
+   "end": 47.631,
+   "p": 0.911,
+   "i": 156
+  },
+  {
+   "text": "is",
+   "start": 47.711,
+   "end": 47.791,
+   "p": 0.676,
+   "i": 157
+  },
+  {
+   "text": "complete",
+   "start": 47.871,
+   "end": 48.251,
+   "p": 0.936,
+   "i": 158
+  },
+  {
+   "text": "junk",
+   "start": 48.291,
+   "end": 48.531,
+   "p": 0.803,
+   "i": 159
+  },
+  {
+   "text": "food",
+   "start": 48.571,
+   "end": 48.751,
+   "p": 0.891,
+   "i": 160
+  },
+  {
+   "text": "that",
+   "start": 48.791,
+   "end": 48.871,
+   "p": 0.999,
+   "i": 161
+  },
+  {
+   "text": "has",
+   "start": 48.911,
+   "end": 49.011,
+   "p": 0.715,
+   "i": 162
+  },
+  {
+   "text": "largely",
+   "start": 49.071,
+   "end": 49.431,
+   "p": 0.841,
+   "i": 163
+  },
+  {
+   "text": "stopped",
+   "start": 49.471,
+   "end": 49.731,
+   "p": 0.801,
+   "i": 164
+  },
+  {
+   "text": "working",
+   "start": 49.791,
+   "end": 50.112,
+   "p": 0.817,
+   "i": 165
+  },
+  {
+   "text": "in",
+   "start": 50.132,
+   "end": 50.212,
+   "p": 0.306,
+   "i": 166
+  },
+  {
+   "text": "most",
+   "start": 50.252,
+   "end": 50.432,
+   "p": 0.848,
+   "i": 167
+  },
+  {
+   "text": "categories.",
+   "start": 50.472,
+   "end": 50.952,
+   "p": 0.866,
+   "i": 168
+  },
+  {
+   "text": "Tactical",
+   "start": 51.152,
+   "end": 51.472,
+   "p": 0.508,
+   "i": 169
+  },
+  {
+   "text": "education",
+   "start": 51.512,
+   "end": 51.873,
+   "p": 0.939,
+   "i": 170
+  },
+  {
+   "text": "is",
+   "start": 51.913,
+   "end": 51.973,
+   "p": 0.757,
+   "i": 171
+  },
+  {
+   "text": "where",
+   "start": 51.993,
+   "end": 52.133,
+   "p": 0.867,
+   "i": 172
+  },
+  {
+   "text": "creators",
+   "start": 52.173,
+   "end": 52.473,
+   "p": 0.846,
+   "i": 173
+  },
+  {
+   "text": "share",
+   "start": 52.613,
+   "end": 52.913,
+   "p": 0.762,
+   "i": 174
+  },
+  {
+   "text": "how",
+   "start": 52.953,
+   "end": 53.053,
+   "p": 0.871,
+   "i": 175
+  },
+  {
+   "text": "to",
+   "start": 53.073,
+   "end": 53.133,
+   "p": 0.752,
+   "i": 176
+  },
+  {
+   "text": "do",
+   "start": 53.173,
+   "end": 53.313,
+   "p": 0.896,
+   "i": 177
+  },
+  {
+   "text": "something",
+   "start": 53.374,
+   "end": 53.734,
+   "p": 0.885,
+   "i": 178
+  },
+  {
+   "text": "in",
+   "start": 53.874,
+   "end": 53.934,
+   "p": 0.996,
+   "i": 179
+  },
+  {
+   "text": "a",
+   "start": 53.994,
+   "end": 54.054,
+   "p": 0.932,
+   "i": 180
+  },
+  {
+   "text": "breakdown",
+   "start": 54.154,
+   "end": 54.674,
+   "p": 0.852,
+   "i": 181
+  },
+  {
+   "text": "or",
+   "start": 54.754,
+   "end": 54.875,
+   "p": 0.665,
+   "i": 182
+  },
+  {
+   "text": "tutorial.",
+   "start": 54.935,
+   "end": 55.475,
+   "p": 0.9,
+   "i": 183
+  },
+  {
+   "text": "These",
+   "start": 55.595,
+   "end": 55.715,
+   "p": 0.9,
+   "i": 184
+  },
+  {
+   "text": "are",
+   "start": 55.755,
+   "end": 55.835,
+   "p": 0.839,
+   "i": 185
+  },
+  {
+   "text": "still",
+   "start": 55.855,
+   "end": 56.035,
+   "p": 0.833,
+   "i": 186
+  },
+  {
+   "text": "very",
+   "start": 56.075,
+   "end": 56.275,
+   "p": 0.737,
+   "i": 187
+  },
+  {
+   "text": "effective,",
+   "start": 56.316,
+   "end": 56.736,
+   "p": 0.926,
+   "i": 188
+  },
+  {
+   "text": "but",
+   "start": 56.756,
+   "end": 56.876,
+   "p": 0.794,
+   "i": 189
+  },
+  {
+   "text": "the",
+   "start": 56.896,
+   "end": 56.976,
+   "p": 0.829,
+   "i": 190
+  },
+  {
+   "text": "topics",
+   "start": 57.036,
+   "end": 57.436,
+   "p": 0.936,
+   "i": 191
+  },
+  {
+   "text": "need",
+   "start": 57.476,
+   "end": 57.616,
+   "p": 0.932,
+   "i": 192
+  },
+  {
+   "text": "to",
+   "start": 57.636,
+   "end": 57.676,
+   "p": 0.913,
+   "i": 193
+  },
+  {
+   "text": "be",
+   "start": 57.716,
+   "end": 57.817,
+   "p": 0.893,
+   "i": 194
+  },
+  {
+   "text": "novel",
+   "start": 57.937,
+   "end": 58.397,
+   "p": 0.722,
+   "i": 195
+  },
+  {
+   "text": "or",
+   "start": 58.537,
+   "end": 58.597,
+   "p": 0.995,
+   "i": 196
+  },
+  {
+   "text": "they",
+   "start": 58.637,
+   "end": 58.737,
+   "p": 0.879,
+   "i": 197
+  },
+  {
+   "text": "won't",
+   "start": 58.777,
+   "end": 58.957,
+   "p": 0.724,
+   "i": 198
+  },
+  {
+   "text": "break",
+   "start": 58.997,
+   "end": 59.197,
+   "p": 0.899,
+   "i": 199
+  },
+  {
+   "text": "through.",
+   "start": 59.237,
+   "end": 59.498,
+   "p": 0.7,
+   "i": 200
+  },
+  {
+   "text": "But",
+   "start": 59.598,
+   "end": 59.698,
+   "p": 0.847,
+   "i": 201
+  },
+  {
+   "text": "application",
+   "start": 59.738,
+   "end": 60.258,
+   "p": 0.858,
+   "i": 202
+  },
+  {
+   "text": "content",
+   "start": 60.298,
+   "end": 60.638,
+   "p": 0.783,
+   "i": 203
+  },
+  {
+   "text": "is",
+   "start": 60.698,
+   "end": 60.779,
+   "p": 0.69,
+   "i": 204
+  },
+  {
+   "text": "the",
+   "start": 60.819,
+   "end": 60.899,
+   "p": 0.838,
+   "i": 205
+  },
+  {
+   "text": "newest",
+   "start": 60.939,
+   "end": 61.179,
+   "p": 0.918,
+   "i": 206
+  },
+  {
+   "text": "category",
+   "start": 61.219,
+   "end": 61.659,
+   "p": 0.829,
+   "i": 207
+  },
+  {
+   "text": "where",
+   "start": 61.699,
+   "end": 61.819,
+   "p": 0.962,
+   "i": 208
+  },
+  {
+   "text": "there",
+   "start": 61.859,
+   "end": 61.979,
+   "p": 0.894,
+   "i": 209
+  },
+  {
+   "text": "is",
+   "start": 62.019,
+   "end": 62.099,
+   "p": 0.168,
+   "i": 210
+  },
+  {
+   "text": "massive",
+   "start": 62.199,
+   "end": 62.58,
+   "p": 0.869,
+   "i": 211
+  },
+  {
+   "text": "opportunity.",
+   "start": 62.62,
+   "end": 63.14,
+   "p": 0.883,
+   "i": 212
+  },
+  {
+   "text": "Application",
+   "start": 63.3,
+   "end": 63.821,
+   "p": 0.851,
+   "i": 213
+  },
+  {
+   "text": "is",
+   "start": 63.861,
+   "end": 63.921,
+   "p": 0.75,
+   "i": 214
+  },
+  {
+   "text": "when",
+   "start": 63.941,
+   "end": 64.041,
+   "p": 0.88,
+   "i": 215
+  },
+  {
+   "text": "the",
+   "start": 64.061,
+   "end": 64.121,
+   "p": 0.997,
+   "i": 216
+  },
+  {
+   "text": "creator",
+   "start": 64.161,
+   "end": 64.461,
+   "p": 0.721,
+   "i": 217
+  },
+  {
+   "text": "shows",
+   "start": 64.601,
+   "end": 64.941,
+   "p": 0.867,
+   "i": 218
+  },
+  {
+   "text": "or",
+   "start": 65.081,
+   "end": 65.201,
+   "p": 0.468,
+   "i": 219
+  },
+  {
+   "text": "demonstrates",
+   "start": 65.282,
+   "end": 65.842,
+   "p": 0.781,
+   "i": 220
+  },
+  {
+   "text": "their",
+   "start": 65.862,
+   "end": 66.022,
+   "p": 0.824,
+   "i": 221
+  },
+  {
+   "text": "expertise",
+   "start": 66.062,
+   "end": 66.662,
+   "p": 0.784,
+   "i": 222
+  },
+  {
+   "text": "in",
+   "start": 66.803,
+   "end": 66.883,
+   "p": 0.895,
+   "i": 223
+  },
+  {
+   "text": "the",
+   "start": 66.903,
+   "end": 66.963,
+   "p": 0.858,
+   "i": 224
+  },
+  {
+   "text": "video.",
+   "start": 67.003,
+   "end": 67.343,
+   "p": 0.91,
+   "i": 225
+  },
+  {
+   "text": "These",
+   "start": 67.463,
+   "end": 67.563,
+   "p": 0.002,
+   "i": 226
+  },
+  {
+   "text": "are",
+   "start": 67.583,
+   "end": 67.643,
+   "p": 0.107,
+   "i": 227
+  },
+  {
+   "text": "things",
+   "start": 67.663,
+   "end": 67.824,
+   "p": 0.903,
+   "i": 228
+  },
+  {
+   "text": "like",
+   "start": 67.844,
+   "end": 67.984,
+   "p": 0.754,
+   "i": 229
+  },
+  {
+   "text": "scenarios,",
+   "start": 68.044,
+   "end": 68.705,
+   "p": 0.853,
+   "i": 230
+  },
+  {
+   "text": "case",
+   "start": 68.825,
+   "end": 69.045,
+   "p": 0.586,
+   "i": 231
+  },
+  {
+   "text": "studies,",
+   "start": 69.085,
+   "end": 69.466,
+   "p": 0.884,
+   "i": 232
+  },
+  {
+   "text": "hypotheticals,",
+   "start": 69.546,
+   "end": 70.367,
+   "p": 0.96,
+   "i": 233
+  },
+  {
+   "text": "live",
+   "start": 70.487,
+   "end": 70.808,
+   "p": 0.873,
+   "i": 234
+  },
+  {
+   "text": "builds,",
+   "start": 70.888,
+   "end": 71.228,
+   "p": 0.804,
+   "i": 235
+  },
+  {
+   "text": "any",
+   "start": 71.469,
+   "end": 71.609,
+   "p": 0.814,
+   "i": 236
+  },
+  {
+   "text": "format",
+   "start": 71.629,
+   "end": 71.909,
+   "p": 0.839,
+   "i": 237
+  },
+  {
+   "text": "where",
+   "start": 71.929,
+   "end": 72.03,
+   "p": 0.999,
+   "i": 238
+  },
+  {
+   "text": "the",
+   "start": 72.05,
+   "end": 72.13,
+   "p": 0.833,
+   "i": 239
+  },
+  {
+   "text": "creator",
+   "start": 72.17,
+   "end": 72.43,
+   "p": 0.793,
+   "i": 240
+  },
+  {
+   "text": "can",
+   "start": 72.47,
+   "end": 72.61,
+   "p": 0.93,
+   "i": 241
+  },
+  {
+   "text": "prove",
+   "start": 72.771,
+   "end": 73.171,
+   "p": 0.727,
+   "i": 242
+  },
+  {
+   "text": "their",
+   "start": 73.211,
+   "end": 73.391,
+   "p": 0.733,
+   "i": 243
+  },
+  {
+   "text": "skills",
+   "start": 73.452,
+   "end": 73.792,
+   "p": 0.839,
+   "i": 244
+  },
+  {
+   "text": "are",
+   "start": 73.832,
+   "end": 73.932,
+   "p": 0.544,
+   "i": 245
+  },
+  {
+   "text": "legit",
+   "start": 73.972,
+   "end": 74.373,
+   "p": 0.93,
+   "i": 246
+  },
+  {
+   "text": "in",
+   "start": 74.533,
+   "end": 74.613,
+   "p": 0.974,
+   "i": 247
+  },
+  {
+   "text": "the",
+   "start": 74.633,
+   "end": 74.693,
+   "p": 0.872,
+   "i": 248
+  },
+  {
+   "text": "video",
+   "start": 74.733,
+   "end": 75.074,
+   "p": 0.901,
+   "i": 249
+  },
+  {
+   "text": "itself.",
+   "start": 75.094,
+   "end": 75.434,
+   "p": 0.916,
+   "i": 250
+  },
+  {
+   "text": "If",
+   "start": 75.655,
+   "end": 75.695,
+   "p": 1.0,
+   "i": 251
+  },
+  {
+   "text": "you're",
+   "start": 75.715,
+   "end": 75.855,
+   "p": 0.523,
+   "i": 252
+  },
+  {
+   "text": "a",
+   "start": 75.875,
+   "end": 75.895,
+   "p": 0.008,
+   "i": 253
+  },
+  {
+   "text": "business",
+   "start": 75.915,
+   "end": 76.135,
+   "p": 0.576,
+   "i": 254
+  },
+  {
+   "text": "owner",
+   "start": 76.155,
+   "end": 76.356,
+   "p": 0.412,
+   "i": 255
+  },
+  {
+   "text": "trying",
+   "start": 76.416,
+   "end": 76.636,
+   "p": 0.833,
+   "i": 256
+  },
+  {
+   "text": "to",
+   "start": 76.656,
+   "end": 76.716,
+   "p": 0.75,
+   "i": 257
+  },
+  {
+   "text": "build",
+   "start": 76.736,
+   "end": 76.896,
+   "p": 0.73,
+   "i": 258
+  },
+  {
+   "text": "authority",
+   "start": 76.937,
+   "end": 77.377,
+   "p": 0.774,
+   "i": 259
+  },
+  {
+   "text": "and",
+   "start": 77.437,
+   "end": 77.517,
+   "p": 0.965,
+   "i": 260
+  },
+  {
+   "text": "drive",
+   "start": 77.577,
+   "end": 77.858,
+   "p": 0.842,
+   "i": 261
+  },
+  {
+   "text": "leads",
+   "start": 77.958,
+   "end": 78.218,
+   "p": 0.881,
+   "i": 262
+  },
+  {
+   "text": "for",
+   "start": 78.258,
+   "end": 78.359,
+   "p": 0.853,
+   "i": 263
+  },
+  {
+   "text": "your",
+   "start": 78.399,
+   "end": 78.499,
+   "p": 0.918,
+   "i": 264
+  },
+  {
+   "text": "business,",
+   "start": 78.519,
+   "end": 78.879,
+   "p": 0.869,
+   "i": 265
+  },
+  {
+   "text": "you",
+   "start": 78.979,
+   "end": 79.08,
+   "p": 0.833,
+   "i": 266
+  },
+  {
+   "text": "want",
+   "start": 79.12,
+   "end": 79.22,
+   "p": 0.854,
+   "i": 267
+  },
+  {
+   "text": "to",
+   "start": 79.24,
+   "end": 79.28,
+   "p": 0.998,
+   "i": 268
+  },
+  {
+   "text": "make",
+   "start": 79.3,
+   "end": 79.42,
+   "p": 0.871,
+   "i": 269
+  },
+  {
+   "text": "content",
+   "start": 79.48,
+   "end": 79.881,
+   "p": 0.864,
+   "i": 270
+  },
+  {
+   "text": "across",
+   "start": 79.921,
+   "end": 80.281,
+   "p": 0.8,
+   "i": 271
+  },
+  {
+   "text": "these",
+   "start": 80.422,
+   "end": 80.662,
+   "p": 0.724,
+   "i": 272
+  },
+  {
+   "text": "three",
+   "start": 80.742,
+   "end": 80.982,
+   "p": 0.79,
+   "i": 273
+  },
+  {
+   "text": "buckets.",
+   "start": 81.022,
+   "end": 81.403,
+   "p": 0.85,
+   "i": 274
+  },
+  {
+   "text": "Do",
+   "start": 81.663,
+   "end": 81.783,
+   "p": 0.879,
+   "i": 275
+  },
+  {
+   "text": "not",
+   "start": 81.824,
+   "end": 81.944,
+   "p": 0.827,
+   "i": 276
+  },
+  {
+   "text": "waste",
+   "start": 81.964,
+   "end": 82.144,
+   "p": 0.836,
+   "i": 277
+  },
+  {
+   "text": "your",
+   "start": 82.164,
+   "end": 82.284,
+   "p": 0.76,
+   "i": 278
+  },
+  {
+   "text": "time",
+   "start": 82.304,
+   "end": 82.525,
+   "p": 0.852,
+   "i": 279
+  },
+  {
+   "text": "with",
+   "start": 82.545,
+   "end": 82.685,
+   "p": 0.742,
+   "i": 280
+  },
+  {
+   "text": "entertainment",
+   "start": 82.805,
+   "end": 83.406,
+   "p": 0.784,
+   "i": 281
+  },
+  {
+   "text": "or",
+   "start": 83.566,
+   "end": 83.686,
+   "p": 0.741,
+   "i": 282
+  },
+  {
+   "text": "eduslop.",
+   "start": 83.826,
+   "end": 84.447,
+   "p": 0.759,
+   "i": 283
+  },
+  {
+   "text": "Comment",
+   "start": 84.527,
+   "end": 84.848,
+   "p": 0.887,
+   "i": 284
+  },
+  {
+   "text": "formats",
+   "start": 84.928,
+   "end": 85.349,
+   "p": 0.782,
+   "i": 285
+  },
+  {
+   "text": "and",
+   "start": 85.369,
+   "end": 85.429,
+   "p": 0.999,
+   "i": 286
+  },
+  {
+   "text": "I'll",
+   "start": 85.449,
+   "end": 85.569,
+   "p": 0.884,
+   "i": 287
+  },
+  {
+   "text": "send",
+   "start": 85.589,
+   "end": 85.709,
+   "p": 0.805,
+   "i": 288
+  },
+  {
+   "text": "you",
+   "start": 85.749,
+   "end": 85.829,
+   "p": 0.926,
+   "i": 289
+  },
+  {
+   "text": "a",
+   "start": 85.869,
+   "end": 85.909,
+   "p": 0.575,
+   "i": 290
+  },
+  {
+   "text": "list",
+   "start": 85.989,
+   "end": 86.21,
+   "p": 0.801,
+   "i": 291
+  },
+  {
+   "text": "of",
+   "start": 86.27,
+   "end": 86.33,
+   "p": 0.77,
+   "i": 292
+  },
+  {
+   "text": "the",
+   "start": 86.35,
+   "end": 86.47,
+   "p": 0.766,
+   "i": 293
+  },
+  {
+   "text": "top",
+   "start": 86.53,
+   "end": 86.811,
+   "p": 0.954,
+   "i": 294
+  },
+  {
+   "text": "formats",
+   "start": 86.851,
+   "end": 87.231,
+   "p": 0.809,
+   "i": 295
+  },
+  {
+   "text": "in",
+   "start": 87.291,
+   "end": 87.371,
+   "p": 0.879,
+   "i": 296
+  },
+  {
+   "text": "all",
+   "start": 87.552,
+   "end": 87.692,
+   "p": 0.822,
+   "i": 297
+  },
+  {
+   "text": "three",
+   "start": 87.752,
+   "end": 87.952,
+   "p": 0.74,
+   "i": 298
+  },
+  {
+   "text": "of",
+   "start": 87.972,
+   "end": 88.032,
+   "p": 0.75,
+   "i": 299
+  },
+  {
+   "text": "those",
+   "start": 88.052,
+   "end": 88.213,
+   "p": 0.794,
+   "i": 300
+  },
+  {
+   "text": "hero",
+   "start": 88.273,
+   "end": 88.533,
+   "p": 0.898,
+   "i": 301
+  },
+  {
+   "text": "buckets",
+   "start": 88.573,
+   "end": 88.914,
+   "p": 0.856,
+   "i": 302
+  },
+  {
+   "text": "so",
+   "start": 89.014,
+   "end": 89.094,
+   "p": 0.986,
+   "i": 303
+  },
+  {
+   "text": "that",
+   "start": 89.114,
+   "end": 89.214,
+   "p": 0.874,
+   "i": 304
+  },
+  {
+   "text": "you",
+   "start": 89.234,
+   "end": 89.294,
+   "p": 1.0,
+   "i": 305
+  },
+  {
+   "text": "know",
+   "start": 89.334,
+   "end": 89.454,
+   "p": 0.866,
+   "i": 306
+  },
+  {
+   "text": "exactly",
+   "start": 89.515,
+   "end": 89.995,
+   "p": 0.844,
+   "i": 307
+  },
+  {
+   "text": "which",
+   "start": 90.035,
+   "end": 90.195,
+   "p": 0.893,
+   "i": 308
+  },
+  {
+   "text": "types",
+   "start": 90.256,
+   "end": 90.416,
+   "p": 0.981,
+   "i": 309
+  },
+  {
+   "text": "of",
+   "start": 90.476,
+   "end": 90.516,
+   "p": 0.869,
+   "i": 310
+  },
+  {
+   "text": "videos",
+   "start": 90.536,
+   "end": 90.856,
+   "p": 0.754,
+   "i": 311
+  },
+  {
+   "text": "to",
+   "start": 90.876,
+   "end": 90.957,
+   "p": 0.564,
+   "i": 312
+  },
+  {
+   "text": "make.",
+   "start": 90.977,
+   "end": 91.157,
+   "p": 0.855,
+   "i": 313
+  }
+ ],
+ "segments": [
+  {
+   "start": 0.031,
+   "end": 3.012,
+   "text": "There's a new type of content that is starting to crush on social media.",
+   "words": [
+    0,
+    13
+   ]
+  },
+  {
+   "start": 3.092,
+   "end": 4.673,
+   "text": "It's called application content.",
+   "words": [
+    14,
+    17
+   ]
+  },
+  {
+   "start": 4.713,
+   "end": 8.014,
+   "text": "From 2021 to 2024, social media roughly looked like this.",
+   "words": [
+    18,
+    27
+   ]
+  },
+  {
+   "start": 8.234,
+   "end": 11.296,
+   "text": "Entertainment content on one side and education content on the other.",
+   "words": [
+    28,
+    38
+   ]
+  },
+  {
+   "start": 11.416,
+   "end": 16.198,
+   "text": "You could pretty much make any type of video in either of these categories and it would work in every niche.",
+   "words": [
+    39,
+    59
+   ]
+  },
+  {
+   "start": 16.298,
+   "end": 19.579,
+   "text": "In 2024, we got our third content type that really started working.",
+   "words": [
+    60,
+    71
+   ]
+  },
+  {
+   "start": 19.599,
+   "end": 20.5,
+   "text": "Storytelling content.",
+   "words": [
+    72,
+    73
+   ]
+  },
+  {
+   "start": 20.54,
+   "end": 22.6,
+   "text": "And this was a perfect blend of the original two.",
+   "words": [
+    74,
+    83
+   ]
+  },
+  {
+   "start": 22.761,
+   "end": 26.162,
+   "text": "Entertaining stories wrapped around educational lessons or takeaways.",
+   "words": [
+    84,
+    91
+   ]
+  },
+  {
+   "start": 26.342,
+   "end": 31.984,
+   "text": "Storytelling content is amazing at building authority, but it's very tough to scale, so most personal brands stick to education.",
+   "words": [
+    92,
+    111
+   ]
+  },
+  {
+   "start": 32.044,
+   "end": 37.386,
+   "text": "Well, in 2026, as AI content and copy culture has emerged, education content has now split again.",
+   "words": [
+    112,
+    128
+   ]
+  },
+  {
+   "start": 37.487,
+   "end": 42.268,
+   "text": "There's three different categories, application content, tactical education, and edu-slop.",
+   "words": [
+    129,
+    138
+   ]
+  },
+  {
+   "start": 42.449,
+   "end": 47.39,
+   "text": "Edu-slop is where the creator just says words, but doesn't add any opinion or insight on top.",
+   "words": [
+    139,
+    155
+   ]
+  },
+  {
+   "start": 47.471,
+   "end": 50.952,
+   "text": "This is complete junk food that has largely stopped working in most categories.",
+   "words": [
+    156,
+    168
+   ]
+  },
+  {
+   "start": 51.152,
+   "end": 55.475,
+   "text": "Tactical education is where creators share how to do something in a breakdown or tutorial.",
+   "words": [
+    169,
+    183
+   ]
+  },
+  {
+   "start": 55.595,
+   "end": 59.498,
+   "text": "These are still very effective, but the topics need to be novel or they won't break through.",
+   "words": [
+    184,
+    200
+   ]
+  },
+  {
+   "start": 59.598,
+   "end": 63.14,
+   "text": "But application content is the newest category where there is massive opportunity.",
+   "words": [
+    201,
+    212
+   ]
+  },
+  {
+   "start": 63.3,
+   "end": 67.343,
+   "text": "Application is when the creator shows or demonstrates their expertise in the video.",
+   "words": [
+    213,
+    225
+   ]
+  },
+  {
+   "start": 67.463,
+   "end": 75.434,
+   "text": "These are things like scenarios, case studies, hypotheticals, live builds, any format where the creator can prove their skills are legit in the video itself.",
+   "words": [
+    226,
+    250
+   ]
+  },
+  {
+   "start": 75.655,
+   "end": 81.403,
+   "text": "If you're a business owner trying to build authority and drive leads for your business, you want to make content across these three buckets.",
+   "words": [
+    251,
+    274
+   ]
+  },
+  {
+   "start": 81.663,
+   "end": 84.447,
+   "text": "Do not waste your time with entertainment or eduslop.",
+   "words": [
+    275,
+    283
+   ]
+  },
+  {
+   "start": 84.527,
+   "end": 91.157,
+   "text": "Comment formats and I'll send you a list of the top formats in all three of those hero buckets so that you know exactly which types of videos to make.",
+   "words": [
+    284,
+    313
+   ]
+  }
+ ]
+}

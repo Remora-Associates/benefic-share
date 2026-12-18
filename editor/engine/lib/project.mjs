@@ -1,6 +1,7 @@
 // Project state (project.json) and the human-readable gate file (PLAN.md).
 import path from 'node:path';
-import { ROOT, readJSON, writeJSON, writeFileAtomic, checkJobName } from './util.mjs';
+import fs from 'node:fs';
+import { ROOT, BeneficError, readJSON, writeJSON, writeFileAtomic, checkJobName } from './util.mjs';
 
 export const STAGES = [
   ['intake', 'Intake: probe, sync, proxies, sheets', 'M1'],
@@ -20,8 +21,11 @@ export const projectDir = (job) => path.join(ROOT, 'projects', checkJobName(job)
 
 export async function loadProject(job) {
   const dir = projectDir(job);
-  const p = await readJSON(path.join(dir, 'project.json'));
+  const f = path.join(dir, 'project.json'), p = await readJSON(f);
   if (p) return p;
+  // BE1 #26: a project.json that exists but can't be read (half-written, damaged) is an error, never a fresh project:
+  // saving a fresh one over it would wipe every stage status
+  if (fs.existsSync(f)) throw new BeneficError(`projects\${job}\project.json can't be read (damaged or half-written)`, 'Restore it from a backup or fix the JSON by hand; nothing was changed');
   return {
     benefic: 1, job, created: new Date().toISOString(), updated: null,
     inbox: path.relative(ROOT, inboxDir(job)),

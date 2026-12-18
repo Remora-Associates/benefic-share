@@ -12,7 +12,7 @@ import fsp from 'node:fs/promises';
 import path from 'node:path';
 import { PATHS, ROOT, FFMPEG, BeneficError, log, runOk, run, exists, readJSON, writeJSON, writeFileAtomic, ensureDir, fmtTime } from './util.mjs';
 import { stageSettings } from './preset.mjs';
-import { projectDir, loadProject, saveProject } from './project.mjs';
+import { projectDir, loadProject, saveProject, staleAfter } from './project.mjs';
 import { readWav16, writeWav16, makeVoicer } from './speech.mjs';
 import { fft } from './sync.mjs';
 
@@ -59,8 +59,8 @@ export function measureClipping(x) {
   return { peak: +pk.toFixed(4), runs, samples };
 }
 const merge = (a, b) => { const o = { ...a }; for (const [k, v] of Object.entries(b || {})) o[k] = v && typeof v === 'object' && !Array.isArray(v) && typeof a[k] === 'object' ? { ...a[k], ...v } : v; return o; };
-async function settings(cli, pDir) {
-  const s = await stageSettings('audio', { pDir, defaults: AUDIO_DEFAULTS, about: 'Benefic voice polish defaults (M5). profile.json "audio" and the job\'s style preset override these; the command line overrides all.' });
+async function settings(cli, pDir, job = null) {   // job = project.json "audio" (2026-12-14, rt-spam-complaints n1: one video's own fix)
+  const s = await stageSettings('audio', { pDir, job, defaults: AUDIO_DEFAULTS, about: 'Benefic voice polish defaults (M5). profile.json "audio" and the job\'s style preset override these; the command line overrides all.' });
   return merge(s, cli);
 }
 
@@ -171,7 +171,7 @@ export async function audioPolish(job, cli = {}) {
   const voice = path.join(pDir, 'conform', 'voice.wav');
   const wordsDoc = await readJSON(path.join(pDir, 'conform', 'words.json'));
   if (!exists(voice) || !wordsDoc) throw new BeneficError('No rendered voice track', `Render the cut: benefic cut ${job}`);
-  const s = await settings(cli, pDir);
+  const s = await settings(cli, pDir, project.audio || null);
   const out = await ensureDir(path.join(pDir, 'audio'));
   log(`▶ Audio polish "${job}": target ${s.targetLufs} LUFS, true peak ${s.truePeak} dBTP`);
   project.stages.audio = { status: 'running', at: new Date().toISOString() }; await saveProject(project);
@@ -304,6 +304,7 @@ export async function audioPolish(job, cli = {}) {
     `Watch with the new sound: \`conform/cut-polished.mp4\` (the Studio's Rendered view plays it).`, '', `Chain: \`${full}\``];
   await writeFileAtomic(path.join(pDir, 'audio-report.md'), md.join('\n') + '\n');
   project.stages.audio = { status: 'done', at: new Date().toISOString(), note: `${f1(after.lufs)} LUFS, ${pass ? 'PASS' : 'needs a look'}; awaiting approval` };
+  staleAfter(project, ['sound', 'export'], 'the voice was re-polished after the mix / export: run benefic sound, then export again');   // BE1 #14
   await saveProject(project);
   log(`✔ Audio polished in ${((Date.now() - t0) / 1000).toFixed(1)} s → audio-report.md`);
   return { job, pass, checks, before, after, breaths: breaths.length, denoise: doDenoise, enhance: doEnhance, declip: doDeclip, level: s.level, humHz, report: path.join(pDir, 'audio-report.md'), polished, cut: exists(polishedMp4) ? polishedMp4 : null };

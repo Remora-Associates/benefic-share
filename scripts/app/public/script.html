@@ -71,18 +71,19 @@
   .work { min-width: 0; min-height: 0; overflow: hidden; padding: 12px 16px 16px 6px; display: flex; flex-direction: column; gap: 10px; }
   .head { flex: none; display: flex; align-items: center; gap: 11px; min-width: 0; }
   .head .h-art { flex: none; width: 34px; height: 34px; border-radius: 8px; background: var(--card); display: grid; place-items: center; }
-  /* the stage stepper beside the title: click any stage to move the script there */
-  .stepper { flex: none; display: flex; align-items: center; gap: 2px; background: var(--card); border-radius: 8px; padding: 3px; }
-  .stepper .sep { color: var(--muted); opacity: .5; font-size: 13px; }
-  .stp { display: inline-flex; align-items: center; gap: 5px; font: 500 12px/1 'Outfit', sans-serif; background: none; border: 0; border-radius: 6px; padding: 6px 8px; cursor: pointer; opacity: .45; transition: opacity .15s, background .15s; }
-  .stp span { color: var(--text); }
-  .stp:hover { opacity: 1; }
-  .stp.past { opacity: .75; }
-  .stp.on { opacity: 1; background: var(--well); box-shadow: inset 0 0 0 1.5px currentColor; }
-  .stp.on span { font-weight: 600; }
-  .stp:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-  .btn.rec .sico { stroke: #fff; } .btn.rec .sico .f { fill: #fff; }
-  @media (max-width: 1300px) { .stp span { display: none; } .stp.on span { display: inline; } }
+  /* 2026-12-13: the stage bar under the header only switches the list on the left (moves nothing).
+     Beside the title, "Stage: X, Move to..." is the one control that changes this script's stage. */
+  #stageNav { flex: none; border-bottom: 2px solid var(--line); }
+  .stagebox { flex: none; display: inline-flex; align-items: center; gap: 8px; }
+  .stagectl { font-size: 13px; padding: 6px 10px; gap: 7px; }
+  .stagectl .cur { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; }
+  .stagectl .mvl { color: var(--muted); font-weight: 500; padding-left: 7px; border-left: 1.5px solid var(--line); }
+  .stagectl:hover .mvl { color: var(--accent); }
+  .head h1 { min-width: 0; }
+  .rail-head .tolist { margin-left: auto; white-space: nowrap; flex: none; font-size: 12px; color: var(--muted); text-decoration: none; }
+  .rail-head .tolist:hover { color: var(--accent); }
+  .rail-head .count { margin-left: 0; }
+  .item.away { opacity: .7; border-style: dashed; }
   .head h1 { font-size: 23px; font-weight: 500; letter-spacing: -.4px; margin: 0; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .panes { position: relative; flex: 1; min-height: 0; display: flex; }
   .side { flex: 1 1 0; min-width: 300px; min-height: 0; display: flex; flex-direction: column; }
@@ -300,10 +301,11 @@
     <button id="themeToggle" class="btn icon" aria-label="Toggle dark / light mode" title="Dark / light">&#9680;</button>
   </div>
 </header>
+<nav class="groups compact" id="stageNav" aria-label="Show stage (moves nothing)"></nav>
 
 <div class="shell">
   <aside class="rail" id="rail">
-    <div class="rail-head"><span class="kicker" id="railK">Scripts</span><span class="count" id="railN"></span></div>
+    <div class="rail-head"><span class="kicker" id="railK">Scripts</span><span class="count" id="railN"></span><a class="tolist" id="railHome" href="/" title="Open this stage on the homepage">Full list &rsaquo;</a></div>
     <div class="list" id="list" title="j and k move through the list"></div>
     <label class="rail-note"><span class="kicker">Across all scripts</span><textarea id="globalNote" placeholder="Patterns you see in every script"></textarea></label>
     <label class="rail-note"><span class="kicker">Across all Brain versions</span><textarea id="globalNoteB" placeholder="Patterns you see in every Brain (Version B) script"></textarea></label>
@@ -311,7 +313,7 @@
   <div class="split v" data-var="--w-rail" data-target="#rail" data-min="210" data-maxf="0.4" title="Drag to resize. Double-click to reset."></div>
 
   <main class="work">
-    <div class="head"><span class="h-art" id="hArt"></span><h1 id="title"></h1><span class="spacer"></span><a id="btnBoard" class="btn tiny" hidden title="Open this script's storyboard in RUBRIC Storyboards"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="3" y="13" width="8" height="7" rx="1.5"/><rect x="13" y="13" width="8" height="7" rx="1.5"/></svg>Board</a><nav class="stepper" id="stepper" aria-label="Stage"></nav><button id="btnRec" class="btn primary tiny rec"></button></div>
+    <div class="head"><span class="h-art" id="hArt"></span><h1 id="title"></h1><span class="spacer"></span><a id="btnBoard" class="btn tiny" hidden title="Open this script's storyboard in RUBRIC Storyboards"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="3" y="13" width="8" height="7" rx="1.5"/><rect x="13" y="13" width="8" height="7" rx="1.5"/></svg>Board</a><span class="stagebox"><span class="kicker">Stage</span><button type="button" id="btnMove" class="mvbtn stagectl" aria-haspopup="menu" aria-expanded="false" title="Move this script to another stage (m)"></button></span></div>
     <div class="panes" id="panes">
       <section class="panel" data-box="script" id="scriptPanel">
         <div class="panel-head">
@@ -504,13 +506,35 @@
   }
 
   // ---------- the navigator ----------
-  // the rail lists the section this script is in: To record, or Recorded
-  const section = () => { const s = cur(); return Store.ordered().filter(x => Store.stage(x) === Store.stage(s)); };
+  // 2026-12-13: the rail lists the stage picked in the stage bar (#to-record, #recording-today...). Picking a stage there
+  // only changes this list; the open script and every stage stay as they are. No stage in the address = the open script's stage.
+  const hashStage = () => { const h = location.hash.slice(1); if (h === 'scripts') return 'active'; const x = STAGES.find(x => x.hash && x.hash === h && !x.into); return x ? x.key : ''; };
+  let RAIL = hashStage();
+  const railStage = () => RAIL || (cur() ? Store.stage(cur()) : 'active');
+  const stageHash = k => { const x = STAGES.find(x => x.key === k); return x && x.hash ? x.hash : 'scripts'; };
+  const section = () => { const k = railStage(); return Store.ordered().filter(x => Store.stage(x) === k); };
+  function renderNav() {
+    $('stageNav').innerHTML = RS.stageNav(railStage(), x => '/s/' + encodeURIComponent(CUR) + '#' + (x.hash || 'scripts'));
+  }
+  function showStage(k, push) {
+    RAIL = k; RS.moveMenu.close();
+    const want = '#' + stageHash(k);
+    if (push && location.hash !== want) history.pushState(null, '', location.pathname + want);
+    renderNav(); renderList();
+    const on = $('list').querySelector('.item.on'); $('list').scrollTop = 0; if (on) on.scrollIntoView({ block: 'nearest' });
+  }
+  $('stageNav').addEventListener('click', e => {
+    const a = e.target.closest('[data-group]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault(); showStage(a.dataset.group, true);
+  });
+  const fromAddress = () => { const k = hashStage(); if (k && k !== RAIL) showStage(k, false); };
+  window.addEventListener('popstate', fromAddress); window.addEventListener('hashchange', fromAddress);
   function renderList() {
-    const list = section(), keep = $('list').scrollTop;
+    const list = section(), keep = $('list').scrollTop, k = railStage(), here = STAGES.find(x => x.key === k);
     $('railN').textContent = list.length;
-    $('railK').textContent = STAGES.find(x => x.key === Store.stage(cur())).label;
-    $('list').innerHTML = list.map((s, i) => {
+    $('railK').textContent = here.label;
+    $('railHome').href = '/' + (here.hash ? '#' + here.hash : '');
+    $('list').innerHTML = (list.length ? '' : '<p class="empty">Nothing in ' + esc(here.label) + '.</p>') + list.map((s, i) => {
       const cm = Store.openComments(s).length;
       return '<div class="item' + (s.id === cur().id ? ' on' : '') + '" role="button" tabindex="0" data-id="' + esc(s.id) + '">' +
         '<span class="ico">' + art(s, 30) + '</span><span><span class="t">' + esc(s.title) + '</span><span class="meta"><span class="num">' + (i + 1) + '</span><span class="kw">' + esc(s.keyword) + '</span>' +
@@ -520,7 +544,7 @@
   }
   function go(id) {
     if (!Store.byId(id) || id === cur().id) return;
-    finishEdits(); if (window.__player) window.__player.stop(); CUR = id; history.replaceState(null, '', '/s/' + encodeURIComponent(id));
+    finishEdits(); if (window.__player) window.__player.stop(); RAIL = railStage(); CUR = id; history.replaceState(null, '', '/s/' + encodeURIComponent(id) + '#' + stageHash(RAIL));
     closePop(); hideSel(); unGrow(); render();
     const on = $('list').querySelector('.item.on'); if (on) on.scrollIntoView({ block: 'nearest' });
     $('scriptBody').scrollTop = 0;
@@ -596,15 +620,12 @@
     const s = cur();
     $('title').textContent = s.title; $('title').title = s.title;
     $('hArt').innerHTML = art(s, 24);
-    const k = Store.stage(s), at = Store.stageAt(s), main = STAGES.filter(x => !x.extra), i = main.findIndex(x => x.key === k), here = STAGES.find(x => x.key === k);
-    $('stepper').innerHTML = main.map((x, j) => (j ? '<span class="sep" aria-hidden="true">&rsaquo;</span>' : '') +
-      '<button type="button" data-st="' + x.key + '" class="stp st-' + x.key + (x.key === k ? ' on' : i > j ? ' past' : '') + '" aria-pressed="' + (x.key === k) + '" title="' +
-      (x.key === k ? 'This script is in ' + esc(x.label) + (at ? ' since ' + esc(day(at)) : '') : 'Move to ' + esc(x.label)) + '">' + stageIco(x.key) + '<span>' + esc(x.label) + '</span></button>').join('') +
-      (k === 'archived' ? '<span class="stbadge st-archived">' + stageIco('archived') + 'Archived</span>' : '');
-    const next = k === 'archived' ? STAGES[0] : main[i + 1];
-    $('btnRec').hidden = !next; if (next) { $('btnRec').dataset.to = next.key; $('btnRec').innerHTML = stageIco(next.key) + esc(next.verb) + ' &rsaquo;'; $('btnRec').title = 'Move this script to ' + next.label + ' (you can move it back any time)'; }
-    $('backHome').href = '/' + (here.hash ? '#' + here.hash : '');
-    $('backHome').title = 'Back to ' + here.label;
+    // the one control that changes this script's stage: shows where it is now, opens Move to...
+    const k = Store.stage(s), at = Store.stageAt(s), here = STAGES.find(x => x.key === k), rail = STAGES.find(x => x.key === railStage());
+    $('btnMove').innerHTML = '<span class="cur st-' + k + '">' + stageIco(k) + '<span style="color:var(--text)">' + esc(here.label) + '</span></span><span class="mvl">Move to&hellip; <span class="car">&#9662;</span></span>';
+    $('btnMove').title = 'This script is in ' + here.label + (at ? ' since ' + day(at) : '') + '. Click (or press m) to move it to another stage.';
+    $('backHome').href = '/' + (rail.hash ? '#' + rail.hash : '');
+    $('backHome').title = 'Back to ' + rail.label;
     document.title = s.keyword + ' | RUBRIC Scripts';
     if (document.activeElement !== $('globalNote')) $('globalNote').value = Store.state.note || '';
     if (document.activeElement !== $('globalNoteB')) $('globalNoteB').value = Store.state.noteB || '';
@@ -641,7 +662,7 @@
         '<div class="cm-quote">' + esc(c.quote) + '</div><textarea data-i="' + i + '" placeholder="What should change here?"' + (c.applied ? ' readonly' : '') + '>' + esc(c.note) + '</textarea></div>';
     }).join('');
   }
-  function render() { renderList(); renderHead(); renderScript(); renderCaption(); renderVideo(); renderRefs(); renderComments(); }
+  function render() { renderNav(); renderList(); renderHead(); renderScript(); renderCaption(); renderVideo(); renderRefs(); renderComments(); }
 
   // hooks: click a card or press 1, 2, 3 (h cycles). The one on is the one you are choosing.
   function useHook(hid) {
@@ -825,14 +846,10 @@
     const { text, count } = exportText(scope === 'one' ? [cur()] : Store.ordered(), scope), ok = await copyText(text);
     toast(ok ? 'Copied ' + n(count) + (scope === 'one' ? ' on ' + cur().keyword : ' across all scripts') + '. Paste it to your agent.' : 'Copy failed. Click the page once and try again.');
   }
-  // stages: the script stays exactly as it is (hooks, script, caption, references), it just moves to another tab on the homepage
-  function moveTo(k) {
-    const s = cur(); if (!s || Store.stage(s) === k) return;
-    finishEdits(); Store.setStage(s.id, k); render();
-    toast('Moved to ' + STAGES.find(x => x.key === k).label + '.', 1800);
-  }
-  $('btnRec').addEventListener('click', () => { const b = $('btnRec'); if (b.dataset.to) moveTo(b.dataset.to); });
-  $('stepper').addEventListener('click', e => { const b = e.target.closest('[data-st]'); if (b) moveTo(b.dataset.st); });
+  // stages: the script stays exactly as it is (hooks, script, caption, references), it just moves to another stage.
+  // Move to... is the only way to do it here; you stay on this script and the list on the left stays on its stage.
+  function openMove() { const s = cur(); if (!s) return; finishEdits(); RS.moveMenu.open($('btnMove'), s.id, () => { renderNav(); renderList(); renderHead(); }); }
+  $('btnMove').addEventListener('click', openMove);
   // delete asks inside the page (a browser pop-up can be blocked, which made the button look dead)
   $('btnDelete').addEventListener('click', () => {
     const s = cur(); if (!s) return;
@@ -936,6 +953,7 @@
     if (e.key === 'h' && s.hooks.length > 1) { const k = s.hooks.findIndex(h => h.id === Store.hookId(s)); useHook(s.hooks[(k + 1) % s.hooks.length].id); }
     if (e.key === 'c') { const p = readSelection(); if (p) { e.preventDefault(); openPop(p); } }
     if (e.key === 'p') { e.preventDefault(); Player.toggle(false); }
+    if (e.key === 'm') { e.preventDefault(); openMove(); }
   });
 
   // ---------- resizable windows: drag a line, sizes remembered on this computer, double-click resets ----------
@@ -962,7 +980,9 @@
   Store.on(kind => { if (kind === 'reload' && !editing.script && !editing.caption && cpop.hidden) { if (!Store.byId(CUR) && Store.ordered()[0]) CUR = Store.ordered()[0].id; render(); } });
   Store.load().then(() => {
     if (!Store.scripts.length) { $('title').textContent = 'No scripts yet. Ask your agent to run /rubricscripts.'; return; }
-    if (!Store.byId(CUR)) { CUR = Store.ordered()[0].id; history.replaceState(null, '', '/s/' + encodeURIComponent(CUR)); }
+    if (!Store.byId(CUR)) CUR = Store.ordered()[0].id;
+    RAIL = railStage();   // pin the list to a stage, so moving this script never swaps the list under you
+    history.replaceState(null, '', '/s/' + encodeURIComponent(CUR) + '#' + stageHash(RAIL));
     render();
     const on = $('list').querySelector('.item.on'); if (on) on.scrollIntoView({ block: 'nearest' });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { renderScript(); });
